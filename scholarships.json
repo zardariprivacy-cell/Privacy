@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -597,9 +597,9 @@
    ],
    "who": "International graduates (including Pakistanis) — Bachelor degree ya final year mein hon; English proficiency (IELTS 7.0 / TOEFL iBT 100 ya equivalent); sirf Master in China Studies programme",
    "coverage": "Full (pehle saal ki fellowship) — tuition, accommodation, monthly stipend, medical insurance, aik round-trip airfare aur research costs (2 saal ka programme)",
-   "deadline": "30 November 2026 (9:00 AM Beijing time — 6:00 AM PKT)",
+   "deadline": "30 November 2026 (9:00 AM Beijing time — 6:00 AM PKT) — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-11-30",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
    "added": "2026-11-17"
   },
@@ -874,10 +874,10 @@
    "levels": [
     "Master"
    ],
-   "who": "KP merged districts (ex-FATA) domicile graduates — graduation 2024, 2025 ya 2026 mein 60%+ marks ya 2.5 CGPA, Master programme mein regular admission 2026-27; family income Rs 60,000/month ya kam (kuch categories exempt)",
+   "who": "KP merged districts (ex-FATA) domicile graduates — graduation 2024, 2025 ya 2026 mein 60%+ marks ya 2.5 CGPA, Master programme mein regular admission 2026-27; family income Rs 100,000/month ya kam (kuch categories exempt)",
    "coverage": "PEEF Master-level scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain (orphans, BPS 1-4 employees ke bachay, minorities, disabled, martyrs ke bachay, divorced women ke bachay)",
-   "deadline": "30 November 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
-   "deadlineDate": "2026-11-30",
+   "deadline": "30 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
+   "deadlineDate": "2026-12-30",
    "status": "Open now",
    "url": "https://www.peef.org.pk/",
    "added": "2026-11-25"
@@ -1119,6 +1119,67 @@
    "status": "Closed",
    "url": "https://www.britishcouncil.pk/scotland-pakistan-scholarships-young-women-and-girls",
    "added": "2026-11-29"
+  },
+  {
+   "name": "OGDC National Talent Hunt Program 2027 (Sukkur IBA University)",
+   "scope": "Pakistan",
+   "country": "All Pakistan (OGDC-listed districts)",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Intermediate 2024, 2025 ya 2026 mein pass (ya 2026 mein appear ho kar result ka intezar kar rahe hon) — OGDC ke listed districts ka domicile; merit-cum-need",
+   "coverage": "Fully funded — 6 mahine ka foundation semester (English, Maths, ICT), phir top 200 ko Sukkur IBA mein Bachelor degree; 340 seats (kam az kam 40% khawateen)",
+   "deadline": "20 December 2026 (official website — newspaper ad mein 22 December likha hai, jaldi apply karein; test 3 January 2027)",
+   "deadlineDate": "2026-12-20",
+   "status": "Open now",
+   "url": "https://nthp.iba-suk.edu.pk/",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "HEC Need-Based Scholarship 2026-27 — FJWU Rawalpindi",
+   "scope": "Pakistan",
+   "country": "Rawalpindi, Pakistan",
+   "levels": [
+    "Bachelor",
+    "Master"
+   ],
+   "who": "FJWU Rawalpindi ki financially deserving students — Bachelor aur M.Phil regular programmes",
+   "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount FJWU notice mein nahi bataya gaya)",
+   "deadline": "22 December 2026 (evaluation sheet email + printed form dono is date tak pahunchnay chahiye)",
+   "deadlineDate": "2026-12-22",
+   "status": "Open now",
+   "url": "https://fjwu.edu.pk/scholarships/",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "HEC Need-Based Scholarship 2026 — MNSUET Multan",
+   "scope": "Pakistan",
+   "country": "Multan, Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "MNSUET Multan ke deserving students — HEC prescribed form par apply karein (Financial Aid Office, Room No. 7, Faculty Offices)",
+   "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount notice mein nahi bataya gaya)",
+   "deadline": "4 December 2026 (applications 24 November – 4 December; interviews 10–11 December 2026)",
+   "deadlineDate": "2026-12-04",
+   "status": "Open now",
+   "url": "https://mnsuet.edu.pk/financeial-aid/",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "Sindh CSS Scholarship for Industrial Workers' Children",
+   "scope": "Pakistan",
+   "country": "Sindh, Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Sindh ke registered industrial workers ke bachay — Bachelor's degree holders jo CSS exam ki tayyari karna chahte hain; selection IBA Karachi ki screening test se hogi (20 seats)",
+   "coverage": "Rs 800,000 per candidate — CSA Lahore mein 4 mahine ka residential CSS preparatory course (tuition + rehaish)",
+   "deadline": "Application dates abhi announce nahi hue — Workers' Welfare Board Sindh aur IBA Karachi ki screening ka elaan aane wala hai",
+   "deadlineDate": null,
+   "status": "Opening soon",
+   "url": "https://www.wwbs.gos.pk",
+   "added": "2026-11-30"
   }
  ]
 }
