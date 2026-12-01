@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -231,9 +231,9 @@
    ],
    "who": "Top 10% of Bachelor cohort, starting an ETH Master in Autumn 2027; current ETH Master students aur Master degree holders eligible nahi",
    "coverage": "CHF 13,500 per semester + full tuition waiver (3-4 semesters), mentorship",
-   "deadline": "30 November 2026 (11:59 AM CET — 3:59 PM PKT)",
+   "deadline": "30 November 2026 (11:59 PM CET — 3:59 AM PKT 1 December) — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-11-30",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
    "added": "2026-11-14"
   },
@@ -612,9 +612,9 @@
    ],
    "who": "International students (including Pakistanis) — Fall 2027 entry, sirf undergraduate; English test zaroori (IELTS 6.0 / TOEFL iBT 68 / Duolingo 95); koi application fee nahi",
    "coverage": "Full — Financial Freedom Pledge: tuition, housing, food, fees aur supplies, bina loan ke (4 saal, $285,000+ value); $2,200 enrollment deposit",
-   "deadline": "30 November 2026 (international applicants — koi extension nahi milti)",
+   "deadline": "30 November 2026 (international applicants — koi extension nahi milti) — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-11-30",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://www.berea.edu",
    "added": "2026-11-17"
   },
@@ -657,9 +657,9 @@
    ],
    "who": "Non-Chinese citizens with a Master's degree — PhD admission March 2027 intake; supervisor ki recommendation letter zaroori hai",
    "coverage": "Liyuan International Scholarship: full tuition waiver + CNY 4,000–6,000/month living allowance; supervisor se kam az kam CNY 12,000/year research allowance",
-   "deadline": "30 November 2026",
+   "deadline": "30 November 2026 — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-11-30",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://lxs.szu.edu.cn/en/info/1112/3623.htm",
    "added": "2026-11-18"
   },
@@ -1180,6 +1180,52 @@
    "status": "Opening soon",
    "url": "https://www.wwbs.gos.pk",
    "added": "2026-11-30"
+  },
+  {
+   "name": "University of Sydney International Stipend Scholarship (USYDIS)",
+   "scope": "International",
+   "country": "Australia",
+   "levels": [
+    "Master",
+    "PhD"
+   ],
+   "who": "International students (including Pakistanis) commencing or enrolled in a higher degree by research at the University of Sydney — pehle supervisor se rabta karein, admission aur scholarship form dono deadline tak submit karein",
+   "coverage": "AUD 44,293 per year stipend (2027 rate) + relocation aur thesis allowance (sirf stipend hai — tuition ke liye alag fee scholarship check karein)",
+   "deadline": "18 December 2026 (Research Period 3 & 4, 2027 intake)",
+   "deadlineDate": "2026-12-18",
+   "status": "Open now",
+   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "NTU Nanyang President's Graduate Scholarship (NPGS) 2027-28",
+   "scope": "International",
+   "country": "Singapore",
+   "levels": [
+    "PhD"
+   ],
+   "who": "Tamam nationalities (Pakistanis bhi) — outstanding graduates ya final-year students, Honours (Highest Distinction) ya equivalent ke saath, NTU mein full-time PhD ke liye; koi bond nahi",
+   "coverage": "Full — annual tuition fee + monthly stipend S$4,300 (international students, Jan 2026 se) + conference allowance S$5,000/year tak, book/IT/thesis allowances; max 4 saal",
+   "deadline": "31 December 2026 (NIE: 30 December; CoHASS: 15 December 2026)",
+   "deadlineDate": "2026-12-31",
+   "status": "Open now",
+   "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "Canada Graduate Research Scholarship – Doctoral (CGRS-D)",
+   "scope": "International",
+   "country": "Canada",
+   "levels": [
+    "PhD"
+   ],
+   "who": "PhD students (Pakistanis bhi — up to 15% awards international applicants ke liye) jo Canada ki eligible university mein doctoral programme mein enrolled hon; Vanier CGS ki jagah yeh naya programme hai",
+   "coverage": "CAD 40,000 per year, 3 saal tak (tuition alag se — university ki apni fee policy check karein)",
+   "deadline": "2027-28 round band ho chuka hai (agency deadline 17 October 2026; university internal deadlines September 2026) — agli cycle September–October 2027 mein expected",
+   "deadlineDate": null,
+   "status": "Closed",
+   "url": "https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSD-BESCD_eng.asp?wbdisable=false",
+   "added": "2026-12-01"
   }
  ]
 }
