@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -246,9 +246,9 @@
    ],
    "who": "Outstanding students from any country (including Pakistan) starting a full-time PhD at one of Hong Kong's 8 universities; pehle RGC ko initial application, phir university ko full application",
    "coverage": "HK$344,400 per year stipend + HK$14,400 travel allowance, up to 3 years (400 fellowships)",
-   "deadline": "1 December 2026 (RGC initial application 12:00 noon HKT; university application same day 11:59 PM HKT)",
+   "deadline": "1 December 2026 (RGC initial application 12:00 noon HKT; university application same day 11:59 PM HKT) — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-12-01",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme",
    "added": "2026-11-14"
   },
@@ -672,9 +672,9 @@
    ],
    "who": "Non-EEA/non-EFTA passport holders (including Pakistanis) — previous programme ke top 10% mein, eligible full-time Leiden Master (September 2027 start) mein admission; Advanced LLM aur MSc International Relations & Diplomacy ke liye sab nationalities eligible",
    "coverage": "€10,000–€19,000 tuition fee reduction (partial — living costs aur visa funds khud arrange karne hote hain); sirf ~25 awards",
-   "deadline": "1 December 2026 (admission application bhi isi date tak submit karni zaroori hai)",
+   "deadline": "1 December 2026 — band ho chuki hai, agli cycle 2027 mein expected",
    "deadlineDate": "2026-12-01",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://www.staff.universiteitleiden.nl/scholarships/sea/leiden-university-excellence-scholarship-lexs?cf=governance-and-global-affairs",
    "added": "2026-11-19"
   },
@@ -831,8 +831,8 @@
    ],
    "who": "Full-time PhD applicants (Home, EU aur International — Pakistanis bhi) — Economics Research ya Management Research, October 2027 entry; pehle supervisor se rabta zaroori",
    "coverage": "Full — 3 saal ki tuition fees + £23,805/year tax-free stipend 4 saal tak, training aur conference grant bhi",
-   "deadline": "1 December 2026 (5:00 PM UK time — Round 1; Round 2: 1 June 2027)",
-   "deadlineDate": "2026-12-01",
+   "deadline": "Round 1 band ho chuki hai (1 December 2026) — Round 2 deadline 1 June 2027",
+   "deadlineDate": "2027-06-01",
    "status": "Open now",
    "url": "https://www.kcl.ac.uk/business/research/phd-pages/phd-admission-guide",
    "added": "2026-11-24"
@@ -846,9 +846,9 @@
    ],
    "who": "Bachelor degree holders (GPA 3.17/4.0 ya equivalent) — duniya bhar se, Pakistanis bhi; 2 saal ka joint Master (CEU Vienna, ISS Rotterdam, IBEI Barcelona, York)",
    "coverage": "Full — tuition waiver + €1,400/month (max €33,600, 24 mahine) + health insurance; alag scholarship application nahi — admission form mein indicate karein",
-   "deadline": "1 December 2026 (11:59 PM CET — scholarship/financial aid deadline)",
+   "deadline": "Scholarship (financial aid) deadline 1 December 2026 guzar gayi — self-funded applications 14 April 2027 (early) / 30 June 2027 (non-EU/EEA) tak open hain",
    "deadlineDate": "2026-12-01",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://www.mundusmapp.org/how-to-apply/",
    "added": "2026-11-24"
   },
