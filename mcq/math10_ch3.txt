@@ -1,0 +1,1000 @@
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 80 when x = 10, what is the constant of variation k?|1/8|7|5|8|3|y = kx, so 80 = k(10), giving k = 80/10 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 54 when x = 9, what is the constant of variation k?|8|1/6|6|12|2|y = kx, so 54 = k(9), giving k = 54/9 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 6, what is the constant of variation k?|5/3|4|7/3|2|3|y = kx, so 12 = k(6), giving k = 12/6 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 5, what is the constant of variation k?|8|-6|6|17/3|2|y = kx, so 30 = k(5), giving k = 30/5 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 6, what is the constant of variation k?|5|3|14/3|11/2|0|y = kx, so 30 = k(6), giving k = 30/6 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 8, what is the constant of variation k?|4|6|1|3|0|y = kx, so 32 = k(8), giving k = 32/8 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 15, what is the constant of variation k?|13/3|8|4|2|2|y = kx, so 60 = k(15), giving k = 60/15 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 44 when x = 4, what is the constant of variation k?|-11|14|10|11|3|y = kx, so 44 = k(4), giving k = 44/4 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 12, what is the constant of variation k?|7/3|-1|2|4|2|y = kx, so 24 = k(12), giving k = 24/12 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 8, what is the constant of variation k?|-7|8|7|6|2|y = kx, so 56 = k(8), giving k = 56/8 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 12, what is the constant of variation k?|5|14/3|2|10|0|y = kx, so 60 = k(12), giving k = 60/12 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 110 when x = 11, what is the constant of variation k?|20|10|12|9|1|y = kx, so 110 = k(11), giving k = 110/11 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 6, what is the constant of variation k?|-8|15/2|16|8|3|y = kx, so 48 = k(6), giving k = 48/6 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 49 when x = 7, what is the constant of variation k?|22/3|4|-7|7|3|y = kx, so 49 = k(7), giving k = 49/7 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 9, what is the constant of variation k?|1/8|4|8|25/3|2|y = kx, so 72 = k(9), giving k = 72/9 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 78 when x = 13, what is the constant of variation k?|19/3|-6|6|12|2|y = kx, so 78 = k(13), giving k = 78/13 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 9, what is the constant of variation k?|2|-1|5/3|-2|0|y = kx, so 18 = k(9), giving k = 18/9 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 8 when x = 2, what is the constant of variation k?|7|4|3|7/2|1|y = kx, so 8 = k(2), giving k = 8/2 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 15, what is the constant of variation k?|3|4|7/2|2|0|y = kx, so 45 = k(15), giving k = 45/15 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 88 when x = 8, what is the constant of variation k?|8|14|9|11|3|y = kx, so 88 = k(8), giving k = 88/8 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 121 when x = 11, what is the constant of variation k?|11/2|11|13|1/11|1|y = kx, so 121 = k(11), giving k = 121/11 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 15 when x = 3, what is the constant of variation k?|5|10|2|9/2|0|y = kx, so 15 = k(3), giving k = 15/3 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 4, what is the constant of variation k?|4|9/2|5|6|2|y = kx, so 20 = k(4), giving k = 20/4 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 21 when x = 7, what is the constant of variation k?|-3|6|3|4|2|y = kx, so 21 = k(7), giving k = 21/7 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 4, what is the constant of variation k?|8|-9|9|19/2|2|y = kx, so 36 = k(4), giving k = 36/4 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 25 when x = 5, what is the constant of variation k?|7|-5|5|16/3|2|y = kx, so 25 = k(5), giving k = 25/5 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 65 when x = 13, what is the constant of variation k?|-5|5|14/3|3|1|y = kx, so 65 = k(13), giving k = 65/13 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 135 when x = 15, what is the constant of variation k?|8|28/3|9|11|2|y = kx, so 135 = k(15), giving k = 135/15 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 6, what is the constant of variation k?|13/2|7|22/3|7/2|1|y = kx, so 42 = k(6), giving k = 42/6 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 26 when x = 13, what is the constant of variation k?|5/3|3/2|2|7/3|2|y = kx, so 26 = k(13), giving k = 26/13 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 4, what is the constant of variation k?|12|35/3|6|1/12|0|y = kx, so 48 = k(4), giving k = 48/4 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 81 when x = 9, what is the constant of variation k?|9|26/3|9/2|28/3|0|y = kx, so 81 = k(9), giving k = 81/9 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 12, what is the constant of variation k?|4|13/3|11/3|2|0|y = kx, so 48 = k(12), giving k = 48/12 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 10, what is the constant of variation k?|6|5/2|4|3|3|y = kx, so 30 = k(10), giving k = 30/10 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 5, what is the constant of variation k?|9|6|12|15|2|y = kx, so 60 = k(5), giving k = 60/5 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 21 when x = 3, what is the constant of variation k?|1/7|7|22/3|10|1|y = kx, so 21 = k(3), giving k = 21/3 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 14, what is the constant of variation k?|9/2|-5|16/3|5|3|y = kx, so 70 = k(14), giving k = 70/14 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 104 when x = 13, what is the constant of variation k?|7|9|11|8|3|y = kx, so 104 = k(13), giving k = 104/13 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 96 when x = 8, what is the constant of variation k?|25/2|24|12|37/3|2|y = kx, so 96 = k(8), giving k = 96/8 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 10, what is the constant of variation k?|9|12|26/3|18|0|y = kx, so 90 = k(10), giving k = 90/10 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 10, what is the constant of variation k?|7|3|5|4|3|y = kx, so 40 = k(10), giving k = 40/10 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 144 when x = 12, what is the constant of variation k?|37/3|25/2|11|12|3|y = kx, so 144 = k(12), giving k = 144/12 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 6, what is the constant of variation k?|12|23/2|13|15|0|y = kx, so 72 = k(6), giving k = 72/6 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 10 when x = 5, what is the constant of variation k?|4|1/2|5|2|3|y = kx, so 10 = k(5), giving k = 10/5 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 3, what is the constant of variation k?|-10|9|1/10|10|3|y = kx, so 30 = k(3), giving k = 30/3 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 35 when x = 5, what is the constant of variation k?|15/2|7/2|22/3|7|3|y = kx, so 35 = k(5), giving k = 35/5 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 2, what is the constant of variation k?|10|11|20|8|0|y = kx, so 20 = k(2), giving k = 20/2 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 2, what is the constant of variation k?|9|6|-9|12|0|y = kx, so 18 = k(2), giving k = 18/2 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 168 when x = 14, what is the constant of variation k?|11|12|13|15|1|y = kx, so 168 = k(14), giving k = 168/14 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 55 when x = 5, what is the constant of variation k?|14|9|23/2|11|3|y = kx, so 55 = k(5), giving k = 55/5 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 14 when x = 7, what is the constant of variation k?|5/2|-1|2|4|2|y = kx, so 14 = k(7), giving k = 14/7 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 3, what is the constant of variation k?|7|1/8|8|17/2|2|y = kx, so 24 = k(3), giving k = 24/3 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 98 when x = 14, what is the constant of variation k?|4|13/2|20/3|7|3|y = kx, so 98 = k(14), giving k = 98/14 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 108 when x = 9, what is the constant of variation k?|13|12|23/2|9|1|y = kx, so 108 = k(9), giving k = 108/9 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 3, what is the constant of variation k?|6|25/2|12|13|2|y = kx, so 36 = k(3), giving k = 36/3 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 105 when x = 15, what is the constant of variation k?|7|5|15/2|4|0|y = kx, so 105 = k(15), giving k = 105/15 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 84 when x = 7, what is the constant of variation k?|12|35/3|13|1/12|0|y = kx, so 84 = k(7), giving k = 84/7 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 10 when x = 2, what is the constant of variation k?|11/2|5|8|14/3|1|y = kx, so 10 = k(2), giving k = 10/2 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 2, what is the constant of variation k?|7|5|11/2|6|3|y = kx, so 12 = k(2), giving k = 12/2 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 3, what is the constant of variation k?|7|12|3|6|3|y = kx, so 18 = k(3), giving k = 18/3 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 9, what is the constant of variation k?|4|13/3|8|1|0|y = kx, so 36 = k(9), giving k = 36/9 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 15, what is the constant of variation k?|4|13/2|6|-6|2|y = kx, so 90 = k(15), giving k = 90/15 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 8, what is the constant of variation k?|9|26/3|10|1/9|0|y = kx, so 72 = k(8), giving k = 72/8 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 77 when x = 11, what is the constant of variation k?|22/3|6|7|8|2|y = kx, so 77 = k(11), giving k = 77/11 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 165 when x = 15, what is the constant of variation k?|11|8|22|11/2|0|y = kx, so 165 = k(15), giving k = 165/15 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 63 when x = 9, what is the constant of variation k?|1/7|13/2|7|4|2|y = kx, so 63 = k(9), giving k = 63/9 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 156 when x = 13, what is the constant of variation k?|12|1/12|37/3|10|0|y = kx, so 156 = k(13), giving k = 156/13 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 3, what is the constant of variation k?|2|3|3/2|1/2|0|y = kx, so 6 = k(3), giving k = 6/3 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 132 when x = 12, what is the constant of variation k?|11|11/2|14|-11|0|y = kx, so 132 = k(12), giving k = 132/12 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 99 when x = 11, what is the constant of variation k?|8|19/2|9|11|2|y = kx, so 99 = k(11), giving k = 99/11 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 7, what is the constant of variation k?|8|10|11|4|0|y = kx, so 56 = k(7), giving k = 56/7 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 14 when x = 2, what is the constant of variation k?|7|22/3|4|8|0|y = kx, so 14 = k(2), giving k = 14/2 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 5, what is the constant of variation k?|4|2|5|8|0|y = kx, so 20 = k(5), giving k = 20/5 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 108 when x = 12, what is the constant of variation k?|9/2|28/3|9|10|2|y = kx, so 108 = k(12), giving k = 108/12 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 117 when x = 13, what is the constant of variation k?|10|12|9|11|2|y = kx, so 117 = k(13), giving k = 117/13 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 130 when x = 13, what is the constant of variation k?|1/10|5|10|21/2|2|y = kx, so 130 = k(13), giving k = 130/13 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 88 when x = 11, what is the constant of variation k?|7|16|8|11|2|y = kx, so 88 = k(11), giving k = 88/11 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 39 when x = 13, what is the constant of variation k?|3|10/3|6|0|0|y = kx, so 39 = k(13), giving k = 39/13 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 33 when x = 3, what is the constant of variation k?|10|-11|21/2|11|3|y = kx, so 33 = k(3), giving k = 33/3 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 91 when x = 13, what is the constant of variation k?|15/2|7|1/7|4|1|y = kx, so 91 = k(13), giving k = 91/13 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 180 when x = 15, what is the constant of variation k?|25/2|12|-12|1/12|1|y = kx, so 180 = k(15), giving k = 180/15 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 15 when x = 5, what is the constant of variation k?|6|2|1/3|3|3|y = kx, so 15 = k(5), giving k = 15/5 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 6, what is the constant of variation k?|6|3/2|2|3|3|y = kx, so 18 = k(6), giving k = 18/6 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 5, what is the constant of variation k?|17/2|7|9|8|2|y = kx, so 45 = k(5), giving k = 45/5 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 150 when x = 15, what is the constant of variation k?|12|29/3|9|10|3|y = kx, so 150 = k(15), giving k = 150/15 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 77 when x = 7, what is the constant of variation k?|11|9|8|11/2|0|y = kx, so 77 = k(7), giving k = 77/7 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 55 when x = 11, what is the constant of variation k?|10|11/2|5|3|2|y = kx, so 55 = k(11), giving k = 55/11 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 2, what is the constant of variation k?|1/3|0|3|8/3|2|y = kx, so 6 = k(2), giving k = 6/2 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 14, what is the constant of variation k?|3|4|2|-4|1|y = kx, so 56 = k(14), giving k = 56/14 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 6, what is the constant of variation k?|10|1/10|29/3|20|0|y = kx, so 60 = k(6), giving k = 60/6 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 63 when x = 7, what is the constant of variation k?|1/9|17/2|9|18|2|y = kx, so 63 = k(7), giving k = 63/7 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 132 when x = 11, what is the constant of variation k?|12|14|37/3|23/2|0|y = kx, so 132 = k(11), giving k = 132/11 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 110 when x = 10, what is the constant of variation k?|34/3|11|9|12|1|y = kx, so 110 = k(10), giving k = 110/10 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 3, what is the constant of variation k?|4|1|9/2|2|0|y = kx, so 12 = k(3), giving k = 12/3 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 10, what is the constant of variation k?|4|1|7/3|2|3|y = kx, so 20 = k(10), giving k = 20/10 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 154 when x = 14, what is the constant of variation k?|32/3|8|9|11|3|y = kx, so 154 = k(14), giving k = 154/14 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 4, what is the constant of variation k?|7|10|5|8|0|y = kx, so 28 = k(4), giving k = 28/4 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 126 when x = 14, what is the constant of variation k?|10|28/3|12|9|3|y = kx, so 126 = k(14), giving k = 126/14 = 9.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 9 when x = 3, what is the constant of variation k?|10/3|8/3|5/2|3|3|y = kx, so 9 = k(3), giving k = 9/3 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 143 when x = 13, what is the constant of variation k?|11|9|21/2|22|0|y = kx, so 143 = k(13), giving k = 143/13 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 4, what is the constant of variation k?|1/4|4|2|5|1|y = kx, so 16 = k(4), giving k = 16/4 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 10, what is the constant of variation k?|19/3|11/2|6|8|2|y = kx, so 60 = k(10), giving k = 60/10 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 4 when x = 2, what is the constant of variation k?|1|3|2|5/3|2|y = kx, so 4 = k(2), giving k = 4/2 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 80 when x = 8, what is the constant of variation k?|29/3|-10|8|10|3|y = kx, so 80 = k(8), giving k = 80/8 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 8, what is the constant of variation k?|12|6|1/6|11/2|1|y = kx, so 48 = k(8), giving k = 48/8 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 66 when x = 6, what is the constant of variation k?|8|11|11/2|13|1|y = kx, so 66 = k(6), giving k = 66/6 = 11.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 27 when x = 9, what is the constant of variation k?|7/2|10/3|5|3|3|y = kx, so 27 = k(9), giving k = 27/9 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 8, what is the constant of variation k?|1/2|1|2|5/3|2|y = kx, so 16 = k(8), giving k = 16/8 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 84 when x = 12, what is the constant of variation k?|7|5|1/7|14|0|y = kx, so 84 = k(12), giving k = 84/12 = 7.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 5, what is the constant of variation k?|5|15/2|8|23/3|2|y = kx, so 40 = k(5), giving k = 40/5 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 15, what is the constant of variation k?|3|2|-1|4|1|y = kx, so 30 = k(15), giving k = 30/15 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 52 when x = 13, what is the constant of variation k?|8|4|-4|7|1|y = kx, so 52 = k(13), giving k = 52/13 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 12, what is the constant of variation k?|6|3|5/2|5|1|y = kx, so 36 = k(12), giving k = 36/12 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 35 when x = 7, what is the constant of variation k?|3|4|9/2|5|3|y = kx, so 35 = k(7), giving k = 35/7 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 8, what is the constant of variation k?|1/3|8/3|5/2|3|3|y = kx, so 24 = k(8), giving k = 24/8 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 14, what is the constant of variation k?|2|3/2|4|5/2|0|y = kx, so 28 = k(14), giving k = 28/14 = 2.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 7, what is the constant of variation k?|1/10|19/2|11|10|3|y = kx, so 70 = k(7), giving k = 70/7 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 14, what is the constant of variation k?|0|3|5/2|-3|1|y = kx, so 42 = k(14), giving k = 42/14 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 120 when x = 15, what is the constant of variation k?|17/2|25/3|8|15/2|2|y = kx, so 120 = k(15), giving k = 120/15 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 2, what is the constant of variation k?|6|1/12|35/3|12|3|y = kx, so 24 = k(2), giving k = 24/2 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 12, what is the constant of variation k?|1/6|6|9|5|1|y = kx, so 72 = k(12), giving k = 72/12 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 84 when x = 14, what is the constant of variation k?|17/3|6|5|-6|1|y = kx, so 84 = k(14), giving k = 84/14 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 4, what is the constant of variation k?|8|16|-8|1/8|0|y = kx, so 32 = k(4), giving k = 32/4 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 50 when x = 10, what is the constant of variation k?|2|5|3|1/5|1|y = kx, so 50 = k(10), giving k = 50/10 = 5.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 6, what is the constant of variation k?|1|2|3|4|3|y = kx, so 24 = k(6), giving k = 24/6 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 50 when x = 5, what is the constant of variation k?|7|19/2|10|-10|2|y = kx, so 50 = k(5), giving k = 50/5 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 33 when x = 11, what is the constant of variation k?|5|3|8/3|1|1|y = kx, so 33 = k(11), giving k = 33/11 = 3.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 9, what is the constant of variation k?|31/3|-10|10|9|2|y = kx, so 90 = k(9), giving k = 90/9 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 4, what is the constant of variation k?|8|6|17/3|1/6|1|y = kx, so 24 = k(4), giving k = 24/4 = 6.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 7, what is the constant of variation k?|4|6|-4|3|0|y = kx, so 28 = k(7), giving k = 28/7 = 4.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 88 when x = 11, find y when x = 12.|287/3|94|95|96|3|k = 88/11 = 8, so y = 8 x 12 = 96.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 9, find y when x = 2.|4|7|1/8|8|3|k = 36/9 = 4, so y = 4 x 2 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 2, find y when x = 4.|34|1/36|36|35|2|k = 18/2 = 9, so y = 9 x 4 = 36.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 63 when x = 7, find y when x = 14.|128|251/2|126|252|2|k = 63/7 = 9, so y = 9 x 14 = 126.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 25 when x = 5, find y when x = 10.|49|52|50|47|2|k = 25/5 = 5, so y = 5 x 10 = 50.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 10, find y when x = 15.|-105|104|106|105|3|k = 70/10 = 7, so y = 7 x 15 = 105.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 8, find y when x = 2.|18|17|21|53/3|0|k = 72/8 = 9, so y = 9 x 2 = 18.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 4, find y when x = 19.|78|76|74|-76|1|k = 16/4 = 4, so y = 4 x 19 = 76.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 2, find y when x = 11.|1/88|263/3|88|85|2|k = 16/2 = 8, so y = 8 x 11 = 88.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 7, find y when x = 17.|-136|136|134|271/2|1|k = 56/7 = 8, so y = 8 x 17 = 136.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 63 when x = 7, find y when x = 15.|134|138|1/135|135|3|k = 63/7 = 9, so y = 9 x 15 = 135.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 8, find y when x = 17.|103/3|37|34|35|2|k = 16/8 = 2, so y = 2 x 17 = 34.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 10, find y when x = 3.|14|12|37/3|-12|1|k = 40/10 = 4, so y = 4 x 3 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 6, find y when x = 14.|197/2|49|98|1/98|2|k = 42/6 = 7, so y = 7 x 14 = 98.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 2, find y when x = 5.|14|12|15|30|2|k = 6/2 = 3, so y = 3 x 5 = 15.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 7, find y when x = 4.|24|1/24|-24|25|0|k = 42/7 = 6, so y = 6 x 4 = 24.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 9, find y when x = 13.|77/3|26|24|25|1|k = 18/9 = 2, so y = 2 x 13 = 26.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 22 when x = 11, find y when x = 15.|59/2|91/3|30|15|2|k = 22/11 = 2, so y = 2 x 15 = 30.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 4, find y when x = 12.|217/2|108|1/108|110|1|k = 36/4 = 9, so y = 9 x 12 = 108.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 4, find y when x = 12.|191/2|289/3|96|1/96|2|k = 32/4 = 8, so y = 8 x 12 = 96.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 8, find y when x = 7.|47|46|49|49/2|2|k = 56/8 = 7, so y = 7 x 7 = 49.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 3, find y when x = 10.|42|40|38|119/3|1|k = 12/3 = 4, so y = 4 x 10 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 9, find y when x = 4.|1/20|61/3|17|20|3|k = 45/9 = 5, so y = 5 x 4 = 20.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 49 when x = 7, find y when x = 11.|80|79|77|155/2|2|k = 49/7 = 7, so y = 7 x 11 = 77.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 10 when x = 2, find y when x = 18.|45|90|181/2|-90|1|k = 10/2 = 5, so y = 5 x 18 = 90.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 6, find y when x = 11.|19|1/22|20|22|3|k = 12/6 = 2, so y = 2 x 11 = 22.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 9, find y when x = 11.|109/2|55/2|1/55|55|3|k = 45/9 = 5, so y = 5 x 11 = 55.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 2, find y when x = 4.|12|10|37/3|25/2|0|k = 6/2 = 3, so y = 3 x 4 = 12.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 81 when x = 9, find y when x = 14.|63|126|124|125|1|k = 81/9 = 9, so y = 9 x 14 = 126.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 33 when x = 11, find y when x = 5.|15|17|14|1/15|0|k = 33/11 = 3, so y = 3 x 5 = 15.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 10, find y when x = 3.|21|20|64/3|21/2|0|k = 70/10 = 7, so y = 7 x 3 = 21.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 9, find y when x = 14.|25|30|57/2|28|3|k = 18/9 = 2, so y = 2 x 14 = 28.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 3, find y when x = 20.|80|160|159/2|83|0|k = 12/3 = 4, so y = 4 x 20 = 80.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 6, find y when x = 20.|301/3|101|100|199/2|2|k = 30/6 = 5, so y = 5 x 20 = 100.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 4, find y when x = 10.|81|159/2|83|80|3|k = 32/4 = 8, so y = 8 x 10 = 80.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 4, find y when x = 18.|163/3|108|54|107/2|2|k = 12/4 = 3, so y = 3 x 18 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 33 when x = 11, find y when x = 7.|42|43/2|21|41/2|2|k = 33/11 = 3, so y = 3 x 7 = 21.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 81 when x = 9, find y when x = 19.|514/3|171|168|173|1|k = 81/9 = 9, so y = 9 x 19 = 171.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 8 when x = 2, find y when x = 4.|17|16|14|18|1|k = 8/2 = 4, so y = 4 x 4 = 16.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 12, find y when x = 9.|54|163/3|1/54|-54|0|k = 72/12 = 6, so y = 6 x 9 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 3, find y when x = 10.|17|1/20|20|41/2|2|k = 6/3 = 2, so y = 2 x 10 = 20.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 6, find y when x = 2.|13|10|31/3|20|1|k = 30/6 = 5, so y = 5 x 2 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 9 when x = 3, find y when x = 13.|118/3|42|39|39/2|2|k = 9/3 = 3, so y = 3 x 13 = 39.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 6, find y when x = 12.|36|107/3|18|37|0|k = 18/6 = 3, so y = 3 x 12 = 36.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 6, find y when x = 5.|13|15|-15|46/3|1|k = 18/6 = 3, so y = 3 x 5 = 15.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 6, find y when x = 13.|77/2|39|42|40|1|k = 18/6 = 3, so y = 3 x 13 = 39.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 49 when x = 7, find y when x = 2.|41/3|14|13|43/3|1|k = 49/7 = 7, so y = 7 x 2 = 14.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 5, find y when x = 13.|49|52|103/2|-52|1|k = 20/5 = 4, so y = 4 x 13 = 52.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 2, find y when x = 10.|82|81|77|80|3|k = 16/2 = 8, so y = 8 x 10 = 80.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 108 when x = 12, find y when x = 6.|52|56|57|54|3|k = 108/12 = 9, so y = 9 x 6 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 6, find y when x = 7.|40|42|44|41|1|k = 36/6 = 6, so y = 6 x 7 = 42.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 4, find y when x = 2.|17|1/14|15|14|3|k = 28/4 = 7, so y = 7 x 2 = 14.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 8, find y when x = 15.|151/2|75|78|76|1|k = 40/8 = 5, so y = 5 x 15 = 75.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 8, find y when x = 11.|33|31|67/2|30|0|k = 24/8 = 3, so y = 3 x 11 = 33.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 10, find y when x = 11.|44|43|131/3|41|0|k = 40/10 = 4, so y = 4 x 11 = 44.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 3, find y when x = 14.|1/28|26|29|28|3|k = 6/3 = 2, so y = 2 x 14 = 28.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 8 when x = 4, find y when x = 12.|27|24|49/2|47/2|1|k = 8/4 = 2, so y = 2 x 12 = 24.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 99 when x = 11, find y when x = 2.|35/2|9|15|18|3|k = 99/11 = 9, so y = 9 x 2 = 18.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 15 when x = 5, find y when x = 10.|27|30|59/2|-30|1|k = 15/5 = 3, so y = 3 x 10 = 30.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 7, find y when x = 10.|58|1/60|60|57|2|k = 42/7 = 6, so y = 6 x 10 = 60.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 12, find y when x = 4.|17|18|16|33/2|2|k = 48/12 = 4, so y = 4 x 4 = 16.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 8, find y when x = 2.|19/2|7|12|10|3|k = 40/8 = 5, so y = 5 x 2 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 10, find y when x = 13.|1/117|352/3|117|115|2|k = 90/10 = 9, so y = 9 x 13 = 117.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 15 when x = 3, find y when x = 19.|96|95|94|98|1|k = 15/3 = 5, so y = 5 x 19 = 95.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 2, find y when x = 7.|57|56|169/3|53|1|k = 16/2 = 8, so y = 8 x 7 = 56.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 10, find y when x = 20.|-180|1/180|179|180|3|k = 90/10 = 9, so y = 9 x 20 = 180.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 8, find y when x = 6.|161/3|56|54|53|2|k = 72/8 = 9, so y = 9 x 6 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 20 when x = 10, find y when x = 4.|8|10|4|11|0|k = 20/10 = 2, so y = 2 x 4 = 8.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 77 when x = 11, find y when x = 17.|120|239/2|358/3|119|3|k = 77/11 = 7, so y = 7 x 17 = 119.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 5, find y when x = 13.|104|103|311/3|313/3|0|k = 40/5 = 8, so y = 8 x 13 = 104.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 12, find y when x = 7.|14|28|43/3|15|0|k = 24/12 = 2, so y = 2 x 7 = 14.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 5, find y when x = 19.|304|155|152|153|2|k = 40/5 = 8, so y = 8 x 19 = 152.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 77 when x = 11, find y when x = 14.|196|101|97|98|3|k = 77/11 = 7, so y = 7 x 14 = 98.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 8, find y when x = 11.|11|22|21|20|1|k = 16/8 = 2, so y = 2 x 11 = 22.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 10, find y when x = 4.|-24|48|24|25|2|k = 60/10 = 6, so y = 6 x 4 = 24.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 88 when x = 11, find y when x = 5.|80|40|37|39|1|k = 88/11 = 8, so y = 8 x 5 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 56 when x = 7, find y when x = 5.|119/3|40|38|41|1|k = 56/7 = 8, so y = 8 x 5 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 64 when x = 8, find y when x = 10.|-80|80|40|77|1|k = 64/8 = 8, so y = 8 x 10 = 80.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 66 when x = 11, find y when x = 15.|271/3|45|90|269/3|2|k = 66/11 = 6, so y = 6 x 15 = 90.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 35 when x = 5, find y when x = 4.|14|57/2|28|29|2|k = 35/5 = 7, so y = 7 x 4 = 28.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 8, find y when x = 19.|76|38|78|151/2|0|k = 32/8 = 4, so y = 4 x 19 = 76.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 72 when x = 12, find y when x = 16.|-96|1/96|96|95|2|k = 72/12 = 6, so y = 6 x 16 = 96.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 8, find y when x = 6.|24|47/2|23|1/24|0|k = 32/8 = 4, so y = 4 x 6 = 24.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 50 when x = 10, find y when x = 11.|52|55|1/55|111/2|1|k = 50/10 = 5, so y = 5 x 11 = 55.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 14 when x = 2, find y when x = 15.|107|106|105|103|2|k = 14/2 = 7, so y = 7 x 15 = 105.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 81 when x = 9, find y when x = 5.|136/3|46|45|42|2|k = 81/9 = 9, so y = 9 x 5 = 45.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 9, find y when x = 8.|20|121/3|40|41|2|k = 45/9 = 5, so y = 5 x 8 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 10, find y when x = 14.|96|293/3|1/98|98|3|k = 70/10 = 7, so y = 7 x 14 = 98.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 90 when x = 10, find y when x = 17.|460/3|153|155|-153|1|k = 90/10 = 9, so y = 9 x 17 = 153.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 33 when x = 11, find y when x = 12.|1/36|36|109/3|-36|1|k = 33/11 = 3, so y = 3 x 12 = 36.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 8, find y when x = 5.|10|-10|12|29/3|0|k = 16/8 = 2, so y = 2 x 5 = 10.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 32 when x = 8, find y when x = 18.|217/3|72|71|145/2|1|k = 32/8 = 4, so y = 4 x 18 = 72.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 9, find y when x = 19.|-38|35|40|38|3|k = 18/9 = 2, so y = 2 x 19 = 38.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 10, find y when x = 17.|1/68|67|70|68|3|k = 40/10 = 4, so y = 4 x 17 = 68.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 12, find y when x = 8.|16|8|47/3|32|0|k = 24/12 = 2, so y = 2 x 8 = 16.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 36 when x = 12, find y when x = 7.|21|41/2|42|21/2|0|k = 36/12 = 3, so y = 3 x 7 = 21.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 4, find y when x = 15.|210|105|104|1/105|1|k = 28/4 = 7, so y = 7 x 15 = 105.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 8 when x = 2, find y when x = 12.|48|49|145/3|143/3|0|k = 8/2 = 4, so y = 4 x 12 = 48.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 9, find y when x = 19.|94|95|97|93|1|k = 45/9 = 5, so y = 5 x 19 = 95.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 60 when x = 12, find y when x = 11.|53|111/2|55|56|2|k = 60/12 = 5, so y = 5 x 11 = 55.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 2, find y when x = 15.|134/3|45/2|44|45|3|k = 6/2 = 3, so y = 3 x 15 = 45.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 96 when x = 12, find y when x = 4.|32|34|29|33|0|k = 96/12 = 8, so y = 8 x 4 = 32.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 28 when x = 4, find y when x = 14.|295/3|98|99|196|1|k = 28/4 = 7, so y = 7 x 14 = 98.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 4, find y when x = 7.|27|30|28|14|2|k = 16/4 = 4, so y = 4 x 7 = 28.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 9, find y when x = 6.|30|32|28|31|0|k = 45/9 = 5, so y = 5 x 6 = 30.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 96 when x = 12, find y when x = 19.|76|455/3|152|1/152|2|k = 96/12 = 8, so y = 8 x 19 = 152.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 2, find y when x = 19.|57|112|1/114|114|3|k = 12/2 = 6, so y = 6 x 19 = 114.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 27 when x = 9, find y when x = 20.|58|61|60|-60|2|k = 27/9 = 3, so y = 3 x 20 = 60.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 7, find y when x = 14.|87|84|169/2|251/3|1|k = 42/7 = 6, so y = 6 x 14 = 84.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 49 when x = 7, find y when x = 16.|115|335/3|111|112|3|k = 49/7 = 7, so y = 7 x 16 = 112.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 10, find y when x = 11.|78|230/3|74|77|3|k = 70/10 = 7, so y = 7 x 11 = 77.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 6 when x = 2, find y when x = 12.|38|39|35|36|3|k = 6/2 = 3, so y = 3 x 12 = 36.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 2, find y when x = 9.|163/3|54|27|57|1|k = 12/2 = 6, so y = 6 x 9 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 80 when x = 10, find y when x = 8.|32|62|64|65|2|k = 80/10 = 8, so y = 8 x 8 = 64.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 96 when x = 12, find y when x = 2.|33/2|17|16|32|2|k = 96/12 = 8, so y = 8 x 2 = 16.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 14 when x = 2, find y when x = 14.|196|98|101|-98|1|k = 14/2 = 7, so y = 7 x 14 = 98.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 48 when x = 6, find y when x = 4.|97/3|32|-32|1/32|1|k = 48/6 = 8, so y = 8 x 4 = 32.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 18 when x = 9, find y when x = 7.|7|14|-14|1/14|1|k = 18/9 = 2, so y = 2 x 7 = 14.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 22 when x = 11, find y when x = 20.|121/3|1/40|40|119/3|2|k = 22/11 = 2, so y = 2 x 20 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 12 when x = 3, find y when x = 13.|104|26|52|55|2|k = 12/3 = 4, so y = 4 x 13 = 52.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 8, find y when x = 5.|28|50|23|25|3|k = 40/8 = 5, so y = 5 x 5 = 25.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 8, find y when x = 10.|50|48|149/3|151/3|0|k = 40/8 = 5, so y = 5 x 10 = 50.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 30 when x = 5, find y when x = 15.|90|-90|91|45|0|k = 30/5 = 6, so y = 6 x 15 = 90.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 70 when x = 10, find y when x = 9.|188/3|63|61|126|1|k = 70/10 = 7, so y = 7 x 9 = 63.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 40 when x = 5, find y when x = 7.|57|58|59|56|3|k = 40/5 = 8, so y = 8 x 7 = 56.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 42 when x = 7, find y when x = 9.|54|55|109/2|57|0|k = 42/7 = 6, so y = 6 x 9 = 54.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 24 when x = 3, find y when x = 16.|128|64|125|385/3|0|k = 24/3 = 8, so y = 8 x 16 = 128.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 45 when x = 5, find y when x = 19.|168|341/2|171|169|2|k = 45/5 = 9, so y = 9 x 19 = 171.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 8 when x = 4, find y when x = 20.|40|39|20|119/3|0|k = 8/4 = 2, so y = 2 x 20 = 40.
+Class 10 Mathematics|Variations|Direct variation|y varies directly as x. If y = 16 when x = 2, find y when x = 12.|1/96|99|96|193/2|2|k = 16/2 = 8, so y = 8 x 12 = 96.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 8, what is the constant of variation k?|91|176|1/88|88|3|y = k/x, so 11 = k/8, giving k = 11 x 8 = 88.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 3, what is the constant of variation k?|18|17|15|1/18|0|y = k/x, so 6 = k/3, giving k = 6 x 3 = 18.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 36 when x = 3, what is the constant of variation k?|216|108|109|110|1|y = k/x, so 36 = k/3, giving k = 36 x 3 = 108.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 37 when x = 2, what is the constant of variation k?|76|149/2|74|147/2|2|y = k/x, so 37 = k/2, giving k = 37 x 2 = 74.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 2, what is the constant of variation k?|13|-26|77/3|26|3|y = k/x, so 13 = k/2, giving k = 13 x 2 = 26.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 3, what is the constant of variation k?|25|24|1/24|47/2|1|y = k/x, so 8 = k/3, giving k = 8 x 3 = 24.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 4, what is the constant of variation k?|41/2|20|59/3|19|1|y = k/x, so 5 = k/4, giving k = 5 x 4 = 20.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 35 when x = 3, what is the constant of variation k?|105/2|1/105|105|314/3|2|y = k/x, so 35 = k/3, giving k = 35 x 3 = 105.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 2, what is the constant of variation k?|19|22|65/3|44|1|y = k/x, so 11 = k/2, giving k = 11 x 2 = 22.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 8, what is the constant of variation k?|144|72|145/2|215/3|1|y = k/x, so 9 = k/8, giving k = 9 x 8 = 72.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 11, what is the constant of variation k?|175/2|44|263/3|88|3|y = k/x, so 8 = k/11, giving k = 8 x 11 = 88.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 37 when x = 3, what is the constant of variation k?|334/3|332/3|-111|111|3|y = k/x, so 37 = k/3, giving k = 37 x 3 = 111.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 1 when x = 7, what is the constant of variation k?|7|4|20/3|-7|0|y = k/x, so 1 = k/7, giving k = 1 x 7 = 7.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 21 when x = 4, what is the constant of variation k?|82|84|-84|1/84|1|y = k/x, so 21 = k/4, giving k = 21 x 4 = 84.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 29 when x = 3, what is the constant of variation k?|84|173/2|262/3|87|3|y = k/x, so 29 = k/3, giving k = 29 x 3 = 87.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 6, what is the constant of variation k?|57|62|1/60|60|3|y = k/x, so 10 = k/6, giving k = 10 x 6 = 60.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 50 when x = 2, what is the constant of variation k?|101|100|301/3|200|1|y = k/x, so 50 = k/2, giving k = 50 x 2 = 100.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 30 when x = 2, what is the constant of variation k?|58|121/2|30|60|3|y = k/x, so 30 = k/2, giving k = 30 x 2 = 60.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 9, what is the constant of variation k?|198|99|96|100|1|y = k/x, so 11 = k/9, giving k = 11 x 9 = 99.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 9, what is the constant of variation k?|38|71/2|36|35|2|y = k/x, so 4 = k/9, giving k = 4 x 9 = 36.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 5, what is the constant of variation k?|20|19|39/2|-20|0|y = k/x, so 4 = k/5, giving k = 4 x 5 = 20.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 9, what is the constant of variation k?|350/3|234|117|117/2|2|y = k/x, so 13 = k/9, giving k = 13 x 9 = 117.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 6, what is the constant of variation k?|145/2|144|72|-72|2|y = k/x, so 12 = k/6, giving k = 12 x 6 = 72.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 32 when x = 2, what is the constant of variation k?|63|128|64|-64|2|y = k/x, so 32 = k/2, giving k = 32 x 2 = 64.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 23 when x = 2, what is the constant of variation k?|-46|137/3|46|93/2|2|y = k/x, so 23 = k/2, giving k = 23 x 2 = 46.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 3, what is the constant of variation k?|19/2|8|6|9|3|y = k/x, so 3 = k/3, giving k = 3 x 3 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 16 when x = 2, what is the constant of variation k?|32|35|97/3|29|0|y = k/x, so 16 = k/2, giving k = 16 x 2 = 32.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 2, what is the constant of variation k?|15|17|8|16|3|y = k/x, so 8 = k/2, giving k = 8 x 2 = 16.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 1 when x = 12, what is the constant of variation k?|35/3|12|24|-12|1|y = k/x, so 1 = k/12, giving k = 1 x 12 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 12, what is the constant of variation k?|181/3|120|57|60|3|y = k/x, so 5 = k/12, giving k = 5 x 12 = 60.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 6, what is the constant of variation k?|12|37/3|24|13|0|y = k/x, so 2 = k/6, giving k = 2 x 6 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 39 when x = 2, what is the constant of variation k?|78|81|157/2|79|0|y = k/x, so 39 = k/2, giving k = 39 x 2 = 78.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 7, what is the constant of variation k?|66|62|60|63|3|y = k/x, so 9 = k/7, giving k = 9 x 7 = 63.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 45 when x = 2, what is the constant of variation k?|92|45|90|271/3|2|y = k/x, so 45 = k/2, giving k = 45 x 2 = 90.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 52 when x = 2, what is the constant of variation k?|104|208|101|106|0|y = k/x, so 52 = k/2, giving k = 52 x 2 = 104.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 38 when x = 3, what is the constant of variation k?|113|114|-114|111|1|y = k/x, so 38 = k/3, giving k = 38 x 3 = 114.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 5, what is the constant of variation k?|65|130|65/2|1/65|0|y = k/x, so 13 = k/5, giving k = 13 x 5 = 65.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 2, what is the constant of variation k?|24|71/3|47/2|22|0|y = k/x, so 12 = k/2, giving k = 12 x 2 = 24.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 20 when x = 6, what is the constant of variation k?|240|123|120|-120|2|y = k/x, so 20 = k/6, giving k = 20 x 6 = 120.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 59 when x = 2, what is the constant of variation k?|116|118|115|59|1|y = k/x, so 59 = k/2, giving k = 59 x 2 = 118.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 7, what is the constant of variation k?|75|1/77|77/2|77|3|y = k/x, so 11 = k/7, giving k = 11 x 7 = 77.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 47 when x = 2, what is the constant of variation k?|188|94|281/3|47|1|y = k/x, so 47 = k/2, giving k = 47 x 2 = 94.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 23 when x = 3, what is the constant of variation k?|206/3|69|71|70|1|y = k/x, so 23 = k/3, giving k = 23 x 3 = 69.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 14 when x = 3, what is the constant of variation k?|43|42|44|45|1|y = k/x, so 14 = k/3, giving k = 14 x 3 = 42.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 1 when x = 10, what is the constant of variation k?|13|10|8|20|1|y = k/x, so 1 = k/10, giving k = 1 x 10 = 10.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 23 when x = 4, what is the constant of variation k?|92|89|95|184|0|y = k/x, so 23 = k/4, giving k = 23 x 4 = 92.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 10, what is the constant of variation k?|120|117|123|119|0|y = k/x, so 12 = k/10, giving k = 12 x 10 = 120.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 21 when x = 2, what is the constant of variation k?|42|41|83/2|43|0|y = k/x, so 21 = k/2, giving k = 21 x 2 = 42.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 10, what is the constant of variation k?|93|90|271/3|1/90|1|y = k/x, so 9 = k/10, giving k = 9 x 10 = 90.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 5, what is the constant of variation k?|15|44/3|29/2|30|0|y = k/x, so 3 = k/5, giving k = 3 x 5 = 15.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 5, what is the constant of variation k?|69/2|34|38|35|3|y = k/x, so 7 = k/5, giving k = 7 x 5 = 35.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 56 when x = 2, what is the constant of variation k?|112|223/2|113|335/3|0|y = k/x, so 56 = k/2, giving k = 56 x 2 = 112.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 4, what is the constant of variation k?|49/3|-16|16|47/3|2|y = k/x, so 4 = k/4, giving k = 4 x 4 = 16.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 8, what is the constant of variation k?|1/48|45|50|48|3|y = k/x, so 6 = k/8, giving k = 6 x 8 = 48.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 9, what is the constant of variation k?|109/2|54|108|161/3|1|y = k/x, so 6 = k/9, giving k = 6 x 9 = 54.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 20 when x = 3, what is the constant of variation k?|60|63|-60|179/3|0|y = k/x, so 20 = k/3, giving k = 20 x 3 = 60.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 8, what is the constant of variation k?|40|241/3|80|161/2|2|y = k/x, so 10 = k/8, giving k = 10 x 8 = 80.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, what is the constant of variation k?|37|38|71/2|36|3|y = k/x, so 3 = k/12, giving k = 3 x 12 = 36.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 5, what is the constant of variation k?|29/3|31/3|10|20|2|y = k/x, so 2 = k/5, giving k = 2 x 5 = 10.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 10, what is the constant of variation k?|81|159/2|239/3|80|3|y = k/x, so 8 = k/10, giving k = 8 x 10 = 80.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 34 when x = 2, what is the constant of variation k?|1/68|203/3|68|69|2|y = k/x, so 34 = k/2, giving k = 34 x 2 = 68.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 19 when x = 5, what is the constant of variation k?|191/2|98|95|-95|2|y = k/x, so 19 = k/5, giving k = 19 x 5 = 95.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 51 when x = 2, what is the constant of variation k?|204|100|102|104|2|y = k/x, so 51 = k/2, giving k = 51 x 2 = 102.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 2, what is the constant of variation k?|1/6|13/2|3|6|3|y = k/x, so 3 = k/2, giving k = 3 x 2 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 18 when x = 6, what is the constant of variation k?|217/2|106|110|108|3|y = k/x, so 18 = k/6, giving k = 18 x 6 = 108.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 7, what is the constant of variation k?|49|97/2|1/49|48|0|y = k/x, so 7 = k/7, giving k = 7 x 7 = 49.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 42 when x = 2, what is the constant of variation k?|84|85|87|1/84|0|y = k/x, so 42 = k/2, giving k = 42 x 2 = 84.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 11, what is the constant of variation k?|1/99|99|298/3|296/3|1|y = k/x, so 9 = k/11, giving k = 9 x 11 = 99.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 4, what is the constant of variation k?|49|145/3|1/48|48|3|y = k/x, so 12 = k/4, giving k = 12 x 4 = 48.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 26 when x = 3, what is the constant of variation k?|-78|78|157/2|81|1|y = k/x, so 26 = k/3, giving k = 26 x 3 = 78.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 14 when x = 8, what is the constant of variation k?|109|223/2|112|56|2|y = k/x, so 14 = k/8, giving k = 14 x 8 = 112.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 7, what is the constant of variation k?|56|29|28|85/3|2|y = k/x, so 4 = k/7, giving k = 4 x 7 = 28.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 7, what is the constant of variation k?|93|91|90|-91|1|y = k/x, so 13 = k/7, giving k = 13 x 7 = 91.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 26 when x = 4, what is the constant of variation k?|1/104|209/2|104|311/3|2|y = k/x, so 26 = k/4, giving k = 26 x 4 = 104.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 11, what is the constant of variation k?|78|74|230/3|77|3|y = k/x, so 7 = k/11, giving k = 7 x 11 = 77.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 33 when x = 3, what is the constant of variation k?|99/2|99|-99|97|1|y = k/x, so 33 = k/3, giving k = 33 x 3 = 99.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 35 when x = 2, what is the constant of variation k?|71|73|-70|70|3|y = k/x, so 35 = k/2, giving k = 35 x 2 = 70.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 20 when x = 4, what is the constant of variation k?|-80|82|81|80|3|y = k/x, so 20 = k/4, giving k = 20 x 4 = 80.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 23 when x = 5, what is the constant of variation k?|115/2|112|344/3|115|3|y = k/x, so 23 = k/5, giving k = 23 x 5 = 115.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 19 when x = 2, what is the constant of variation k?|75/2|37|38|39|2|y = k/x, so 19 = k/2, giving k = 19 x 2 = 38.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 15 when x = 5, what is the constant of variation k?|72|150|75|76|2|y = k/x, so 15 = k/5, giving k = 15 x 5 = 75.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 32 when x = 3, what is the constant of variation k?|93|95|96|192|2|y = k/x, so 32 = k/3, giving k = 32 x 3 = 96.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 5, what is the constant of variation k?|45|89/2|47|136/3|0|y = k/x, so 9 = k/5, giving k = 9 x 5 = 45.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 4, what is the constant of variation k?|33|35|32|16|2|y = k/x, so 8 = k/4, giving k = 8 x 4 = 32.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 21 when x = 3, what is the constant of variation k?|63|125/2|63/2|-63|0|y = k/x, so 21 = k/3, giving k = 21 x 3 = 63.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 24 when x = 5, what is the constant of variation k?|241/2|120|240|117|1|y = k/x, so 24 = k/5, giving k = 24 x 5 = 120.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 24 when x = 2, what is the constant of variation k?|45|97/2|48|51|2|y = k/x, so 24 = k/2, giving k = 24 x 2 = 48.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 27 when x = 2, what is the constant of variation k?|108|109/2|54|55|2|y = k/x, so 27 = k/2, giving k = 27 x 2 = 54.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 10, what is the constant of variation k?|219/2|-110|113|110|3|y = k/x, so 11 = k/10, giving k = 11 x 10 = 110.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 6, what is the constant of variation k?|75|78|81|235/3|1|y = k/x, so 13 = k/6, giving k = 13 x 6 = 78.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 26 when x = 2, what is the constant of variation k?|52|26|53|103/2|0|y = k/x, so 26 = k/2, giving k = 26 x 2 = 52.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 27 when x = 4, what is the constant of variation k?|325/3|108|216|323/3|1|y = k/x, so 27 = k/4, giving k = 27 x 4 = 108.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 48 when x = 2, what is the constant of variation k?|193/2|95|-96|96|3|y = k/x, so 48 = k/2, giving k = 48 x 2 = 96.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 6, what is the constant of variation k?|1/18|19|20|18|3|y = k/x, so 3 = k/6, giving k = 3 x 6 = 18.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 6, what is the constant of variation k?|85/2|83/2|42|21|2|y = k/x, so 7 = k/6, giving k = 7 x 6 = 42.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 33 when x = 2, what is the constant of variation k?|68|65|66|132|2|y = k/x, so 33 = k/2, giving k = 33 x 2 = 66.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 7, what is the constant of variation k?|70|72|67|-70|0|y = k/x, so 10 = k/7, giving k = 10 x 7 = 70.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 6, what is the constant of variation k?|1/48|50|48|46|2|y = k/x, so 8 = k/6, giving k = 8 x 6 = 48.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 22 when x = 3, what is the constant of variation k?|66|1/66|197/3|131/2|0|y = k/x, so 22 = k/3, giving k = 22 x 3 = 66.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 11, what is the constant of variation k?|98/3|30|33|65/2|2|y = k/x, so 3 = k/11, giving k = 3 x 11 = 33.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 4, what is the constant of variation k?|15|25/2|12|24|2|y = k/x, so 3 = k/4, giving k = 3 x 4 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 6, what is the constant of variation k?|27|47/2|23|24|3|y = k/x, so 4 = k/6, giving k = 4 x 6 = 24.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 38 when x = 2, what is the constant of variation k?|78|76|1/76|227/3|1|y = k/x, so 38 = k/2, giving k = 38 x 2 = 76.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 36 when x = 2, what is the constant of variation k?|73|215/3|75|72|3|y = k/x, so 36 = k/2, giving k = 36 x 2 = 72.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 9, what is the constant of variation k?|44|48|45|43|2|y = k/x, so 5 = k/9, giving k = 5 x 9 = 45.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 16 when x = 7, what is the constant of variation k?|113|-112|112|56|2|y = k/x, so 16 = k/7, giving k = 16 x 7 = 112.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 19 when x = 3, what is the constant of variation k?|114|170/3|58|57|3|y = k/x, so 19 = k/3, giving k = 19 x 3 = 57.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 25 when x = 4, what is the constant of variation k?|100|101|50|201/2|0|y = k/x, so 25 = k/4, giving k = 25 x 4 = 100.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 15 when x = 4, what is the constant of variation k?|60|181/3|1/60|120|0|y = k/x, so 15 = k/4, giving k = 15 x 4 = 60.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 4, what is the constant of variation k?|72|107/3|36|71/2|2|y = k/x, so 9 = k/4, giving k = 9 x 4 = 36.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 20 when x = 2, find y when x = 10.|5|11/3|4|9/2|2|k = 20 x 2 = 40, so y = 40/10 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 6, find y when x = 2.|11|28/3|12|9|3|k = 3 x 6 = 18, so y = 18/2 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 6, find y when x = 5.|12|25/2|14|9|0|k = 10 x 6 = 60, so y = 60/5 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 28 when x = 2, find y when x = 14.|5|2|1/4|4|3|k = 28 x 2 = 56, so y = 56/14 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 11 when x = 6, find y when x = 11.|4|-6|6|17/3|2|k = 11 x 6 = 66, so y = 66/11 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 10, find y when x = 12.|-5|14/3|5|3|2|k = 6 x 10 = 60, so y = 60/12 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 27 when x = 2, find y when x = 6.|9|18|8|28/3|0|k = 27 x 2 = 54, so y = 54/6 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 27 when x = 2, find y when x = 9.|12|6|8|-6|1|k = 27 x 2 = 54, so y = 54/9 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 36 when x = 2, find y when x = 9.|1/8|8|23/3|11|1|k = 36 x 2 = 72, so y = 72/9 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, find y when x = 3.|13|12|6|14|1|k = 3 x 12 = 36, so y = 36/3 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 3, find y when x = 6.|8|5|14/3|4|1|k = 10 x 3 = 30, so y = 30/6 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 2, find y when x = 10.|1/2|0|-2|1|3|k = 5 x 2 = 10, so y = 10/10 = 1.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 1 when x = 10, find y when x = 2.|1/5|5|6|11/2|1|k = 1 x 10 = 10, so y = 10/2 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 3, find y when x = 9.|2|3|1|4|3|k = 12 x 3 = 36, so y = 36/9 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 9, find y when x = 6.|23/2|11|35/3|12|3|k = 8 x 9 = 72, so y = 72/6 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 12, find y when x = 4.|3|8|6|1/6|2|k = 2 x 12 = 24, so y = 24/4 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 9, find y when x = 18.|3|2|7|4|3|k = 8 x 9 = 72, so y = 72/18 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 6, find y when x = 12.|8/3|5/2|-3|3|3|k = 6 x 6 = 36, so y = 36/12 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 30 when x = 2, find y when x = 15.|5|11/3|7|4|3|k = 30 x 2 = 60, so y = 60/15 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 6, find y when x = 15.|0|-2|1|2|3|k = 5 x 6 = 30, so y = 30/15 = 2.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 6, find y when x = 5.|6|11/2|7|3|0|k = 5 x 6 = 30, so y = 30/5 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 7, find y when x = 2.|11|7|14|43/3|2|k = 4 x 7 = 28, so y = 28/2 = 14.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 4, find y when x = 2.|27|26|23|24|1|k = 13 x 4 = 52, so y = 52/2 = 26.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 10, find y when x = 4.|44/3|15|31/2|14|1|k = 6 x 10 = 60, so y = 60/4 = 15.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 2, find y when x = 6.|8/3|-3|1|3|3|k = 9 x 2 = 18, so y = 18/6 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 21 when x = 2, find y when x = 6.|7|10|6|-7|0|k = 21 x 2 = 42, so y = 42/6 = 7.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 4, find y when x = 5.|6|8|7|4|3|k = 5 x 4 = 20, so y = 20/5 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, find y when x = 6.|7|6|19/3|3|1|k = 3 x 12 = 36, so y = 36/6 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 3, find y when x = 12.|3|1|2/3|-1|1|k = 4 x 3 = 12, so y = 12/12 = 1.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 18 when x = 2, find y when x = 4.|10|9/2|8|9|3|k = 18 x 2 = 36, so y = 36/4 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 6, find y when x = 2.|53/3|19|18|17|2|k = 6 x 6 = 36, so y = 36/2 = 18.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 18 when x = 2, find y when x = 3.|25/2|14|12|15|2|k = 18 x 2 = 36, so y = 36/3 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 8, find y when x = 16.|4|-4|13/3|1/4|0|k = 8 x 8 = 64, so y = 64/16 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 14 when x = 2, find y when x = 4.|6|7|4|1/7|1|k = 14 x 2 = 28, so y = 28/4 = 7.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 9, find y when x = 3.|11/2|12|7|6|3|k = 2 x 9 = 18, so y = 18/3 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 6, find y when x = 2.|54|29|25|27|3|k = 9 x 6 = 54, so y = 54/2 = 27.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 2, find y when x = 12.|4|3|2|3/2|2|k = 12 x 2 = 24, so y = 24/12 = 2.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 26 when x = 2, find y when x = 13.|4|7|2|3|0|k = 26 x 2 = 52, so y = 52/13 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 3, find y when x = 2.|6|9|12|13|2|k = 8 x 3 = 24, so y = 24/2 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 8, find y when x = 9.|11|8|1/8|23/3|1|k = 9 x 8 = 72, so y = 72/9 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 16 when x = 3, find y when x = 2.|24|25|26|-24|0|k = 16 x 3 = 48, so y = 48/2 = 24.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, find y when x = 2.|37/2|53/3|-18|18|3|k = 3 x 12 = 36, so y = 36/2 = 18.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 15 when x = 4, find y when x = 15.|2|4|5|7|1|k = 15 x 4 = 60, so y = 60/15 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 32 when x = 2, find y when x = 16.|13/3|5|2|4|3|k = 32 x 2 = 64, so y = 64/16 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 6, find y when x = 10.|1|3|10/3|0|1|k = 5 x 6 = 30, so y = 30/10 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 4, find y when x = 8.|2|3|1|1/2|2|k = 2 x 4 = 8, so y = 8/8 = 1.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 13 when x = 5, find y when x = 13.|5/2|9/2|5|11/2|2|k = 13 x 5 = 65, so y = 65/13 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 33 when x = 2, find y when x = 6.|1/11|22|21/2|11|3|k = 33 x 2 = 66, so y = 66/6 = 11.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 6, find y when x = 18.|4|-4|2|8|0|k = 12 x 6 = 72, so y = 72/18 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 5, find y when x = 2.|14|16|17|15|3|k = 6 x 5 = 30, so y = 30/2 = 15.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 15 when x = 3, find y when x = 15.|8/3|3/2|3|6|2|k = 15 x 3 = 45, so y = 45/15 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 7, find y when x = 9.|15/2|20/3|8|7|3|k = 9 x 7 = 63, so y = 63/9 = 7.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 4, find y when x = 6.|5|1|5/3|2|3|k = 3 x 4 = 12, so y = 12/6 = 2.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 8, find y when x = 3.|16|-16|49/3|19|0|k = 6 x 8 = 48, so y = 48/3 = 16.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 3, find y when x = 18.|1|4/3|1/2|2/3|0|k = 6 x 3 = 18, so y = 18/18 = 1.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 16 when x = 3, find y when x = 4.|24|35/3|12|25/2|2|k = 16 x 3 = 48, so y = 48/4 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 6, find y when x = 9.|10|23/3|8|16|2|k = 12 x 6 = 72, so y = 72/9 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 12, find y when x = 2.|107/3|18|36|38|2|k = 6 x 12 = 72, so y = 72/2 = 36.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 4, find y when x = 6.|-6|6|9|8|1|k = 9 x 4 = 36, so y = 36/6 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 12, find y when x = 10.|3|11/2|9|6|3|k = 5 x 12 = 60, so y = 60/10 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 17 when x = 4, find y when x = 2.|36|34|103/3|1/34|1|k = 17 x 4 = 68, so y = 68/2 = 34.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 9, find y when x = 18.|1/3|10/3|5/2|3|3|k = 6 x 9 = 54, so y = 54/18 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 36 when x = 2, find y when x = 6.|10|35/3|12|6|2|k = 36 x 2 = 72, so y = 72/6 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 1 when x = 12, find y when x = 2.|6|1/6|-6|5|0|k = 1 x 12 = 12, so y = 12/2 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 6, find y when x = 2.|12|-12|35/3|23/2|0|k = 4 x 6 = 24, so y = 24/2 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 35 when x = 2, find y when x = 7.|10|31/3|1/10|29/3|0|k = 35 x 2 = 70, so y = 70/7 = 10.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 5, find y when x = 4.|1/15|15/2|13|15|3|k = 12 x 5 = 60, so y = 60/4 = 15.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 21 when x = 3, find y when x = 9.|7|-7|8|22/3|0|k = 21 x 3 = 63, so y = 63/9 = 7.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 4, find y when x = 2.|14|16|13|1/14|0|k = 7 x 4 = 28, so y = 28/2 = 14.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 10, find y when x = 8.|5/2|7|14/3|5|3|k = 4 x 10 = 40, so y = 40/8 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 11, find y when x = 2.|100/3|65/2|35|33|3|k = 6 x 11 = 66, so y = 66/2 = 33.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 4, find y when x = 2.|6|-6|8|3|0|k = 3 x 4 = 12, so y = 12/2 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 7 when x = 10, find y when x = 14.|4|9/2|2|5|3|k = 7 x 10 = 70, so y = 70/14 = 5.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 24 when x = 2, find y when x = 16.|-3|3|5/2|1/3|1|k = 24 x 2 = 48, so y = 48/16 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 4, find y when x = 3.|19|47/3|49/3|16|3|k = 12 x 4 = 48, so y = 48/3 = 16.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 6, find y when x = 3.|7|9/2|4|1|2|k = 2 x 6 = 12, so y = 12/3 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 6, find y when x = 3.|19|18|32|16|3|k = 8 x 6 = 48, so y = 48/3 = 16.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 4, find y when x = 3.|12|9|10|-12|0|k = 9 x 4 = 36, so y = 36/3 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 18 when x = 2, find y when x = 6.|19/3|13/2|3|6|3|k = 18 x 2 = 36, so y = 36/6 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 9, find y when x = 18.|0|1|2|4|2|k = 4 x 9 = 36, so y = 36/18 = 2.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 12, find y when x = 4.|1/12|25/2|23/2|12|3|k = 4 x 12 = 48, so y = 48/4 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 30 when x = 2, find y when x = 3.|39/2|61/3|17|20|3|k = 30 x 2 = 60, so y = 60/3 = 20.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 2, find y when x = 3.|12|7|6|1/6|2|k = 9 x 2 = 18, so y = 18/3 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 9, find y when x = 3.|13|10|-12|12|3|k = 4 x 9 = 36, so y = 36/3 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 6, find y when x = 3.|9|12|14|13|1|k = 6 x 6 = 36, so y = 36/3 = 12.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 12, find y when x = 3.|7|15/2|8|1/8|2|k = 2 x 12 = 24, so y = 24/3 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 15 when x = 2, find y when x = 10.|3|4|5/2|-3|0|k = 15 x 2 = 30, so y = 30/10 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 14 when x = 3, find y when x = 7.|7|13/2|11/2|6|3|k = 14 x 3 = 42, so y = 42/7 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 4, find y when x = 2.|18|17|53/3|37/2|0|k = 9 x 4 = 36, so y = 36/2 = 18.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 2 when x = 6, find y when x = 4.|6|10/3|5|3|3|k = 2 x 6 = 12, so y = 12/4 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 2, find y when x = 3.|4|2|5/3|-2|1|k = 3 x 2 = 6, so y = 6/3 = 2.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 7, find y when x = 2.|57/2|26|28|56|2|k = 8 x 7 = 56, so y = 56/2 = 28.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 3, find y when x = 9.|-3|3/2|4|3|3|k = 9 x 3 = 27, so y = 27/9 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 14 when x = 4, find y when x = 7.|9|23/3|-8|8|3|k = 14 x 4 = 56, so y = 56/7 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 6, find y when x = 3.|17/2|4|8|-8|2|k = 4 x 6 = 24, so y = 24/3 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 12 when x = 5, find y when x = 15.|2|11/3|4|8|2|k = 12 x 5 = 60, so y = 60/15 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 10 when x = 4, find y when x = 5.|1/8|9|8|7|2|k = 10 x 4 = 40, so y = 40/5 = 8.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, find y when x = 9.|1|11/3|13/3|4|3|k = 3 x 12 = 36, so y = 36/9 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 3 when x = 12, find y when x = 4.|9|18|26/3|10|0|k = 3 x 12 = 36, so y = 36/4 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 5, find y when x = 3.|21/2|31/3|19/2|10|3|k = 6 x 5 = 30, so y = 30/3 = 10.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 5, find y when x = 10.|6|-4|4|3|2|k = 8 x 5 = 40, so y = 40/10 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 22 when x = 2, find y when x = 11.|5|4|13/3|1|1|k = 22 x 2 = 44, so y = 44/11 = 4.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 4 when x = 11, find y when x = 4.|14|11|12|22|1|k = 4 x 11 = 44, so y = 44/4 = 11.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 6, find y when x = 16.|7/2|-3|3|1|2|k = 8 x 6 = 48, so y = 48/16 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 9 when x = 4, find y when x = 12.|5/2|5|6|3|3|k = 9 x 4 = 36, so y = 36/12 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 8 when x = 9, find y when x = 8.|10|8|9|17/2|2|k = 8 x 9 = 72, so y = 72/8 = 9.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 20 when x = 3, find y when x = 10.|6|3|5|8|0|k = 20 x 3 = 60, so y = 60/10 = 6.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 6 when x = 8, find y when x = 2.|1/24|12|24|73/3|2|k = 6 x 8 = 48, so y = 48/2 = 24.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 9, find y when x = 15.|6|3/2|4|3|3|k = 5 x 9 = 45, so y = 45/15 = 3.
+Class 10 Mathematics|Variations|Inverse variation|y varies inversely as x. If y = 5 when x = 4, find y when x = 10.|3/2|0|2|-1|2|k = 5 x 4 = 20, so y = 20/10 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 243 when x = 9, find k.|3|-3|8/3|1/3|0|y = kx^2, so 243 = k(9)^2, giving k = 243/81 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 80 when x = 4, find k.|9/2|5|8|2|1|y = kx^2, so 80 = k(4)^2, giving k = 80/16 = 5.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 225 when x = 5 and z = 9, find k.|-5|5|2|14/3|1|y = kxz, so 225 = k(5)(9), giving k = 225/45 = 5.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 10 when x = 25, find k.|5/2|1|4|2|3|y = k sqrt(x), so 10 = k sqrt(25) = k(5), giving k = 10/5 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 4 when x = 2, find k.|1/2|1|-1|2|1|y = kx^2, so 4 = k(2)^2, giving k = 4/4 = 1.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 21 when x = 7 and z = 4, find k.|12|15|37/3|-12|0|y = kx/z, so 21 = k(7)/4, giving k = 21 x 4/7 = 12.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 32 when x = 64, find k.|5|9/2|7|4|3|y = k sqrt(x), so 32 = k sqrt(64) = k(8), giving k = 32/8 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 288 when x = 8 and z = 9, find k.|-4|7/2|4|2|2|y = kxz, so 288 = k(8)(9), giving k = 288/72 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 40 when x = 4 and z = 4, find k.|19/2|10|5|11|1|y = kx^2/z, so 40 = k(4)^2/4, giving k = 40 x 4/16 = 10.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 64 when x = 4, find k.|1/4|2|6|4|3|y = kx^2, so 64 = k(4)^2, giving k = 64/16 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 30 when x = 6 and z = 2, find k.|10|11|20|8|0|y = kx/z, so 30 = k(6)/2, giving k = 30 x 2/6 = 10.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 8 when x = 4, find k.|5|1|11/3|4|3|y = k sqrt(x), so 8 = k sqrt(4) = k(2), giving k = 8/2 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 6 when x = 4 and z = 4, find k.|6|11/2|8|12|0|y = kx/z, so 6 = k(4)/4, giving k = 6 x 4/4 = 6.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 12 when x = 3 and z = 3, find k.|1/12|23/2|12|-12|2|y = kx/z, so 12 = k(3)/3, giving k = 12 x 3/3 = 12.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 4 when x = 3 and z = 9, find k.|5|13/3|3|4|3|y = kx^2/z, so 4 = k(3)^2/9, giving k = 4 x 9/9 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 24 when x = 4 and z = 6, find k.|9/2|8|11|9|3|y = kx^2/z, so 24 = k(4)^2/6, giving k = 24 x 6/16 = 9.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 108 when x = 9 and z = 4, find k.|-3|8/3|3|6|2|y = kxz, so 108 = k(9)(4), giving k = 108/36 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 25 when x = 5, find k.|1|0|2|3|0|y = kx^2, so 25 = k(5)^2, giving k = 25/25 = 1.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 30 when x = 36, find k.|5/2|9/2|5|4|2|y = k sqrt(x), so 30 = k sqrt(36) = k(6), giving k = 30/6 = 5.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 12 when x = 4, find k.|12|3|6|4|2|y = k sqrt(x), so 12 = k sqrt(4) = k(2), giving k = 12/2 = 6.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 84 when x = 6 and z = 3, find k.|7|5|1/7|22/3|0|y = kx^2/z, so 84 = k(6)^2/3, giving k = 84 x 3/36 = 7.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 24 when x = 6 and z = 3, find k.|-12|23/2|12|15|2|y = kx/z, so 24 = k(6)/3, giving k = 24 x 3/6 = 12.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 16 when x = 16, find k.|4|13/3|7|8|0|y = k sqrt(x), so 16 = k sqrt(16) = k(4), giving k = 16/4 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 12 when x = 3 and z = 2, find k.|3/2|5/2|-2|2|3|y = kxz, so 12 = k(3)(2), giving k = 12/6 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 18 when x = 3 and z = 5, find k.|10|21/2|12|7|0|y = kx^2/z, so 18 = k(3)^2/5, giving k = 18 x 5/9 = 10.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 16 when x = 4 and z = 2, find k.|-1|2|0|4|1|y = kx^2/z, so 16 = k(4)^2/2, giving k = 16 x 2/16 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 4 when x = 3 and z = 6, find k.|17/2|25/3|11|8|3|y = kx/z, so 4 = k(3)/6, giving k = 4 x 6/3 = 8.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 54 when x = 6 and z = 6, find k.|17/2|7|9|18|2|y = kx^2/z, so 54 = k(6)^2/6, giving k = 54 x 6/36 = 9.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 9 when x = 3, find k.|1|3|-1|0|0|y = kx^2, so 9 = k(3)^2, giving k = 9/9 = 1.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 32 when x = 2 and z = 4, find k.|4|11/3|2|8|0|y = kxz, so 32 = k(2)(4), giving k = 32/8 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 90 when x = 2 and z = 9, find k.|5/2|5|4|14/3|1|y = kxz, so 90 = k(2)(9), giving k = 90/18 = 5.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 28 when x = 49, find k.|4|3|7/2|11/3|0|y = k sqrt(x), so 28 = k sqrt(49) = k(7), giving k = 28/7 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 120 when x = 6 and z = 4, find k.|2|6|4|5|3|y = kxz, so 120 = k(6)(4), giving k = 120/24 = 5.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 90 when x = 5 and z = 9, find k.|2|1|4|1/2|0|y = kxz, so 90 = k(5)(9), giving k = 90/45 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 4 when x = 3 and z = 9, find k.|10|12|15|24|1|y = kx/z, so 4 = k(3)/9, giving k = 4 x 9/3 = 12.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 27 when x = 3, find k.|6|3|3/2|10/3|1|y = kx^2, so 27 = k(3)^2, giving k = 27/9 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 30 when x = 3 and z = 2, find k.|16/3|1/5|5|7|2|y = kxz, so 30 = k(3)(2), giving k = 30/6 = 5.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 60 when x = 5 and z = 4, find k.|6|3|7/2|1|1|y = kxz, so 60 = k(5)(4), giving k = 60/20 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 81 when x = 9 and z = 3, find k.|5|10/3|6|3|3|y = kxz, so 81 = k(9)(3), giving k = 81/27 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 18 when x = 3, find k.|3/2|1|2|4|2|y = kx^2, so 18 = k(3)^2, giving k = 18/9 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 112 when x = 8 and z = 4, find k.|9|7|20/3|13/2|1|y = kx^2/z, so 112 = k(8)^2/4, giving k = 112 x 4/64 = 7.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 243 when x = 9 and z = 2, find k.|6|7|12|9|0|y = kx^2/z, so 243 = k(9)^2/2, giving k = 243 x 2/81 = 6.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 162 when x = 9 and z = 5, find k.|7|31/3|19/2|10|3|y = kx^2/z, so 162 = k(9)^2/5, giving k = 162 x 5/81 = 10.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 72 when x = 8 and z = 3, find k.|4|3|0|1|1|y = kxz, so 72 = k(8)(3), giving k = 72/24 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 16 when x = 64, find k.|2|3|1/2|0|0|y = k sqrt(x), so 16 = k sqrt(64) = k(8), giving k = 16/8 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 108 when x = 6, find k.|1/3|-3|1|3|3|y = kx^2, so 108 = k(6)^2, giving k = 108/36 = 3.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 18 when x = 6 and z = 2, find k.|-6|6|4|8|1|y = kx/z, so 18 = k(6)/2, giving k = 18 x 2/6 = 6.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 20 when x = 2, find k.|5|1/5|9/2|16/3|0|y = kx^2, so 20 = k(2)^2, giving k = 20/4 = 5.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 50 when x = 5 and z = 2, find k.|4|2|8|5|0|y = kx^2/z, so 50 = k(5)^2/2, giving k = 50 x 2/25 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 36 when x = 9 and z = 2, find k.|2|1|4|0|0|y = kxz, so 36 = k(9)(2), giving k = 36/18 = 2.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 18 when x = 3 and z = 6, find k.|1|1/2|4/3|2|0|y = kxz, so 18 = k(3)(6), giving k = 18/18 = 1.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 28 when x = 7 and z = 7, find k.|2|1|4|9/2|2|y = kx^2/z, so 28 = k(7)^2/7, giving k = 28 x 7/49 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 60 when x = 2 and z = 6, find k.|6|5|16/3|5/2|1|y = kxz, so 60 = k(2)(6), giving k = 60/12 = 5.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 108 when x = 6 and z = 6, find k.|10/3|8/3|3|6|2|y = kxz, so 108 = k(6)(6), giving k = 108/36 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 84 when x = 7 and z = 3, find k.|4|11/3|6|7/2|0|y = kxz, so 84 = k(7)(3), giving k = 84/21 = 4.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 54 when x = 81, find k.|11/2|12|17/3|6|3|y = k sqrt(x), so 54 = k sqrt(81) = k(9), giving k = 54/9 = 6.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 405 when x = 9, find k.|7|10|16/3|5|3|y = kx^2, so 405 = k(9)^2, giving k = 405/81 = 5.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 45 when x = 81, find k.|5|8|2|11/2|0|y = k sqrt(x), so 45 = k sqrt(81) = k(9), giving k = 45/9 = 5.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 18 when x = 6 and z = 4, find k.|12|6|10|25/2|0|y = kx/z, so 18 = k(6)/4, giving k = 18 x 4/6 = 12.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 108 when x = 9 and z = 3, find k.|3|7/2|4|7|2|y = kx^2/z, so 108 = k(9)^2/3, giving k = 108 x 3/81 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 7 when x = 4 and z = 4, find k.|13/2|7|5|6|1|y = kx/z, so 7 = k(4)/4, giving k = 7 x 4/4 = 7.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 8 when x = 2, find k.|1/2|4|1|2|3|y = kx^2, so 8 = k(2)^2, giving k = 8/4 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 4 when x = 2 and z = 2, find k.|-2|3/2|3|2|3|y = kx^2/z, so 4 = k(2)^2/2, giving k = 4 x 2/4 = 2.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 96 when x = 3 and z = 8, find k.|4|5|8|1|0|y = kxz, so 96 = k(3)(8), giving k = 96/24 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 36 when x = 3 and z = 3, find k.|4|2|9/2|5|0|y = kxz, so 36 = k(3)(3), giving k = 36/9 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 60 when x = 4 and z = 5, find k.|7/2|3/2|1|3|3|y = kxz, so 60 = k(4)(5), giving k = 60/20 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 32 when x = 8 and z = 4, find k.|-1|1|3|0|1|y = kxz, so 32 = k(8)(4), giving k = 32/32 = 1.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 189 when x = 9 and z = 3, find k.|4|10|22/3|7|3|y = kx^2/z, so 189 = k(9)^2/3, giving k = 189 x 3/81 = 7.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 15 when x = 25, find k.|5/2|3|-3|1|1|y = k sqrt(x), so 15 = k sqrt(25) = k(5), giving k = 15/5 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 16 when x = 8 and z = 2, find k.|2|1|3/2|1/2|1|y = kxz, so 16 = k(8)(2), giving k = 16/16 = 1.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 8 when x = 16, find k.|2|4|1|5|0|y = k sqrt(x), so 8 = k sqrt(16) = k(4), giving k = 8/4 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 256 when x = 8, find k.|9/2|5|4|7|2|y = kx^2, so 256 = k(8)^2, giving k = 256/64 = 4.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 24 when x = 16, find k.|3|6|7|-6|1|y = k sqrt(x), so 24 = k sqrt(16) = k(4), giving k = 24/4 = 6.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 72 when x = 6, find k.|1|2|5/3|5/2|1|y = kx^2, so 72 = k(6)^2, giving k = 72/36 = 2.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 3 when x = 3 and z = 9, find k.|9|18|7|1/9|0|y = kx/z, so 3 = k(3)/9, giving k = 3 x 9/3 = 9.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 72 when x = 3 and z = 6, find k.|1/4|13/3|4|11/3|2|y = kxz, so 72 = k(3)(6), giving k = 72/18 = 4.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 42 when x = 49, find k.|11/2|13/2|6|5|2|y = k sqrt(x), so 42 = k sqrt(49) = k(7), giving k = 42/7 = 6.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 4 when x = 2 and z = 4, find k.|16|7|1/8|8|3|y = kx/z, so 4 = k(2)/4, giving k = 4 x 4/2 = 8.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 9 when x = 3 and z = 8, find k.|6|1/8|8|23/3|2|y = kx^2/z, so 9 = k(3)^2/8, giving k = 9 x 8/9 = 8.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 12 when x = 16, find k.|3|2|1/3|-3|0|y = k sqrt(x), so 12 = k sqrt(16) = k(4), giving k = 12/4 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 14 when x = 49, find k.|1|2|-2|5/3|1|y = k sqrt(x), so 14 = k sqrt(49) = k(7), giving k = 14/7 = 2.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 54 when x = 9 and z = 2, find k.|1|4|3|7/2|2|y = kxz, so 54 = k(9)(2), giving k = 54/18 = 3.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 56 when x = 4 and z = 7, find k.|2|5/2|4|-2|0|y = kxz, so 56 = k(4)(7), giving k = 56/28 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 196 when x = 7, find k.|-4|7/2|11/3|4|3|y = kx^2, so 196 = k(7)^2, giving k = 196/49 = 4.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 4 when x = 4, find k.|5|2|5/3|1|1|y = k sqrt(x), so 4 = k sqrt(4) = k(2), giving k = 4/2 = 2.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 243 when x = 9 and z = 9, find k.|6|3/2|3|0|2|y = kxz, so 243 = k(9)(9), giving k = 243/81 = 3.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 64 when x = 4 and z = 2, find k.|1/8|23/3|8|16|2|y = kx^2/z, so 64 = k(4)^2/2, giving k = 64 x 2/16 = 8.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 245 when x = 7, find k.|5|7|10|5/2|0|y = kx^2, so 245 = k(7)^2, giving k = 245/49 = 5.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 27 when x = 3 and z = 2, find k.|8|6|7|5|1|y = kx^2/z, so 27 = k(3)^2/2, giving k = 27 x 2/9 = 6.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 144 when x = 6, find k.|1/4|-4|3|4|3|y = kx^2, so 144 = k(6)^2, giving k = 144/36 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 48 when x = 3 and z = 8, find k.|5/3|-1|2|3|2|y = kxz, so 48 = k(3)(8), giving k = 48/24 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 50 when x = 5, find k.|1/2|3|1|2|3|y = kx^2, so 50 = k(5)^2, giving k = 50/25 = 2.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 135 when x = 9 and z = 5, find k.|8/3|3|2|1/3|1|y = kxz, so 135 = k(9)(5), giving k = 135/45 = 3.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 8 when x = 6 and z = 9, find k.|2|3/2|-1|0|0|y = kx^2/z, so 8 = k(6)^2/9, giving k = 8 x 9/36 = 2.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 8 when x = 64, find k.|1|3|4|-1|0|y = k sqrt(x), so 8 = k sqrt(64) = k(8), giving k = 8/8 = 1.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 320 when x = 8, find k.|5|2|10|8|0|y = kx^2, so 320 = k(8)^2, giving k = 320/64 = 5.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 42 when x = 7 and z = 2, find k.|1/3|3|-3|8/3|1|y = kxz, so 42 = k(7)(2), giving k = 42/14 = 3.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 6 when x = 36, find k.|4|-1|3|1|3|y = k sqrt(x), so 6 = k sqrt(36) = k(6), giving k = 6/6 = 1.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 72 when x = 3 and z = 8, find k.|4|3|-3|2|1|y = kxz, so 72 = k(3)(8), giving k = 72/24 = 3.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 6 when x = 6 and z = 7, find k.|13/2|22/3|7|1/7|2|y = kx/z, so 6 = k(6)/7, giving k = 6 x 7/6 = 7.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 81 when x = 9, find k.|1|0|4/3|-1|0|y = kx^2, so 81 = k(9)^2, giving k = 81/81 = 1.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 125 when x = 5, find k.|11/2|1/5|2|5|3|y = kx^2, so 125 = k(5)^2, giving k = 125/25 = 5.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 64 when x = 8, find k.|-1|1|-2|1/2|1|y = kx^2, so 64 = k(8)^2, giving k = 64/64 = 1.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square of x. If y = 36 when x = 3, find k.|2|6|4|13/3|2|y = kx^2, so 36 = k(3)^2, giving k = 36/9 = 4.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 150 when x = 6 and z = 5, find k.|2|5|9/2|16/3|1|y = kxz, so 150 = k(6)(5), giving k = 150/30 = 5.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 27 when x = 9 and z = 4, find k.|1/12|12|14|25/2|1|y = kx/z, so 27 = k(9)/4, giving k = 27 x 4/9 = 12.
+Class 10 Mathematics|Variations|Joint variation|y varies jointly as x and z. If y = 54 when x = 9 and z = 6, find k.|1/2|1|0|2/3|1|y = kxz, so 54 = k(9)(6), giving k = 54/54 = 1.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x^2 and inversely as z. If y = 50 when x = 5 and z = 4, find k.|17/2|6|23/3|8|3|y = kx^2/z, so 50 = k(5)^2/4, giving k = 50 x 4/25 = 8.
+Class 10 Mathematics|Variations|Variation with powers|y varies directly as the square root of x. If y = 12 when x = 9, find k.|11/3|7/2|4|5|2|y = k sqrt(x), so 12 = k sqrt(9) = k(3), giving k = 12/3 = 4.
+Class 10 Mathematics|Variations|Combined variation|y varies directly as x and inversely as z. If y = 3 when x = 9 and z = 9, find k.|5|3|4|6|1|y = kx/z, so 3 = k(9)/9, giving k = 3 x 9/9 = 3.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 8 when x = 2, find y when x = 8.|128|255/2|131|130|0|k = 8/4 = 2. Then y = 2 x 8^2 = 128.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 192 when x = 8, find y when x = 4.|48|50|145/3|143/3|0|k = 192/64 = 3. Then y = 3 x 4^2 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 128 when x = 8, find y when x = 6.|144|215/3|72|143/2|2|k = 128/64 = 2. Then y = 2 x 6^2 = 72.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 72 when x = 6, find y when x = 5.|50|49|1/50|47|0|k = 72/36 = 2. Then y = 2 x 5^2 = 50.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 7 when x = 7 and z = 7, find y when x = 6 and z = 6.|7|13/2|14|1/7|0|k = 7 x 7/7 = 7. Then y = 7 x 6/6 = 7.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 27 when x = 3, find y when x = 7.|147|1/147|147/2|295/2|0|k = 27/9 = 3. Then y = 3 x 7^2 = 147.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 96 when x = 3 and z = 8, find y when x = 3 and z = 2.|26|21|23|24|3|k = 96/(3 x 8) = 4. Then y = 4 x 3 x 2 = 24.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 6 when x = 8 and z = 4, find y when x = 6 and z = 3.|11/2|1/6|6|5|2|k = 6 x 4/8 = 3. Then y = 3 x 6/3 = 6.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 6 when x = 3 and z = 2, find y when x = 6 and z = 4.|27|24|12|26|1|k = 6/(3 x 2) = 1. Then y = 1 x 6 x 4 = 24.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 16 when x = 2, find y when x = 4.|63|67|32|64|3|k = 16/4 = 4. Then y = 4 x 4^2 = 64.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 48 when x = 3 and z = 4, find y when x = 5 and z = 5.|100|199/2|97|103|0|k = 48/(3 x 4) = 4. Then y = 4 x 5 x 5 = 100.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 256 when x = 8, find y when x = 6.|147|144|289/2|143|1|k = 256/64 = 4. Then y = 4 x 6^2 = 144.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 16 when x = 4 and z = 2, find y when x = 4 and z = 7.|57|56|54|167/3|1|k = 16/(4 x 2) = 2. Then y = 2 x 4 x 7 = 56.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 48 when x = 4, find y when x = 5.|226/3|75|72|149/2|1|k = 48/16 = 3. Then y = 3 x 5^2 = 75.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 40 when x = 5 and z = 4, find y when x = 7 and z = 2.|27|85/3|83/3|28|3|k = 40/(5 x 4) = 2. Then y = 2 x 7 x 2 = 28.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 98 when x = 7, find y when x = 9.|163|162|164|325/2|1|k = 98/49 = 2. Then y = 2 x 9^2 = 162.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 192 when x = 8, find y when x = 7.|147|440/3|293/2|145|0|k = 192/64 = 3. Then y = 3 x 7^2 = 147.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 40 when x = 8 and z = 5, find y when x = 6 and z = 9.|-54|163/3|53|54|3|k = 40/(8 x 5) = 1. Then y = 1 x 6 x 9 = 54.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 32 when x = 2 and z = 4, find y when x = 3 and z = 6.|72|215/3|36|74|0|k = 32/(2 x 4) = 4. Then y = 4 x 3 x 6 = 72.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 4 when x = 3 and z = 6, find y when x = 5 and z = 4.|20|5|8|10|3|k = 4 x 6/3 = 8. Then y = 8 x 5/4 = 10.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 64 when x = 4 and z = 8, find y when x = 8 and z = 2.|32|35|31|95/3|0|k = 64/(4 x 8) = 2. Then y = 2 x 8 x 2 = 32.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies inversely as x^2. If y = 1 when x = 8, find y when x = 4.|7/2|8|6|4|3|k = 1 x 8^2 = 64. Then y = 64/4^2 = 4.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 80 when x = 5 and z = 4, find y when x = 4 and z = 7.|111|112|114|224|1|k = 80/(5 x 4) = 4. Then y = 4 x 4 x 7 = 112.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 96 when x = 3 and z = 8, find y when x = 9 and z = 6.|216|215|432|647/3|0|k = 96/(3 x 8) = 4. Then y = 4 x 9 x 6 = 216.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 50 when x = 5 and z = 5, find y when x = 6 and z = 4.|47|45|97/2|48|3|k = 50/(5 x 5) = 2. Then y = 2 x 6 x 4 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 50 when x = 5, find y when x = 3.|18|17|9|35/2|0|k = 50/25 = 2. Then y = 2 x 3^2 = 18.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 49 when x = 7, find y when x = 9.|81|242/3|80|84|0|k = 49/49 = 1. Then y = 1 x 9^2 = 81.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 32 when x = 4 and z = 2, find y when x = 4 and z = 3.|1/48|48|97/2|47|1|k = 32/(4 x 2) = 4. Then y = 4 x 4 x 3 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 40 when x = 5 and z = 4, find y when x = 8 and z = 2.|32|97/3|-32|31|0|k = 40/(5 x 4) = 2. Then y = 2 x 8 x 2 = 32.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 25 when x = 5, find y when x = 7.|-49|148/3|49|46|2|k = 25/25 = 1. Then y = 1 x 7^2 = 49.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 8 when x = 4 and z = 2, find y when x = 3 and z = 3.|1/9|9|19/2|10|1|k = 8/(4 x 2) = 1. Then y = 1 x 3 x 3 = 9.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 192 when x = 8, find y when x = 5.|1/75|77|75|226/3|2|k = 192/64 = 3. Then y = 3 x 5^2 = 75.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 36 when x = 6, find y when x = 8.|32|128|64|129/2|2|k = 36/36 = 1. Then y = 1 x 8^2 = 64.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 21 when x = 7 and z = 3, find y when x = 7 and z = 8.|55|58|112|56|3|k = 21/(7 x 3) = 1. Then y = 1 x 7 x 8 = 56.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 24 when x = 2 and z = 3, find y when x = 7 and z = 9.|252|505/2|-252|1/252|0|k = 24/(2 x 3) = 4. Then y = 4 x 7 x 9 = 252.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 12 when x = 2, find y when x = 2.|12|10|11|25/2|0|k = 12/4 = 3. Then y = 3 x 2^2 = 12.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 108 when x = 6, find y when x = 9.|728/3|243|244|1/243|1|k = 108/36 = 3. Then y = 3 x 9^2 = 243.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 48 when x = 4 and z = 6, find y when x = 5 and z = 5.|101/2|151/3|50|-50|2|k = 48/(4 x 6) = 2. Then y = 2 x 5 x 5 = 50.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 140 when x = 7 and z = 5, find y when x = 3 and z = 5.|60|179/3|62|121/2|0|k = 140/(7 x 5) = 4. Then y = 4 x 3 x 5 = 60.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 48 when x = 4, find y when x = 3.|53/2|24|27|80/3|2|k = 48/16 = 3. Then y = 3 x 3^2 = 27.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 168 when x = 8 and z = 7, find y when x = 2 and z = 3.|35/2|18|1/18|21|1|k = 168/(8 x 7) = 3. Then y = 3 x 2 x 3 = 18.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 9 when x = 3, find y when x = 3.|10|26/3|18|9|3|k = 9/9 = 1. Then y = 1 x 3^2 = 9.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 24 when x = 4 and z = 3, find y when x = 5 and z = 3.|60|59/2|15|30|3|k = 24/(4 x 3) = 2. Then y = 2 x 5 x 3 = 30.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 256 when x = 8, find y when x = 3.|71/2|73/2|39|36|3|k = 256/64 = 4. Then y = 4 x 3^2 = 36.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 2 when x = 4 and z = 6, find y when x = 2 and z = 2.|3|7/2|6|-3|0|k = 2 x 6/4 = 3. Then y = 3 x 2/2 = 3.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 36 when x = 3 and z = 6, find y when x = 9 and z = 3.|27|54|1/54|56|1|k = 36/(3 x 6) = 2. Then y = 2 x 9 x 3 = 54.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 18 when x = 3, find y when x = 8.|255/2|128|1/128|257/2|1|k = 18/9 = 2. Then y = 2 x 8^2 = 128.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 96 when x = 4 and z = 6, find y when x = 4 and z = 2.|33|65/2|32|34|2|k = 96/(4 x 6) = 4. Then y = 4 x 4 x 2 = 32.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 6 when x = 4 and z = 4, find y when x = 8 and z = 3.|49/3|15|16|18|2|k = 6 x 4/4 = 6. Then y = 6 x 8/3 = 16.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 32 when x = 2 and z = 8, find y when x = 5 and z = 4.|40|20|41|38|0|k = 32/(2 x 8) = 2. Then y = 2 x 5 x 4 = 40.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 25 when x = 5, find y when x = 10.|199/2|97|299/3|100|3|k = 25/25 = 1. Then y = 1 x 10^2 = 100.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 2 when x = 2 and z = 5, find y when x = 6 and z = 2.|15|-15|44/3|46/3|0|k = 2 x 5/2 = 5. Then y = 5 x 6/2 = 15.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 192 when x = 8, find y when x = 8.|190|575/3|384|192|3|k = 192/64 = 3. Then y = 3 x 8^2 = 192.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 6 when x = 5 and z = 5, find y when x = 5 and z = 6.|16/3|8|2|5|3|k = 6 x 5/5 = 6. Then y = 6 x 5/6 = 5.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 12 when x = 6 and z = 2, find y when x = 3 and z = 2.|6|1/6|8|3|0|k = 12/(6 x 2) = 1. Then y = 1 x 3 x 2 = 6.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 49 when x = 7, find y when x = 8.|1/64|65|64|129/2|2|k = 49/49 = 1. Then y = 1 x 8^2 = 64.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 98 when x = 7, find y when x = 6.|75|143/2|72|-72|2|k = 98/49 = 2. Then y = 2 x 6^2 = 72.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 16 when x = 4, find y when x = 4.|32|16|33/2|1/16|1|k = 16/16 = 1. Then y = 1 x 4^2 = 16.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 48 when x = 4 and z = 3, find y when x = 6 and z = 3.|36|145/2|73|72|3|k = 48/(4 x 3) = 4. Then y = 4 x 6 x 3 = 72.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 49 when x = 7, find y when x = 5.|26|-25|1/25|25|3|k = 49/49 = 1. Then y = 1 x 5^2 = 25.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 90 when x = 6 and z = 5, find y when x = 9 and z = 9.|485/2|243/2|487/2|243|3|k = 90/(6 x 5) = 3. Then y = 3 x 9 x 9 = 243.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 140 when x = 5 and z = 7, find y when x = 2 and z = 4.|-32|1/32|95/3|32|3|k = 140/(5 x 7) = 4. Then y = 4 x 2 x 4 = 32.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 32 when x = 4 and z = 2, find y when x = 5 and z = 9.|180|182|1/180|178|0|k = 32/(4 x 2) = 4. Then y = 4 x 5 x 9 = 180.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 30 when x = 2 and z = 5, find y when x = 2 and z = 7.|42|21|127/3|84|0|k = 30/(2 x 5) = 3. Then y = 3 x 2 x 7 = 42.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 100 when x = 5 and z = 5, find y when x = 6 and z = 5.|361/3|123|120|119|2|k = 100/(5 x 5) = 4. Then y = 4 x 6 x 5 = 120.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 80 when x = 5 and z = 4, find y when x = 7 and z = 3.|168|84|251/3|-84|1|k = 80/(5 x 4) = 4. Then y = 4 x 7 x 3 = 84.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 160 when x = 8 and z = 5, find y when x = 4 and z = 5.|161/2|77|239/3|80|3|k = 160/(8 x 5) = 4. Then y = 4 x 4 x 5 = 80.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 56 when x = 7 and z = 8, find y when x = 3 and z = 3.|17/2|9|18|26/3|1|k = 56/(7 x 8) = 1. Then y = 1 x 3 x 3 = 9.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 16 when x = 4, find y when x = 7.|148/3|49|47|-49|1|k = 16/16 = 1. Then y = 1 x 7^2 = 49.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 112 when x = 4 and z = 7, find y when x = 6 and z = 9.|1/216|214|213|216|3|k = 112/(4 x 7) = 4. Then y = 4 x 6 x 9 = 216.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 48 when x = 8 and z = 3, find y when x = 5 and z = 9.|90|91|93|89|0|k = 48/(8 x 3) = 2. Then y = 2 x 5 x 9 = 90.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 42 when x = 7 and z = 3, find y when x = 8 and z = 4.|64|1/64|129/2|62|0|k = 42/(7 x 3) = 2. Then y = 2 x 8 x 4 = 64.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 8 when x = 2, find y when x = 6.|-72|215/3|217/3|72|3|k = 8/4 = 2. Then y = 2 x 6^2 = 72.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 21 when x = 7 and z = 3, find y when x = 5 and z = 3.|14|15|15/2|17|1|k = 21/(7 x 3) = 1. Then y = 1 x 5 x 3 = 15.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 3.|36|34|38|72|0|k = 196/49 = 4. Then y = 4 x 3^2 = 36.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 18 when x = 6 and z = 3, find y when x = 5 and z = 4.|1/20|20|23|18|1|k = 18/(6 x 3) = 1. Then y = 1 x 5 x 4 = 20.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 256 when x = 8, find y when x = 2.|18|32|16|49/3|2|k = 256/64 = 4. Then y = 4 x 2^2 = 16.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 128 when x = 8, find y when x = 10.|198|200|100|599/3|1|k = 128/64 = 2. Then y = 2 x 10^2 = 200.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 48 when x = 4, find y when x = 8.|189|383/2|192|190|2|k = 48/16 = 3. Then y = 3 x 8^2 = 192.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 4 when x = 8 and z = 4, find y when x = 6 and z = 2.|13/2|5|8|6|3|k = 4 x 4/8 = 2. Then y = 2 x 6/2 = 6.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 6.|147|1/144|287/2|144|3|k = 196/49 = 4. Then y = 4 x 6^2 = 144.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 9.|162|322|324|649/2|2|k = 196/49 = 4. Then y = 4 x 9^2 = 324.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 40 when x = 2 and z = 5, find y when x = 4 and z = 9.|144|147|433/3|289/2|0|k = 40/(2 x 5) = 4. Then y = 4 x 4 x 9 = 144.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 98 when x = 7, find y when x = 3.|18|35/2|20|36|0|k = 98/49 = 2. Then y = 2 x 3^2 = 18.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 5.|101|1/100|98|100|3|k = 196/49 = 4. Then y = 4 x 5^2 = 100.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 108 when x = 6, find y when x = 4.|47|-48|45|48|3|k = 108/36 = 3. Then y = 3 x 4^2 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 20 when x = 5 and z = 2, find y when x = 7 and z = 9.|128|126|125|379/3|1|k = 20/(5 x 2) = 2. Then y = 2 x 7 x 9 = 126.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 2.|16|32|13|1/16|0|k = 196/49 = 4. Then y = 4 x 2^2 = 16.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 144 when x = 8 and z = 6, find y when x = 4 and z = 4.|48|96|49|1/48|0|k = 144/(8 x 6) = 3. Then y = 3 x 4 x 4 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 18 when x = 3, find y when x = 3.|16|9|18|21|2|k = 18/9 = 2. Then y = 2 x 3^2 = 18.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 35 when x = 7 and z = 5, find y when x = 7 and z = 8.|169/3|59|56|112|2|k = 35/(7 x 5) = 1. Then y = 1 x 7 x 8 = 56.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 100 when x = 5, find y when x = 2.|13|33/2|19|16|3|k = 100/25 = 4. Then y = 4 x 2^2 = 16.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x and inversely as z. If y = 4 when x = 4 and z = 2, find y when x = 9 and z = 3.|1/6|3|17/3|6|3|k = 4 x 2/4 = 2. Then y = 2 x 9/3 = 6.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 98 when x = 7, find y when x = 5.|151/3|47|50|149/3|2|k = 98/49 = 2. Then y = 2 x 5^2 = 50.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 48 when x = 6 and z = 4, find y when x = 6 and z = 9.|108|216|111|325/3|0|k = 48/(6 x 4) = 2. Then y = 2 x 6 x 9 = 108.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 160 when x = 8 and z = 5, find y when x = 4 and z = 3.|46|-48|48|47|2|k = 160/(8 x 5) = 4. Then y = 4 x 4 x 3 = 48.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 36 when x = 3, find y when x = 7.|1/196|193|196|-196|2|k = 36/9 = 4. Then y = 4 x 7^2 = 196.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 196 when x = 7, find y when x = 4.|62|61|-64|64|3|k = 196/49 = 4. Then y = 4 x 4^2 = 64.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 42 when x = 7 and z = 2, find y when x = 9 and z = 8.|215|213|219|216|3|k = 42/(7 x 2) = 3. Then y = 3 x 9 x 8 = 216.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 8 when x = 2, find y when x = 5.|49|99/2|50|100|2|k = 8/4 = 2. Then y = 2 x 5^2 = 50.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 9 when x = 3 and z = 3, find y when x = 7 and z = 6.|44|42|1/42|41|1|k = 9/(3 x 3) = 1. Then y = 1 x 7 x 6 = 42.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 20 when x = 5 and z = 4, find y when x = 5 and z = 7.|37|35|33|34|1|k = 20/(5 x 4) = 1. Then y = 1 x 5 x 7 = 35.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 144 when x = 6, find y when x = 10.|398|800|400|801/2|2|k = 144/36 = 4. Then y = 4 x 10^2 = 400.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 12 when x = 2, find y when x = 8.|192|195|190|193|0|k = 12/4 = 3. Then y = 3 x 8^2 = 192.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 40 when x = 2 and z = 5, find y when x = 5 and z = 9.|360|183|361/2|180|3|k = 40/(2 x 5) = 4. Then y = 4 x 5 x 9 = 180.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 72 when x = 6, find y when x = 8.|256|127|128|131|2|k = 72/36 = 2. Then y = 2 x 8^2 = 128.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 8 when x = 2, find y when x = 3.|-18|19|18|55/3|2|k = 8/4 = 2. Then y = 2 x 3^2 = 18.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 12 when x = 2, find y when x = 10.|899/3|600|297|300|3|k = 12/4 = 3. Then y = 3 x 10^2 = 300.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies directly as x^2. If y = 98 when x = 7, find y when x = 7.|98|96|101|196|0|k = 98/49 = 2. Then y = 2 x 7^2 = 98.
+Class 10 Mathematics|Variations|Joint and combined variation|y varies jointly as x and z. If y = 84 when x = 7 and z = 6, find y when x = 8 and z = 5.|1/80|161/2|79|80|3|k = 84/(7 x 6) = 2. Then y = 2 x 8 x 5 = 80.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6xz?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|2|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6x^2?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 3xz?|Joint variation|Inverse variation|Direct variation|Direct variation with x^2|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14x?|Inverse variation|Joint variation|Direct variation with x^2|Direct variation|3|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11/sqrt(x)?|Direct variation|Inverse variation|Joint variation|Inverse variation with sqrt(x)|3|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 3/x?|Inverse variation|Direct variation with x^2|Joint variation|Direct variation|0|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7x^2?|Inverse variation|Joint variation|Direct variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9xz?|Joint variation|Direct variation|Inverse variation|Direct variation with x^2|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8x/z?|Inverse variation|Combined variation|Joint variation|Direct variation|1|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12/sqrt(x)?|Inverse variation|Direct variation|Inverse variation with sqrt(x)|Joint variation|2|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 10/x?|Direct variation|Direct variation with x^2|Joint variation|Inverse variation|3|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4x^2?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7/sqrt(x)?|Inverse variation|Direct variation|Inverse variation with sqrt(x)|Joint variation|2|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 15x/z?|Direct variation|Inverse variation|Combined variation|Joint variation|2|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8/sqrt(x)?|Joint variation|Inverse variation with sqrt(x)|Direct variation|Inverse variation|1|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 2/sqrt(x)?|Inverse variation|Joint variation|Inverse variation with sqrt(x)|Direct variation|2|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12x/z?|Inverse variation|Joint variation|Combined variation|Direct variation|2|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 10x/z?|Joint variation|Direct variation|Inverse variation|Combined variation|3|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11xz?|Direct variation|Joint variation|Inverse variation|Direct variation with x^2|1|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 2x?|Inverse variation|Direct variation|Direct variation with x^2|Joint variation|1|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5x?|Joint variation|Inverse variation|Direct variation|Direct variation with x^2|2|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 2x^2?|Inverse variation|Direct variation with x^2|Joint variation|Direct variation|1|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8xz?|Direct variation with x^2|Direct variation|Inverse variation|Joint variation|3|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14/x?|Joint variation|Direct variation with x^2|Inverse variation|Direct variation|2|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9/sqrt(x)?|Direct variation|Inverse variation with sqrt(x)|Inverse variation|Joint variation|1|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8x?|Direct variation|Inverse variation|Joint variation|Direct variation with x^2|0|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14/sqrt(x)?|Inverse variation with sqrt(x)|Inverse variation|Joint variation|Direct variation|0|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7x?|Inverse variation|Direct variation|Direct variation with x^2|Joint variation|1|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11x?|Direct variation with x^2|Joint variation|Direct variation|Inverse variation|2|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12x?|Direct variation|Direct variation with x^2|Joint variation|Inverse variation|0|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12x^2?|Joint variation|Inverse variation|Direct variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13x/z?|Joint variation|Inverse variation|Combined variation|Direct variation|2|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8/x?|Direct variation with x^2|Direct variation|Joint variation|Inverse variation|3|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9x?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|1|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11x/z?|Joint variation|Inverse variation|Direct variation|Combined variation|3|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13xz?|Direct variation with x^2|Inverse variation|Direct variation|Joint variation|3|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13/x?|Direct variation with x^2|Inverse variation|Direct variation|Joint variation|1|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5x/z?|Joint variation|Inverse variation|Combined variation|Direct variation|2|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14x/z?|Joint variation|Inverse variation|Direct variation|Combined variation|3|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9x/z?|Combined variation|Inverse variation|Direct variation|Joint variation|0|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13x?|Joint variation|Direct variation with x^2|Inverse variation|Direct variation|3|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4x/z?|Combined variation|Joint variation|Direct variation|Inverse variation|0|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 2x/z?|Combined variation|Direct variation|Joint variation|Inverse variation|0|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 3/sqrt(x)?|Inverse variation with sqrt(x)|Inverse variation|Joint variation|Direct variation|0|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 15x^2?|Direct variation with x^2|Inverse variation|Direct variation|Joint variation|0|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9/x?|Direct variation with x^2|Joint variation|Inverse variation|Direct variation|2|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11x^2?|Joint variation|Direct variation|Inverse variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7x/z?|Combined variation|Joint variation|Inverse variation|Direct variation|0|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14x^2?|Joint variation|Direct variation|Direct variation with x^2|Inverse variation|2|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4x?|Direct variation with x^2|Inverse variation|Joint variation|Direct variation|3|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13/sqrt(x)?|Inverse variation with sqrt(x)|Joint variation|Direct variation|Inverse variation|0|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12/x?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|0|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7xz?|Joint variation|Inverse variation|Direct variation|Direct variation with x^2|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 13x^2?|Direct variation|Inverse variation|Joint variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 15xz?|Joint variation|Direct variation with x^2|Direct variation|Inverse variation|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6/sqrt(x)?|Direct variation|Inverse variation|Inverse variation with sqrt(x)|Joint variation|2|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5x^2?|Inverse variation|Direct variation with x^2|Joint variation|Direct variation|1|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 10/sqrt(x)?|Inverse variation|Inverse variation with sqrt(x)|Direct variation|Joint variation|1|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5/x?|Inverse variation|Joint variation|Direct variation|Direct variation with x^2|0|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5/sqrt(x)?|Inverse variation|Inverse variation with sqrt(x)|Joint variation|Direct variation|1|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 8x^2?|Direct variation|Direct variation with x^2|Inverse variation|Joint variation|1|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 5xz?|Direct variation|Joint variation|Inverse variation|Direct variation with x^2|1|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 10xz?|Joint variation|Direct variation with x^2|Direct variation|Inverse variation|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 12xz?|Direct variation|Joint variation|Direct variation with x^2|Inverse variation|1|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4/x?|Joint variation|Direct variation with x^2|Inverse variation|Direct variation|2|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 14xz?|Direct variation with x^2|Joint variation|Direct variation|Inverse variation|1|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6x?|Direct variation with x^2|Direct variation|Inverse variation|Joint variation|1|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 10x?|Joint variation|Inverse variation|Direct variation with x^2|Direct variation|3|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 7/x?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|0|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4/sqrt(x)?|Inverse variation|Direct variation|Joint variation|Inverse variation with sqrt(x)|3|y = k/sqrt(x) varies inversely as sqrt(x).
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 15/x?|Joint variation|Direct variation with x^2|Inverse variation|Direct variation|2|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 2xz?|Inverse variation|Joint variation|Direct variation with x^2|Direct variation|1|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 9x^2?|Inverse variation|Joint variation|Direct variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 4xz?|Joint variation|Direct variation|Inverse variation|Direct variation with x^2|0|y = kxz is joint variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6x/z?|Direct variation|Inverse variation|Combined variation|Joint variation|2|y = kx/z is combined variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 3x?|Direct variation with x^2|Direct variation|Inverse variation|Joint variation|1|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 15x?|Joint variation|Inverse variation|Direct variation|Direct variation with x^2|2|y = kx is direct variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 6/x?|Joint variation|Direct variation with x^2|Inverse variation|Direct variation|2|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 3x^2?|Inverse variation|Direct variation|Joint variation|Direct variation with x^2|3|y = kx^2 varies directly as the square of x.
+Class 10 Mathematics|Variations|Identifying variation|What type of variation is shown by y = 11/x?|Direct variation|Inverse variation|Joint variation|Direct variation with x^2|1|y = k/x is inverse variation.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 2, y becomes what?|1/2 times|It does not change|2 times|4 times|3|y varies as x^2, so multiplying x by 2 multiplies y by 2^2 = 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 6, how does y change?|1/6 times|It does not change|36 times|6 times|3|In direct variation y = kx, multiplying x by 6 multiplies y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 16, how does y change?|4 times|1/4 times|It does not change|16 times|1|y varies inversely as sqrt(x); x multiplied by 16 multiplies sqrt(x) by 4, so y becomes 1/4 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 10, what happens to y?|It does not change|1/10 times|10 times|100 times|2|In direct variation y = kx, multiplying x by 10 multiplies y by 10.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 8, y becomes what?|It does not change|1/8 times|8 times|64 times|2|In direct variation y = kx, multiplying x by 8 multiplies y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 25, how does y change?|1/5 times|5 times|It does not change|25 times|0|y varies inversely as sqrt(x); x multiplied by 25 multiplies sqrt(x) by 5, so y becomes 1/5 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 9, what happens to y?|1/9 times|It does not change|81 times|9 times|3|In direct variation y = kx, multiplying x by 9 multiplies y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 8, y becomes what?|64 times|8 times|It does not change|1/8 times|0|y varies as x^2, so multiplying x by 8 multiplies y by 8^2 = 64.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 9, what happens to y?|It does not change|1/3 times|9 times|3 times|1|y varies inversely as sqrt(x); x multiplied by 9 multiplies sqrt(x) by 3, so y becomes 1/3 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 10, how does y change?|It does not change|1/10 times|100 times|10 times|1|In inverse variation y = k/x, multiplying x by 10 divides y by 10.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 36, how does y change?|1/6 times|6 times|It does not change|36 times|0|y varies inversely as sqrt(x); x multiplied by 36 multiplies sqrt(x) by 6, so y becomes 1/6 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 9, y becomes what?|1/9 times|It does not change|81 times|9 times|0|In inverse variation y = k/x, multiplying x by 9 divides y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 100, what happens to y?|100 times|1/10 times|10 times|It does not change|1|y varies inversely as sqrt(x); x multiplied by 100 multiplies sqrt(x) by 10, so y becomes 1/10 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 4, how does y change?|4 times|1/4 times|It does not change|16 times|3|y varies as x^2, so multiplying x by 4 multiplies y by 4^2 = 16.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 4, how does y change?|4 times|1/4 times|16 times|It does not change|1|In inverse variation y = k/x, multiplying x by 4 divides y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 7, y becomes what?|7 times|1/7 times|It does not change|49 times|0|In direct variation y = kx, multiplying x by 7 multiplies y by 7.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 3, y becomes what?|9 times|3 times|It does not change|1/3 times|3|In inverse variation y = k/x, multiplying x by 3 divides y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 81, y becomes what?|81 times|It does not change|9 times|1/9 times|3|y varies inversely as sqrt(x); x multiplied by 81 multiplies sqrt(x) by 9, so y becomes 1/9 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 81, how does y change?|9 times|1/9 times|It does not change|81 times|1|y varies inversely as sqrt(x); x multiplied by 81 multiplies sqrt(x) by 9, so y becomes 1/9 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 4, y becomes what?|4 times|1/2 times|It does not change|2 times|1|y varies inversely as sqrt(x); x multiplied by 4 multiplies sqrt(x) by 2, so y becomes 1/2 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 6, what happens to y?|36 times|6 times|1/6 times|It does not change|2|In inverse variation y = k/x, multiplying x by 6 divides y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 9, how does y change?|It does not change|1/9 times|9 times|81 times|2|In direct variation y = kx, multiplying x by 9 multiplies y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 3, what happens to y?|It does not change|3 times|9 times|1/3 times|2|y varies as x^2, so multiplying x by 3 multiplies y by 3^2 = 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 3, y becomes what?|1/3 times|9 times|3 times|It does not change|1|y varies as x^2, so multiplying x by 3 multiplies y by 3^2 = 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 6, how does y change?|1/6 times|6 times|It does not change|36 times|0|In inverse variation y = k/x, multiplying x by 6 divides y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 4, what happens to y?|16 times|It does not change|4 times|1/4 times|3|In inverse variation y = k/x, multiplying x by 4 divides y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 7, y becomes what?|It does not change|1/7 times|49 times|7 times|2|y varies as x^2, so multiplying x by 7 multiplies y by 7^2 = 49.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 5, y becomes what?|25 times|It does not change|1/5 times|5 times|3|In direct variation y = kx, multiplying x by 5 multiplies y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 5, how does y change?|25 times|1/5 times|It does not change|5 times|0|y varies as x^2, so multiplying x by 5 multiplies y by 5^2 = 25.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 6, y becomes what?|36 times|It does not change|1/6 times|6 times|2|In inverse variation y = k/x, multiplying x by 6 divides y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 100, how does y change?|1/10 times|10 times|100 times|It does not change|0|y varies inversely as sqrt(x); x multiplied by 100 multiplies sqrt(x) by 10, so y becomes 1/10 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 7, what happens to y?|1/7 times|7 times|It does not change|49 times|0|In inverse variation y = k/x, multiplying x by 7 divides y by 7.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 8, how does y change?|8 times|64 times|1/8 times|It does not change|2|In inverse variation y = k/x, multiplying x by 8 divides y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 5, what happens to y?|It does not change|1/5 times|5 times|25 times|2|In direct variation y = kx, multiplying x by 5 multiplies y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 100, y becomes what?|1/10 times|100 times|It does not change|10 times|0|y varies inversely as sqrt(x); x multiplied by 100 multiplies sqrt(x) by 10, so y becomes 1/10 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 3, what happens to y?|It does not change|3 times|1/3 times|9 times|1|In direct variation y = kx, multiplying x by 3 multiplies y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 10, y becomes what?|It does not change|100 times|10 times|1/10 times|1|y varies as x^2, so multiplying x by 10 multiplies y by 10^2 = 100.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 4, how does y change?|16 times|4 times|1/4 times|It does not change|1|In direct variation y = kx, multiplying x by 4 multiplies y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 8, what happens to y?|It does not change|8 times|64 times|1/8 times|2|y varies as x^2, so multiplying x by 8 multiplies y by 8^2 = 64.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 5, what happens to y?|It does not change|5 times|1/5 times|25 times|2|In inverse variation y = k/x, multiplying x by 5 divides y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 5, how does y change?|1/5 times|25 times|5 times|It does not change|0|In inverse variation y = k/x, multiplying x by 5 divides y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 4, y becomes what?|It does not change|4 times|1/4 times|16 times|1|In direct variation y = kx, multiplying x by 4 multiplies y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 2, what happens to y?|It does not change|2 times|1/2 times|4 times|1|In direct variation y = kx, multiplying x by 2 multiplies y by 2.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 49, how does y change?|It does not change|1/7 times|7 times|49 times|1|y varies inversely as sqrt(x); x multiplied by 49 multiplies sqrt(x) by 7, so y becomes 1/7 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 16, what happens to y?|4 times|16 times|It does not change|1/4 times|3|y varies inversely as sqrt(x); x multiplied by 16 multiplies sqrt(x) by 4, so y becomes 1/4 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 2, what happens to y?|It does not change|1/2 times|4 times|2 times|1|In inverse variation y = k/x, multiplying x by 2 divides y by 2.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 7, how does y change?|7 times|1/7 times|It does not change|49 times|1|In inverse variation y = k/x, multiplying x by 7 divides y by 7.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 2, y becomes what?|It does not change|2 times|4 times|1/2 times|1|In direct variation y = kx, multiplying x by 2 multiplies y by 2.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 4, what happens to y?|1/4 times|It does not change|4 times|16 times|3|y varies as x^2, so multiplying x by 4 multiplies y by 4^2 = 16.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 9, how does y change?|1/9 times|9 times|It does not change|81 times|0|In inverse variation y = k/x, multiplying x by 9 divides y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 10, what happens to y?|It does not change|1/10 times|100 times|10 times|1|In inverse variation y = k/x, multiplying x by 10 divides y by 10.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 4, what happens to y?|It does not change|4 times|2 times|1/2 times|3|y varies inversely as sqrt(x); x multiplied by 4 multiplies sqrt(x) by 2, so y becomes 1/2 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 4, y becomes what?|16 times|It does not change|1/4 times|4 times|0|y varies as x^2, so multiplying x by 4 multiplies y by 4^2 = 16.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 6, what happens to y?|6 times|It does not change|36 times|1/6 times|0|In direct variation y = kx, multiplying x by 6 multiplies y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 2, how does y change?|4 times|2 times|It does not change|1/2 times|3|In inverse variation y = k/x, multiplying x by 2 divides y by 2.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 9, y becomes what?|1/9 times|81 times|9 times|It does not change|2|In direct variation y = kx, multiplying x by 9 multiplies y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 49, y becomes what?|49 times|1/7 times|7 times|It does not change|1|y varies inversely as sqrt(x); x multiplied by 49 multiplies sqrt(x) by 7, so y becomes 1/7 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 3, y becomes what?|9 times|It does not change|3 times|1/3 times|2|In direct variation y = kx, multiplying x by 3 multiplies y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 36, what happens to y?|36 times|It does not change|1/6 times|6 times|2|y varies inversely as sqrt(x); x multiplied by 36 multiplies sqrt(x) by 6, so y becomes 1/6 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 7, how does y change?|It does not change|1/7 times|49 times|7 times|2|y varies as x^2, so multiplying x by 7 multiplies y by 7^2 = 49.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 10, y becomes what?|It does not change|10 times|100 times|1/10 times|3|In inverse variation y = k/x, multiplying x by 10 divides y by 10.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 3, how does y change?|It does not change|1/3 times|9 times|3 times|2|y varies as x^2, so multiplying x by 3 multiplies y by 3^2 = 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 9, y becomes what?|1/3 times|It does not change|9 times|3 times|0|y varies inversely as sqrt(x); x multiplied by 9 multiplies sqrt(x) by 3, so y becomes 1/3 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 2, what happens to y?|2 times|It does not change|4 times|1/2 times|2|y varies as x^2, so multiplying x by 2 multiplies y by 2^2 = 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 8, y becomes what?|8 times|1/8 times|It does not change|64 times|1|In inverse variation y = k/x, multiplying x by 8 divides y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 9, what happens to y?|1/9 times|81 times|It does not change|9 times|0|In inverse variation y = k/x, multiplying x by 9 divides y by 9.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 7, what happens to y?|It does not change|1/7 times|7 times|49 times|3|y varies as x^2, so multiplying x by 7 multiplies y by 7^2 = 49.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 9, what happens to y?|It does not change|1/9 times|9 times|81 times|3|y varies as x^2, so multiplying x by 9 multiplies y by 9^2 = 81.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 64, y becomes what?|It does not change|64 times|1/8 times|8 times|2|y varies inversely as sqrt(x); x multiplied by 64 multiplies sqrt(x) by 8, so y becomes 1/8 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 2, how does y change?|4 times|1/2 times|2 times|It does not change|2|In direct variation y = kx, multiplying x by 2 multiplies y by 2.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 5, y becomes what?|25 times|It does not change|5 times|1/5 times|0|y varies as x^2, so multiplying x by 5 multiplies y by 5^2 = 25.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 4, y becomes what?|4 times|It does not change|1/4 times|16 times|2|In inverse variation y = k/x, multiplying x by 4 divides y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 25, what happens to y?|1/5 times|5 times|25 times|It does not change|0|y varies inversely as sqrt(x); x multiplied by 25 multiplies sqrt(x) by 5, so y becomes 1/5 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 3, how does y change?|It does not change|3 times|1/3 times|9 times|2|In inverse variation y = k/x, multiplying x by 3 divides y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 4, what happens to y?|It does not change|1/4 times|4 times|16 times|2|In direct variation y = kx, multiplying x by 4 multiplies y by 4.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 9, how does y change?|3 times|1/3 times|9 times|It does not change|1|y varies inversely as sqrt(x); x multiplied by 9 multiplies sqrt(x) by 3, so y becomes 1/3 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 7, y becomes what?|49 times|It does not change|1/7 times|7 times|2|In inverse variation y = k/x, multiplying x by 7 divides y by 7.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 10, what happens to y?|It does not change|100 times|10 times|1/10 times|1|y varies as x^2, so multiplying x by 10 multiplies y by 10^2 = 100.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 6, y becomes what?|6 times|It does not change|36 times|1/6 times|0|In direct variation y = kx, multiplying x by 6 multiplies y by 6.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 3, what happens to y?|9 times|It does not change|3 times|1/3 times|3|In inverse variation y = k/x, multiplying x by 3 divides y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 7, how does y change?|1/7 times|7 times|49 times|It does not change|1|In direct variation y = kx, multiplying x by 7 multiplies y by 7.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 8, what happens to y?|8 times|1/8 times|64 times|It does not change|1|In inverse variation y = k/x, multiplying x by 8 divides y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as x and x is multiplied by 5, y becomes what?|5 times|25 times|It does not change|1/5 times|3|In inverse variation y = k/x, multiplying x by 5 divides y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 5, how does y change?|1/5 times|It does not change|5 times|25 times|2|In direct variation y = kx, multiplying x by 5 multiplies y by 5.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 49, what happens to y?|49 times|It does not change|1/7 times|7 times|2|y varies inversely as sqrt(x); x multiplied by 49 multiplies sqrt(x) by 7, so y becomes 1/7 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 8, what happens to y?|It does not change|64 times|8 times|1/8 times|2|In direct variation y = kx, multiplying x by 8 multiplies y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 36, y becomes what?|1/6 times|36 times|It does not change|6 times|0|y varies inversely as sqrt(x); x multiplied by 36 multiplies sqrt(x) by 6, so y becomes 1/6 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 10, how does y change?|1/10 times|100 times|10 times|It does not change|1|y varies as x^2, so multiplying x by 10 multiplies y by 10^2 = 100.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 9, y becomes what?|81 times|1/9 times|It does not change|9 times|0|y varies as x^2, so multiplying x by 9 multiplies y by 9^2 = 81.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 6, y becomes what?|36 times|6 times|1/6 times|It does not change|0|y varies as x^2, so multiplying x by 6 multiplies y by 6^2 = 36.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 3, how does y change?|It does not change|3 times|9 times|1/3 times|1|In direct variation y = kx, multiplying x by 3 multiplies y by 3.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 8, how does y change?|8 times|1/8 times|It does not change|64 times|3|y varies as x^2, so multiplying x by 8 multiplies y by 8^2 = 64.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 16, y becomes what?|It does not change|16 times|4 times|1/4 times|3|y varies inversely as sqrt(x); x multiplied by 16 multiplies sqrt(x) by 4, so y becomes 1/4 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 25, y becomes what?|1/5 times|25 times|It does not change|5 times|0|y varies inversely as sqrt(x); x multiplied by 25 multiplies sqrt(x) by 5, so y becomes 1/5 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 64, how does y change?|It does not change|1/8 times|64 times|8 times|1|y varies inversely as sqrt(x); x multiplied by 64 multiplies sqrt(x) by 8, so y becomes 1/8 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x and x is multiplied by 8, how does y change?|8 times|It does not change|1/8 times|64 times|0|In direct variation y = kx, multiplying x by 8 multiplies y by 8.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 9, how does y change?|It does not change|81 times|9 times|1/9 times|1|y varies as x^2, so multiplying x by 9 multiplies y by 9^2 = 81.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies inversely as the square root of x and x is multiplied by 64, what happens to y?|1/8 times|64 times|It does not change|8 times|0|y varies inversely as sqrt(x); x multiplied by 64 multiplies sqrt(x) by 8, so y becomes 1/8 times.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 6, what happens to y?|6 times|It does not change|1/6 times|36 times|3|y varies as x^2, so multiplying x by 6 multiplies y by 6^2 = 36.
+Class 10 Mathematics|Variations|Effect of changing x|If y varies directly as x^2 and x is multiplied by 6, how does y change?|It does not change|1/6 times|6 times|36 times|3|y varies as x^2, so multiplying x by 6 multiplies y by 6^2 = 36.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 6. What is the cost of 10 books at the same rate?|91/3|61/2|27|30|3|Unit price = 6/2 = Rs 3. Cost of 10 books = 10 x 3 = Rs 30.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 21 km/h covers a distance in 2 hours. At what speed must it travel to cover the same distance in 2 hours?|22|19|21/2|21|3|Distance = 21 x 2 = 42 km. Required speed = 42/2 = 21 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 24. What is the cost of 3 books at the same rate?|17|18|-18|15|1|Unit price = 24/4 = Rs 6. Cost of 3 books = 3 x 6 = Rs 18.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 40 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 2 hours?|120|361/3|119|239/2|0|Distance = 40 x 6 = 240 km. Required speed = 240/2 = 120 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 406 for 4 hours of work. How much will he earn for 8 hours at the same rate?|2435/3|1624|812|815|2|Hourly rate = 406/4 = Rs 203/2. For 8 hours: 812.
+Class 10 Mathematics|Variations|Word problems|10 workers can finish a job in 8 days. In how many days can 8 workers finish the same job?|21/2|10|12|-10|1|Work is constant: 10 x 8 = 80 worker-days, so 8 workers take 80/8 = 10 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 65. What is the cost of 6 books at the same rate?|155/2|1/78|76|78|3|Unit price = 65/5 = Rs 13. Cost of 6 books = 6 x 13 = Rs 78.
+Class 10 Mathematics|Variations|Word problems|The cost of 6 books is Rs 18. What is the cost of 12 books at the same rate?|1/36|36|35|38|1|Unit price = 18/6 = Rs 3. Cost of 12 books = 12 x 3 = Rs 36.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 163 for 6 hours of work. How much will he earn for 6 hours at the same rate?|327/2|-163|163|326|2|Hourly rate = 163/6 = Rs 163/6. For 6 hours: 163.
+Class 10 Mathematics|Variations|Word problems|5 workers can finish a job in 6 days. In how many days can 15 workers finish the same job?|1|2|0|5/2|1|Work is constant: 5 x 6 = 30 worker-days, so 15 workers take 30/15 = 2 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 18. What is the cost of 7 books at the same rate?|63|62|190/3|-63|0|Unit price = 18/2 = Rs 9. Cost of 7 books = 7 x 9 = Rs 63.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 36. What is the cost of 8 books at the same rate?|144|215/3|72|70|2|Unit price = 36/4 = Rs 9. Cost of 8 books = 8 x 9 = Rs 72.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 8. What is the cost of 5 books at the same rate?|40|21|19|20|3|Unit price = 8/2 = Rs 4. Cost of 5 books = 5 x 4 = Rs 20.
+Class 10 Mathematics|Variations|Word problems|The cost of 7 books is Rs 84. What is the cost of 7 books at the same rate?|84|86|168|-84|0|Unit price = 84/7 = Rs 12. Cost of 7 books = 7 x 12 = Rs 84.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 130 for 10 hours of work. How much will he earn for 6 hours at the same rate?|75|78|233/3|235/3|1|Hourly rate = 130/10 = Rs 13. For 6 hours: 78.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 15. What is the cost of 4 books at the same rate?|15|12|6|14|1|Unit price = 15/5 = Rs 3. Cost of 4 books = 4 x 3 = Rs 12.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 10. What is the cost of 4 books at the same rate?|20|18|39/2|-20|0|Unit price = 10/2 = Rs 5. Cost of 4 books = 4 x 5 = Rs 20.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 20. What is the cost of 10 books at the same rate?|40|43|41|37|0|Unit price = 20/5 = Rs 4. Cost of 10 books = 10 x 4 = Rs 40.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 18. What is the cost of 13 books at the same rate?|350/3|114|117|117/2|2|Unit price = 18/2 = Rs 9. Cost of 13 books = 13 x 9 = Rs 117.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 35. What is the cost of 12 books at the same rate?|1/84|83|84|251/3|2|Unit price = 35/5 = Rs 7. Cost of 12 books = 12 x 7 = Rs 84.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 28 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 3 hours?|28|56|83/3|57/2|0|Distance = 28 x 3 = 84 km. Required speed = 84/3 = 28 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|7 workers can finish a job in 12 days. In how many days can 6 workers finish the same job?|14|28|17|16|0|Work is constant: 7 x 12 = 84 worker-days, so 6 workers take 84/6 = 14 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 36. What is the cost of 15 books at the same rate?|360|181|180|183|2|Unit price = 36/3 = Rs 12. Cost of 15 books = 15 x 12 = Rs 180.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 34 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 3 hours?|-34|34|1/34|33|1|Distance = 34 x 3 = 102 km. Required speed = 102/3 = 34 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 7 books is Rs 70. What is the cost of 14 books at the same rate?|139|142|280|140|3|Unit price = 70/7 = Rs 10. Cost of 14 books = 14 x 10 = Rs 140.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 324 for 4 hours of work. How much will he earn for 11 hours at the same rate?|1782|891|890|889|1|Hourly rate = 324/4 = Rs 81. For 11 hours: 891.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 70 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 7 hours?|60|120|30|58|0|Distance = 70 x 6 = 420 km. Required speed = 420/7 = 60 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 6 books is Rs 90. What is the cost of 10 books at the same rate?|148|1/150|147|150|3|Unit price = 90/6 = Rs 15. Cost of 10 books = 10 x 15 = Rs 150.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 44. What is the cost of 13 books at the same rate?|145|143|144|146|1|Unit price = 44/4 = Rs 11. Cost of 13 books = 13 x 11 = Rs 143.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 72 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 4 hours?|72|70|1/72|145/2|0|Distance = 72 x 4 = 288 km. Required speed = 288/4 = 72 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|10 workers can finish a job in 16 days. In how many days can 4 workers finish the same job?|81/2|80|38|40|3|Work is constant: 10 x 16 = 160 worker-days, so 4 workers take 160/4 = 40 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 55 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 2 hours?|220|108|109|110|3|Distance = 55 x 4 = 220 km. Required speed = 220/2 = 110 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 6 days. In how many days can 2 workers finish the same job?|55/3|18|36|-18|1|Work is constant: 6 x 6 = 36 worker-days, so 2 workers take 36/2 = 18 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 6 books is Rs 66. What is the cost of 5 books at the same rate?|110|55|166/3|56|1|Unit price = 66/6 = Rs 11. Cost of 5 books = 5 x 11 = Rs 55.
+Class 10 Mathematics|Variations|Word problems|7 workers can finish a job in 8 days. In how many days can 2 workers finish the same job?|28|-28|56|14|0|Work is constant: 7 x 8 = 56 worker-days, so 2 workers take 56/2 = 28 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 171 for 5 hours of work. How much will he earn for 5 hours at the same rate?|171|169|512/3|341/2|0|Hourly rate = 171/5 = Rs 171/5. For 5 hours: 171.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 36. What is the cost of 10 books at the same rate?|91|89|93|90|3|Unit price = 36/4 = Rs 9. Cost of 10 books = 10 x 9 = Rs 90.
+Class 10 Mathematics|Variations|Word problems|The cost of 7 books is Rs 56. What is the cost of 8 books at the same rate?|67|66|63|64|3|Unit price = 56/7 = Rs 8. Cost of 8 books = 8 x 8 = Rs 64.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 30. What is the cost of 2 books at the same rate?|59/2|30|27|1/30|1|Unit price = 30/2 = Rs 15. Cost of 2 books = 2 x 15 = Rs 30.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 26 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 3 hours?|52|-26|1/26|26|3|Distance = 26 x 3 = 78 km. Required speed = 78/3 = 26 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 16 days. In how many days can 2 workers finish the same job?|45|48|95/2|143/3|1|Work is constant: 6 x 16 = 96 worker-days, so 2 workers take 96/2 = 48 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 10 books is Rs 50. What is the cost of 3 books at the same rate?|15|15/2|18|1/15|0|Unit price = 50/10 = Rs 5. Cost of 3 books = 3 x 5 = Rs 15.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 72 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 6 hours?|1/72|144|72|73|2|Distance = 72 x 6 = 432 km. Required speed = 432/6 = 72 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 39 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 2 hours?|157/2|78|80|156|1|Distance = 39 x 4 = 156 km. Required speed = 156/2 = 78 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 36 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 4 hours?|36|73/2|33|34|0|Distance = 36 x 4 = 144 km. Required speed = 144/4 = 36 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 30 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 5 hours?|73/3|27|26|24|3|Distance = 30 x 4 = 120 km. Required speed = 120/5 = 24 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 54 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 3 hours?|54|163/3|108|53|0|Distance = 54 x 3 = 162 km. Required speed = 162/3 = 54 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|8 workers can finish a job in 20 days. In how many days can 8 workers finish the same job?|10|22|61/3|20|3|Work is constant: 8 x 20 = 160 worker-days, so 8 workers take 160/8 = 20 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 45. What is the cost of 12 books at the same rate?|181|178|180|182|2|Unit price = 45/3 = Rs 15. Cost of 12 books = 12 x 15 = Rs 180.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 62 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 4 hours?|62|185/3|187/3|123/2|0|Distance = 62 x 4 = 248 km. Required speed = 248/4 = 62 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 16. What is the cost of 13 books at the same rate?|49|51|52|26|2|Unit price = 16/4 = Rs 4. Cost of 13 books = 13 x 4 = Rs 52.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 66 km/h covers a distance in 2 hours. At what speed must it travel to cover the same distance in 2 hours?|66|133/2|1/66|64|0|Distance = 66 x 2 = 132 km. Required speed = 132/2 = 66 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 395 for 5 hours of work. How much will he earn for 7 hours at the same rate?|551|553/2|552|553|3|Hourly rate = 395/5 = Rs 79. For 7 hours: 553.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 386 for 8 hours of work. How much will he earn for 4 hours at the same rate?|386|387/2|193|196|2|Hourly rate = 386/8 = Rs 193/4. For 4 hours: 193.
+Class 10 Mathematics|Variations|Word problems|The cost of 7 books is Rs 49. What is the cost of 4 books at the same rate?|28|83/3|85/3|25|0|Unit price = 49/7 = Rs 7. Cost of 4 books = 4 x 7 = Rs 28.
+Class 10 Mathematics|Variations|Word problems|The cost of 9 books is Rs 27. What is the cost of 3 books at the same rate?|26/3|11|18|9|3|Unit price = 27/9 = Rs 3. Cost of 3 books = 3 x 3 = Rs 9.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 32 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 3 hours?|127/2|63|64|193/3|2|Distance = 32 x 6 = 192 km. Required speed = 192/3 = 64 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 10 books is Rs 30. What is the cost of 5 books at the same rate?|15|16|18|1/15|0|Unit price = 30/10 = Rs 3. Cost of 5 books = 5 x 3 = Rs 15.
+Class 10 Mathematics|Variations|Word problems|The cost of 9 books is Rs 90. What is the cost of 3 books at the same rate?|30|15|33|60|0|Unit price = 90/9 = Rs 10. Cost of 3 books = 3 x 10 = Rs 30.
+Class 10 Mathematics|Variations|Word problems|4 workers can finish a job in 16 days. In how many days can 2 workers finish the same job?|31|35|97/3|32|3|Work is constant: 4 x 16 = 64 worker-days, so 2 workers take 64/2 = 32 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 252 for 8 hours of work. How much will he earn for 6 hours at the same rate?|189|568/3|189/2|-189|0|Hourly rate = 252/8 = Rs 63/2. For 6 hours: 189.
+Class 10 Mathematics|Variations|Word problems|The cost of 8 books is Rs 64. What is the cost of 12 books at the same rate?|96|48|98|-96|0|Unit price = 64/8 = Rs 8. Cost of 12 books = 12 x 8 = Rs 96.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 390 for 6 hours of work. How much will he earn for 13 hours at the same rate?|1/845|845|2536/3|847|1|Hourly rate = 390/6 = Rs 65. For 13 hours: 845.
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 18. What is the cost of 12 books at the same rate?|36|72|145/2|74|1|Unit price = 18/3 = Rs 6. Cost of 12 books = 12 x 6 = Rs 72.
+Class 10 Mathematics|Variations|Word problems|The cost of 9 books is Rs 135. What is the cost of 14 books at the same rate?|213|210|211|629/3|1|Unit price = 135/9 = Rs 15. Cost of 14 books = 14 x 15 = Rs 210.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 452 for 8 hours of work. How much will he earn for 14 hours at the same rate?|1581/2|792|788|791|3|Hourly rate = 452/8 = Rs 113/2. For 14 hours: 791.
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 20 days. In how many days can 4 workers finish the same job?|33|30|61/2|28|1|Work is constant: 6 x 20 = 120 worker-days, so 4 workers take 120/4 = 30 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 296 for 4 hours of work. How much will he earn for 8 hours at the same rate?|592|1183/2|589|1184|0|Hourly rate = 296/4 = Rs 74. For 8 hours: 592.
+Class 10 Mathematics|Variations|Word problems|5 workers can finish a job in 12 days. In how many days can 6 workers finish the same job?|13|31/3|10|-10|2|Work is constant: 5 x 12 = 60 worker-days, so 6 workers take 60/6 = 10 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 8 days. In how many days can 2 workers finish the same job?|49/2|-24|24|12|2|Work is constant: 6 x 8 = 48 worker-days, so 2 workers take 48/2 = 24 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 15. What is the cost of 3 books at the same rate?|9/2|1/9|17/2|9|3|Unit price = 15/5 = Rs 3. Cost of 3 books = 3 x 3 = Rs 9.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 30. What is the cost of 7 books at the same rate?|21|-42|42|125/3|2|Unit price = 30/5 = Rs 6. Cost of 7 books = 7 x 6 = Rs 42.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 78 km/h covers a distance in 2 hours. At what speed must it travel to cover the same distance in 3 hours?|55|53|26|52|3|Distance = 78 x 2 = 156 km. Required speed = 156/3 = 52 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 160 for 8 hours of work. How much will he earn for 7 hours at the same rate?|142|139|421/3|140|3|Hourly rate = 160/8 = Rs 20. For 7 hours: 140.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 26. What is the cost of 12 books at the same rate?|78|-156|313/2|156|3|Unit price = 26/2 = Rs 13. Cost of 12 books = 12 x 13 = Rs 156.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 30. What is the cost of 4 books at the same rate?|24|22|26|12|0|Unit price = 30/5 = Rs 6. Cost of 4 books = 4 x 6 = Rs 24.
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 75. What is the cost of 6 books at the same rate?|-90|90|92|269/3|1|Unit price = 75/5 = Rs 15. Cost of 6 books = 6 x 15 = Rs 90.
+Class 10 Mathematics|Variations|Word problems|8 workers can finish a job in 20 days. In how many days can 16 workers finish the same job?|8|7|10|-10|2|Work is constant: 8 x 20 = 160 worker-days, so 16 workers take 160/16 = 10 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|10 workers can finish a job in 8 days. In how many days can 5 workers finish the same job?|47/3|17|33/2|16|3|Work is constant: 10 x 8 = 80 worker-days, so 5 workers take 80/5 = 16 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 10 books is Rs 100. What is the cost of 13 books at the same rate?|130|133|261/2|128|0|Unit price = 100/10 = Rs 10. Cost of 13 books = 13 x 10 = Rs 130.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 44. What is the cost of 14 books at the same rate?|154|156|461/3|309/2|0|Unit price = 44/4 = Rs 11. Cost of 14 books = 14 x 11 = Rs 154.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 48 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 3 hours?|49|48|97/2|1/48|1|Distance = 48 x 3 = 144 km. Required speed = 144/3 = 48 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A car travelling at 72 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 2 hours?|144|-144|289/2|1/144|0|Distance = 72 x 4 = 288 km. Required speed = 288/2 = 144 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 6 days. In how many days can 3 workers finish the same job?|25/2|12|15|10|1|Work is constant: 6 x 6 = 36 worker-days, so 3 workers take 36/3 = 12 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 20. What is the cost of 5 books at the same rate?|25|49/2|27|1/25|0|Unit price = 20/4 = Rs 5. Cost of 5 books = 5 x 5 = Rs 25.
+Class 10 Mathematics|Variations|Word problems|7 workers can finish a job in 15 days. In how many days can 3 workers finish the same job?|38|35|71/2|106/3|1|Work is constant: 7 x 15 = 105 worker-days, so 3 workers take 105/3 = 35 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 10 books is Rs 50. What is the cost of 14 books at the same rate?|69|1/70|70|73|2|Unit price = 50/10 = Rs 5. Cost of 14 books = 14 x 5 = Rs 70.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 52. What is the cost of 11 books at the same rate?|143/2|142|143|145|2|Unit price = 52/4 = Rs 13. Cost of 11 books = 11 x 13 = Rs 143.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 438 for 4 hours of work. How much will he earn for 6 hours at the same rate?|657|658|1972/3|656|0|Hourly rate = 438/4 = Rs 219/2. For 6 hours: 657.
+Class 10 Mathematics|Variations|Word problems|The cost of 6 books is Rs 90. What is the cost of 8 books at the same rate?|117|120|60|239/2|1|Unit price = 90/6 = Rs 15. Cost of 8 books = 8 x 15 = Rs 120.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 145 for 5 hours of work. How much will he earn for 14 hours at the same rate?|813/2|203|406|404|2|Hourly rate = 145/5 = Rs 29. For 14 hours: 406.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 26 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 4 hours?|26|29|77/3|25|0|Distance = 26 x 4 = 104 km. Required speed = 104/4 = 26 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 5 books is Rs 65. What is the cost of 8 books at the same rate?|104|102|105|-104|0|Unit price = 65/5 = Rs 13. Cost of 8 books = 8 x 13 = Rs 104.
+Class 10 Mathematics|Variations|Word problems|The cost of 2 books is Rs 8. What is the cost of 15 books at the same rate?|30|63|60|61|2|Unit price = 8/2 = Rs 4. Cost of 15 books = 15 x 4 = Rs 60.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 32 km/h covers a distance in 3 hours. At what speed must it travel to cover the same distance in 2 hours?|49|48|96|1/48|1|Distance = 32 x 3 = 96 km. Required speed = 96/2 = 48 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|6 workers can finish a job in 10 days. In how many days can 15 workers finish the same job?|-4|4|7|11/3|1|Work is constant: 6 x 10 = 60 worker-days, so 15 workers take 60/15 = 4 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 44. What is the cost of 7 books at the same rate?|1/77|77|80|76|1|Unit price = 44/4 = Rs 11. Cost of 7 books = 7 x 11 = Rs 77.
+Class 10 Mathematics|Variations|Word problems|The cost of 8 books is Rs 32. What is the cost of 3 books at the same rate?|12|37/3|6|24|0|Unit price = 32/8 = Rs 4. Cost of 3 books = 3 x 4 = Rs 12.
+Class 10 Mathematics|Variations|Word problems|The cost of 8 books is Rs 112. What is the cost of 2 books at the same rate?|83/3|27|30|28|3|Unit price = 112/8 = Rs 14. Cost of 2 books = 2 x 14 = Rs 28.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 290 for 8 hours of work. How much will he earn for 8 hours at the same rate?|293|288|290|145|2|Hourly rate = 290/8 = Rs 145/4. For 8 hours: 290.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 422 for 10 hours of work. How much will he earn for 10 hours at the same rate?|1267/3|425|422|419|2|Hourly rate = 422/10 = Rs 211/5. For 10 hours: 422.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 425 for 4 hours of work. How much will he earn for 12 hours at the same rate?|3826/3|1278|1275|2550|2|Hourly rate = 425/4 = Rs 425/4. For 12 hours: 1275.
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 36. What is the cost of 14 books at the same rate?|337/2|503/3|169|168|3|Unit price = 36/3 = Rs 12. Cost of 14 books = 14 x 12 = Rs 168.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 340 for 5 hours of work. How much will he earn for 10 hours at the same rate?|1/680|678|677|680|3|Hourly rate = 340/5 = Rs 68. For 10 hours: 680.
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 30. What is the cost of 3 books at the same rate?|59/2|30|61/2|27|1|Unit price = 30/3 = Rs 10. Cost of 3 books = 3 x 10 = Rs 30.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 460 for 5 hours of work. How much will he earn for 7 hours at the same rate?|-644|644|1931/3|646|1|Hourly rate = 460/5 = Rs 92. For 7 hours: 644.
+Class 10 Mathematics|Variations|Word problems|The cost of 10 books is Rs 150. What is the cost of 10 books at the same rate?|150|301/2|147|300|0|Unit price = 150/10 = Rs 15. Cost of 10 books = 10 x 15 = Rs 150.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 25 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 2 hours?|226/3|75|74|76|1|Distance = 25 x 6 = 150 km. Required speed = 150/2 = 75 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 180 for 4 hours of work. How much will he earn for 9 hours at the same rate?|405/2|404|405|1216/3|2|Hourly rate = 180/4 = Rs 45. For 9 hours: 405.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 46 km/h covers a distance in 4 hours. At what speed must it travel to cover the same distance in 4 hours?|91/2|46|-46|48|1|Distance = 46 x 4 = 184 km. Required speed = 184/4 = 46 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|8 workers can finish a job in 8 days. In how many days can 8 workers finish the same job?|8|6|17/2|16|0|Work is constant: 8 x 8 = 64 worker-days, so 8 workers take 64/8 = 8 days (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 45. What is the cost of 3 books at the same rate?|45|45/2|90|134/3|0|Unit price = 45/3 = Rs 15. Cost of 3 books = 3 x 15 = Rs 45.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 384 for 8 hours of work. How much will he earn for 10 hours at the same rate?|481|960|480|959/2|2|Hourly rate = 384/8 = Rs 48. For 10 hours: 480.
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 28. What is the cost of 7 books at the same rate?|97/2|49|148/3|46|1|Unit price = 28/4 = Rs 7. Cost of 7 books = 7 x 7 = Rs 49.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 45 km/h covers a distance in 2 hours. At what speed must it travel to cover the same distance in 2 hours?|45/2|134/3|1/45|45|3|Distance = 45 x 2 = 90 km. Required speed = 90/2 = 45 km/h (inverse variation).
+Class 10 Mathematics|Variations|Word problems|The cost of 4 books is Rs 32. What is the cost of 8 books at the same rate?|64|129/2|66|191/3|0|Unit price = 32/4 = Rs 8. Cost of 8 books = 8 x 8 = Rs 64.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 198 for 8 hours of work. How much will he earn for 8 hours at the same rate?|396|201|397/2|198|3|Hourly rate = 198/8 = Rs 99/4. For 8 hours: 198.
+Class 10 Mathematics|Variations|Word problems|The cost of 3 books is Rs 42. What is the cost of 3 books at the same rate?|125/3|39|42|-42|2|Unit price = 42/3 = Rs 14. Cost of 3 books = 3 x 14 = Rs 42.
+Class 10 Mathematics|Variations|Word problems|A worker earns Rs 205 for 9 hours of work. How much will he earn for 9 hours at the same rate?|-205|614/3|205|203|2|Hourly rate = 205/9 = Rs 205/9. For 9 hours: 205.
+Class 10 Mathematics|Variations|Word problems|A car travelling at 30 km/h covers a distance in 6 hours. At what speed must it travel to cover the same distance in 6 hours?|29|32|30|31|2|Distance = 30 x 6 = 180 km. Required speed = 180/6 = 30 km/h (inverse variation).
