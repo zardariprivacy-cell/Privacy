@@ -98,3 +98,903 @@ Class 9 English|Parts of Speech|Adverbs|In "She rarely makes mistakes", the adve
 Class 9 English|Parts of Speech|Adverbs|Choose the correct word: "He ___ completed his work before time."|success|successful|has|successfully|3|Successfully is the adverb form that modifies the verb completed.
 Class 9 English|Parts of Speech|Adverbs|The adverb in "Drive carefully on this road" is:|carefully|Drive|you|road|0|Carefully tells how to drive, so it is an adverb of manner.
 Class 9 English|Parts of Speech|Adverbs|Which of these is an adverb of time?|bravely|yesterday|everywhere|enough|1|Yesterday tells when something happened.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "box"?|boxes|boxs|box|boxess|0|The plural of box is boxes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "watch"?|watchs|watches|watch|watchess|1|The plural of watch is watches.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "baby"?|babies|babiess|baby|babys|0|The plural of baby is babies.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "city"?|city|citiess|cities|citys|2|The plural of city is cities.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "knife"?|knifes|knivess|knives|knife|2|The plural of knife is knives.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "leaf"?|leavess|leafs|leaf|leaves|3|The plural of leaf is leaves.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "wife"?|wifes|wives|wife|wivess|1|The plural of wife is wives.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "potato"?|potatos|potatoess|potato|potatoes|3|The plural of potato is potatoes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "hero"?|heros|hero|heroess|heroes|3|The plural of hero is heroes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "church"?|churchess|churches|church|churchs|1|The plural of church is churches.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "dish"?|dishes|dish|dishs|dishess|0|The plural of dish is dishes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "class"?|classess|classes|class|classs|1|The plural of class is classes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "man"?|mens|men|mans|man|1|The plural of man is men.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "woman"?|womens|woman|womans|women|3|The plural of woman is women.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "foot"?|foots|feet|foot|feets|1|The plural of foot is feet.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "tooth"?|teeths|teeth|tooths|tooth|1|The plural of tooth is teeth.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "mouse"?|mouses|mices|mice|mouse|2|The plural of mouse is mice.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "goose"?|goose|geeses|gooses|geese|3|The plural of goose is geese.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "child"?|childrens|children|childs|child|1|The plural of child is children.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "person"?|persons|peoples|person|people|3|The plural of person is people.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "ox"?|oxens|ox|oxen|oxs|2|The plural of ox is oxen.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "phenomenon"?|phenomena|phenomenon|phenomenons|phenomenas|0|The plural of phenomenon is phenomena.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "criterion"?|criterions|criterion|criteria|criterias|2|The plural of criterion is criteria.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "analysis"?|analysess|analyses|analysiss|analysis|1|The plural of analysis is analyses.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "thesis"?|thesess|theses|thesiss|thesis|1|The plural of thesis is theses.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "datum"?|datums|datum|data|datas|2|The plural of datum is data.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "medium"?|medias|media|medium|mediums|1|The plural of medium is media.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "index"?|index|indexs|indicess|indices|3|The plural of index is indices.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "cactus"?|cactuss|cactus|cacti|cactis|2|The plural of cactus is cacti.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "focus"?|focuss|foci|focus|focis|1|The plural of focus is foci.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "crisis"?|crises|crisis|crisess|crisiss|0|The plural of crisis is crises.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "basis"?|basess|basis|basiss|bases|3|The plural of basis is bases.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "tomato"?|tomato|tomatoess|tomatoes|tomatos|2|The plural of tomato is tomatoes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "mango"?|mangos|mangoess|mangoes|mango|2|The plural of mango is mangoes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "echo"?|echo|echoes|echoess|echos|1|The plural of echo is echoes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "volcano"?|volcanos|volcano|volcanoess|volcanoes|3|The plural of volcano is volcanoes.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "story"?|story|stories|storys|storiess|1|The plural of story is stories.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "lady"?|ladies|ladiess|ladys|lady|0|The plural of lady is ladies.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "army"?|armys|army|armiess|armies|3|The plural of army is armies.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "fly"?|fliess|flies|fly|flys|1|The plural of fly is flies.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "bus"?|busess|buss|bus|buses|3|The plural of bus is buses.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "glass"?|glasses|glasss|glassess|glass|0|The plural of glass is glasses.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "branch"?|branches|branchess|branch|branchs|0|The plural of branch is branches.
+Class 9 English|Parts of Speech|Nouns|What is the plural of "fox"?|fox|foxes|foxess|foxs|1|The plural of fox is foxes.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of sheep?|team|flock|group|crowd|1|A group of sheep is called a flock.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a flock of sheep", the word "flock" is a:|material noun|collective noun|abstract noun|proper noun|1|flock names a whole group of sheep as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of cattle?|group|herd|team|crowd|1|A group of cattle is called a herd.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a herd of cattle", the word "herd" is a:|abstract noun|collective noun|proper noun|material noun|1|herd names a whole group of cattle as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of bees?|crowd|team|swarm|group|2|A group of bees is called a swarm.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a swarm of bees", the word "swarm" is a:|abstract noun|proper noun|material noun|collective noun|3|swarm names a whole group of bees as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of wolves?|pack|group|team|crowd|0|A group of wolves is called a pack.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a pack of wolves", the word "pack" is a:|collective noun|material noun|proper noun|abstract noun|0|pack names a whole group of wolves as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of players?|crowd|team|group|herd|1|A group of players is called a team.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a team of players", the word "team" is a:|proper noun|abstract noun|material noun|collective noun|3|team names a whole group of players as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of students?|crowd|class|team|group|1|A group of students is called a class.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a class of students", the word "class" is a:|proper noun|material noun|collective noun|abstract noun|2|class names a whole group of students as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of people?|team|flock|group|crowd|3|A group of people is called a crowd.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a crowd of people", the word "crowd" is a:|abstract noun|collective noun|proper noun|material noun|1|crowd names a whole group of people as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of ships?|crowd|team|group|fleet|3|A group of ships is called a fleet.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a fleet of ships", the word "fleet" is a:|material noun|collective noun|proper noun|abstract noun|1|fleet names a whole group of ships as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of keys?|team|group|crowd|bunch|3|A group of keys is called a bunch.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a bunch of keys", the word "bunch" is a:|abstract noun|collective noun|proper noun|material noun|1|bunch names a whole group of keys as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of sticks?|team|crowd|group|bundle|3|A group of sticks is called a bundle.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a bundle of sticks", the word "bundle" is a:|collective noun|proper noun|material noun|abstract noun|0|bundle names a whole group of sticks as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of singers?|crowd|team|group|choir|3|A group of singers is called a choir.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a choir of singers", the word "choir" is a:|abstract noun|proper noun|collective noun|material noun|2|choir names a whole group of singers as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of judges?|crowd|group|jury|team|2|A group of judges is called a jury.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a jury of judges", the word "jury" is a:|material noun|abstract noun|proper noun|collective noun|3|jury names a whole group of judges as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of soldiers?|crowd|group|team|army|3|A group of soldiers is called a army.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a army of soldiers", the word "army" is a:|material noun|collective noun|proper noun|abstract noun|1|army names a whole group of soldiers as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of thieves?|team|crowd|gang|group|2|A group of thieves is called a gang.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a gang of thieves", the word "gang" is a:|abstract noun|material noun|proper noun|collective noun|3|gang names a whole group of thieves as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of books?|team|library|crowd|group|1|A group of books is called a library.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a library of books", the word "library" is a:|proper noun|abstract noun|material noun|collective noun|3|library names a whole group of books as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of trees?|group|team|crowd|forest|3|A group of trees is called a forest.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a forest of trees", the word "forest" is a:|collective noun|material noun|proper noun|abstract noun|0|forest names a whole group of trees as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of lions?|team|pride|crowd|group|1|A group of lions is called a pride.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a pride of lions", the word "pride" is a:|abstract noun|material noun|proper noun|collective noun|3|pride names a whole group of lions as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of fish?|crowd|team|school|group|2|A group of fish is called a school.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a school of fish", the word "school" is a:|material noun|abstract noun|proper noun|collective noun|3|school names a whole group of fish as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of monkeys?|group|crowd|troop|team|2|A group of monkeys is called a troop.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a troop of monkeys", the word "troop" is a:|proper noun|material noun|collective noun|abstract noun|2|troop names a whole group of monkeys as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which collective noun is used for a group of members?|committee|team|group|crowd|0|A group of members is called a committee.
+Class 9 English|Parts of Speech|Nouns|In the phrase "a committee of members", the word "committee" is a:|abstract noun|proper noun|collective noun|material noun|2|committee names a whole group of members as one unit, so it is a collective noun.
+Class 9 English|Parts of Speech|Nouns|Which of the following is an abstract noun?|honesty|table|river|pencil|0|Honesty names a quality or idea that cannot be seen or touched.
+Class 9 English|Parts of Speech|Nouns|Which noun is uncountable?|water|chair|pen|book|0|Water cannot be counted in separate units.
+Class 9 English|Parts of Speech|Nouns|Choose the correct possessive form: "This is ___ book."|Alis'|Ali|Ali's|Alis|2|The possessive of Ali is Ali's, with an apostrophe before s.
+Class 9 English|Parts of Speech|Nouns|The feminine gender of "king" is:|queen|madam|lady|princess|0|King is masculine and queen is its feminine form.
+Class 9 English|Parts of Speech|Nouns|The feminine gender of "actor" is:|female actor|actresss|actress|actoress|2|Actor becomes actress in the feminine form.
+Class 9 English|Parts of Speech|Nouns|The masculine gender of "nun" is:|father|monk|priest|brother|1|Nun is feminine and monk is its masculine form.
+Class 9 English|Parts of Speech|Nouns|Which noun names a material?|team|Karachi|honesty|iron|3|Iron is a substance from which things are made.
+Class 9 English|Parts of Speech|Nouns|In "The honesty of the boy was praised", the noun is:|praised|was|boy|honesty|3|Honesty names a quality, so it is the abstract noun here.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ is my best friend. (Ali)"|It|She|He|They|2|He is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "The book is ___. (belonging to me)"|mine|my|me|I|0|mine is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ did you meet yesterday?"|Whom|Who|Which|Whose|0|Whom is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "The pen ___ is on the table is mine."|who|whose|which|whom|2|which is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ of you broke the glass?"|Whom|Who|Which|Whose|1|Who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "They did the work ___."|themselves|their|they|them|0|themselves is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ is responsible for this?"|Whom|Who|Which|Whose|1|Who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "This is the girl ___ bag was lost."|whose|whom|which|who|0|whose is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "Between you and ___, he is wrong."|we|they|me|I|2|me is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "The teacher praised ___ for good work."|ours|our|us|we|2|us is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ are you waiting for?"|Whose|Which|Who|Whom|3|Whom is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "She gave the book to ___."|he|himself|him|his|2|him is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ books are these?"|Whose|Whom|Which|Who|0|Whose is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "Nobody came to ___ help."|himself|his|him|he|1|his is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "I saw ___ in the market yesterday."|she|her|hers|herself|1|her is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "The dog wagged ___ tail."|it's|itself|its|it|2|its is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "___ of the two boys is taller?"|Who|Which|Whose|Whom|1|Which is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "We enjoyed ___ at the picnic."|our|ourselves|us|we|1|ourselves is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "He is taller than ___."|my|mine|me|I|3|I is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Choose the correct pronoun: "Let ___ go home now."|them|their|theirs|they|0|them is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "The man ___ lives next door is a doctor."|which|who|whose|whom|1|who is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "The man who lives next door is a doctor.", the word "who" is a:|relative pronoun|personal pronoun|demonstrative pronoun|reflexive pronoun|0|who joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "The book ___ I bought is interesting."|whom|which|who|whose|1|which is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "The book which I bought is interesting.", the word "which" is a:|personal pronoun|reflexive pronoun|demonstrative pronoun|relative pronoun|3|which joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "The boy ___ father is a teacher won the prize."|whom|which|whose|who|2|whose is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "The boy whose father is a teacher won the prize.", the word "whose" is a:|reflexive pronoun|demonstrative pronoun|personal pronoun|relative pronoun|3|whose joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "The woman ___ you met is my aunt."|who|whom|which|whose|1|whom is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "The woman whom you met is my aunt.", the word "whom" is a:|personal pronoun|relative pronoun|reflexive pronoun|demonstrative pronoun|1|whom joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "This is the house ___ we lived in."|whose|whom|who|where|3|where is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "This is the house where we lived in.", the word "where" is a:|relative pronoun|demonstrative pronoun|personal pronoun|reflexive pronoun|0|where joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "I remember the day ___ we first met."|who|whom|whose|when|3|when is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "I remember the day when we first met.", the word "when" is a:|personal pronoun|demonstrative pronoun|relative pronoun|reflexive pronoun|2|when joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "The reason ___ he left is unknown."|who|why|whose|whom|1|why is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "The reason why he left is unknown.", the word "why" is a:|demonstrative pronoun|personal pronoun|relative pronoun|reflexive pronoun|2|why joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Complete the sentence: "Anyone ___ wants to join may come."|whom|who|whose|which|1|who is the correct relative pronoun here.
+Class 9 English|Parts of Speech|Pronouns|In "Anyone who wants to join may come.", the word "who" is a:|relative pronoun|demonstrative pronoun|reflexive pronoun|personal pronoun|0|who joins the two clauses, so it is a relative pronoun.
+Class 9 English|Parts of Speech|Pronouns|Which of the following is an indefinite pronoun?|somebody|myself|this|he|0|Somebody does not point to any particular person or thing.
+Class 9 English|Parts of Speech|Pronouns|Which word is a demonstrative pronoun?|this|who|mine|he|0|This points out a particular person or thing.
+Class 9 English|Parts of Speech|Pronouns|The reflexive pronoun for "you" (singular) is:|your|yourself|yours|yourselves|1|Yourself is the reflexive form of you in the singular.
+Class 9 English|Parts of Speech|Pronouns|The reflexive pronoun for "they" is:|themselves|themself|them|their|0|Themselves is the reflexive form of they.
+Class 9 English|Parts of Speech|Pronouns|Which pronoun is used for things, not people?|whom|which|whose|who|1|Which refers to things and animals, while who refers to people.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "go"?|gone|goed|go|went|3|The past tense of go is went.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "go"?|went|go|goed|gone|3|The past participle of go is gone.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "eat"?|eated|ate|eat|eaten|1|The past tense of eat is ate.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "eat"?|ate|eated|eaten|eat|2|The past participle of eat is eaten.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "write"?|written|writeed|write|wrote|3|The past tense of write is wrote.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "write"?|written|writeed|wrote|write|0|The past participle of write is written.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "see"?|saw|see|seen|seeed|0|The past tense of see is saw.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "see"?|seen|seeed|see|saw|0|The past participle of see is seen.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "take"?|took|takeed|take|taken|0|The past tense of take is took.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "take"?|takeed|took|take|taken|3|The past participle of take is taken.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "give"?|give|given|giveed|gave|3|The past tense of give is gave.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "give"?|gave|giveed|give|given|3|The past participle of give is given.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "speak"?|spoken|speak|spoke|speaked|2|The past tense of speak is spoke.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "speak"?|spoken|speak|spoke|speaked|0|The past participle of speak is spoken.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "break"?|broke|broken|break|breaked|0|The past tense of break is broke.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "break"?|breaked|break|broke|broken|3|The past participle of break is broken.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "choose"?|chooseed|chose|chosen|choose|1|The past tense of choose is chose.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "choose"?|chooseed|chose|chosen|choose|2|The past participle of choose is chosen.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "drive"?|driveed|drove|drive|driven|1|The past tense of drive is drove.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "drive"?|drive|driven|driveed|drove|1|The past participle of drive is driven.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "fall"?|fallen|fell|fall|falled|1|The past tense of fall is fell.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "fall"?|fallen|fall|falled|fell|0|The past participle of fall is fallen.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "forget"?|forgot|forget|forgotten|forgeted|0|The past tense of forget is forgot.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "forget"?|forget|forgeted|forgotten|forgot|2|The past participle of forget is forgotten.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "swim"?|swimed|swim|swum|swam|3|The past tense of swim is swam.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "swim"?|swim|swum|swimed|swam|1|The past participle of swim is swum.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "sing"?|sung|sang|singed|sing|1|The past tense of sing is sang.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "sing"?|singed|sung|sang|sing|1|The past participle of sing is sung.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "begin"?|begin|began|begun|begined|1|The past tense of begin is began.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "begin"?|begined|began|begin|begun|3|The past participle of begin is begun.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "drink"?|drunk|drinked|drank|drink|2|The past tense of drink is drank.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "drink"?|drinked|drink|drunk|drank|2|The past participle of drink is drunk.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "ring"?|ringed|ring|rung|rang|3|The past tense of ring is rang.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "ring"?|rang|ringed|rung|ring|2|The past participle of ring is rung.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "steal"?|stolen|steal|stole|stealed|2|The past tense of steal is stole.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "steal"?|stealed|steal|stolen|stole|2|The past participle of steal is stolen.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "wear"?|weared|worn|wear|wore|3|The past tense of wear is wore.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "wear"?|worn|wear|weared|wore|0|The past participle of wear is worn.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "tear"?|tear|teared|torn|tore|3|The past tense of tear is tore.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "tear"?|torn|teared|tore|tear|0|The past participle of tear is torn.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "do"?|done|did|doed|do|1|The past tense of do is did.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "do"?|did|do|done|doed|2|The past participle of do is done.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "grow"?|grow|grown|grew|growed|2|The past tense of grow is grew.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "grow"?|grown|growed|grew|grow|0|The past participle of grow is grown.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "know"?|knowed|know|knew|known|2|The past tense of know is knew.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "know"?|knew|know|knowed|known|3|The past participle of know is known.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "fly"?|flown|flyed|flew|fly|2|The past tense of fly is flew.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "fly"?|flown|fly|flyed|flew|0|The past participle of fly is flown.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "hide"?|hidden|hid|hideed|hide|1|The past tense of hide is hid.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "hide"?|hideed|hidden|hide|hid|1|The past participle of hide is hidden.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "rise"?|rose|riseed|risen|rise|0|The past tense of rise is rose.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "rise"?|riseed|rose|risen|rise|2|The past participle of rise is risen.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "shake"?|shaken|shook|shake|shakeed|1|The past tense of shake is shook.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "shake"?|shake|shakeed|shook|shaken|3|The past participle of shake is shaken.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "wake"?|wakeed|wake|woke|woken|2|The past tense of wake is woke.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "wake"?|woke|woken|wake|wakeed|1|The past participle of wake is woken.
+Class 9 English|Parts of Speech|Verbs|What is the past tense of "blow"?|blew|blow|blown|blowed|0|The past tense of blow is blew.
+Class 9 English|Parts of Speech|Verbs|What is the past participle of "blow"?|blow|blew|blown|blowed|2|The past participle of blow is blown.
+Class 9 English|Parts of Speech|Verbs|In "She reads a book.", the verb "reads" is:|modal verb|transitive|helping verb|linking verb|1|reads is transitive because it has an object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "The baby sleeps.", the verb "sleeps" is:|intransitive|linking verb|helping verb|modal verb|0|sleeps is intransitive because it has no object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "He opened the door.", the verb "opened" is:|modal verb|transitive|helping verb|linking verb|1|opened is transitive because it has an object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "Birds fly.", the verb "fly" is:|linking verb|intransitive|helping verb|modal verb|1|fly is intransitive because it has no object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "They play hockey.", the verb "play" is:|linking verb|modal verb|helping verb|transitive|3|play is transitive because it has an object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "The sun rises.", the verb "rises" is:|intransitive|helping verb|modal verb|linking verb|0|rises is intransitive because it has no object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "She wrote a letter.", the verb "wrote" is:|linking verb|transitive|helping verb|modal verb|1|wrote is transitive because it has an object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "He laughs loudly.", the verb "laughs" is:|intransitive|modal verb|helping verb|linking verb|0|laughs is intransitive because it has no object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "We watched a film.", the verb "watched" is:|helping verb|linking verb|modal verb|transitive|3|watched is transitive because it has an object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "The child cries.", the verb "cries" is:|intransitive|modal verb|linking verb|helping verb|0|cries is intransitive because it has no object in this sentence.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "can" shows:|past time|ability|anger|doubt|1|The modal can is used to express ability.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "must" shows:|past time|obligation|anger|doubt|1|The modal must is used to express obligation.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "may" shows:|anger|doubt|past time|permission|3|The modal may is used to express permission.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "should" shows:|anger|advice|past time|doubt|1|The modal should is used to express advice.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "could" shows:|past time|past ability|anger|doubt|1|The modal could is used to express past ability.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "might" shows:|possibility|anger|past time|doubt|0|The modal might is used to express possibility.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "will" shows:|future|past time|doubt|anger|0|The modal will is used to express future.
+Class 9 English|Parts of Speech|Verbs|In "You ___ go now", the modal "would" shows:|polite request|doubt|past time|anger|0|The modal would is used to express polite request.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "tall"?|taller|tallest|tall|more tall|0|The comparative degree of tall is taller.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "tall"?|tallest|taller|most tall|tall|0|The superlative degree of tall is tallest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "big"?|biggest|big|more big|bigger|3|The comparative degree of big is bigger.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "big"?|bigger|most big|big|biggest|3|The superlative degree of big is biggest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "hot"?|hotter|hottest|hot|more hot|0|The comparative degree of hot is hotter.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "hot"?|most hot|hot|hotter|hottest|3|The superlative degree of hot is hottest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "happy"?|more happy|happiest|happy|happier|3|The comparative degree of happy is happier.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "happy"?|happy|happier|most happy|happiest|3|The superlative degree of happy is happiest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "easy"?|easy|easier|easiest|more easy|1|The comparative degree of easy is easier.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "easy"?|easier|most easy|easy|easiest|3|The superlative degree of easy is easiest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "brave"?|bravest|brave|braver|more brave|2|The comparative degree of brave is braver.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "brave"?|brave|braver|most brave|bravest|3|The superlative degree of brave is bravest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "thin"?|thinnest|thin|thinner|more thin|2|The comparative degree of thin is thinner.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "thin"?|thin|most thin|thinner|thinnest|3|The superlative degree of thin is thinnest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "sad"?|more sad|sad|saddest|sadder|3|The comparative degree of sad is sadder.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "sad"?|saddest|most sad|sad|sadder|0|The superlative degree of sad is saddest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "wise"?|wiser|wisest|wise|more wise|0|The comparative degree of wise is wiser.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "wise"?|wise|wisest|wiser|most wise|1|The superlative degree of wise is wisest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "large"?|largest|larger|more large|large|1|The comparative degree of large is larger.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "large"?|large|largest|most large|larger|1|The superlative degree of large is largest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "nice"?|nicer|nicest|more nice|nice|0|The comparative degree of nice is nicer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "nice"?|most nice|nicest|nicer|nice|1|The superlative degree of nice is nicest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "fine"?|finest|more fine|finer|fine|2|The comparative degree of fine is finer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "fine"?|most fine|finest|fine|finer|1|The superlative degree of fine is finest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "old"?|oldest|more old|old|older|3|The comparative degree of old is older.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "old"?|most old|old|older|oldest|3|The superlative degree of old is oldest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "young"?|youngest|young|younger|more young|2|The comparative degree of young is younger.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "young"?|young|younger|most young|youngest|3|The superlative degree of young is youngest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "rich"?|richest|rich|more rich|richer|3|The comparative degree of rich is richer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "rich"?|richest|most rich|rich|richer|0|The superlative degree of rich is richest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "poor"?|poorer|poor|poorest|more poor|0|The comparative degree of poor is poorer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "poor"?|poorest|poor|most poor|poorer|0|The superlative degree of poor is poorest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "fast"?|fastest|faster|fast|more fast|1|The comparative degree of fast is faster.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "fast"?|fast|faster|most fast|fastest|3|The superlative degree of fast is fastest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "slow"?|slower|slow|more slow|slowest|0|The comparative degree of slow is slower.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "slow"?|most slow|slowest|slower|slow|1|The superlative degree of slow is slowest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "strong"?|more strong|strongest|stronger|strong|2|The comparative degree of strong is stronger.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "strong"?|stronger|strongest|most strong|strong|1|The superlative degree of strong is strongest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "weak"?|weaker|weakest|weak|more weak|0|The comparative degree of weak is weaker.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "weak"?|most weak|weak|weaker|weakest|3|The superlative degree of weak is weakest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "long"?|longest|more long|long|longer|3|The comparative degree of long is longer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "long"?|longest|longer|long|most long|0|The superlative degree of long is longest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "short"?|short|shorter|shortest|more short|1|The comparative degree of short is shorter.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "short"?|short|most short|shorter|shortest|3|The superlative degree of short is shortest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "high"?|more high|highest|high|higher|3|The comparative degree of high is higher.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "high"?|highest|higher|high|most high|0|The superlative degree of high is highest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "low"?|lowest|more low|lower|low|2|The comparative degree of low is lower.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "low"?|lowest|lower|most low|low|0|The superlative degree of low is lowest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "deep"?|more deep|deepest|deeper|deep|2|The comparative degree of deep is deeper.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "deep"?|deepest|deeper|deep|most deep|0|The superlative degree of deep is deepest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "wide"?|wider|widest|wide|more wide|0|The comparative degree of wide is wider.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "wide"?|wide|widest|wider|most wide|1|The superlative degree of wide is widest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "bright"?|brightest|brighter|bright|more bright|1|The comparative degree of bright is brighter.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "bright"?|most bright|bright|brighter|brightest|3|The superlative degree of bright is brightest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "dark"?|more dark|dark|darkest|darker|3|The comparative degree of dark is darker.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "dark"?|dark|darker|darkest|most dark|2|The superlative degree of dark is darkest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "clean"?|cleanest|cleaner|clean|more clean|1|The comparative degree of clean is cleaner.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "clean"?|most clean|clean|cleanest|cleaner|2|The superlative degree of clean is cleanest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "dirty"?|dirty|dirtier|dirtiest|more dirty|1|The comparative degree of dirty is dirtier.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "dirty"?|most dirty|dirtiest|dirty|dirtier|1|The superlative degree of dirty is dirtiest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "cold"?|colder|more cold|cold|coldest|0|The comparative degree of cold is colder.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "cold"?|most cold|colder|cold|coldest|3|The superlative degree of cold is coldest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "warm"?|more warm|warmest|warm|warmer|3|The comparative degree of warm is warmer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "warm"?|warm|most warm|warmer|warmest|3|The superlative degree of warm is warmest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "hard"?|hardest|harder|more hard|hard|1|The comparative degree of hard is harder.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "hard"?|harder|most hard|hardest|hard|2|The superlative degree of hard is hardest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "soft"?|soft|more soft|softer|softest|2|The comparative degree of soft is softer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "soft"?|most soft|softest|soft|softer|1|The superlative degree of soft is softest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "sweet"?|sweeter|sweetest|sweet|more sweet|0|The comparative degree of sweet is sweeter.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "sweet"?|sweetest|sweet|sweeter|most sweet|0|The superlative degree of sweet is sweetest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "kind"?|more kind|kinder|kindest|kind|1|The comparative degree of kind is kinder.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "kind"?|kind|kindest|kinder|most kind|1|The superlative degree of kind is kindest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "noble"?|more noble|noble|noblest|nobler|3|The comparative degree of noble is nobler.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "noble"?|noble|most noble|nobler|noblest|3|The superlative degree of noble is noblest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "gentle"?|gentlest|gentler|gentle|more gentle|1|The comparative degree of gentle is gentler.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "gentle"?|gentler|gentlest|most gentle|gentle|1|The superlative degree of gentle is gentlest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "simple"?|more simple|simple|simplest|simpler|3|The comparative degree of simple is simpler.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "simple"?|most simple|simple|simplest|simpler|2|The superlative degree of simple is simplest.
+Class 9 English|Parts of Speech|Adjectives|What is the comparative degree of "clever"?|cleverest|cleverer|clever|more clever|1|The comparative degree of clever is cleverer.
+Class 9 English|Parts of Speech|Adjectives|What is the superlative degree of "clever"?|most clever|cleverer|cleverest|clever|2|The superlative degree of clever is cleverest.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "honest" is an adjective of:|quality|quantity|number|possessive|0|Honest is an adjective of quality.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "three" is an adjective of:|possessive|quality|number|demonstrative|2|Three is an adjective of number.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "much" is an adjective of:|quality|quantity|possessive|number|1|Much is an adjective of quantity.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "this" is an adjective of:|quality|demonstrative|possessive|number|1|This is an adjective of demonstrative.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "my" is an adjective of:|number|quantity|possessive|quality|2|My is an adjective of possessive.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "which" is an adjective of:|possessive|quality|number|interrogative|3|Which is an adjective of interrogative.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "every" is an adjective of:|number|possessive|quality|distributive|3|Every is an adjective of distributive.
+Class 9 English|Parts of Speech|Adjectives|In "___ boy", the adjective "own" is an adjective of:|number|possessive|emphasizing|quality|2|Own is an adjective of emphasizing.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "slow"?|slowest|slowly|slower|slow|1|The adverb of slow is slowly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked slowly", the word "slowly" is an adverb of:|place|manner|time|frequency|1|slowly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "quick"?|quicker|quick|quickly|quickest|2|The adverb of quick is quickly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked quickly", the word "quickly" is an adverb of:|time|place|manner|frequency|2|quickly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "careful"?|carefully|carefuler|careful|carefulest|0|The adverb of careful is carefully, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked carefully", the word "carefully" is an adverb of:|time|manner|place|frequency|1|carefully tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "brave"?|braveer|brave|bravely|braveest|2|The adverb of brave is bravely, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked bravely", the word "bravely" is an adverb of:|place|time|frequency|manner|3|bravely tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "happy"?|happily|happy|happyer|happyest|0|The adverb of happy is happily, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked happily", the word "happily" is an adverb of:|place|frequency|time|manner|3|happily tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "sad"?|sadest|sader|sad|sadly|3|The adverb of sad is sadly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked sadly", the word "sadly" is an adverb of:|time|place|manner|frequency|2|sadly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "easy"?|easyer|easily|easyest|easy|1|The adverb of easy is easily, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked easily", the word "easily" is an adverb of:|frequency|place|manner|time|2|easily tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "loud"?|loudly|loudest|louder|loud|0|The adverb of loud is loudly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked loudly", the word "loudly" is an adverb of:|place|time|frequency|manner|3|loudly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "soft"?|soft|softer|softest|softly|3|The adverb of soft is softly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked softly", the word "softly" is an adverb of:|time|frequency|manner|place|2|softly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "kind"?|kind|kindly|kindest|kinder|1|The adverb of kind is kindly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked kindly", the word "kindly" is an adverb of:|manner|place|time|frequency|0|kindly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "wise"?|wiseest|wise|wiseer|wisely|3|The adverb of wise is wisely, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked wisely", the word "wisely" is an adverb of:|time|place|frequency|manner|3|wisely tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "gentle"?|gentleest|gentlely|gentleer|gentle|1|The adverb of gentle is gentlely, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked gentlely", the word "gentlely" is an adverb of:|place|time|manner|frequency|2|gentlely tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "honest"?|honestly|honest|honester|honestest|0|The adverb of honest is honestly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked honestly", the word "honestly" is an adverb of:|manner|time|frequency|place|0|honestly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "polite"?|politeest|politely|polite|politeer|1|The adverb of polite is politely, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked politely", the word "politely" is an adverb of:|frequency|manner|place|time|1|politely tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "silent"?|silent|silentest|silently|silenter|2|The adverb of silent is silently, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked silently", the word "silently" is an adverb of:|frequency|place|time|manner|3|silently tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "rapid"?|rapid|rapidly|rapider|rapidest|1|The adverb of rapid is rapidly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked rapidly", the word "rapidly" is an adverb of:|time|place|manner|frequency|2|rapidly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "glad"?|glader|glad|gladly|gladest|2|The adverb of glad is gladly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked gladly", the word "gladly" is an adverb of:|time|frequency|place|manner|3|gladly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "proud"?|proudest|proudly|prouder|proud|1|The adverb of proud is proudly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked proudly", the word "proudly" is an adverb of:|manner|place|frequency|time|0|proudly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "sweet"?|sweetly|sweetest|sweet|sweeter|0|The adverb of sweet is sweetly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked sweetly", the word "sweetly" is an adverb of:|time|frequency|place|manner|3|sweetly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|What is the adverb form of the adjective "bright"?|brighter|brightly|brightest|bright|1|The adverb of bright is brightly, formed by adding -ly.
+Class 9 English|Parts of Speech|Adverbs|In "She worked brightly", the word "brightly" is an adverb of:|manner|frequency|place|time|0|brightly tells how she worked, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|The adverb "here" is an adverb of:|place|manner|time|degree|0|Here answers the question of where, so it is an adverb of place.
+Class 9 English|Parts of Speech|Adverbs|The adverb "there" is an adverb of:|time|place|manner|degree|1|There answers the question of where, so it is an adverb of place.
+Class 9 English|Parts of Speech|Adverbs|The adverb "now" is an adverb of:|manner|frequency|degree|time|3|Now answers the question of when, so it is an adverb of time.
+Class 9 English|Parts of Speech|Adverbs|The adverb "today" is an adverb of:|degree|time|frequency|manner|1|Today answers the question of when, so it is an adverb of time.
+Class 9 English|Parts of Speech|Adverbs|The adverb "yesterday" is an adverb of:|frequency|degree|time|manner|2|Yesterday answers the question of when, so it is an adverb of time.
+Class 9 English|Parts of Speech|Adverbs|The adverb "often" is an adverb of:|time|degree|manner|frequency|3|Often answers the question of how often, so it is an adverb of frequency.
+Class 9 English|Parts of Speech|Adverbs|The adverb "seldom" is an adverb of:|manner|time|degree|frequency|3|Seldom answers the question of how often, so it is an adverb of frequency.
+Class 9 English|Parts of Speech|Adverbs|The adverb "always" is an adverb of:|time|degree|frequency|manner|2|Always answers the question of how often, so it is an adverb of frequency.
+Class 9 English|Parts of Speech|Adverbs|The adverb "very" is an adverb of:|time|manner|degree|place|2|Very answers the question of how much, so it is an adverb of degree.
+Class 9 English|Parts of Speech|Adverbs|The adverb "quite" is an adverb of:|manner|degree|time|place|1|Quite answers the question of how much, so it is an adverb of degree.
+Class 9 English|Parts of Speech|Adverbs|The adverb "too" is an adverb of:|time|place|degree|manner|2|Too answers the question of how much, so it is an adverb of degree.
+Class 9 English|Parts of Speech|Adverbs|The adverb "almost" is an adverb of:|degree|time|manner|place|0|Almost answers the question of how much, so it is an adverb of degree.
+Class 9 English|Parts of Speech|Adverbs|The adverb "slowly" is an adverb of:|degree|place|time|manner|3|Slowly answers the question of how, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|The adverb "bravely" is an adverb of:|place|degree|manner|time|2|Bravely answers the question of how, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|The adverb "quickly" is an adverb of:|degree|manner|place|time|1|Quickly answers the question of how, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|The adverb "well" is an adverb of:|manner|degree|place|time|0|Well answers the question of how, so it is an adverb of manner.
+Class 9 English|Parts of Speech|Adverbs|The adverb "outside" is an adverb of:|degree|manner|time|place|3|Outside answers the question of where, so it is an adverb of place.
+Class 9 English|Parts of Speech|Adverbs|The adverb "upstairs" is an adverb of:|place|degree|time|manner|0|Upstairs answers the question of where, so it is an adverb of place.
+Class 9 English|Parts of Speech|Adverbs|The adverb "soon" is an adverb of:|manner|degree|time|frequency|2|Soon answers the question of when, so it is an adverb of time.
+Class 9 English|Parts of Speech|Adverbs|The adverb "daily" is an adverb of:|frequency|manner|degree|time|0|Daily answers the question of how often, so it is an adverb of frequency.
+Class 9 English|Parts of Speech|Adverbs|Choose the correct adverb: "She sings ___."|beauty|beautifully|beautify|beautiful|1|Beautifully is the adverb form that modifies the verb sings.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The book is ___ the table."|of|on|at|in|1|on is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The book is on the table.", the word "on" is a:|conjunction|adjective|adverb|preposition|3|on shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She was born ___ 2006."|on|at|by|in|3|in is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She was born in 2006.", the word "in" is a:|preposition|conjunction|adverb|adjective|0|in shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "We meet ___ Monday."|of|on|in|at|1|on is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "We meet on Monday.", the word "on" is a:|preposition|adjective|conjunction|adverb|0|on shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He arrived ___ 5 o'clock."|on|by|in|at|3|at is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He arrived at 5 o'clock.", the word "at" is a:|adjective|preposition|adverb|conjunction|1|at shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The cat is hiding ___ the bed."|on|over|under|above|2|under is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The cat is hiding under the bed.", the word "under" is a:|adjective|adverb|preposition|conjunction|2|under shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She is good ___ English."|at|in|of|on|0|at is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She is good at English.", the word "at" is a:|preposition|adjective|adverb|conjunction|0|at shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He went ___ school by bus."|on|in|to|at|2|to is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He went to school by bus.", the word "to" is a:|adverb|conjunction|preposition|adjective|2|to shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The pen is ___ the drawer."|by|in|at|on|1|in is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The pen is in the drawer.", the word "in" is a:|preposition|conjunction|adjective|adverb|0|in shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "Divide the sweets ___ the two boys."|among|with|for|between|3|between is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "Divide the sweets between the two boys.", the word "between" is a:|adverb|preposition|conjunction|adjective|1|between shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "Divide the sweets ___ the five boys."|among|for|with|between|0|among is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "Divide the sweets among the five boys.", the word "among" is a:|adjective|conjunction|adverb|preposition|3|among shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He is afraid ___ dogs."|by|of|with|from|1|of is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He is afraid of dogs.", the word "of" is a:|adjective|conjunction|preposition|adverb|2|of shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She travelled ___ train."|with|on|in|by|3|by is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She travelled by train.", the word "by" is a:|preposition|adverb|adjective|conjunction|0|by shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He jumped ___ the river."|at|on|in|into|3|into is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He jumped into the river.", the word "into" is a:|preposition|conjunction|adverb|adjective|0|into shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The bird flew ___ the roof."|over|in|under|below|0|over is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The bird flew over the roof.", the word "over" is a:|adverb|preposition|conjunction|adjective|1|over shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She sat ___ her mother."|at|besides|with|beside|3|beside is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She sat beside her mother.", the word "beside" is a:|adverb|preposition|conjunction|adjective|1|beside shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "___ my opinion, he is right."|By|On|In|At|2|In is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "In my opinion, he is right.", the word "In" is a:|preposition|conjunction|adverb|adjective|0|In shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He has been ill ___ Monday."|by|since|for|from|1|since is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He has been ill since Monday.", the word "since" is a:|adverb|adjective|preposition|conjunction|2|since shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "It has been raining ___ two hours."|for|by|from|since|0|for is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "It has been raining for two hours.", the word "for" is a:|adverb|adjective|conjunction|preposition|3|for shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She is fond ___ music."|of|at|on|in|0|of is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She is fond of music.", the word "of" is a:|conjunction|adverb|preposition|adjective|2|of shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He agreed ___ my proposal."|to|with|for|on|0|to is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He agreed to my proposal.", the word "to" is a:|adverb|adjective|preposition|conjunction|2|to shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The shop is ___ the bank."|far|away|off|near|3|near is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The shop is near the bank.", the word "near" is a:|adverb|adjective|preposition|conjunction|2|near shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He walked ___ the road."|through|over|across|along|3|along is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He walked along the road.", the word "along" is a:|adjective|conjunction|preposition|adverb|2|along shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She looked ___ the window."|over|by|through|across|2|through is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She looked through the window.", the word "through" is a:|preposition|conjunction|adverb|adjective|0|through shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The bridge is ___ the river."|below|over|in|under|1|over is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The bridge is over the river.", the word "over" is a:|adverb|adjective|conjunction|preposition|3|over shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He comes ___ Pakistan."|from|by|of|with|0|from is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He comes from Pakistan.", the word "from" is a:|adjective|preposition|conjunction|adverb|1|from shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She is interested ___ painting."|on|at|in|of|2|in is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She is interested in painting.", the word "in" is a:|conjunction|preposition|adjective|adverb|1|in shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He is angry ___ me."|with|at|on|to|0|with is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He is angry with me.", the word "with" is a:|conjunction|adverb|preposition|adjective|2|with shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "Wait ___ me at the gate."|by|for|of|to|1|for is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "Wait for me at the gate.", the word "for" is a:|adjective|adverb|preposition|conjunction|2|for shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The keys are ___ the table."|on|in|under|at|0|on is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The keys are on the table.", the word "on" is a:|adjective|preposition|conjunction|adverb|1|on shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He fell ___ the stairs."|down|up|off|over|0|down is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He fell down the stairs.", the word "down" is a:|conjunction|adverb|preposition|adjective|2|down shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She is married ___ a doctor."|by|to|for|with|1|to is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She is married to a doctor.", the word "to" is a:|adverb|preposition|adjective|conjunction|1|to shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He depends ___ his parents."|on|for|to|in|0|on is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He depends on his parents.", the word "on" is a:|adjective|preposition|conjunction|adverb|1|on shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The train is ___ time."|at|on|by|in|1|on is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The train is on time.", the word "on" is a:|adverb|preposition|adjective|conjunction|1|on shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She wrote a letter ___ her friend."|with|by|for|to|3|to is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She wrote a letter to her friend.", the word "to" is a:|conjunction|preposition|adverb|adjective|1|to shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He is proud ___ his son."|in|on|at|of|3|of is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He is proud of his son.", the word "of" is a:|adjective|preposition|conjunction|adverb|1|of shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The cat jumped ___ the wall."|into|over|below|under|1|over is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The cat jumped over the wall.", the word "over" is a:|adverb|adjective|preposition|conjunction|2|over shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "We stayed ___ home yesterday."|in|on|by|at|3|at is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "We stayed at home yesterday.", the word "at" is a:|adjective|conjunction|adverb|preposition|3|at shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "He is known ___ everyone."|with|by|to|for|2|to is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "He is known to everyone.", the word "to" is a:|conjunction|adverb|adjective|preposition|3|to shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "She smiled ___ me."|at|in|to|on|0|at is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "She smiled at me.", the word "at" is a:|adjective|conjunction|adverb|preposition|3|at shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Prepositions|Choose the correct preposition: "The meeting is ___ 10 a.m."|by|at|in|on|1|at is the correct preposition in this sentence.
+Class 9 English|Parts of Speech|Prepositions|In "The meeting is at 10 a.m.", the word "at" is a:|adjective|conjunction|adverb|preposition|3|at shows the relation between words in the sentence, so it is a preposition.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He is poor ___ honest."|but|so|or|and|0|but is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He is poor but honest.", the word "but" is a:|preposition|conjunction|interjection|adverb|1|but joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "She works hard ___ she may pass."|if|so that|because|although|1|so that is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "She works hard so that she may pass.", the word "so that" is a:|adverb|conjunction|preposition|interjection|1|so that joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "I will wait ___ you come."|since|until|though|unless|1|until is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "I will wait until you come.", the word "until" is a:|adverb|preposition|conjunction|interjection|2|until joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "___ it rained, we went out."|So|Although|If|Because|1|Although is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Although it rained, we went out.", the word "Although" is a:|conjunction|adverb|preposition|interjection|0|Although joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He ran fast ___ he missed the bus."|and|so|but|or|2|but is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He ran fast but he missed the bus.", the word "but" is a:|preposition|adverb|interjection|conjunction|3|but joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "You may take tea ___ coffee."|but|so|or|and|2|or is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "You may take tea or coffee.", the word "or" is a:|adverb|preposition|conjunction|interjection|2|or joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He is ill, ___ he cannot come."|so|but|and|or|0|so is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He is ill, so he cannot come.", the word "so" is a:|preposition|interjection|adverb|conjunction|3|so joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "___ you work hard, you will fail."|When|Unless|If|Because|1|Unless is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Unless you work hard, you will fail.", the word "Unless" is a:|conjunction|adverb|interjection|preposition|0|Unless joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "She sang ___ danced."|so|or|but|and|3|and is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "She sang and danced.", the word "and" is a:|adverb|conjunction|preposition|interjection|1|and joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "I know ___ he is honest."|when|what|where|that|3|that is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "I know that he is honest.", the word "that" is a:|adverb|interjection|conjunction|preposition|2|that joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He asked ___ I was going."|that|if|so|where|3|where is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He asked where I was going.", the word "where" is a:|preposition|conjunction|adverb|interjection|1|where joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "___ he is rich, he is unhappy."|So|If|Because|Though|3|Though is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Though he is rich, he is unhappy.", the word "Though" is a:|adverb|conjunction|preposition|interjection|1|Though joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "Wait here ___ I return."|unless|but|although|till|3|till is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Wait here till I return.", the word "till" is a:|interjection|conjunction|preposition|adverb|1|till joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He failed ___ he did not work hard."|because|if|so|although|0|because is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He failed because he did not work hard.", the word "because" is a:|adverb|preposition|interjection|conjunction|3|because joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "Either you come ___ I shall go."|so|or|and|but|1|or is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Either you come or I shall go.", the word "or" is a:|adverb|preposition|interjection|conjunction|3|or joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "Neither Ali ___ Ahmed came."|but|or|and|nor|3|nor is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Neither Ali nor Ahmed came.", the word "nor" is a:|conjunction|adverb|interjection|preposition|0|nor joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He is ___ wise ___ brave."|both, and|neither, nor|not only, but|either, or|0|both, and is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He is both, and wise both, and brave.", the word "both, and" is a:|adverb|preposition|interjection|conjunction|3|both, and joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "Not only was he late ___ he forgot his book."|and also|so also|but also|or also|2|but also is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "Not only was he late but also he forgot his book.", the word "but also" is a:|adverb|conjunction|interjection|preposition|1|but also joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "She is taller ___ her sister."|that|then|than|so|2|than is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "She is taller than her sister.", the word "than" is a:|conjunction|interjection|preposition|adverb|0|than joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Choose the correct conjunction: "He speaks ___ he knows everything."|as|as if|if|so|1|as if is the correct conjunction in this sentence.
+Class 9 English|Parts of Speech|Conjunctions|In "He speaks as if he knows everything.", the word "as if" is a:|adverb|preposition|conjunction|interjection|2|as if joins words or clauses, so it is a conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Which of the following is a coordinating conjunction?|because|although|and|since|2|And joins words or clauses of equal rank, so it is a coordinating conjunction.
+Class 9 English|Parts of Speech|Conjunctions|Which of the following is a subordinating conjunction?|because|or|and|but|0|Because joins a subordinate clause to a main clause.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses joy?|Alas!|Hush!|Oh!|Hurrah!|3|Hurrah! is used to express joy.
+Class 9 English|Parts of Speech|Interjections|In "Hurrah! We have won the match", the word "Hurrah!" is an:|interjection|adverb|conjunction|adjective|0|Hurrah! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Choose the correct interjection: "___! I have lost my purse."|Bravo!|Alas!|Wow!|Hurrah!|1|Alas expresses sorrow at losing the purse.
+Class 9 English|Parts of Speech|Interjections|Choose the correct interjection: "___! We have won the match."|Alas!|Hush!|Hurrah!|Ouch!|2|Hurrah expresses joy at winning the match.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses sorrow?|Hurrah!|Hush!|Alas!|Oh!|2|Alas! is used to express sorrow.
+Class 9 English|Parts of Speech|Interjections|In "Alas! We have won the match", the word "Alas!" is an:|adjective|adverb|conjunction|interjection|3|Alas! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses praise?|Oh!|Bravo!|Alas!|Hush!|1|Bravo! is used to express praise.
+Class 9 English|Parts of Speech|Interjections|In "Bravo! We have won the match", the word "Bravo!" is an:|interjection|adjective|adverb|conjunction|0|Bravo! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses surprise?|Hush!|Bravo!|Alas!|Oh!|3|Oh! is used to express surprise.
+Class 9 English|Parts of Speech|Interjections|In "Oh! We have won the match", the word "Oh!" is an:|adjective|interjection|conjunction|adverb|1|Oh! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses silence?|Ouch!|Oh!|Hush!|Alas!|2|Hush! is used to express silence.
+Class 9 English|Parts of Speech|Interjections|In "Hush! We have won the match", the word "Hush!" is an:|adjective|adverb|conjunction|interjection|3|Hush! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|In "Ah! We have won the match", the word "Ah!" is an:|interjection|adjective|adverb|conjunction|0|Ah! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses pain?|Ouch!|Hush!|Oh!|Alas!|0|Ouch! is used to express pain.
+Class 9 English|Parts of Speech|Interjections|In "Ouch! We have won the match", the word "Ouch!" is an:|interjection|adverb|conjunction|adjective|0|Ouch! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses wonder?|Alas!|Oh!|Wow!|Hush!|2|Wow! is used to express wonder.
+Class 9 English|Parts of Speech|Interjections|In "Wow! We have won the match", the word "Wow!" is an:|interjection|adverb|conjunction|adjective|0|Wow! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses greeting?|Oh!|Alas!|Hello!|Hush!|2|Hello! is used to express greeting.
+Class 9 English|Parts of Speech|Interjections|In "Hello! We have won the match", the word "Hello!" is an:|adverb|conjunction|interjection|adjective|2|Hello! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|Which interjection expresses disgust?|Shame!|Hush!|Alas!|Oh!|0|Shame! is used to express disgust.
+Class 9 English|Parts of Speech|Interjections|In "Shame! We have won the match", the word "Shame!" is an:|conjunction|adjective|interjection|adverb|2|Shame! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|In "Well done! We have won the match", the word "Well done!" is an:|conjunction|adverb|adjective|interjection|3|Well done! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|In "Good heavens! We have won the match", the word "Good heavens!" is an:|conjunction|adverb|adjective|interjection|3|Good heavens! expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Interjections|An interjection is a word that expresses:|a place|an action|a quality|a sudden feeling|3|Interjections express sudden feelings like joy, sorrow or surprise.
+Class 9 English|Parts of Speech|Interjections|Which sentence begins with an interjection?|She gave me a flower.|I like flowers.|The flower is beautiful.|Oh! What a beautiful flower.|3|Oh expresses a sudden feeling, so it is an interjection.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ sun rises in the east."|No article|A|The|An|2|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The sun rises in the east.", the word "The" is a:|pronoun|adverb|adjective|determiner|3|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "She is ___ honest girl."|no article|the|a|an|3|an is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "She is an honest girl.", the word "an" is a:|determiner|pronoun|adjective|adverb|0|an comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He bought ___ umbrella."|a|no article|an|the|2|an is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He bought an umbrella.", the word "an" is a:|adverb|adjective|determiner|pronoun|2|an comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ Ganges is a holy river."|An|The|No article|A|1|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The Ganges is a holy river.", the word "The" is a:|pronoun|adjective|adverb|determiner|3|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He is ___ best student in the class."|an|a|the|no article|2|the is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He is the best student in the class.", the word "the" is a:|determiner|adjective|pronoun|adverb|0|the comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "I saw ___ owl in the tree."|the|no article|a|an|3|an is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "I saw an owl in the tree.", the word "an" is a:|pronoun|adjective|determiner|adverb|2|an comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ earth moves round the sun."|No article|A|The|An|2|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The earth moves round the sun.", the word "The" is a:|determiner|adjective|adverb|pronoun|0|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "She ate ___ apple."|an|a|the|no article|0|an is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "She ate an apple.", the word "an" is a:|adjective|pronoun|determiner|adverb|2|an comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He is ___ M.A. in English."|no article|the|a|an|3|an is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He is an M.A. in English.", the word "an" is a:|determiner|adjective|pronoun|adverb|0|an comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ Himalayas are in the north."|A|The|No article|An|1|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The Himalayas are in the north.", the word "The" is a:|determiner|adverb|adjective|pronoun|0|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "I need ___ pen to write."|an|no article|a|the|2|a is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "I need a pen to write.", the word "a" is a:|adjective|pronoun|adverb|determiner|3|a comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "She is ___ university student."|a|an|the|no article|0|a is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "She is a university student.", the word "a" is a:|adverb|pronoun|adjective|determiner|3|a comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ Quaid-e-Azam was the founder of Pakistan."|The|An|A|No article|0|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The Quaid-e-Azam was the founder of Pakistan.", the word "The" is a:|adjective|adverb|determiner|pronoun|2|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He gave me ___ one-rupee note."|a|no article|an|the|0|a is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He gave me a one-rupee note.", the word "a" is a:|pronoun|determiner|adjective|adverb|1|a comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ honesty is the best policy."|The|No article|An|A|1|No article is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "No article honesty is the best policy.", the word "No article" is a:|pronoun|adjective|determiner|adverb|2|No article comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He plays ___ cricket."|The|An|No article|A|2|No article is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He plays No article cricket.", the word "No article" is a:|adjective|adverb|determiner|pronoun|2|No article comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "She goes to school ___ foot."|in|on|by|at|1|on is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "She goes to school on foot.", the word "on" is a:|determiner|pronoun|adjective|adverb|0|on comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ water is essential for life."|An|A|The|No article|3|No article is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "No article water is essential for life.", the word "No article" is a:|determiner|pronoun|adverb|adjective|0|No article comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "I have ___ few friends here."|no article|the|a|an|2|a is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "I have a few friends here.", the word "a" is a:|determiner|adverb|pronoun|adjective|0|a comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "There is ___ milk in the jug."|some|few|any|many|0|some is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "There is some milk in the jug.", the word "some" is a:|determiner|pronoun|adjective|adverb|0|some comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He has ___ money."|several|much|few|many|1|much is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He has much money.", the word "much" is a:|pronoun|determiner|adjective|adverb|1|much comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "There are ___ books on the table."|a little|little|many|much|2|many is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "There are many books on the table.", the word "many" is a:|pronoun|adjective|adverb|determiner|3|many comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ of the boys was present."|Some|All|Every|Each|3|Each is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "Each of the boys was present.", the word "Each" is a:|adverb|adjective|pronoun|determiner|3|Each comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "I have ___ time to finish this."|many|few|little|several|2|little is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "I have little time to finish this.", the word "little" is a:|determiner|pronoun|adjective|adverb|0|little comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ student must work hard."|Every|Each|Some|All|0|Every is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "Every student must work hard.", the word "Every" is a:|determiner|adjective|pronoun|adverb|0|Every comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "He has ___ friends in this city."|much|few|a little|little|1|few is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "He has few friends in this city.", the word "few" is a:|determiner|pronoun|adverb|adjective|0|few comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "Give me ___ water, please."|some|few|many|any|0|some is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "Give me some water, please.", the word "some" is a:|pronoun|adverb|determiner|adjective|2|some comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "Is there ___ milk left?"|any|some|many|much|0|any is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "Is there any milk left?", the word "any" is a:|pronoun|determiner|adverb|adjective|1|any comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "___ book on the table is mine."|An|No article|A|The|3|The is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "The book on the table is mine.", the word "The" is a:|determiner|adjective|pronoun|adverb|0|The comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|Choose the correct article or determiner: "She is ___ only daughter of her parents."|the|an|a|no article|0|the is correct in this sentence.
+Class 9 English|Parts of Speech|Articles and Determiners|In "She is the only daughter of her parents.", the word "the" is a:|adjective|determiner|adverb|pronoun|1|the comes before a noun and limits its meaning, so it is a determiner.
+Class 9 English|Parts of Speech|Articles and Determiners|We use "an" before a word that begins with:|a consonant sound|a capital letter|a silent letter|a vowel sound|3|An is used before words beginning with a vowel sound, like an hour or an apple.
+Class 9 English|Parts of Speech|Articles and Determiners|"The" is a:|demonstrative pronoun|indefinite article|possessive adjective|definite article|3|The is the definite article because it points to a particular person or thing.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "The sun rises in the east.", the sentence is:|interrogative|declarative|exclamatory|imperative|1|This sentence is declarative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|Choose the declarative sentence:|Go home.|The sun rises in the east.|What is this?|How nice!|1|The sun rises in the east. is a declarative sentence.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "What is your name?", the sentence is:|imperative|declarative|interrogative|exclamatory|2|This sentence is interrogative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|Choose the interrogative sentence:|What is this?|Go home.|She is a girl.|What is your name?|3|What is your name? is a interrogative sentence.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Please sit down.", the sentence is:|exclamatory|declarative|imperative|interrogative|2|This sentence is imperative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|Choose the imperative sentence:|Go home.|She is a girl.|Please sit down.|What is this?|2|Please sit down. is a imperative sentence.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "What a lovely day it is!", the sentence is:|exclamatory|imperative|interrogative|declarative|0|This sentence is exclamatory in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|Choose the exclamatory sentence:|Go home.|What a lovely day it is!|What is this?|She is a girl.|1|What a lovely day it is! is a exclamatory sentence.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Open the door.", the sentence is:|exclamatory|declarative|interrogative|imperative|3|This sentence is imperative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "How beautiful the rose is!", the sentence is:|interrogative|exclamatory|declarative|imperative|1|This sentence is exclamatory in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "She is reading a book.", the sentence is:|imperative|declarative|exclamatory|interrogative|1|This sentence is declarative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Where do you live?", the sentence is:|declarative|interrogative|exclamatory|imperative|1|This sentence is interrogative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Do not make a noise.", the sentence is:|imperative|declarative|exclamatory|interrogative|0|This sentence is imperative in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Hurrah! We have won.", the sentence is:|imperative|exclamatory|declarative|interrogative|1|This sentence is exclamatory in kind.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "The boy is playing.", the subject is:|is|the|is playing.|The boy|3|The boy is what the sentence is about, so it is the subject.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "The boy is playing.", the predicate is:|is playing.|The boy|the|is|0|is playing. says something about the subject, so it is the predicate.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Birds fly in the sky.", the subject is:|fly in the sky.|is|the|Birds|3|Birds is what the sentence is about, so it is the subject.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "Birds fly in the sky.", the predicate is:|is|the|Birds|fly in the sky.|3|fly in the sky. says something about the subject, so it is the predicate.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "She sings sweetly.", the subject is:|is|sings sweetly.|the|She|3|She is what the sentence is about, so it is the subject.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "She sings sweetly.", the predicate is:|She|is|sings sweetly.|the|2|sings sweetly. says something about the subject, so it is the predicate.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "The old man walks slowly.", the subject is:|is|The old man|walks slowly.|the|1|The old man is what the sentence is about, so it is the subject.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "The old man walks slowly.", the predicate is:|walks slowly.|is|The old man|the|0|walks slowly. says something about the subject, so it is the predicate.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "My friend lives in Karachi.", the subject is:|is|lives in Karachi.|the|My friend|3|My friend is what the sentence is about, so it is the subject.
+Class 9 English|Parts of Speech|Sentences and Phrases|In "My friend lives in Karachi.", the predicate is:|the|My friend|lives in Karachi.|is|2|lives in Karachi. says something about the subject, so it is the predicate.
+Class 9 English|Parts of Speech|Sentences and Phrases|A group of words that makes complete sense is called a:|clause|sentence|word|phrase|1|A sentence has a subject and a predicate and makes complete sense.
+Class 9 English|Parts of Speech|Sentences and Phrases|A group of words without a subject and a verb is called a:|paragraph|clause|phrase|sentence|2|A phrase has no subject and verb of its own.
+Class 9 English|Parts of Speech|Sentences and Phrases|Which of the following is a phrase?|She is reading.|They play well.|He went home.|in the morning|3|In the morning has no subject and verb, so it is a phrase.
+Class 9 English|Parts of Speech|Sentences and Phrases|A clause must contain:|only a preposition|a subject and a verb|only a noun|only an adjective|1|A clause is a group of words with its own subject and verb.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "box".|babies|boxes|watches|cities|1|The plural of box is boxes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "boxes".|city|baby|box|watch|2|boxes is the plural of box.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "watch".|babies|cities|watches|boxes|2|The plural of watch is watches.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "watches".|box|watch|baby|city|1|watches is the plural of watch.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "baby".|watches|boxes|babies|cities|2|The plural of baby is babies.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "babies".|baby|watch|city|box|0|babies is the plural of baby.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "city".|watches|babies|cities|boxes|2|The plural of city is cities.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "cities".|city|baby|watch|box|0|cities is the plural of city.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "knife".|boxes|babies|watches|knives|3|The plural of knife is knives.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "knives".|knife|watch|box|baby|0|knives is the plural of knife.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "leaf".|watches|babies|boxes|leaves|3|The plural of leaf is leaves.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "leaves".|watch|box|leaf|baby|2|leaves is the plural of leaf.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "wife".|watches|babies|boxes|wives|3|The plural of wife is wives.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "wives".|watch|box|wife|baby|2|wives is the plural of wife.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "potato".|babies|watches|potatoes|boxes|2|The plural of potato is potatoes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "potatoes".|box|potato|watch|baby|1|potatoes is the plural of potato.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "hero".|babies|watches|heroes|boxes|2|The plural of hero is heroes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "heroes".|watch|box|baby|hero|3|heroes is the plural of hero.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "church".|watches|boxes|churches|babies|2|The plural of church is churches.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "churches".|watch|box|baby|church|3|churches is the plural of church.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "dish".|babies|watches|boxes|dishes|3|The plural of dish is dishes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "dishes".|dish|baby|watch|box|0|dishes is the plural of dish.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "class".|babies|watches|classes|boxes|2|The plural of class is classes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "classes".|class|watch|box|baby|0|classes is the plural of class.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "man".|men|watches|babies|boxes|0|The plural of man is men.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "men".|box|watch|baby|man|3|men is the plural of man.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "woman".|boxes|watches|women|babies|2|The plural of woman is women.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "women".|watch|box|baby|woman|3|women is the plural of woman.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "foot".|watches|babies|feet|boxes|2|The plural of foot is feet.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "feet".|watch|baby|foot|box|2|feet is the plural of foot.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "tooth".|watches|boxes|teeth|babies|2|The plural of tooth is teeth.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "teeth".|watch|baby|box|tooth|3|teeth is the plural of tooth.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "mouse".|babies|boxes|watches|mice|3|The plural of mouse is mice.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "mice".|box|baby|watch|mouse|3|mice is the plural of mouse.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "goose".|babies|boxes|geese|watches|2|The plural of goose is geese.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "geese".|goose|watch|box|baby|0|geese is the plural of goose.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "child".|children|watches|boxes|babies|0|The plural of child is children.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "children".|box|watch|baby|child|3|children is the plural of child.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "person".|people|boxes|babies|watches|0|The plural of person is people.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "people".|watch|box|person|baby|2|people is the plural of person.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "sheep".|sheep|babies|watches|boxes|0|The plural of sheep is sheep.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "sheep".|baby|box|watch|sheep|3|sheep is the plural of sheep.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "deer".|babies|deer|watches|boxes|1|The plural of deer is deer.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "deer".|deer|watch|box|baby|0|deer is the plural of deer.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "ox".|babies|watches|boxes|oxen|3|The plural of ox is oxen.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "oxen".|baby|box|ox|watch|2|oxen is the plural of ox.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "phenomenon".|babies|phenomena|boxes|watches|1|The plural of phenomenon is phenomena.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "phenomena".|phenomenon|baby|box|watch|0|phenomena is the plural of phenomenon.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "criterion".|boxes|criteria|watches|babies|1|The plural of criterion is criteria.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "criteria".|criterion|baby|box|watch|0|criteria is the plural of criterion.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "analysis".|analyses|watches|babies|boxes|0|The plural of analysis is analyses.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "analyses".|watch|analysis|baby|box|1|analyses is the plural of analysis.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "thesis".|theses|boxes|babies|watches|0|The plural of thesis is theses.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "theses".|baby|thesis|watch|box|1|theses is the plural of thesis.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "tomato".|tomatoes|boxes|babies|watches|0|The plural of tomato is tomatoes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "tomatoes".|tomato|watch|baby|box|0|tomatoes is the plural of tomato.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "mango".|boxes|watches|mangoes|babies|2|The plural of mango is mangoes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "mangoes".|watch|baby|mango|box|2|mangoes is the plural of mango.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "echo".|echoes|babies|watches|boxes|0|The plural of echo is echoes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "echoes".|echo|watch|baby|box|0|echoes is the plural of echo.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "story".|stories|boxes|watches|babies|0|The plural of story is stories.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "stories".|baby|story|watch|box|1|stories is the plural of story.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "lady".|watches|babies|boxes|ladies|3|The plural of lady is ladies.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "ladies".|watch|box|baby|lady|3|ladies is the plural of lady.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "army".|armies|babies|boxes|watches|0|The plural of army is armies.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "armies".|watch|baby|army|box|2|armies is the plural of army.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "bus".|watches|boxes|buses|babies|2|The plural of bus is buses.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "buses".|watch|bus|box|baby|1|buses is the plural of bus.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "glass".|glasses|watches|babies|boxes|0|The plural of glass is glasses.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "glasses".|box|glass|watch|baby|1|glasses is the plural of glass.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "branch".|babies|branches|boxes|watches|1|The plural of branch is branches.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "branches".|branch|baby|box|watch|0|branches is the plural of branch.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "fox".|foxes|watches|babies|boxes|0|The plural of fox is foxes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "foxes".|baby|watch|fox|box|2|foxes is the plural of fox.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "volcano".|boxes|volcanoes|watches|babies|1|The plural of volcano is volcanoes.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "volcanoes".|baby|watch|box|volcano|3|volcanoes is the plural of volcano.
+Class 9 English|Parts of Speech|Nouns|Choose the plural form of "crisis".|watches|babies|boxes|crises|3|The plural of crisis is crises.
+Class 9 English|Parts of Speech|Nouns|Choose the singular form of "crises".|box|crisis|baby|watch|1|crises is the plural of crisis.
+Class 9 English|Parts of Speech|Nouns|A group of sheep is called a:|flock|pack|herd|swarm|0|A group of sheep is called a flock.
+Class 9 English|Parts of Speech|Nouns|A group of cattle is called a:|pack|swarm|herd|flock|2|A group of cattle is called a herd.
+Class 9 English|Parts of Speech|Nouns|A group of bees is called a:|flock|herd|swarm|pack|2|A group of bees is called a swarm.
+Class 9 English|Parts of Speech|Nouns|A group of wolves is called a:|flock|pack|swarm|herd|1|A group of wolves is called a pack.
+Class 9 English|Parts of Speech|Nouns|A group of players is called a:|swarm|flock|team|herd|2|A group of players is called a team.
+Class 9 English|Parts of Speech|Nouns|A group of ships is called a:|swarm|flock|herd|fleet|3|A group of ships is called a fleet.
+Class 9 English|Parts of Speech|Nouns|A group of keys is called a:|swarm|herd|bunch|flock|2|A group of keys is called a bunch.
+Class 9 English|Parts of Speech|Nouns|A group of singers is called a:|herd|flock|choir|swarm|2|A group of singers is called a choir.
+Class 9 English|Parts of Speech|Nouns|A group of judges is called a:|jury|flock|swarm|herd|0|A group of judges is called a jury.
+Class 9 English|Parts of Speech|Nouns|A group of lions is called a:|flock|swarm|herd|pride|3|A group of lions is called a pride.
+Class 9 English|Parts of Speech|Nouns|A group of fish is called a:|school|swarm|herd|flock|0|A group of fish is called a school.
+Class 9 English|Parts of Speech|Nouns|A group of monkeys is called a:|flock|swarm|herd|troop|3|A group of monkeys is called a troop.
+Class 9 English|Parts of Speech|Nouns|A group of books is called a:|swarm|herd|library|flock|2|A group of books is called a library.
+Class 9 English|Parts of Speech|Nouns|A group of trees is called a:|herd|flock|swarm|forest|3|A group of trees is called a forest.
+Class 9 English|Parts of Speech|Nouns|A group of people is called a:|herd|crowd|swarm|flock|1|A group of people is called a crowd.
+Class 9 English|Parts of Speech|Nouns|A group of thieves is called a:|herd|gang|swarm|flock|1|A group of thieves is called a gang.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: honesty, table, river, pencil?|honesty|table|pencil|river|0|Honesty names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: kindness, table, river, pencil?|river|kindness|pencil|table|1|Kindness names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: courage, table, river, pencil?|river|table|pencil|courage|3|Courage names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: wisdom, table, river, pencil?|river|table|pencil|wisdom|3|Wisdom names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: truth, table, river, pencil?|river|table|pencil|truth|3|Truth names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: beauty, table, river, pencil?|table|river|pencil|beauty|3|Beauty names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: freedom, table, river, pencil?|freedom|river|table|pencil|0|Freedom names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: justice, table, river, pencil?|table|justice|pencil|river|1|Justice names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: patience, table, river, pencil?|river|table|patience|pencil|2|Patience names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: love, table, river, pencil?|pencil|river|love|table|2|Love names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: anger, table, river, pencil?|anger|table|pencil|river|0|Anger names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: happiness, table, river, pencil?|pencil|table|happiness|river|2|Happiness names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: bravery, table, river, pencil?|table|river|bravery|pencil|2|Bravery names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: faith, table, river, pencil?|pencil|table|faith|river|2|Faith names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: hope, table, river, pencil?|hope|table|pencil|river|0|Hope names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|Which word in this set is an abstract noun: peace, table, river, pencil?|pencil|river|table|peace|3|Peace names a quality or idea that cannot be touched.
+Class 9 English|Parts of Speech|Nouns|The word "honesty" names a quality, so it is a:|material noun|abstract noun|collective noun|proper noun|1|Honesty is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "kindness" names a quality, so it is a:|material noun|collective noun|proper noun|abstract noun|3|Kindness is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "courage" names a quality, so it is a:|proper noun|abstract noun|collective noun|material noun|1|Courage is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "wisdom" names a quality, so it is a:|abstract noun|material noun|collective noun|proper noun|0|Wisdom is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "truth" names a quality, so it is a:|proper noun|collective noun|material noun|abstract noun|3|Truth is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "beauty" names a quality, so it is a:|proper noun|material noun|abstract noun|collective noun|2|Beauty is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "freedom" names a quality, so it is a:|proper noun|collective noun|abstract noun|material noun|2|Freedom is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "justice" names a quality, so it is a:|material noun|collective noun|abstract noun|proper noun|2|Justice is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "patience" names a quality, so it is a:|material noun|proper noun|abstract noun|collective noun|2|Patience is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "love" names a quality, so it is a:|abstract noun|material noun|collective noun|proper noun|0|Love is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "anger" names a quality, so it is a:|material noun|collective noun|abstract noun|proper noun|2|Anger is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "happiness" names a quality, so it is a:|collective noun|abstract noun|proper noun|material noun|1|Happiness is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "bravery" names a quality, so it is a:|material noun|abstract noun|collective noun|proper noun|1|Bravery is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "faith" names a quality, so it is a:|material noun|abstract noun|proper noun|collective noun|1|Faith is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "hope" names a quality, so it is a:|proper noun|abstract noun|collective noun|material noun|1|Hope is an abstract noun.
+Class 9 English|Parts of Speech|Nouns|The word "peace" names a quality, so it is a:|proper noun|abstract noun|material noun|collective noun|1|Peace is an abstract noun.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is knocking at the door."|Who|Which|Whose|Whom|0|Who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The prize was given to ___."|she|me|we|I|1|me is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "She did the homework ___."|her|herself|hers|she|1|herself is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ pen is this?"|Whom|Which|Whose|Who|2|Whose is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "They invited ___ to the party."|our|ours|us|we|2|us is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "I will do it ___."|mine|myself|my|me|1|myself is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The cat licked ___ paws."|itself|it's|its|it|2|its is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of you is the captain?"|Whom|Which|Who|Whose|1|Which is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "He is a friend of ___."|mine|my|I|me|0|mine is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "We saw ___ at the fair."|theirs|them|they|their|1|them is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The book ___ you gave me is useful."|who|whose|whom|which|3|which is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ wants to come with me?"|Whose|Which|Whom|Who|3|Who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "She gave ___ a gift."|he|himself|him|his|2|him is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "This house is ___."|our|we|ours|us|2|ours is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ are playing in the garden?"|Which|Whom|Who|Whose|2|Who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The teacher asked ___ to sit down."|them|theirs|their|they|0|them is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "I know the boy ___ won the race."|whose|whom|which|who|3|who is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is your favourite subject?"|Whom|Who|Which|Whose|2|Which is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "He hurt ___ while playing."|he|him|himself|his|2|himself is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "Between you and ___, I do not like it."|we|I|she|me|3|me is the correct pronoun for this sentence.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "somebody" is:|reflexive pronoun|demonstrative pronoun|indefinite pronoun|personal pronoun|2|Somebody does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "anyone" is:|demonstrative pronoun|personal pronoun|indefinite pronoun|reflexive pronoun|2|Anyone does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "everybody" is:|reflexive pronoun|indefinite pronoun|personal pronoun|demonstrative pronoun|1|Everybody does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "nobody" is:|reflexive pronoun|demonstrative pronoun|indefinite pronoun|personal pronoun|2|Nobody does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "someone" is:|personal pronoun|demonstrative pronoun|reflexive pronoun|indefinite pronoun|3|Someone does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "nothing" is:|indefinite pronoun|demonstrative pronoun|reflexive pronoun|personal pronoun|0|Nothing does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "everything" is:|personal pronoun|reflexive pronoun|demonstrative pronoun|indefinite pronoun|3|Everything does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Pronouns|In the sentence "___ came to the meeting", the pronoun "anybody" is:|demonstrative pronoun|personal pronoun|indefinite pronoun|reflexive pronoun|2|Anybody does not point to any particular person, so it is indefinite.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: go)|saw|ate|wrote|went|3|The past tense of go is went, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: eat)|ate|wrote|went|saw|0|The past tense of eat is ate, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: write)|wrote|saw|went|ate|0|The past tense of write is wrote, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: see)|ate|wrote|went|saw|3|The past tense of see is saw, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: take)|went|ate|wrote|took|3|The past tense of take is took, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: give)|wrote|gave|went|ate|1|The past tense of give is gave, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: speak)|wrote|spoke|went|ate|1|The past tense of speak is spoke, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: break)|broke|ate|wrote|went|0|The past tense of break is broke, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: choose)|wrote|went|ate|chose|3|The past tense of choose is chose, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: drive)|ate|wrote|went|drove|3|The past tense of drive is drove, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: fall)|wrote|ate|went|fell|3|The past tense of fall is fell, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: forget)|forgot|ate|went|wrote|0|The past tense of forget is forgot, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: swim)|wrote|swam|ate|went|1|The past tense of swim is swam, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: sing)|wrote|sang|went|ate|1|The past tense of sing is sang, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: begin)|wrote|went|ate|began|3|The past tense of begin is began, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: drink)|drank|went|ate|wrote|0|The past tense of drink is drank, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: ring)|went|rang|wrote|ate|1|The past tense of ring is rang, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: steal)|went|ate|wrote|stole|3|The past tense of steal is stole, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: wear)|ate|wore|wrote|went|1|The past tense of wear is wore, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: tear)|went|tore|ate|wrote|1|The past tense of tear is tore, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: buy)|ate|went|wrote|bought|3|The past tense of buy is bought, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: bring)|wrote|ate|brought|went|2|The past tense of bring is brought, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: catch)|wrote|ate|went|caught|3|The past tense of catch is caught, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: teach)|ate|wrote|taught|went|2|The past tense of teach is taught, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: think)|thought|wrote|ate|went|0|The past tense of think is thought, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: sell)|ate|wrote|went|sold|3|The past tense of sell is sold, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: tell)|ate|told|went|wrote|1|The past tense of tell is told, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: find)|wrote|ate|went|found|3|The past tense of find is found, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: win)|went|won|wrote|ate|1|The past tense of win is won, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: run)|went|ran|wrote|ate|1|The past tense of run is ran, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: come)|went|wrote|ate|came|3|The past tense of come is came, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: grow)|grew|wrote|went|ate|0|The past tense of grow is grew, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: know)|knew|ate|wrote|went|0|The past tense of know is knew, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: fly)|flew|wrote|ate|went|0|The past tense of fly is flew, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: hide)|hid|ate|went|wrote|0|The past tense of hide is hid, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: rise)|rose|ate|wrote|went|0|The past tense of rise is rose, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: shake)|ate|wrote|shook|went|2|The past tense of shake is shook, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: wake)|wrote|woke|ate|went|1|The past tense of wake is woke, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|Yesterday he ___ to school late. (verb: blow)|went|blew|wrote|ate|1|The past tense of blow is blew, and yesterday needs the past tense.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: go)|gone|seen|written|eaten|0|After has, we use the past participle gone of go.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: eat)|seen|eaten|written|gone|1|After has, we use the past participle eaten of eat.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: write)|written|gone|seen|eaten|0|After has, we use the past participle written of write.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: see)|eaten|gone|written|seen|3|After has, we use the past participle seen of see.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: take)|written|eaten|gone|taken|3|After has, we use the past participle taken of take.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: give)|gone|eaten|written|given|3|After has, we use the past participle given of give.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: speak)|written|eaten|spoken|gone|2|After has, we use the past participle spoken of speak.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: break)|gone|written|broken|eaten|2|After has, we use the past participle broken of break.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: choose)|chosen|written|eaten|gone|0|After has, we use the past participle chosen of choose.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: drive)|gone|written|driven|eaten|2|After has, we use the past participle driven of drive.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: fall)|gone|written|eaten|fallen|3|After has, we use the past participle fallen of fall.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: forget)|gone|written|forgotten|eaten|2|After has, we use the past participle forgotten of forget.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: swim)|swum|written|gone|eaten|0|After has, we use the past participle swum of swim.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: sing)|written|eaten|gone|sung|3|After has, we use the past participle sung of sing.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: begin)|begun|gone|eaten|written|0|After has, we use the past participle begun of begin.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: drink)|eaten|drunk|written|gone|1|After has, we use the past participle drunk of drink.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: ring)|written|gone|eaten|rung|3|After has, we use the past participle rung of ring.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: steal)|eaten|written|stolen|gone|2|After has, we use the past participle stolen of steal.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: wear)|eaten|gone|worn|written|2|After has, we use the past participle worn of wear.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: tear)|torn|written|eaten|gone|0|After has, we use the past participle torn of tear.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: buy)|eaten|gone|written|bought|3|After has, we use the past participle bought of buy.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: bring)|eaten|written|brought|gone|2|After has, we use the past participle brought of bring.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: catch)|eaten|gone|written|caught|3|After has, we use the past participle caught of catch.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: teach)|written|taught|gone|eaten|1|After has, we use the past participle taught of teach.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: think)|gone|thought|written|eaten|1|After has, we use the past participle thought of think.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: sell)|written|gone|sold|eaten|2|After has, we use the past participle sold of sell.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: tell)|gone|eaten|told|written|2|After has, we use the past participle told of tell.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: find)|gone|eaten|written|found|3|After has, we use the past participle found of find.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: win)|won|eaten|gone|written|0|After has, we use the past participle won of win.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: run)|run|eaten|gone|written|0|After has, we use the past participle run of run.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: come)|gone|written|come|eaten|2|After has, we use the past participle come of come.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: grow)|gone|written|grown|eaten|2|After has, we use the past participle grown of grow.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: know)|gone|known|written|eaten|1|After has, we use the past participle known of know.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: fly)|written|eaten|gone|flown|3|After has, we use the past participle flown of fly.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: hide)|gone|hidden|written|eaten|1|After has, we use the past participle hidden of hide.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: rise)|written|gone|eaten|risen|3|After has, we use the past participle risen of rise.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: shake)|written|shaken|gone|eaten|1|After has, we use the past participle shaken of shake.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: wake)|written|woken|eaten|gone|1|After has, we use the past participle woken of wake.
+Class 9 English|Parts of Speech|Verbs|He has ___ his homework already. (verb: blow)|gone|blown|written|eaten|1|After has, we use the past participle blown of blow.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: tall)|bigger|happier|taller|hotter|2|A comparison of two people needs the comparative form taller.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: big)|taller|bigger|hotter|happier|1|A comparison of two people needs the comparative form bigger.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: hot)|hotter|happier|taller|bigger|0|A comparison of two people needs the comparative form hotter.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: happy)|bigger|taller|happier|hotter|2|A comparison of two people needs the comparative form happier.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: easy)|bigger|hotter|taller|easier|3|A comparison of two people needs the comparative form easier.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: brave)|taller|braver|bigger|hotter|1|A comparison of two people needs the comparative form braver.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: thin)|bigger|thinner|taller|hotter|1|A comparison of two people needs the comparative form thinner.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: sad)|bigger|taller|hotter|sadder|3|A comparison of two people needs the comparative form sadder.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: wise)|bigger|hotter|taller|wiser|3|A comparison of two people needs the comparative form wiser.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: large)|taller|larger|hotter|bigger|1|A comparison of two people needs the comparative form larger.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: nice)|taller|bigger|hotter|nicer|3|A comparison of two people needs the comparative form nicer.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: old)|bigger|hotter|taller|older|3|A comparison of two people needs the comparative form older.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: rich)|bigger|richer|taller|hotter|1|A comparison of two people needs the comparative form richer.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: poor)|hotter|poorer|bigger|taller|1|A comparison of two people needs the comparative form poorer.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: fast)|bigger|hotter|faster|taller|2|A comparison of two people needs the comparative form faster.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: strong)|bigger|hotter|stronger|taller|2|A comparison of two people needs the comparative form stronger.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: long)|taller|longer|hotter|bigger|1|A comparison of two people needs the comparative form longer.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: high)|bigger|hotter|taller|higher|3|A comparison of two people needs the comparative form higher.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: deep)|taller|hotter|bigger|deeper|3|A comparison of two people needs the comparative form deeper.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: bright)|brighter|bigger|taller|hotter|0|A comparison of two people needs the comparative form brighter.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: cold)|colder|bigger|hotter|taller|0|A comparison of two people needs the comparative form colder.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: hard)|hotter|harder|bigger|taller|1|A comparison of two people needs the comparative form harder.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: sweet)|sweeter|taller|hotter|bigger|0|A comparison of two people needs the comparative form sweeter.
+Class 9 English|Parts of Speech|Adjectives|Ali is ___ than Ahmed. (adjective: kind)|kinder|hotter|bigger|taller|0|A comparison of two people needs the comparative form kinder.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: tall)|happiest|biggest|tallest|hottest|2|Comparing one with all others needs the superlative form tallest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: big)|hottest|tallest|biggest|happiest|2|Comparing one with all others needs the superlative form biggest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: hot)|hottest|tallest|biggest|happiest|0|Comparing one with all others needs the superlative form hottest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: happy)|hottest|happiest|tallest|biggest|1|Comparing one with all others needs the superlative form happiest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: easy)|biggest|hottest|easiest|tallest|2|Comparing one with all others needs the superlative form easiest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: brave)|hottest|biggest|bravest|tallest|2|Comparing one with all others needs the superlative form bravest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: thin)|hottest|thinnest|biggest|tallest|1|Comparing one with all others needs the superlative form thinnest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: sad)|saddest|hottest|tallest|biggest|0|Comparing one with all others needs the superlative form saddest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: wise)|wisest|biggest|tallest|hottest|0|Comparing one with all others needs the superlative form wisest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: large)|largest|biggest|hottest|tallest|0|Comparing one with all others needs the superlative form largest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: nice)|hottest|biggest|nicest|tallest|2|Comparing one with all others needs the superlative form nicest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: old)|oldest|biggest|tallest|hottest|0|Comparing one with all others needs the superlative form oldest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: rich)|richest|tallest|biggest|hottest|0|Comparing one with all others needs the superlative form richest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: poor)|biggest|poorest|hottest|tallest|1|Comparing one with all others needs the superlative form poorest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: fast)|hottest|tallest|biggest|fastest|3|Comparing one with all others needs the superlative form fastest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: strong)|biggest|strongest|hottest|tallest|1|Comparing one with all others needs the superlative form strongest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: long)|hottest|tallest|biggest|longest|3|Comparing one with all others needs the superlative form longest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: high)|highest|hottest|tallest|biggest|0|Comparing one with all others needs the superlative form highest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: deep)|tallest|hottest|deepest|biggest|2|Comparing one with all others needs the superlative form deepest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: bright)|tallest|biggest|hottest|brightest|3|Comparing one with all others needs the superlative form brightest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: cold)|tallest|biggest|coldest|hottest|2|Comparing one with all others needs the superlative form coldest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: hard)|biggest|tallest|hardest|hottest|2|Comparing one with all others needs the superlative form hardest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: sweet)|tallest|biggest|hottest|sweetest|3|Comparing one with all others needs the superlative form sweetest.
+Class 9 English|Parts of Speech|Adjectives|Ali is the ___ boy in the class. (adjective: kind)|biggest|tallest|hottest|kindest|3|Comparing one with all others needs the superlative form kindest.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: slow)|carefully|quickly|slowly|bravely|2|The adverb form of slow is slowly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "slow".|carefully|slowly|quickly|bravely|1|Adding -ly to slow gives the adverb slowly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: quick)|quickly|bravely|carefully|slowly|0|The adverb form of quick is quickly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "quick".|quickly|carefully|slowly|bravely|0|Adding -ly to quick gives the adverb quickly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: careful)|bravely|carefully|quickly|slowly|1|The adverb form of careful is carefully.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "careful".|carefully|slowly|quickly|bravely|0|Adding -ly to careful gives the adverb carefully.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: brave)|bravely|quickly|carefully|slowly|0|The adverb form of brave is bravely.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "brave".|quickly|slowly|bravely|carefully|2|Adding -ly to brave gives the adverb bravely.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: happy)|happily|slowly|quickly|carefully|0|The adverb form of happy is happily.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "happy".|happily|slowly|quickly|carefully|0|Adding -ly to happy gives the adverb happily.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: sad)|quickly|carefully|slowly|sadly|3|The adverb form of sad is sadly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "sad".|slowly|quickly|sadly|carefully|2|Adding -ly to sad gives the adverb sadly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: easy)|carefully|easily|slowly|quickly|1|The adverb form of easy is easily.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "easy".|easily|quickly|slowly|carefully|0|Adding -ly to easy gives the adverb easily.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: loud)|slowly|carefully|quickly|loudly|3|The adverb form of loud is loudly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "loud".|quickly|carefully|loudly|slowly|2|Adding -ly to loud gives the adverb loudly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: soft)|slowly|quickly|carefully|softly|3|The adverb form of soft is softly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "soft".|carefully|quickly|softly|slowly|2|Adding -ly to soft gives the adverb softly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: kind)|carefully|slowly|kindly|quickly|2|The adverb form of kind is kindly.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "kind".|slowly|quickly|carefully|kindly|3|Adding -ly to kind gives the adverb kindly.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: wise)|slowly|quickly|carefully|wisely|3|The adverb form of wise is wisely.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "wise".|carefully|quickly|wisely|slowly|2|Adding -ly to wise gives the adverb wisely.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: gentle)|gently|quickly|carefully|slowly|0|The adverb form of gentle is gently.
+Class 9 English|Parts of Speech|Adverbs|Choose the adverb formed from "gentle".|gently|quickly|slowly|carefully|0|Adding -ly to gentle gives the adverb gently.
+Class 9 English|Parts of Speech|Adverbs|She spoke ___ to the guests. (adjective: honest)|carefully|honestly|slowly|quickly|1|The adverb form of honest is honestly.

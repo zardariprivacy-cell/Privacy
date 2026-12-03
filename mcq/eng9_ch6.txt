@@ -1,0 +1,1000 @@
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "happy"?|unhappy|large|joyful|tiny|2|joyful means the same as happy.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "happy"?|joyful|tiny|unhappy|large|0|joyful is the synonym of happy.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "sad"?|tiny|large|joyful|unhappy|3|unhappy means the same as sad.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "sad"?|tiny|joyful|unhappy|large|2|unhappy is the synonym of sad.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "big"?|unhappy|large|joyful|tiny|1|large means the same as big.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "big"?|joyful|large|tiny|unhappy|1|large is the synonym of big.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "small"?|joyful|large|unhappy|tiny|3|tiny means the same as small.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "small"?|large|joyful|tiny|unhappy|2|tiny is the synonym of small.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "fast"?|unhappy|large|quick|joyful|2|quick means the same as fast.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "fast"?|quick|large|joyful|unhappy|0|quick is the synonym of fast.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "brave"?|courageous|unhappy|joyful|large|0|courageous means the same as brave.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "brave"?|courageous|large|unhappy|joyful|0|courageous is the synonym of brave.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "honest"?|unhappy|truthful|joyful|large|1|truthful means the same as honest.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "honest"?|large|unhappy|truthful|joyful|2|truthful is the synonym of honest.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "kind"?|large|gentle|joyful|unhappy|1|gentle means the same as kind.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "kind"?|unhappy|joyful|gentle|large|2|gentle is the synonym of kind.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "rich"?|unhappy|large|joyful|wealthy|3|wealthy means the same as rich.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "rich"?|large|unhappy|joyful|wealthy|3|wealthy is the synonym of rich.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "poor"?|unhappy|large|joyful|needy|3|needy means the same as poor.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "poor"?|large|joyful|unhappy|needy|3|needy is the synonym of poor.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "wise"?|large|joyful|intelligent|unhappy|2|intelligent means the same as wise.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "wise"?|intelligent|large|joyful|unhappy|0|intelligent is the synonym of wise.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "strong"?|large|unhappy|powerful|joyful|2|powerful means the same as strong.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "strong"?|unhappy|powerful|joyful|large|1|powerful is the synonym of strong.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "weak"?|feeble|joyful|large|unhappy|0|feeble means the same as weak.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "weak"?|unhappy|joyful|feeble|large|2|feeble is the synonym of weak.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "beautiful"?|pretty|large|unhappy|joyful|0|pretty means the same as beautiful.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "beautiful"?|pretty|large|unhappy|joyful|0|pretty is the synonym of beautiful.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "ugly"?|joyful|unhappy|hideous|large|2|hideous means the same as ugly.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "ugly"?|large|unhappy|hideous|joyful|2|hideous is the synonym of ugly.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "easy"?|large|joyful|unhappy|simple|3|simple means the same as easy.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "easy"?|large|simple|unhappy|joyful|1|simple is the synonym of easy.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "difficult"?|hard|joyful|large|unhappy|0|hard means the same as difficult.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "difficult"?|hard|unhappy|joyful|large|0|hard is the synonym of difficult.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "begin"?|unhappy|large|joyful|start|3|start means the same as begin.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "begin"?|large|unhappy|start|joyful|2|start is the synonym of begin.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "end"?|unhappy|finish|joyful|large|1|finish means the same as end.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "end"?|large|joyful|finish|unhappy|2|finish is the synonym of end.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "help"?|joyful|large|unhappy|assist|3|assist means the same as help.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "help"?|unhappy|assist|large|joyful|1|assist is the synonym of help.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "ask"?|unhappy|large|inquire|joyful|2|inquire means the same as ask.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "ask"?|large|unhappy|joyful|inquire|3|inquire is the synonym of ask.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "answer"?|unhappy|joyful|reply|large|2|reply means the same as answer.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "answer"?|reply|joyful|unhappy|large|0|reply is the synonym of answer.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "buy"?|joyful|unhappy|large|purchase|3|purchase means the same as buy.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "buy"?|large|purchase|joyful|unhappy|1|purchase is the synonym of buy.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "love"?|large|adore|unhappy|joyful|1|adore means the same as love.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "love"?|large|unhappy|joyful|adore|3|adore is the synonym of love.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "hate"?|despise|unhappy|joyful|large|0|despise means the same as hate.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "hate"?|despise|joyful|unhappy|large|0|despise is the synonym of hate.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "famous"?|renowned|large|unhappy|joyful|0|renowned means the same as famous.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "famous"?|renowned|large|unhappy|joyful|0|renowned is the synonym of famous.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "ancient"?|joyful|large|old|unhappy|2|old means the same as ancient.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "ancient"?|old|joyful|large|unhappy|0|old is the synonym of ancient.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "modern"?|joyful|unhappy|large|new|3|new means the same as modern.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "modern"?|new|joyful|unhappy|large|0|new is the synonym of modern.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "clever"?|unhappy|joyful|smart|large|2|smart means the same as clever.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "clever"?|large|joyful|unhappy|smart|3|smart is the synonym of clever.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "glad"?|unhappy|pleased|joyful|large|1|pleased means the same as glad.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "glad"?|pleased|unhappy|large|joyful|0|pleased is the synonym of glad.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "angry"?|unhappy|furious|large|joyful|1|furious means the same as angry.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "angry"?|unhappy|furious|joyful|large|1|furious is the synonym of angry.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "quiet"?|joyful|unhappy|large|silent|3|silent means the same as quiet.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "quiet"?|large|joyful|unhappy|silent|3|silent is the synonym of quiet.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "noisy"?|loud|unhappy|large|joyful|0|loud means the same as noisy.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "noisy"?|unhappy|large|loud|joyful|2|loud is the synonym of noisy.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "bright"?|large|joyful|shining|unhappy|2|shining means the same as bright.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "bright"?|large|shining|joyful|unhappy|1|shining is the synonym of bright.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "dark"?|large|joyful|gloomy|unhappy|2|gloomy means the same as dark.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "dark"?|gloomy|joyful|large|unhappy|0|gloomy is the synonym of dark.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "cold"?|joyful|chilly|unhappy|large|1|chilly means the same as cold.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "cold"?|joyful|large|chilly|unhappy|2|chilly is the synonym of cold.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "hot"?|large|unhappy|joyful|burning|3|burning means the same as hot.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "hot"?|large|unhappy|burning|joyful|2|burning is the synonym of hot.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "clean"?|neat|joyful|large|unhappy|0|neat means the same as clean.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "clean"?|joyful|large|neat|unhappy|2|neat is the synonym of clean.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "dirty"?|joyful|unhappy|filthy|large|2|filthy means the same as dirty.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "dirty"?|large|unhappy|joyful|filthy|3|filthy is the synonym of dirty.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "safe"?|joyful|large|secure|unhappy|2|secure means the same as safe.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "safe"?|unhappy|joyful|secure|large|2|secure is the synonym of safe.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "dangerous"?|joyful|unhappy|large|risky|3|risky means the same as dangerous.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "dangerous"?|large|unhappy|risky|joyful|2|risky is the synonym of dangerous.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "important"?|large|joyful|unhappy|significant|3|significant means the same as important.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "important"?|joyful|unhappy|large|significant|3|significant is the synonym of important.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "necessary"?|unhappy|essential|joyful|large|1|essential means the same as necessary.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "necessary"?|large|unhappy|essential|joyful|2|essential is the synonym of necessary.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "possible"?|large|unhappy|feasible|joyful|2|feasible means the same as possible.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "possible"?|feasible|large|unhappy|joyful|0|feasible is the synonym of possible.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "certain"?|unhappy|large|joyful|sure|3|sure means the same as certain.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "certain"?|large|unhappy|sure|joyful|2|sure is the synonym of certain.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "doubtful"?|joyful|uncertain|large|unhappy|1|uncertain means the same as doubtful.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "doubtful"?|large|unhappy|uncertain|joyful|2|uncertain is the synonym of doubtful.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "strange"?|joyful|large|unhappy|odd|3|odd means the same as strange.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "strange"?|large|unhappy|odd|joyful|2|odd is the synonym of strange.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "common"?|joyful|unhappy|large|ordinary|3|ordinary means the same as common.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "common"?|joyful|large|unhappy|ordinary|3|ordinary is the synonym of common.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "rare"?|joyful|uncommon|large|unhappy|1|uncommon means the same as rare.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "rare"?|uncommon|joyful|large|unhappy|0|uncommon is the synonym of rare.
+Class 9 English|Vocabulary|Synonyms I|What is the synonym of "gentle"?|mild|joyful|large|unhappy|0|mild means the same as gentle.
+Class 9 English|Vocabulary|Synonyms I|Which word means the same as "gentle"?|large|mild|unhappy|joyful|1|mild is the synonym of gentle.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "cruel"?|ruthless|unhappy|large|joyful|0|ruthless means the same as cruel.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "cruel"?|unhappy|large|ruthless|joyful|2|ruthless is the synonym of cruel.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "generous"?|joyful|unhappy|large|liberal|3|liberal means the same as generous.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "generous"?|liberal|large|unhappy|joyful|0|liberal is the synonym of generous.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "polite"?|large|joyful|courteous|unhappy|2|courteous means the same as polite.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "polite"?|courteous|large|joyful|unhappy|0|courteous is the synonym of polite.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "rude"?|large|unhappy|joyful|impolite|3|impolite means the same as rude.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "rude"?|large|unhappy|joyful|impolite|3|impolite is the synonym of rude.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "lazy"?|large|joyful|idle|unhappy|2|idle means the same as lazy.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "lazy"?|large|joyful|idle|unhappy|2|idle is the synonym of lazy.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "active"?|large|joyful|unhappy|energetic|3|energetic means the same as active.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "active"?|energetic|unhappy|large|joyful|0|energetic is the synonym of active.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "tired"?|exhausted|large|unhappy|joyful|0|exhausted means the same as tired.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "tired"?|large|unhappy|exhausted|joyful|2|exhausted is the synonym of tired.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "hungry"?|starving|unhappy|joyful|large|0|starving means the same as hungry.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "hungry"?|large|starving|unhappy|joyful|1|starving is the synonym of hungry.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "afraid"?|joyful|unhappy|scared|large|2|scared means the same as afraid.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "afraid"?|scared|large|joyful|unhappy|0|scared is the synonym of afraid.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "proud"?|joyful|large|unhappy|haughty|3|haughty means the same as proud.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "proud"?|haughty|large|joyful|unhappy|0|haughty is the synonym of proud.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "humble"?|modest|unhappy|joyful|large|0|modest means the same as humble.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "humble"?|large|modest|unhappy|joyful|1|modest is the synonym of humble.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "loyal"?|joyful|unhappy|large|faithful|3|faithful means the same as loyal.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "loyal"?|faithful|unhappy|joyful|large|0|faithful is the synonym of loyal.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "sincere"?|genuine|unhappy|joyful|large|0|genuine means the same as sincere.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "sincere"?|unhappy|large|genuine|joyful|2|genuine is the synonym of sincere.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "false"?|joyful|unhappy|large|untrue|3|untrue means the same as false.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "false"?|untrue|joyful|unhappy|large|0|untrue is the synonym of false.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "true"?|joyful|real|unhappy|large|1|real means the same as true.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "true"?|joyful|unhappy|large|real|3|real is the synonym of true.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "calm"?|joyful|unhappy|peaceful|large|2|peaceful means the same as calm.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "calm"?|joyful|unhappy|large|peaceful|3|peaceful is the synonym of calm.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "eager"?|joyful|unhappy|large|keen|3|keen means the same as eager.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "eager"?|unhappy|keen|large|joyful|1|keen is the synonym of eager.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "empty"?|unhappy|large|joyful|vacant|3|vacant means the same as empty.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "empty"?|unhappy|vacant|large|joyful|1|vacant is the synonym of empty.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "full"?|unhappy|complete|joyful|large|1|complete means the same as full.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "full"?|complete|large|joyful|unhappy|0|complete is the synonym of full.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "hard"?|unhappy|joyful|large|tough|3|tough means the same as hard.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "hard"?|joyful|tough|large|unhappy|1|tough is the synonym of hard.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "soft"?|tender|joyful|unhappy|large|0|tender means the same as soft.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "soft"?|unhappy|large|tender|joyful|2|tender is the synonym of soft.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "sharp"?|large|unhappy|keen|joyful|2|keen means the same as sharp.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "sharp"?|large|unhappy|keen|joyful|2|keen is the synonym of sharp.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "sweet"?|large|pleasant|joyful|unhappy|1|pleasant means the same as sweet.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "sweet"?|large|joyful|unhappy|pleasant|3|pleasant is the synonym of sweet.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "bitter"?|harsh|joyful|large|unhappy|0|harsh means the same as bitter.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "bitter"?|large|harsh|joyful|unhappy|1|harsh is the synonym of bitter.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "rapid"?|joyful|unhappy|large|swift|3|swift means the same as rapid.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "rapid"?|unhappy|large|joyful|swift|3|swift is the synonym of rapid.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "slow"?|large|unhappy|joyful|gradual|3|gradual means the same as slow.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "slow"?|unhappy|gradual|joyful|large|1|gradual is the synonym of slow.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "happy"?|small|slow|sad|cowardly|2|sad is the opposite of happy.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "happy"?|cowardly|slow|sad|small|2|sad means the opposite of happy.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "big"?|slow|sad|small|cowardly|2|small is the opposite of big.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "big"?|cowardly|small|sad|slow|1|small means the opposite of big.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "fast"?|sad|slow|small|cowardly|1|slow is the opposite of fast.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "fast"?|slow|small|cowardly|sad|0|slow means the opposite of fast.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "brave"?|cowardly|sad|small|slow|0|cowardly is the opposite of brave.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "brave"?|slow|cowardly|small|sad|1|cowardly means the opposite of brave.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "honest"?|dishonest|slow|sad|small|0|dishonest is the opposite of honest.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "honest"?|dishonest|small|slow|sad|0|dishonest means the opposite of honest.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "kind"?|sad|small|slow|cruel|3|cruel is the opposite of kind.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "kind"?|slow|cruel|sad|small|1|cruel means the opposite of kind.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "rich"?|small|slow|sad|poor|3|poor is the opposite of rich.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "rich"?|sad|poor|slow|small|1|poor means the opposite of rich.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "wise"?|foolish|slow|sad|small|0|foolish is the opposite of wise.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "wise"?|slow|foolish|small|sad|1|foolish means the opposite of wise.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "strong"?|weak|sad|small|slow|0|weak is the opposite of strong.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "strong"?|small|slow|sad|weak|3|weak means the opposite of strong.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "beautiful"?|sad|slow|ugly|small|2|ugly is the opposite of beautiful.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "beautiful"?|ugly|slow|sad|small|0|ugly means the opposite of beautiful.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "easy"?|small|slow|sad|difficult|3|difficult is the opposite of easy.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "easy"?|slow|difficult|sad|small|1|difficult means the opposite of easy.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "begin"?|end|slow|small|sad|0|end is the opposite of begin.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "begin"?|slow|end|sad|small|1|end means the opposite of begin.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "love"?|small|hate|sad|slow|1|hate is the opposite of love.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "love"?|hate|small|slow|sad|0|hate means the opposite of love.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "laugh"?|slow|cry|small|sad|1|cry is the opposite of laugh.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "laugh"?|cry|small|sad|slow|0|cry means the opposite of laugh.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "buy"?|sell|small|sad|slow|0|sell is the opposite of buy.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "buy"?|sad|small|slow|sell|3|sell means the opposite of buy.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "come"?|slow|small|go|sad|2|go is the opposite of come.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "come"?|small|slow|go|sad|2|go means the opposite of come.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "day"?|small|sad|slow|night|3|night is the opposite of day.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "day"?|small|night|slow|sad|1|night means the opposite of day.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "light"?|dark|small|slow|sad|0|dark is the opposite of light.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "light"?|dark|small|slow|sad|0|dark means the opposite of light.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "hot"?|small|slow|sad|cold|3|cold is the opposite of hot.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "hot"?|slow|small|sad|cold|3|cold means the opposite of hot.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "sweet"?|bitter|slow|small|sad|0|bitter is the opposite of sweet.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "sweet"?|small|sad|slow|bitter|3|bitter means the opposite of sweet.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "clean"?|small|sad|dirty|slow|2|dirty is the opposite of clean.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "clean"?|small|sad|slow|dirty|3|dirty means the opposite of clean.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "safe"?|sad|slow|dangerous|small|2|dangerous is the opposite of safe.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "safe"?|slow|small|dangerous|sad|2|dangerous means the opposite of safe.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "true"?|small|slow|sad|false|3|false is the opposite of true.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "true"?|small|sad|false|slow|2|false means the opposite of true.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "early"?|late|small|sad|slow|0|late is the opposite of early.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "early"?|sad|slow|small|late|3|late means the opposite of early.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "full"?|small|slow|empty|sad|2|empty is the opposite of full.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "full"?|empty|small|slow|sad|0|empty means the opposite of full.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "open"?|sad|slow|close|small|2|close is the opposite of open.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "open"?|slow|small|close|sad|2|close means the opposite of open.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "up"?|small|sad|slow|down|3|down is the opposite of up.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "up"?|sad|down|small|slow|1|down means the opposite of up.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "high"?|small|slow|sad|low|3|low is the opposite of high.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "high"?|small|slow|sad|low|3|low means the opposite of high.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "long"?|short|small|slow|sad|0|short is the opposite of long.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "long"?|sad|short|small|slow|1|short means the opposite of long.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "wide"?|small|narrow|sad|slow|1|narrow is the opposite of wide.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "wide"?|sad|slow|small|narrow|3|narrow means the opposite of wide.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "thick"?|thin|slow|sad|small|0|thin is the opposite of thick.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "thick"?|small|sad|thin|slow|2|thin means the opposite of thick.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "hard"?|slow|soft|sad|small|1|soft is the opposite of hard.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "hard"?|sad|slow|soft|small|2|soft means the opposite of hard.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "rough"?|small|smooth|slow|sad|1|smooth is the opposite of rough.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "rough"?|small|slow|sad|smooth|3|smooth means the opposite of rough.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "sharp"?|blunt|sad|slow|small|0|blunt is the opposite of sharp.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "sharp"?|small|blunt|sad|slow|1|blunt means the opposite of sharp.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "deep"?|small|shallow|sad|slow|1|shallow is the opposite of deep.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "deep"?|slow|shallow|sad|small|1|shallow means the opposite of deep.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "heavy"?|light|small|slow|sad|0|light is the opposite of heavy.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "heavy"?|sad|small|slow|light|3|light means the opposite of heavy.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "old"?|small|sad|new|slow|2|new is the opposite of old.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "old"?|slow|new|small|sad|1|new means the opposite of old.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "young"?|old|sad|small|slow|0|old is the opposite of young.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "young"?|sad|old|small|slow|1|old means the opposite of young.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "first"?|small|last|sad|slow|1|last is the opposite of first.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "first"?|slow|last|sad|small|1|last means the opposite of first.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "right"?|slow|small|wrong|sad|2|wrong is the opposite of right.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "right"?|sad|small|slow|wrong|3|wrong means the opposite of right.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "win"?|lose|small|sad|slow|0|lose is the opposite of win.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "win"?|sad|slow|small|lose|3|lose means the opposite of win.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "give"?|slow|small|sad|take|3|take is the opposite of give.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "give"?|take|sad|small|slow|0|take means the opposite of give.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "accept"?|slow|refuse|sad|small|1|refuse is the opposite of accept.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "accept"?|sad|slow|refuse|small|2|refuse means the opposite of accept.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "arrive"?|depart|small|slow|sad|0|depart is the opposite of arrive.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "arrive"?|sad|slow|small|depart|3|depart means the opposite of arrive.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "build"?|small|destroy|sad|slow|1|destroy is the opposite of build.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "build"?|small|sad|slow|destroy|3|destroy means the opposite of build.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "remember"?|slow|small|forget|sad|2|forget is the opposite of remember.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "remember"?|forget|slow|sad|small|0|forget means the opposite of remember.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "include"?|sad|small|slow|exclude|3|exclude is the opposite of include.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "include"?|small|sad|slow|exclude|3|exclude means the opposite of include.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "increase"?|sad|decrease|slow|small|1|decrease is the opposite of increase.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "increase"?|slow|small|sad|decrease|3|decrease means the opposite of increase.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "permit"?|forbid|small|sad|slow|0|forbid is the opposite of permit.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "permit"?|small|slow|sad|forbid|3|forbid means the opposite of permit.
+Class 9 English|Vocabulary|Antonyms I|What is the antonym of "praise"?|blame|slow|sad|small|0|blame is the opposite of praise.
+Class 9 English|Vocabulary|Antonyms I|Which word is the opposite of "praise"?|small|sad|slow|blame|3|blame means the opposite of praise.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "victory"?|defeat|small|sad|slow|0|defeat is the opposite of victory.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "victory"?|slow|defeat|small|sad|1|defeat means the opposite of victory.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "success"?|slow|failure|sad|small|1|failure is the opposite of success.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "success"?|small|failure|slow|sad|1|failure means the opposite of success.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "friend"?|small|enemy|slow|sad|1|enemy is the opposite of friend.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "friend"?|slow|enemy|small|sad|1|enemy means the opposite of friend.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "war"?|slow|sad|small|peace|3|peace is the opposite of war.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "war"?|sad|small|peace|slow|2|peace means the opposite of war.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "noise"?|slow|sad|silence|small|2|silence is the opposite of noise.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "noise"?|sad|slow|small|silence|3|silence means the opposite of noise.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "courage"?|fear|slow|sad|small|0|fear is the opposite of courage.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "courage"?|slow|fear|small|sad|1|fear means the opposite of courage.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "hope"?|despair|slow|small|sad|0|despair is the opposite of hope.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "hope"?|sad|slow|small|despair|3|despair means the opposite of hope.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "health"?|sad|small|disease|slow|2|disease is the opposite of health.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "health"?|sad|small|disease|slow|2|disease means the opposite of health.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "wealth"?|slow|small|poverty|sad|2|poverty is the opposite of wealth.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "wealth"?|slow|sad|poverty|small|2|poverty means the opposite of wealth.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "knowledge"?|ignorance|small|sad|slow|0|ignorance is the opposite of knowledge.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "knowledge"?|ignorance|small|slow|sad|0|ignorance means the opposite of knowledge.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "freedom"?|slow|sad|small|slavery|3|slavery is the opposite of freedom.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "freedom"?|slavery|slow|small|sad|0|slavery means the opposite of freedom.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "alive"?|small|dead|slow|sad|1|dead is the opposite of alive.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "alive"?|sad|dead|slow|small|1|dead means the opposite of alive.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "awake"?|small|asleep|slow|sad|1|asleep is the opposite of awake.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "awake"?|sad|asleep|small|slow|1|asleep means the opposite of awake.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "present"?|sad|small|slow|absent|3|absent is the opposite of present.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "present"?|small|absent|sad|slow|1|absent means the opposite of present.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "near"?|slow|small|sad|far|3|far is the opposite of near.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "near"?|slow|sad|small|far|3|far means the opposite of near.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "before"?|sad|after|slow|small|1|after is the opposite of before.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "before"?|small|slow|sad|after|3|after means the opposite of before.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "above"?|below|sad|slow|small|0|below is the opposite of above.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "above"?|slow|small|below|sad|2|below means the opposite of above.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "inside"?|slow|sad|small|outside|3|outside is the opposite of inside.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "inside"?|slow|small|outside|sad|2|outside means the opposite of inside.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "careful"?|careless|sad|slow|small|0|careless is the opposite of careful.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "careful"?|careless|small|sad|slow|0|careless means the opposite of careful.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "regular"?|irregular|sad|small|slow|0|irregular is the opposite of regular.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "regular"?|irregular|sad|small|slow|0|irregular means the opposite of regular.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "legal"?|illegal|slow|small|sad|0|illegal is the opposite of legal.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "legal"?|sad|illegal|slow|small|1|illegal means the opposite of legal.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "possible"?|impossible|small|sad|slow|0|impossible is the opposite of possible.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "possible"?|sad|impossible|slow|small|1|impossible means the opposite of possible.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "mortal"?|immortal|sad|small|slow|0|immortal is the opposite of mortal.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "mortal"?|slow|sad|immortal|small|2|immortal means the opposite of mortal.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "natural"?|slow|sad|artificial|small|2|artificial is the opposite of natural.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "natural"?|artificial|small|sad|slow|0|artificial means the opposite of natural.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "active"?|slow|small|passive|sad|2|passive is the opposite of active.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "active"?|passive|sad|small|slow|0|passive means the opposite of active.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "public"?|sad|private|small|slow|1|private is the opposite of public.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "public"?|sad|small|slow|private|3|private means the opposite of public.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "junior"?|senior|slow|small|sad|0|senior is the opposite of junior.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "junior"?|small|sad|senior|slow|2|senior means the opposite of junior.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "superior"?|slow|sad|small|inferior|3|inferior is the opposite of superior.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "superior"?|sad|inferior|small|slow|1|inferior means the opposite of superior.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "major"?|sad|minor|small|slow|1|minor is the opposite of major.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "major"?|sad|slow|minor|small|2|minor means the opposite of major.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "maximum"?|slow|sad|small|minimum|3|minimum is the opposite of maximum.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "maximum"?|sad|small|slow|minimum|3|minimum means the opposite of maximum.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "permanent"?|slow|sad|small|temporary|3|temporary is the opposite of permanent.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "permanent"?|slow|sad|temporary|small|2|temporary means the opposite of permanent.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "ancient"?|sad|modern|slow|small|1|modern is the opposite of ancient.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "ancient"?|small|slow|modern|sad|2|modern means the opposite of ancient.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "cruel"?|kind|slow|small|sad|0|kind is the opposite of cruel.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "cruel"?|kind|sad|slow|small|0|kind means the opposite of cruel.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "generous"?|sad|slow|small|selfish|3|selfish means the opposite of generous.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "polite"?|sad|small|slow|rude|3|rude is the opposite of polite.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "polite"?|small|sad|slow|rude|3|rude means the opposite of polite.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "lazy"?|sad|slow|active|small|2|active is the opposite of lazy.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "lazy"?|active|slow|sad|small|0|active means the opposite of lazy.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "tired"?|fresh|sad|slow|small|0|fresh is the opposite of tired.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "tired"?|slow|small|fresh|sad|2|fresh means the opposite of tired.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "hungry"?|slow|small|full|sad|2|full is the opposite of hungry.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "hungry"?|sad|small|slow|full|3|full means the opposite of hungry.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "afraid"?|sad|small|slow|brave|3|brave is the opposite of afraid.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "afraid"?|slow|small|brave|sad|2|brave means the opposite of afraid.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "proud"?|humble|slow|sad|small|0|humble is the opposite of proud.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "proud"?|slow|humble|sad|small|1|humble means the opposite of proud.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "loyal"?|slow|sad|small|disloyal|3|disloyal is the opposite of loyal.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "loyal"?|disloyal|sad|slow|small|0|disloyal means the opposite of loyal.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "sincere"?|sad|insincere|slow|small|1|insincere is the opposite of sincere.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "sincere"?|insincere|sad|slow|small|0|insincere means the opposite of sincere.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "false"?|true|sad|slow|small|0|true is the opposite of false.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "false"?|sad|slow|true|small|2|true means the opposite of false.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "calm"?|sad|small|slow|excited|3|excited is the opposite of calm.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "calm"?|slow|sad|small|excited|3|excited means the opposite of calm.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "eager"?|sad|reluctant|small|slow|1|reluctant is the opposite of eager.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "eager"?|slow|small|sad|reluctant|3|reluctant means the opposite of eager.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "empty"?|slow|full|small|sad|1|full is the opposite of empty.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "empty"?|sad|small|slow|full|3|full means the opposite of empty.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "soft"?|slow|sad|small|hard|3|hard is the opposite of soft.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "soft"?|slow|sad|small|hard|3|hard means the opposite of soft.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "rapid"?|small|slow|cowardly|sad|1|slow is the opposite of rapid.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "rapid"?|cowardly|small|slow|sad|2|slow means the opposite of rapid.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "sad"?|cowardly|small|slow|glad|3|glad is the opposite of sad.
+Class 9 English|Vocabulary|Antonyms II|Which word is the opposite of "sad"?|glad|slow|cowardly|small|0|glad means the opposite of sad.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "un-" mean?|before|again|after|not|3|The prefix un- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "un-" to "happy". Which word is formed?|unhappys|unhappy|happyed|happy|1|un- + happy makes unhappy.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "un-" to "kind". Which word is formed?|unkinds|kind|unkind|kinded|2|un- + kind makes unkind.
+Class 9 English|Vocabulary|Prefixes|The word "unhappy" is formed by adding the prefix ___ to "happy".|un|pre|re|dis|0|unhappy is formed by adding the prefix un- to happy.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "dis-" mean?|again|after|not|before|2|The prefix dis- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "dis-" to "honest". Which word is formed?|honested|honest|dishonest|dishonests|2|dis- + honest makes dishonest.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "dis-" to "agree". Which word is formed?|agree|disagree|agreeed|disagrees|1|dis- + agree makes disagree.
+Class 9 English|Vocabulary|Prefixes|The word "dishonest" is formed by adding the prefix ___ to "honest".|dis|re|pre|un|0|dishonest is formed by adding the prefix dis- to honest.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "mis-" mean?|again|wrongly|before|after|1|The prefix mis- means wrongly.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "mis-" to "understand". Which word is formed?|understand|understanded|misunderstand|misunderstands|2|mis- + understand makes misunderstand.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "mis-" to "use". Which word is formed?|misuse|misuses|use|useed|0|mis- + use makes misuse.
+Class 9 English|Vocabulary|Prefixes|The word "misunderstand" is formed by adding the prefix ___ to "understand".|un|dis|mis|re|2|misunderstand is formed by adding the prefix mis- to understand.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "pre-" mean?|not|before|too much|below|1|The prefix pre- means before.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "pre-" to "view". Which word is formed?|view|preview|previews|viewed|1|pre- + view makes preview.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "pre-" to "pay". Which word is formed?|payed|pay|prepays|prepay|3|pre- + pay makes prepay.
+Class 9 English|Vocabulary|Prefixes|The word "preview" is formed by adding the prefix ___ to "view".|dis|re|pre|un|2|preview is formed by adding the prefix pre- to view.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "re-" mean?|again|below|not|too much|0|The prefix re- means again.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "re-" to "write". Which word is formed?|rewrites|write|rewrite|writeed|2|re- + write makes rewrite.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "re-" to "read". Which word is formed?|reread|read|readed|rereads|0|re- + read makes reread.
+Class 9 English|Vocabulary|Prefixes|The word "rewrite" is formed by adding the prefix ___ to "write".|pre|dis|re|un|2|rewrite is formed by adding the prefix re- to write.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "im-" mean?|before|after|again|not|3|The prefix im- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "im-" to "possible". Which word is formed?|impossible|possible|impossibles|possibleed|0|im- + possible makes impossible.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "im-" to "patient". Which word is formed?|patiented|patient|impatient|impatients|2|im- + patient makes impatient.
+Class 9 English|Vocabulary|Prefixes|The word "impossible" is formed by adding the prefix ___ to "possible".|im|dis|re|un|0|impossible is formed by adding the prefix im- to possible.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "in-" mean?|again|not|after|before|1|The prefix in- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "in-" to "correct". Which word is formed?|incorrects|corrected|incorrect|correct|2|in- + correct makes incorrect.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "in-" to "complete". Which word is formed?|complete|completeed|incomplete|incompletes|2|in- + complete makes incomplete.
+Class 9 English|Vocabulary|Prefixes|The word "incorrect" is formed by adding the prefix ___ to "correct".|in|re|un|dis|0|incorrect is formed by adding the prefix in- to correct.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "il-" mean?|not|again|before|after|0|The prefix il- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "il-" to "legal". Which word is formed?|legal|illegal|legaled|illegals|1|il- + legal makes illegal.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "il-" to "logical". Which word is formed?|illogical|illogicals|logical|logicaled|0|il- + logical makes illogical.
+Class 9 English|Vocabulary|Prefixes|The word "illegal" is formed by adding the prefix ___ to "legal".|dis|il|re|un|1|illegal is formed by adding the prefix il- to legal.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "ir-" mean?|again|not|before|after|1|The prefix ir- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "ir-" to "regular". Which word is formed?|regular|irregulars|irregular|regulared|2|ir- + regular makes irregular.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "ir-" to "responsible". Which word is formed?|responsibleed|irresponsible|irresponsibles|responsible|1|ir- + responsible makes irresponsible.
+Class 9 English|Vocabulary|Prefixes|The word "irregular" is formed by adding the prefix ___ to "regular".|un|dis|re|ir|3|irregular is formed by adding the prefix ir- to regular.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "non-" mean?|again|before|not|after|2|The prefix non- means not.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "non-" to "sense". Which word is formed?|nonsenses|nonsense|sense|senseed|1|non- + sense makes nonsense.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "non-" to "violent". Which word is formed?|nonviolents|violented|violent|non-violent|3|non- + violent makes non-violent.
+Class 9 English|Vocabulary|Prefixes|The word "nonsense" is formed by adding the prefix ___ to "sense".|non|dis|un|re|0|nonsense is formed by adding the prefix non- to sense.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "anti-" mean?|before|after|against|again|2|The prefix anti- means against.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "anti-" to "social". Which word is formed?|antisocials|antisocial|socialed|social|1|anti- + social makes antisocial.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "anti-" to "biotic". Which word is formed?|antibiotics|biotic|antibiotic|bioticed|2|anti- + biotic makes antibiotic.
+Class 9 English|Vocabulary|Prefixes|The word "antisocial" is formed by adding the prefix ___ to "social".|dis|re|anti|un|2|antisocial is formed by adding the prefix anti- to social.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "over-" mean?|too much|again|after|before|0|The prefix over- means too much.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "over-" to "work". Which word is formed?|overwork|overworks|work|worked|0|over- + work makes overwork.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "over-" to "eat". Which word is formed?|overeats|eat|eated|overeat|3|over- + eat makes overeat.
+Class 9 English|Vocabulary|Prefixes|The word "overwork" is formed by adding the prefix ___ to "work".|re|dis|over|un|2|overwork is formed by adding the prefix over- to work.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "under-" mean?|before|after|again|below|3|The prefix under- means below.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "under-" to "ground". Which word is formed?|undergrounds|ground|grounded|underground|3|under- + ground makes underground.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "under-" to "stand". Which word is formed?|understand|understands|stand|standed|0|under- + stand makes understand.
+Class 9 English|Vocabulary|Prefixes|The word "underground" is formed by adding the prefix ___ to "ground".|under|un|dis|re|0|underground is formed by adding the prefix under- to ground.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "sub-" mean?|after|under|again|before|1|The prefix sub- means under.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "sub-" to "way". Which word is formed?|subway|way|wayed|subways|0|sub- + way makes subway.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "sub-" to "marine". Which word is formed?|marineed|submarine|marine|submarines|1|sub- + marine makes submarine.
+Class 9 English|Vocabulary|Prefixes|The word "subway" is formed by adding the prefix ___ to "way".|un|dis|sub|re|2|subway is formed by adding the prefix sub- to way.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "super-" mean?|above|after|before|again|0|The prefix super- means above.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "super-" to "man". Which word is formed?|superman|man|maned|supermans|0|super- + man makes superman.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "super-" to "market". Which word is formed?|market|supermarkets|supermarket|marketed|2|super- + market makes supermarket.
+Class 9 English|Vocabulary|Prefixes|The word "superman" is formed by adding the prefix ___ to "man".|super|dis|re|un|0|superman is formed by adding the prefix super- to man.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "inter-" mean?|before|after|again|between|3|The prefix inter- means between.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "inter-" to "national". Which word is formed?|national|international|internationals|nationaled|1|inter- + national makes international.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "inter-" to "view". Which word is formed?|interview|viewed|interviews|view|0|inter- + view makes interview.
+Class 9 English|Vocabulary|Prefixes|The word "international" is formed by adding the prefix ___ to "national".|un|re|inter|dis|2|international is formed by adding the prefix inter- to national.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "semi-" mean?|again|half|before|after|1|The prefix semi- means half.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "semi-" to "final". Which word is formed?|semifinals|semi-final|finaled|final|1|semi- + final makes semi-final.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "semi-" to "circle". Which word is formed?|semicircles|semi-circle|circleed|circle|1|semi- + circle makes semi-circle.
+Class 9 English|Vocabulary|Prefixes|The word "semi-final" is formed by adding the prefix ___ to "final".|semi|dis|re|un|0|semi-final is formed by adding the prefix semi- to final.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "post-" mean?|below|not|too much|after|3|The prefix post- means after.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "post-" to "pone". Which word is formed?|poneed|postpones|postpone|pone|2|post- + pone makes postpone.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "post-" to "script". Which word is formed?|scripted|postscripts|postscript|script|2|post- + script makes postscript.
+Class 9 English|Vocabulary|Prefixes|The word "postpone" is formed by adding the prefix ___ to "pone".|dis|post|re|un|1|postpone is formed by adding the prefix post- to pone.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "fore-" mean?|not|below|too much|before|3|The prefix fore- means before.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "fore-" to "tell". Which word is formed?|telled|foretells|foretell|tell|2|fore- + tell makes foretell.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "fore-" to "cast". Which word is formed?|cast|forecasts|casted|forecast|3|fore- + cast makes forecast.
+Class 9 English|Vocabulary|Prefixes|The word "foretell" is formed by adding the prefix ___ to "tell".|un|re|dis|fore|3|foretell is formed by adding the prefix fore- to tell.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "out-" mean?|after|before|outside|again|2|The prefix out- means outside.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "out-" to "side". Which word is formed?|outside|side|outsides|sideed|0|out- + side makes outside.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "out-" to "door". Which word is formed?|outdoors|doored|door|outdoor|3|out- + door makes outdoor.
+Class 9 English|Vocabulary|Prefixes|The word "outside" is formed by adding the prefix ___ to "side".|re|un|out|dis|2|outside is formed by adding the prefix out- to side.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "mid-" mean?|middle|again|after|before|0|The prefix mid- means middle.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "mid-" to "night". Which word is formed?|midnight|midnights|night|nighted|0|mid- + night makes midnight.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "mid-" to "day". Which word is formed?|day|middays|midday|dayed|2|mid- + day makes midday.
+Class 9 English|Vocabulary|Prefixes|The word "midnight" is formed by adding the prefix ___ to "night".|re|dis|mid|un|2|midnight is formed by adding the prefix mid- to night.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "auto-" mean?|before|self|after|again|1|The prefix auto- means self.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "auto-" to "graph". Which word is formed?|graph|graphed|autographs|autograph|3|auto- + graph makes autograph.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "auto-" to "mobile". Which word is formed?|automobiles|automobile|mobileed|mobile|1|auto- + mobile makes automobile.
+Class 9 English|Vocabulary|Prefixes|The word "autograph" is formed by adding the prefix ___ to "graph".|auto|dis|re|un|0|autograph is formed by adding the prefix auto- to graph.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "tele-" mean?|again|after|far|before|2|The prefix tele- means far.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "tele-" to "phone". Which word is formed?|phoneed|telephone|telephones|phone|1|tele- + phone makes telephone.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "tele-" to "vision". Which word is formed?|visioned|television|vision|televisions|1|tele- + vision makes television.
+Class 9 English|Vocabulary|Prefixes|The word "telephone" is formed by adding the prefix ___ to "phone".|dis|re|un|tele|3|telephone is formed by adding the prefix tele- to phone.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "micro-" mean?|before|after|small|again|2|The prefix micro- means small.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "micro-" to "scope". Which word is formed?|scope|scopeed|microscope|microscopes|2|micro- + scope makes microscope.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "micro-" to "phone". Which word is formed?|phone|phoneed|microphone|microphones|2|micro- + phone makes microphone.
+Class 9 English|Vocabulary|Prefixes|The word "microscope" is formed by adding the prefix ___ to "scope".|re|micro|dis|un|1|microscope is formed by adding the prefix micro- to scope.
+Class 9 English|Vocabulary|Prefixes|What does the prefix "bi-" mean?|after|two|before|again|1|The prefix bi- means two.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "bi-" to "cycle". Which word is formed?|bicycle|cycleed|cycle|bicycles|0|bi- + cycle makes bicycle.
+Class 9 English|Vocabulary|Prefixes|Add the prefix "bi-" to "lingual". Which word is formed?|bilingual|bilinguals|lingual|lingualed|0|bi- + lingual makes bilingual.
+Class 9 English|Vocabulary|Prefixes|The word "bicycle" is formed by adding the prefix ___ to "cycle".|re|bi|dis|un|1|bicycle is formed by adding the prefix bi- to cycle.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ness" mean?|without|state of being|full of|one who does|1|The suffix -ness means state of being.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ness" to "happy". Which word is formed?|happys|happying|happiness|happy|2|happy + -ness makes happiness.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ness" to "kind". Which word is formed?|kinding|kind|kinds|kindness|3|kind + -ness makes kindness.
+Class 9 English|Vocabulary|Suffixes|The word "happiness" is formed by adding the suffix ___ to "happy".|less|ness|ment|ful|1|happiness is formed by adding the suffix -ness to happy.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ment" mean?|full of|action or result|without|one who does|1|The suffix -ment means action or result.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ment" to "enjoy". Which word is formed?|enjoying|enjoy|enjoyment|enjoys|2|enjoy + -ment makes enjoyment.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ment" to "develop". Which word is formed?|developing|development|develops|develop|1|develop + -ment makes development.
+Class 9 English|Vocabulary|Suffixes|The word "enjoyment" is formed by adding the suffix ___ to "enjoy".|ful|ness|ment|less|2|enjoyment is formed by adding the suffix -ment to enjoy.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ful" mean?|before|not|again|full of|3|The suffix -ful means full of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ful" to "beauty". Which word is formed?|beauty|beautys|beautiful|beautying|2|beauty + -ful makes beautiful.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ful" to "care". Which word is formed?|careful|careing|care|cares|0|care + -ful makes careful.
+Class 9 English|Vocabulary|Suffixes|The word "beautiful" is formed by adding the suffix ___ to "beauty".|less|ness|ment|ful|3|beautiful is formed by adding the suffix -ful to beauty.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-less" mean?|again|without|not|before|1|The suffix -less means without.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-less" to "care". Which word is formed?|care|cares|careless|careing|2|care + -less makes careless.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-less" to "hope". Which word is formed?|hope|hopes|hopeless|hopeing|2|hope + -less makes hopeless.
+Class 9 English|Vocabulary|Suffixes|The word "careless" is formed by adding the suffix ___ to "care".|ness|ment|less|ful|2|careless is formed by adding the suffix -less to care.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-tion" mean?|full of|one who does|without|act or state|3|The suffix -tion means act or state.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-tion" to "educate". Which word is formed?|educate|educates|educateing|education|3|educate + -tion makes education.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-tion" to "inform". Which word is formed?|informs|inform|information|informing|2|inform + -tion makes information.
+Class 9 English|Vocabulary|Suffixes|The word "education" is formed by adding the suffix ___ to "educate".|ful|tion|ment|ness|1|education is formed by adding the suffix -tion to educate.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ly" mean?|full of|without|in the manner of|one who does|2|The suffix -ly means in the manner of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ly" to "slow". Which word is formed?|slowly|slows|slow|slowing|0|slow + -ly makes slowly.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ly" to "quick". Which word is formed?|quick|quicking|quickly|quicks|2|quick + -ly makes quickly.
+Class 9 English|Vocabulary|Suffixes|The word "slowly" is formed by adding the suffix ___ to "slow".|ful|ness|ment|ly|3|slowly is formed by adding the suffix -ly to slow.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-er" mean?|one who does|again|before|not|0|The suffix -er means one who does.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-er" to "teach". Which word is formed?|teach|teacher|teachs|teaching|1|teach + -er makes teacher.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-er" to "drive". Which word is formed?|driver|drives|drive|driveing|0|drive + -er makes driver.
+Class 9 English|Vocabulary|Suffixes|The word "teacher" is formed by adding the suffix ___ to "teach".|ful|er|ness|ment|1|teacher is formed by adding the suffix -er to teach.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-est" mean?|full of|without|one who does|most|3|The suffix -est means most.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-est" to "tall". Which word is formed?|talling|tallest|talls|tall|1|tall + -est makes tallest.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-est" to "big". Which word is formed?|big|biggest|bigs|biging|1|big + -est makes biggest.
+Class 9 English|Vocabulary|Suffixes|The word "tallest" is formed by adding the suffix ___ to "tall".|est|ness|ment|ful|0|tallest is formed by adding the suffix -est to tall.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-able" mean?|full of|one who does|can be|without|2|The suffix -able means can be.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-able" to "comfort". Which word is formed?|comforts|comfort|comfortable|comforting|2|comfort + -able makes comfortable.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-able" to "enjoy". Which word is formed?|enjoy|enjoys|enjoyable|enjoying|2|enjoy + -able makes enjoyable.
+Class 9 English|Vocabulary|Suffixes|The word "comfortable" is formed by adding the suffix ___ to "comfort".|ment|able|ness|ful|1|comfortable is formed by adding the suffix -able to comfort.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ible" mean?|one who does|without|can be|full of|2|The suffix -ible means can be.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ible" to "sense". Which word is formed?|senseing|sense|senses|sensible|3|sense + -ible makes sensible.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ible" to "horror". Which word is formed?|horroring|horrible|horrors|horror|1|horror + -ible makes horrible.
+Class 9 English|Vocabulary|Suffixes|The word "sensible" is formed by adding the suffix ___ to "sense".|ness|ment|ful|ible|3|sensible is formed by adding the suffix -ible to sense.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ous" mean?|full of|again|not|before|0|The suffix -ous means full of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ous" to "danger". Which word is formed?|danger|dangering|dangerous|dangers|2|danger + -ous makes dangerous.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ous" to "fame". Which word is formed?|fames|famous|fame|fameing|1|fame + -ous makes famous.
+Class 9 English|Vocabulary|Suffixes|The word "dangerous" is formed by adding the suffix ___ to "danger".|ful|ous|ment|ness|1|dangerous is formed by adding the suffix -ous to danger.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ive" mean?|full of|having the nature of|without|one who does|1|The suffix -ive means having the nature of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ive" to "act". Which word is formed?|acts|acting|act|active|3|act + -ive makes active.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ive" to "create". Which word is formed?|createing|creates|creative|create|2|create + -ive makes creative.
+Class 9 English|Vocabulary|Suffixes|The word "active" is formed by adding the suffix ___ to "act".|ness|ment|ive|ful|2|active is formed by adding the suffix -ive to act.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-al" mean?|relating to|without|full of|one who does|0|The suffix -al means relating to.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-al" to "nation". Which word is formed?|nation|nationing|national|nations|2|nation + -al makes national.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-al" to "person". Which word is formed?|persons|person|personal|personing|2|person + -al makes personal.
+Class 9 English|Vocabulary|Suffixes|The word "national" is formed by adding the suffix ___ to "nation".|ful|ness|ment|al|3|national is formed by adding the suffix -al to nation.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ity" mean?|without|state or quality|full of|one who does|1|The suffix -ity means state or quality.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ity" to "active". Which word is formed?|activeing|activity|active|actives|1|active + -ity makes activity.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ity" to "equal". Which word is formed?|equaling|equality|equal|equals|1|equal + -ity makes equality.
+Class 9 English|Vocabulary|Suffixes|The word "activity" is formed by adding the suffix ___ to "active".|ment|ity|ful|ness|1|activity is formed by adding the suffix -ity to active.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ist" mean?|one who does|full of|without|one who practises|3|The suffix -ist means one who practises.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ist" to "art". Which word is formed?|art|arting|artist|arts|2|art + -ist makes artist.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ist" to "piano". Which word is formed?|pianist|pianos|piano|pianoing|0|piano + -ist makes pianist.
+Class 9 English|Vocabulary|Suffixes|The word "artist" is formed by adding the suffix ___ to "art".|ness|ment|ist|ful|2|artist is formed by adding the suffix -ist to art.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ism" mean?|one who does|full of|belief or practice|without|2|The suffix -ism means belief or practice.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ism" to "hero". Which word is formed?|heroing|heroism|heros|hero|1|hero + -ism makes heroism.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ism" to "patriot". Which word is formed?|patriots|patrioting|patriotism|patriot|2|patriot + -ism makes patriotism.
+Class 9 English|Vocabulary|Suffixes|The word "heroism" is formed by adding the suffix ___ to "hero".|ness|ment|ful|ism|3|heroism is formed by adding the suffix -ism to hero.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ship" mean?|without|state or skill|full of|one who does|1|The suffix -ship means state or skill.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ship" to "friend". Which word is formed?|friendship|friends|friend|friending|0|friend + -ship makes friendship.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ship" to "member". Which word is formed?|membership|members|member|membering|0|member + -ship makes membership.
+Class 9 English|Vocabulary|Suffixes|The word "friendship" is formed by adding the suffix ___ to "friend".|ful|ship|ness|ment|1|friendship is formed by adding the suffix -ship to friend.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-hood" mean?|state of being|full of|one who does|without|0|The suffix -hood means state of being.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-hood" to "child". Which word is formed?|child|childs|childing|childhood|3|child + -hood makes childhood.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-hood" to "man". Which word is formed?|mans|maning|manhood|man|2|man + -hood makes manhood.
+Class 9 English|Vocabulary|Suffixes|The word "childhood" is formed by adding the suffix ___ to "child".|ness|ful|ment|hood|3|childhood is formed by adding the suffix -hood to child.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-dom" mean?|full of|state or rank|without|one who does|1|The suffix -dom means state or rank.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-dom" to "king". Which word is formed?|king|kinging|kings|kingdom|3|king + -dom makes kingdom.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-dom" to "free". Which word is formed?|frees|freedom|free|freeing|1|free + -dom makes freedom.
+Class 9 English|Vocabulary|Suffixes|The word "kingdom" is formed by adding the suffix ___ to "king".|dom|ment|ful|ness|0|kingdom is formed by adding the suffix -dom to king.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-age" mean?|collection or result|one who does|full of|without|0|The suffix -age means collection or result.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-age" to "break". Which word is formed?|break|breaks|breakage|breaking|2|break + -age makes breakage.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-age" to "marry". Which word is formed?|marrys|marrying|marriage|marry|2|marry + -age makes marriage.
+Class 9 English|Vocabulary|Suffixes|The word "breakage" is formed by adding the suffix ___ to "break".|ment|ful|ness|age|3|breakage is formed by adding the suffix -age to break.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ant" mean?|not|again|before|one who does|3|The suffix -ant means one who does.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ant" to "serve". Which word is formed?|servant|serveing|serves|serve|0|serve + -ant makes servant.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ant" to "assist". Which word is formed?|assists|assistant|assist|assisting|1|assist + -ant makes assistant.
+Class 9 English|Vocabulary|Suffixes|The word "servant" is formed by adding the suffix ___ to "serve".|ful|ment|ant|ness|2|servant is formed by adding the suffix -ant to serve.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-or" mean?|before|one who does|not|again|1|The suffix -or means one who does.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-or" to "act". Which word is formed?|actor|act|acting|acts|0|act + -or makes actor.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-or" to "visit". Which word is formed?|visits|visiting|visitor|visit|2|visit + -or makes visitor.
+Class 9 English|Vocabulary|Suffixes|The word "actor" is formed by adding the suffix ___ to "act".|ful|ment|or|ness|2|actor is formed by adding the suffix -or to act.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-y" mean?|before|full of|again|not|1|The suffix -y means full of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-y" to "rain". Which word is formed?|rain|raining|rainy|rains|2|rain + -y makes rainy.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-y" to "sun". Which word is formed?|suning|sunny|suns|sun|1|sun + -y makes sunny.
+Class 9 English|Vocabulary|Suffixes|The word "rainy" is formed by adding the suffix ___ to "rain".|ness|ful|ment|y|3|rainy is formed by adding the suffix -y to rain.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-ish" mean?|without|full of|somewhat like|one who does|2|The suffix -ish means somewhat like.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ish" to "child". Which word is formed?|childish|childing|child|childs|0|child + -ish makes childish.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-ish" to "fool". Which word is formed?|foolish|fool|fooling|fools|0|fool + -ish makes foolish.
+Class 9 English|Vocabulary|Suffixes|The word "childish" is formed by adding the suffix ___ to "child".|ness|ment|ish|ful|2|childish is formed by adding the suffix -ish to child.
+Class 9 English|Vocabulary|Suffixes|What does the suffix "-en" mean?|made of|without|full of|one who does|0|The suffix -en means made of.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-en" to "gold". Which word is formed?|golds|gold|golding|golden|3|gold + -en makes golden.
+Class 9 English|Vocabulary|Suffixes|Add the suffix "-en" to "wood". Which word is formed?|woods|wooden|wood|wooding|1|wood + -en makes wooden.
+Class 9 English|Vocabulary|Suffixes|The word "golden" is formed by adding the suffix ___ to "gold".|ness|ful|en|ment|2|golden is formed by adding the suffix -en to gold.
+Class 9 English|Vocabulary|Root Words|What does the root "bio" mean?|water|life|heat|far|1|The root bio means life.
+Class 9 English|Vocabulary|Root Words|The word "biology" comes from the root "bio" and means:|the study of life|a kind of food|a kind of weather|a kind of animal|0|biology comes from the root bio (life) and means the study of life.
+Class 9 English|Vocabulary|Root Words|The word "biography" comes from the root "bio" and means:|a kind of animal|a kind of weather|a kind of food|a life story|3|biography comes from the root bio (life) and means a life story.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "bio"?|biology|quick|brave|happy|0|biology contains the root bio, meaning life.
+Class 9 English|Vocabulary|Root Words|What does the root "geo" mean?|far|water|earth|heat|2|The root geo means earth.
+Class 9 English|Vocabulary|Root Words|The word "geography" comes from the root "geo" and means:|the study of the earth|a kind of food|a kind of weather|a kind of animal|0|geography comes from the root geo (earth) and means the study of the earth.
+Class 9 English|Vocabulary|Root Words|The word "geology" comes from the root "geo" and means:|a kind of animal|the study of rocks|a kind of food|a kind of weather|1|geology comes from the root geo (earth) and means the study of rocks.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "geo"?|happy|brave|geography|quick|2|geography contains the root geo, meaning earth.
+Class 9 English|Vocabulary|Root Words|What does the root "chrono" mean?|water|far|time|heat|2|The root chrono means time.
+Class 9 English|Vocabulary|Root Words|The word "chronology" comes from the root "chrono" and means:|a kind of animal|order of time|a kind of weather|a kind of food|1|chronology comes from the root chrono (time) and means order of time.
+Class 9 English|Vocabulary|Root Words|The word "chronicle" comes from the root "chrono" and means:|a kind of weather|a record of time|a kind of food|a kind of animal|1|chronicle comes from the root chrono (time) and means a record of time.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "chrono"?|happy|quick|chronology|brave|2|chronology contains the root chrono, meaning time.
+Class 9 English|Vocabulary|Root Words|What does the root "tele" mean?|time|life|far|earth|2|The root tele means far.
+Class 9 English|Vocabulary|Root Words|The word "telephone" comes from the root "tele" and means:|a kind of animal|a kind of food|a far-sounding device|a kind of weather|2|telephone comes from the root tele (far) and means a far-sounding device.
+Class 9 English|Vocabulary|Root Words|The word "television" comes from the root "tele" and means:|far vision|a kind of food|a kind of weather|a kind of animal|0|television comes from the root tele (far) and means far vision.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "tele"?|brave|quick|telephone|happy|2|telephone contains the root tele, meaning far.
+Class 9 English|Vocabulary|Root Words|What does the root "micro" mean?|small|earth|time|life|0|The root micro means small.
+Class 9 English|Vocabulary|Root Words|The word "microscope" comes from the root "micro" and means:|a kind of weather|a kind of animal|a kind of food|an instrument to see small things|3|microscope comes from the root micro (small) and means an instrument to see small things.
+Class 9 English|Vocabulary|Root Words|The word "microphone" comes from the root "micro" and means:|a kind of animal|a small sound device|a kind of food|a kind of weather|1|microphone comes from the root micro (small) and means a small sound device.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "micro"?|brave|happy|quick|microscope|3|microscope contains the root micro, meaning small.
+Class 9 English|Vocabulary|Root Words|What does the root "photo" mean?|time|life|earth|light|3|The root photo means light.
+Class 9 English|Vocabulary|Root Words|The word "photograph" comes from the root "photo" and means:|a kind of animal|a kind of weather|a kind of food|a picture made by light|3|photograph comes from the root photo (light) and means a picture made by light.
+Class 9 English|Vocabulary|Root Words|The word "photosynthesis" comes from the root "photo" and means:|a kind of animal|a kind of weather|a kind of food|making food by light|3|photosynthesis comes from the root photo (light) and means making food by light.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "photo"?|quick|brave|photograph|happy|2|photograph contains the root photo, meaning light.
+Class 9 English|Vocabulary|Root Words|What does the root "auto" mean?|earth|time|self|life|2|The root auto means self.
+Class 9 English|Vocabulary|Root Words|The word "autobiography" comes from the root "auto" and means:|a kind of food|a kind of animal|a kind of weather|a life story by oneself|3|autobiography comes from the root auto (self) and means a life story by oneself.
+Class 9 English|Vocabulary|Root Words|The word "automatic" comes from the root "auto" and means:|working by itself|a kind of animal|a kind of weather|a kind of food|0|automatic comes from the root auto (self) and means working by itself.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "auto"?|quick|brave|autobiography|happy|2|autobiography contains the root auto, meaning self.
+Class 9 English|Vocabulary|Root Words|What does the root "hydro" mean?|earth|time|water|life|2|The root hydro means water.
+Class 9 English|Vocabulary|Root Words|The word "hydrogen" comes from the root "hydro" and means:|a kind of weather|a kind of animal|water-forming gas|a kind of food|2|hydrogen comes from the root hydro (water) and means water-forming gas.
+Class 9 English|Vocabulary|Root Words|The word "hydropower" comes from the root "hydro" and means:|a kind of food|a kind of weather|a kind of animal|power from water|3|hydropower comes from the root hydro (water) and means power from water.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "hydro"?|quick|hydrogen|happy|brave|1|hydrogen contains the root hydro, meaning water.
+Class 9 English|Vocabulary|Root Words|What does the root "thermo" mean?|time|heat|earth|life|1|The root thermo means heat.
+Class 9 English|Vocabulary|Root Words|The word "thermometer" comes from the root "thermo" and means:|a kind of food|a kind of animal|a heat measurer|a kind of weather|2|thermometer comes from the root thermo (heat) and means a heat measurer.
+Class 9 English|Vocabulary|Root Words|The word "thermos" comes from the root "thermo" and means:|a kind of food|a kind of weather|a heat keeper|a kind of animal|2|thermos comes from the root thermo (heat) and means a heat keeper.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "thermo"?|quick|thermometer|happy|brave|1|thermometer contains the root thermo, meaning heat.
+Class 9 English|Vocabulary|Root Words|What does the root "port" mean?|carry|time|life|earth|0|The root port means carry.
+Class 9 English|Vocabulary|Root Words|The word "transport" comes from the root "port" and means:|to carry across|a kind of weather|a kind of animal|a kind of food|0|transport comes from the root port (carry) and means to carry across.
+Class 9 English|Vocabulary|Root Words|The word "import" comes from the root "port" and means:|a kind of weather|a kind of animal|to carry in|a kind of food|2|import comes from the root port (carry) and means to carry in.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "port"?|transport|quick|happy|brave|0|transport contains the root port, meaning carry.
+Class 9 English|Vocabulary|Root Words|What does the root "scrib" mean?|time|earth|life|write|3|The root scrib means write.
+Class 9 English|Vocabulary|Root Words|The word "describe" comes from the root "scrib" and means:|a kind of weather|a kind of food|to write about|a kind of animal|2|describe comes from the root scrib (write) and means to write about.
+Class 9 English|Vocabulary|Root Words|The word "prescribe" comes from the root "scrib" and means:|a kind of food|a kind of weather|a kind of animal|to write before|3|prescribe comes from the root scrib (write) and means to write before.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "scrib"?|happy|brave|quick|describe|3|describe contains the root scrib, meaning write.
+Class 9 English|Vocabulary|Root Words|What does the root "dict" mean?|time|life|earth|say|3|The root dict means say.
+Class 9 English|Vocabulary|Root Words|The word "dictation" comes from the root "dict" and means:|a kind of weather|speaking words to write|a kind of animal|a kind of food|1|dictation comes from the root dict (say) and means speaking words to write.
+Class 9 English|Vocabulary|Root Words|The word "predict" comes from the root "dict" and means:|a kind of food|a kind of weather|a kind of animal|to say before|3|predict comes from the root dict (say) and means to say before.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "dict"?|quick|dictation|happy|brave|1|dictation contains the root dict, meaning say.
+Class 9 English|Vocabulary|Root Words|What does the root "graph" mean?|life|time|earth|write|3|The root graph means write.
+Class 9 English|Vocabulary|Root Words|The word "autograph" comes from the root "graph" and means:|a kind of food|a kind of animal|a kind of weather|a self-written signature|3|autograph comes from the root graph (write) and means a self-written signature.
+Class 9 English|Vocabulary|Root Words|The word "photograph" comes from the root "graph" and means:|a kind of animal|a kind of food|a light-written picture|a kind of weather|2|photograph comes from the root graph (write) and means a light-written picture.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "graph"?|brave|happy|autograph|quick|2|autograph contains the root graph, meaning write.
+Class 9 English|Vocabulary|Root Words|What does the root "meter" mean?|life|measure|time|earth|1|The root meter means measure.
+Class 9 English|Vocabulary|Root Words|The word "thermometer" comes from the root "meter" and means:|a heat measurer|a kind of weather|a kind of animal|a kind of food|0|thermometer comes from the root meter (measure) and means a heat measurer.
+Class 9 English|Vocabulary|Root Words|The word "speedometer" comes from the root "meter" and means:|a kind of food|a kind of animal|a speed measurer|a kind of weather|2|speedometer comes from the root meter (measure) and means a speed measurer.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "meter"?|thermometer|happy|brave|quick|0|thermometer contains the root meter, meaning measure.
+Class 9 English|Vocabulary|Root Words|What does the root "scope" mean?|time|earth|see|life|2|The root scope means see.
+Class 9 English|Vocabulary|Root Words|The word "microscope" comes from the root "scope" and means:|a kind of weather|a kind of food|an instrument to see small things|a kind of animal|2|microscope comes from the root scope (see) and means an instrument to see small things.
+Class 9 English|Vocabulary|Root Words|The word "telescope" comes from the root "scope" and means:|a kind of animal|a kind of weather|a kind of food|an instrument to see far things|3|telescope comes from the root scope (see) and means an instrument to see far things.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "scope"?|microscope|happy|quick|brave|0|microscope contains the root scope, meaning see.
+Class 9 English|Vocabulary|Root Words|What does the root "phone" mean?|life|sound|time|earth|1|The root phone means sound.
+Class 9 English|Vocabulary|Root Words|The word "telephone" comes from the root "phone" and means:|a far sound device|a kind of weather|a kind of animal|a kind of food|0|telephone comes from the root phone (sound) and means a far sound device.
+Class 9 English|Vocabulary|Root Words|The word "microphone" comes from the root "phone" and means:|a small sound device|a kind of animal|a kind of food|a kind of weather|0|microphone comes from the root phone (sound) and means a small sound device.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "phone"?|happy|brave|quick|telephone|3|telephone contains the root phone, meaning sound.
+Class 9 English|Vocabulary|Root Words|What does the root "logy" mean?|time|study|life|earth|1|The root logy means study.
+Class 9 English|Vocabulary|Root Words|The word "biology" comes from the root "logy" and means:|a kind of food|a kind of weather|the study of life|a kind of animal|2|biology comes from the root logy (study) and means the study of life.
+Class 9 English|Vocabulary|Root Words|The word "geology" comes from the root "logy" and means:|the study of the earth|a kind of weather|a kind of animal|a kind of food|0|geology comes from the root logy (study) and means the study of the earth.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "logy"?|biology|quick|happy|brave|0|biology contains the root logy, meaning study.
+Class 9 English|Vocabulary|Root Words|What does the root "path" mean?|feeling|life|time|earth|0|The root path means feeling.
+Class 9 English|Vocabulary|Root Words|The word "sympathy" comes from the root "path" and means:|a kind of weather|a kind of animal|feeling with others|a kind of food|2|sympathy comes from the root path (feeling) and means feeling with others.
+Class 9 English|Vocabulary|Root Words|The word "empathy" comes from the root "path" and means:|a kind of food|feeling into others|a kind of animal|a kind of weather|1|empathy comes from the root path (feeling) and means feeling into others.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "path"?|quick|sympathy|happy|brave|1|sympathy contains the root path, meaning feeling.
+Class 9 English|Vocabulary|Root Words|What does the root "demo" mean?|earth|time|people|life|2|The root demo means people.
+Class 9 English|Vocabulary|Root Words|The word "democracy" comes from the root "demo" and means:|a kind of food|rule by the people|a kind of weather|a kind of animal|1|democracy comes from the root demo (people) and means rule by the people.
+Class 9 English|Vocabulary|Root Words|The word "demonstration" comes from the root "demo" and means:|a kind of weather|a kind of animal|a show for the people|a kind of food|2|demonstration comes from the root demo (people) and means a show for the people.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "demo"?|happy|brave|quick|democracy|3|democracy contains the root demo, meaning people.
+Class 9 English|Vocabulary|Root Words|What does the root "cracy" mean?|life|rule|time|earth|1|The root cracy means rule.
+Class 9 English|Vocabulary|Root Words|The word "democracy" comes from the root "cracy" and means:|rule by the people|a kind of animal|a kind of weather|a kind of food|0|democracy comes from the root cracy (rule) and means rule by the people.
+Class 9 English|Vocabulary|Root Words|The word "autocracy" comes from the root "cracy" and means:|rule by one|a kind of food|a kind of animal|a kind of weather|0|autocracy comes from the root cracy (rule) and means rule by one.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "cracy"?|quick|brave|democracy|happy|2|democracy contains the root cracy, meaning rule.
+Class 9 English|Vocabulary|Root Words|What does the root "man" mean?|life|earth|time|hand|3|The root man means hand.
+Class 9 English|Vocabulary|Root Words|The word "manual" comes from the root "man" and means:|a kind of animal|a kind of weather|a kind of food|done by hand|3|manual comes from the root man (hand) and means done by hand.
+Class 9 English|Vocabulary|Root Words|The word "manuscript" comes from the root "man" and means:|a kind of weather|a kind of food|written by hand|a kind of animal|2|manuscript comes from the root man (hand) and means written by hand.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "man"?|manual|happy|quick|brave|0|manual contains the root man, meaning hand.
+Class 9 English|Vocabulary|Root Words|What does the root "ped" mean?|foot|earth|life|time|0|The root ped means foot.
+Class 9 English|Vocabulary|Root Words|The word "pedestrian" comes from the root "ped" and means:|one who walks on foot|a kind of weather|a kind of animal|a kind of food|0|pedestrian comes from the root ped (foot) and means one who walks on foot.
+Class 9 English|Vocabulary|Root Words|The word "pedal" comes from the root "ped" and means:|a kind of animal|a kind of weather|a foot lever|a kind of food|2|pedal comes from the root ped (foot) and means a foot lever.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "ped"?|happy|quick|brave|pedestrian|3|pedestrian contains the root ped, meaning foot.
+Class 9 English|Vocabulary|Root Words|What does the root "ann" mean?|time|life|year|earth|2|The root ann means year.
+Class 9 English|Vocabulary|Root Words|The word "annual" comes from the root "ann" and means:|a kind of food|happening every year|a kind of weather|a kind of animal|1|annual comes from the root ann (year) and means happening every year.
+Class 9 English|Vocabulary|Root Words|The word "anniversary" comes from the root "ann" and means:|a yearly event|a kind of weather|a kind of food|a kind of animal|0|anniversary comes from the root ann (year) and means a yearly event.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "ann"?|brave|annual|quick|happy|1|annual contains the root ann, meaning year.
+Class 9 English|Vocabulary|Root Words|What does the root "cent" mean?|hundred|earth|life|time|0|The root cent means hundred.
+Class 9 English|Vocabulary|Root Words|The word "century" comes from the root "cent" and means:|a kind of weather|a kind of animal|a kind of food|a hundred years|3|century comes from the root cent (hundred) and means a hundred years.
+Class 9 English|Vocabulary|Root Words|The word "centipede" comes from the root "cent" and means:|a kind of weather|a kind of animal|a kind of food|a hundred-footed creature|3|centipede comes from the root cent (hundred) and means a hundred-footed creature.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "cent"?|happy|brave|quick|century|3|century contains the root cent, meaning hundred.
+Class 9 English|Vocabulary|Root Words|What does the root "dec" mean?|earth|time|life|ten|3|The root dec means ten.
+Class 9 English|Vocabulary|Root Words|The word "decade" comes from the root "dec" and means:|a kind of animal|a kind of weather|a kind of food|ten years|3|decade comes from the root dec (ten) and means ten years.
+Class 9 English|Vocabulary|Root Words|The word "decimal" comes from the root "dec" and means:|a kind of weather|a kind of animal|based on ten|a kind of food|2|decimal comes from the root dec (ten) and means based on ten.
+Class 9 English|Vocabulary|Root Words|Which word contains the root "dec"?|decade|quick|brave|happy|0|decade contains the root dec, meaning ten.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who can use both hands equally well.|philanthropist|ambidextrous|aviary|apiary|1|one who can use both hands equally well is called ambidextrous.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who can use both hands equally well.|ambidextrous|apiary|philanthropist|aviary|0|The one-word substitute for one who can use both hands equally well is ambidextrous.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a place where birds are kept.|ambidextrous|philanthropist|apiary|aviary|3|a place where birds are kept is called aviary.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a place where birds are kept.|apiary|ambidextrous|aviary|philanthropist|2|The one-word substitute for a place where birds are kept is aviary.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a place where bees are kept.|apiary|aviary|philanthropist|ambidextrous|0|a place where bees are kept is called apiary.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a place where bees are kept.|ambidextrous|apiary|aviary|philanthropist|1|The one-word substitute for a place where bees are kept is apiary.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who loves mankind.|ambidextrous|apiary|aviary|philanthropist|3|one who loves mankind is called philanthropist.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who loves mankind.|apiary|ambidextrous|aviary|philanthropist|3|The one-word substitute for one who loves mankind is philanthropist.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who hates mankind.|misanthrope|aviary|apiary|ambidextrous|0|one who hates mankind is called misanthrope.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who hates mankind.|aviary|misanthrope|ambidextrous|apiary|1|The one-word substitute for one who hates mankind is misanthrope.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: government by the people.|apiary|democracy|ambidextrous|aviary|1|government by the people is called democracy.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: government by the people.|ambidextrous|democracy|aviary|apiary|1|The one-word substitute for government by the people is democracy.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: government by a king.|apiary|aviary|monarchy|ambidextrous|2|government by a king is called monarchy.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: government by a king.|apiary|aviary|monarchy|ambidextrous|2|The one-word substitute for government by a king is monarchy.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who writes books.|author|apiary|aviary|ambidextrous|0|one who writes books is called author.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who writes books.|apiary|author|aviary|ambidextrous|1|The one-word substitute for one who writes books is author.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who writes poems.|poet|aviary|apiary|ambidextrous|0|one who writes poems is called poet.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who writes poems.|ambidextrous|apiary|aviary|poet|3|The one-word substitute for one who writes poems is poet.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a life history written by oneself.|aviary|apiary|ambidextrous|autobiography|3|a life history written by oneself is called autobiography.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a life history written by oneself.|apiary|aviary|ambidextrous|autobiography|3|The one-word substitute for a life history written by oneself is autobiography.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a life history written by another.|ambidextrous|aviary|apiary|biography|3|a life history written by another is called biography.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a life history written by another.|apiary|aviary|ambidextrous|biography|3|The one-word substitute for a life history written by another is biography.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who believes in God.|ambidextrous|apiary|aviary|theist|3|one who believes in God is called theist.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who believes in God.|apiary|aviary|ambidextrous|theist|3|The one-word substitute for one who believes in God is theist.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who does not believe in God.|aviary|ambidextrous|atheist|apiary|2|one who does not believe in God is called atheist.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who does not believe in God.|apiary|atheist|ambidextrous|aviary|1|The one-word substitute for one who does not believe in God is atheist.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be seen.|ambidextrous|aviary|invisible|apiary|2|that which cannot be seen is called invisible.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be seen.|apiary|aviary|ambidextrous|invisible|3|The one-word substitute for that which cannot be seen is invisible.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be heard.|aviary|ambidextrous|apiary|inaudible|3|that which cannot be heard is called inaudible.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be heard.|aviary|apiary|inaudible|ambidextrous|2|The one-word substitute for that which cannot be heard is inaudible.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be read.|apiary|illegible|ambidextrous|aviary|1|that which cannot be read is called illegible.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be read.|illegible|apiary|ambidextrous|aviary|0|The one-word substitute for that which cannot be read is illegible.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be believed.|ambidextrous|incredible|apiary|aviary|1|that which cannot be believed is called incredible.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be believed.|incredible|ambidextrous|apiary|aviary|0|The one-word substitute for that which cannot be believed is incredible.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be cured.|incurable|ambidextrous|aviary|apiary|0|that which cannot be cured is called incurable.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be cured.|apiary|ambidextrous|aviary|incurable|3|The one-word substitute for that which cannot be cured is incurable.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be avoided.|ambidextrous|apiary|inevitable|aviary|2|that which cannot be avoided is called inevitable.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be avoided.|apiary|aviary|ambidextrous|inevitable|3|The one-word substitute for that which cannot be avoided is inevitable.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: that which cannot be conquered.|invincible|aviary|ambidextrous|apiary|0|that which cannot be conquered is called invincible.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: that which cannot be conquered.|apiary|invincible|ambidextrous|aviary|1|The one-word substitute for that which cannot be conquered is invincible.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who lives alone.|aviary|apiary|ambidextrous|hermit|3|a person who lives alone is called hermit.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who lives alone.|aviary|hermit|ambidextrous|apiary|1|The one-word substitute for a person who lives alone is hermit.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who speaks many languages.|polyglot|aviary|apiary|ambidextrous|0|one who speaks many languages is called polyglot.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who speaks many languages.|ambidextrous|polyglot|apiary|aviary|1|The one-word substitute for one who speaks many languages is polyglot.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who studies stars.|apiary|astronomer|aviary|ambidextrous|1|a person who studies stars is called astronomer.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who studies stars.|ambidextrous|aviary|apiary|astronomer|3|The one-word substitute for a person who studies stars is astronomer.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who studies plants.|ambidextrous|apiary|aviary|botanist|3|a person who studies plants is called botanist.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who studies plants.|botanist|ambidextrous|apiary|aviary|0|The one-word substitute for a person who studies plants is botanist.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who studies animals.|apiary|ambidextrous|zoologist|aviary|2|a person who studies animals is called zoologist.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who studies animals.|zoologist|aviary|apiary|ambidextrous|0|The one-word substitute for a person who studies animals is zoologist.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a medicine that kills germs.|ambidextrous|apiary|aviary|antiseptic|3|a medicine that kills germs is called antiseptic.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a medicine that kills germs.|aviary|antiseptic|ambidextrous|apiary|1|The one-word substitute for a medicine that kills germs is antiseptic.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a place where dead bodies are kept.|aviary|ambidextrous|mortuary|apiary|2|a place where dead bodies are kept is called mortuary.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a place where dead bodies are kept.|apiary|mortuary|ambidextrous|aviary|1|The one-word substitute for a place where dead bodies are kept is mortuary.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a place where weapons are kept.|armoury|aviary|ambidextrous|apiary|0|a place where weapons are kept is called armoury.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a place where weapons are kept.|apiary|aviary|ambidextrous|armoury|3|The one-word substitute for a place where weapons are kept is armoury.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a place where fish are kept.|apiary|ambidextrous|aquarium|aviary|2|a place where fish are kept is called aquarium.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a place where fish are kept.|aquarium|apiary|aviary|ambidextrous|0|The one-word substitute for a place where fish are kept is aquarium.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a building where monks live.|apiary|aviary|monastery|ambidextrous|2|a building where monks live is called monastery.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a building where monks live.|aviary|apiary|ambidextrous|monastery|3|The one-word substitute for a building where monks live is monastery.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a building where nuns live.|convent|apiary|aviary|ambidextrous|0|a building where nuns live is called convent.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a building where nuns live.|ambidextrous|aviary|apiary|convent|3|The one-word substitute for a building where nuns live is convent.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a child whose parents are dead.|orphan|aviary|ambidextrous|apiary|0|a child whose parents are dead is called orphan.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a child whose parents are dead.|ambidextrous|orphan|aviary|apiary|1|The one-word substitute for a child whose parents are dead is orphan.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a woman whose husband is dead.|aviary|apiary|widow|ambidextrous|2|a woman whose husband is dead is called widow.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a woman whose husband is dead.|apiary|ambidextrous|aviary|widow|3|The one-word substitute for a woman whose husband is dead is widow.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a man whose wife is dead.|aviary|widower|apiary|ambidextrous|1|a man whose wife is dead is called widower.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a man whose wife is dead.|widower|aviary|apiary|ambidextrous|0|The one-word substitute for a man whose wife is dead is widower.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who is new to a profession.|apiary|ambidextrous|aviary|novice|3|a person who is new to a profession is called novice.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who is new to a profession.|apiary|ambidextrous|aviary|novice|3|The one-word substitute for a person who is new to a profession is novice.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who eats too much.|glutton|ambidextrous|aviary|apiary|0|one who eats too much is called glutton.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who eats too much.|glutton|ambidextrous|apiary|aviary|0|The one-word substitute for one who eats too much is glutton.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a speech without preparation.|apiary|ambidextrous|extempore|aviary|2|a speech without preparation is called extempore.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a speech without preparation.|aviary|apiary|ambidextrous|extempore|3|The one-word substitute for a speech without preparation is extempore.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a disease that spreads by touch.|ambidextrous|aviary|contagious|apiary|2|a disease that spreads by touch is called contagious.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a disease that spreads by touch.|apiary|ambidextrous|aviary|contagious|3|The one-word substitute for a disease that spreads by touch is contagious.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a remedy for all diseases.|apiary|ambidextrous|panacea|aviary|2|a remedy for all diseases is called panacea.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a remedy for all diseases.|panacea|aviary|apiary|ambidextrous|0|The one-word substitute for a remedy for all diseases is panacea.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the study of the stars.|apiary|aviary|ambidextrous|astronomy|3|the study of the stars is called astronomy.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the study of the stars.|astronomy|ambidextrous|aviary|apiary|0|The one-word substitute for the study of the stars is astronomy.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the study of plants.|botany|ambidextrous|apiary|aviary|0|the study of plants is called botany.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the study of plants.|botany|aviary|apiary|ambidextrous|0|The one-word substitute for the study of plants is botany.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the study of animals.|apiary|zoology|aviary|ambidextrous|1|the study of animals is called zoology.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the study of animals.|zoology|apiary|aviary|ambidextrous|0|The one-word substitute for the study of animals is zoology.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the study of the human mind.|ambidextrous|psychology|aviary|apiary|1|the study of the human mind is called psychology.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the study of the human mind.|psychology|apiary|ambidextrous|aviary|0|The one-word substitute for the study of the human mind is psychology.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who is present everywhere.|omnipresent|aviary|apiary|ambidextrous|0|one who is present everywhere is called omnipresent.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who is present everywhere.|apiary|omnipresent|ambidextrous|aviary|1|The one-word substitute for one who is present everywhere is omnipresent.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who knows everything.|omniscient|apiary|ambidextrous|aviary|0|one who knows everything is called omniscient.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who knows everything.|ambidextrous|omniscient|apiary|aviary|1|The one-word substitute for one who knows everything is omniscient.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: one who has all power.|aviary|ambidextrous|omnipotent|apiary|2|one who has all power is called omnipotent.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: one who has all power.|omnipotent|aviary|apiary|ambidextrous|0|The one-word substitute for one who has all power is omnipotent.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: a person who loves books.|ambidextrous|aviary|bibliophile|apiary|2|a person who loves books is called bibliophile.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: a person who loves books.|bibliophile|apiary|ambidextrous|aviary|0|The one-word substitute for a person who loves books is bibliophile.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the murder of a king.|apiary|aviary|regicide|ambidextrous|2|the murder of a king is called regicide.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the murder of a king.|aviary|ambidextrous|regicide|apiary|2|The one-word substitute for the murder of a king is regicide.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the murder of oneself.|suicide|ambidextrous|aviary|apiary|0|the murder of oneself is called suicide.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the murder of oneself.|aviary|suicide|ambidextrous|apiary|1|The one-word substitute for the murder of oneself is suicide.
+Class 9 English|Vocabulary|One-Word Substitutes|Give one word for: the murder of a human being.|apiary|homicide|ambidextrous|aviary|1|the murder of a human being is called homicide.
+Class 9 English|Vocabulary|One-Word Substitutes|Choose the one-word substitute for: the murder of a human being.|ambidextrous|homicide|aviary|apiary|1|The one-word substitute for the murder of a human being is homicide.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to break the ice" mean?|to regret what cannot be changed|to start a conversation|to study late at night|to avoid the main point|1|to break the ice means to start a conversation.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to break the ice".|to regret what cannot be changed|to avoid the main point|to start a conversation|to study late at night|2|The idiom to break the ice means to start a conversation.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to beat about the bush" mean?|to start a conversation|to avoid the main point|to study late at night|to regret what cannot be changed|1|to beat about the bush means to avoid the main point.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to beat about the bush".|to start a conversation|to avoid the main point|to regret what cannot be changed|to study late at night|1|The idiom to beat about the bush means to avoid the main point.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to burn the midnight oil" mean?|to study late at night|to regret what cannot be changed|to start a conversation|to avoid the main point|0|to burn the midnight oil means to study late at night.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to burn the midnight oil".|to start a conversation|to regret what cannot be changed|to study late at night|to avoid the main point|2|The idiom to burn the midnight oil means to study late at night.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to cry over spilt milk" mean?|to start a conversation|to regret what cannot be changed|to avoid the main point|to study late at night|1|to cry over spilt milk means to regret what cannot be changed.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to cry over spilt milk".|to study late at night|to avoid the main point|to regret what cannot be changed|to start a conversation|2|The idiom to cry over spilt milk means to regret what cannot be changed.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to hit the nail on the head" mean?|to avoid the main point|to say exactly the right thing|to start a conversation|to study late at night|1|to hit the nail on the head means to say exactly the right thing.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to hit the nail on the head".|to start a conversation|to avoid the main point|to say exactly the right thing|to study late at night|2|The idiom to hit the nail on the head means to say exactly the right thing.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to let the cat out of the bag" mean?|to study late at night|to start a conversation|to avoid the main point|to reveal a secret|3|to let the cat out of the bag means to reveal a secret.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to let the cat out of the bag".|to start a conversation|to avoid the main point|to reveal a secret|to study late at night|2|The idiom to let the cat out of the bag means to reveal a secret.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a piece of cake" mean?|to start a conversation|a very easy task|to study late at night|to avoid the main point|1|a piece of cake means a very easy task.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a piece of cake".|a very easy task|to start a conversation|to avoid the main point|to study late at night|0|The idiom a piece of cake means a very easy task.
+Class 9 English|Vocabulary|Idioms|What does the idiom "once in a blue moon" mean?|to study late at night|very rarely|to start a conversation|to avoid the main point|1|once in a blue moon means very rarely.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "once in a blue moon".|to avoid the main point|to start a conversation|to study late at night|very rarely|3|The idiom once in a blue moon means very rarely.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to spill the beans" mean?|to start a conversation|to reveal a secret|to avoid the main point|to study late at night|1|to spill the beans means to reveal a secret.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to spill the beans".|to reveal a secret|to start a conversation|to study late at night|to avoid the main point|0|The idiom to spill the beans means to reveal a secret.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to cost an arm and a leg" mean?|to start a conversation|to avoid the main point|to be very expensive|to study late at night|2|to cost an arm and a leg means to be very expensive.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to cost an arm and a leg".|to study late at night|to start a conversation|to be very expensive|to avoid the main point|2|The idiom to cost an arm and a leg means to be very expensive.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to break a leg" mean?|to study late at night|good luck|to avoid the main point|to start a conversation|1|to break a leg means good luck.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to break a leg".|to start a conversation|good luck|to avoid the main point|to study late at night|1|The idiom to break a leg means good luck.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to bite the bullet" mean?|to avoid the main point|to face a difficulty bravely|to study late at night|to start a conversation|1|to bite the bullet means to face a difficulty bravely.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to bite the bullet".|to study late at night|to start a conversation|to avoid the main point|to face a difficulty bravely|3|The idiom to bite the bullet means to face a difficulty bravely.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to call it a day" mean?|to stop working for the day|to study late at night|to avoid the main point|to start a conversation|0|to call it a day means to stop working for the day.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to call it a day".|to stop working for the day|to start a conversation|to avoid the main point|to study late at night|0|The idiom to call it a day means to stop working for the day.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to cut corners" mean?|to do something cheaply and quickly|to study late at night|to avoid the main point|to start a conversation|0|to cut corners means to do something cheaply and quickly.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to cut corners".|to study late at night|to do something cheaply and quickly|to avoid the main point|to start a conversation|1|The idiom to cut corners means to do something cheaply and quickly.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to hit the books" mean?|to study late at night|to begin studying|to avoid the main point|to start a conversation|1|to hit the books means to begin studying.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to hit the books".|to study late at night|to avoid the main point|to begin studying|to start a conversation|2|The idiom to hit the books means to begin studying.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to make ends meet" mean?|to avoid the main point|to study late at night|to manage with little money|to start a conversation|2|to make ends meet means to manage with little money.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to make ends meet".|to avoid the main point|to start a conversation|to study late at night|to manage with little money|3|The idiom to make ends meet means to manage with little money.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to rain cats and dogs" mean?|to study late at night|to avoid the main point|to rain heavily|to start a conversation|2|to rain cats and dogs means to rain heavily.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to rain cats and dogs".|to start a conversation|to study late at night|to avoid the main point|to rain heavily|3|The idiom to rain cats and dogs means to rain heavily.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in hot water" mean?|to be in trouble|to study late at night|to start a conversation|to avoid the main point|0|to be in hot water means to be in trouble.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in hot water".|to avoid the main point|to start a conversation|to study late at night|to be in trouble|3|The idiom to be in hot water means to be in trouble.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to add insult to injury" mean?|to study late at night|to make a bad situation worse|to start a conversation|to avoid the main point|1|to add insult to injury means to make a bad situation worse.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to add insult to injury".|to study late at night|to start a conversation|to avoid the main point|to make a bad situation worse|3|The idiom to add insult to injury means to make a bad situation worse.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be on cloud nine" mean?|to be very happy|to avoid the main point|to study late at night|to start a conversation|0|to be on cloud nine means to be very happy.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be on cloud nine".|to avoid the main point|to study late at night|to start a conversation|to be very happy|3|The idiom to be on cloud nine means to be very happy.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be under the weather" mean?|to study late at night|to be slightly ill|to avoid the main point|to start a conversation|1|to be under the weather means to be slightly ill.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be under the weather".|to be slightly ill|to start a conversation|to avoid the main point|to study late at night|0|The idiom to be under the weather means to be slightly ill.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in the same boat" mean?|to study late at night|to be in the same difficult situation|to start a conversation|to avoid the main point|1|to be in the same boat means to be in the same difficult situation.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in the same boat".|to be in the same difficult situation|to start a conversation|to study late at night|to avoid the main point|0|The idiom to be in the same boat means to be in the same difficult situation.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to kill two birds with one stone" mean?|to start a conversation|to avoid the main point|to study late at night|to achieve two things with one action|3|to kill two birds with one stone means to achieve two things with one action.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to kill two birds with one stone".|to start a conversation|to achieve two things with one action|to study late at night|to avoid the main point|1|The idiom to kill two birds with one stone means to achieve two things with one action.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a blessing in disguise" mean?|to avoid the main point|a good thing that seems bad at first|to study late at night|to start a conversation|1|a blessing in disguise means a good thing that seems bad at first.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a blessing in disguise".|to start a conversation|a good thing that seems bad at first|to study late at night|to avoid the main point|1|The idiom a blessing in disguise means a good thing that seems bad at first.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be at sixes and sevens" mean?|to start a conversation|to study late at night|to avoid the main point|to be confused|3|to be at sixes and sevens means to be confused.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be at sixes and sevens".|to be confused|to start a conversation|to study late at night|to avoid the main point|0|The idiom to be at sixes and sevens means to be confused.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in a pickle" mean?|to start a conversation|to avoid the main point|to study late at night|to be in a difficult situation|3|to be in a pickle means to be in a difficult situation.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in a pickle".|to be in a difficult situation|to study late at night|to start a conversation|to avoid the main point|0|The idiom to be in a pickle means to be in a difficult situation.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be on thin ice" mean?|to be in a risky situation|to study late at night|to avoid the main point|to start a conversation|0|to be on thin ice means to be in a risky situation.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be on thin ice".|to avoid the main point|to study late at night|to be in a risky situation|to start a conversation|2|The idiom to be on thin ice means to be in a risky situation.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to burn bridges" mean?|to study late at night|to avoid the main point|to destroy the possibility of return|to start a conversation|2|to burn bridges means to destroy the possibility of return.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to burn bridges".|to destroy the possibility of return|to study late at night|to start a conversation|to avoid the main point|0|The idiom to burn bridges means to destroy the possibility of return.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to catch someone red-handed" mean?|to catch someone in the act of wrongdoing|to start a conversation|to study late at night|to avoid the main point|0|to catch someone red-handed means to catch someone in the act of wrongdoing.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to catch someone red-handed".|to catch someone in the act of wrongdoing|to start a conversation|to study late at night|to avoid the main point|0|The idiom to catch someone red-handed means to catch someone in the act of wrongdoing.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to cross one's fingers" mean?|to study late at night|to start a conversation|to avoid the main point|to hope for good luck|3|to cross one's fingers means to hope for good luck.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to cross one's fingers".|to start a conversation|to study late at night|to avoid the main point|to hope for good luck|3|The idiom to cross one's fingers means to hope for good luck.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to have a heart of gold" mean?|to avoid the main point|to study late at night|to be very kind|to start a conversation|2|to have a heart of gold means to be very kind.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to have a heart of gold".|to study late at night|to avoid the main point|to be very kind|to start a conversation|2|The idiom to have a heart of gold means to be very kind.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be as cool as a cucumber" mean?|to study late at night|to avoid the main point|to start a conversation|to be very calm|3|to be as cool as a cucumber means to be very calm.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be as cool as a cucumber".|to study late at night|to be very calm|to start a conversation|to avoid the main point|1|The idiom to be as cool as a cucumber means to be very calm.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be as busy as a bee" mean?|to study late at night|to be very busy|to avoid the main point|to start a conversation|1|to be as busy as a bee means to be very busy.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be as busy as a bee".|to be very busy|to start a conversation|to study late at night|to avoid the main point|0|The idiom to be as busy as a bee means to be very busy.
+Class 9 English|Vocabulary|Idioms|What does the idiom "the apple of one's eye" mean?|to start a conversation|to avoid the main point|to study late at night|a most loved person|3|the apple of one's eye means a most loved person.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "the apple of one's eye".|a most loved person|to study late at night|to avoid the main point|to start a conversation|0|The idiom the apple of one's eye means a most loved person.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to take the bull by the horns" mean?|to face a problem boldly|to start a conversation|to study late at night|to avoid the main point|0|to take the bull by the horns means to face a problem boldly.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to take the bull by the horns".|to avoid the main point|to study late at night|to face a problem boldly|to start a conversation|2|The idiom to take the bull by the horns means to face a problem boldly.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in deep water" mean?|to avoid the main point|to start a conversation|to study late at night|to be in serious trouble|3|to be in deep water means to be in serious trouble.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in deep water".|to be in serious trouble|to start a conversation|to study late at night|to avoid the main point|0|The idiom to be in deep water means to be in serious trouble.
+Class 9 English|Vocabulary|Idioms|What does the idiom "out of the blue" mean?|to start a conversation|to avoid the main point|to study late at night|suddenly and unexpectedly|3|out of the blue means suddenly and unexpectedly.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "out of the blue".|to study late at night|suddenly and unexpectedly|to avoid the main point|to start a conversation|1|The idiom out of the blue means suddenly and unexpectedly.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a dark horse" mean?|to start a conversation|to study late at night|a person who surprises others by winning|to avoid the main point|2|a dark horse means a person who surprises others by winning.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a white elephant" mean?|to avoid the main point|a useless and costly possession|to study late at night|to start a conversation|1|a white elephant means a useless and costly possession.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a white elephant".|to avoid the main point|a useless and costly possession|to start a conversation|to study late at night|1|The idiom a white elephant means a useless and costly possession.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a black sheep" mean?|to study late at night|a person who brings shame to a family|to avoid the main point|to start a conversation|1|a black sheep means a person who brings shame to a family.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a black sheep".|to start a conversation|to avoid the main point|to study late at night|a person who brings shame to a family|3|The idiom a black sheep means a person who brings shame to a family.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in black and white" mean?|in writing|to study late at night|to avoid the main point|to start a conversation|0|to be in black and white means in writing.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in black and white".|in writing|to start a conversation|to avoid the main point|to study late at night|0|The idiom to be in black and white means in writing.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be a chicken-hearted person" mean?|to avoid the main point|to study late at night|to be a coward|to start a conversation|2|to be a chicken-hearted person means to be a coward.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be a chicken-hearted person".|to be a coward|to study late at night|to start a conversation|to avoid the main point|0|The idiom to be a chicken-hearted person means to be a coward.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a fair-weather friend" mean?|to start a conversation|to study late at night|to avoid the main point|a friend only in good times|3|a fair-weather friend means a friend only in good times.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a fair-weather friend".|to start a conversation|a friend only in good times|to avoid the main point|to study late at night|1|The idiom a fair-weather friend means a friend only in good times.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a man of letters" mean?|to study late at night|to avoid the main point|a learned person|to start a conversation|2|a man of letters means a learned person.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a man of letters".|a learned person|to avoid the main point|to study late at night|to start a conversation|0|The idiom a man of letters means a learned person.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a man of words" mean?|to start a conversation|to study late at night|to avoid the main point|a person who only talks|3|a man of words means a person who only talks.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a man of words".|to start a conversation|a person who only talks|to study late at night|to avoid the main point|1|The idiom a man of words means a person who only talks.
+Class 9 English|Vocabulary|Idioms|What does the idiom "a man of action" mean?|to avoid the main point|to study late at night|to start a conversation|a person who acts rather than talks|3|a man of action means a person who acts rather than talks.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "a man of action".|to study late at night|to start a conversation|to avoid the main point|a person who acts rather than talks|3|The idiom a man of action means a person who acts rather than talks.
+Class 9 English|Vocabulary|Idioms|What does the idiom "hand in glove" mean?|in close cooperation|to study late at night|to avoid the main point|to start a conversation|0|hand in glove means in close cooperation.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "hand in glove".|to study late at night|to start a conversation|in close cooperation|to avoid the main point|2|The idiom hand in glove means in close cooperation.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in the red" mean?|to start a conversation|to study late at night|to avoid the main point|to be in debt|3|to be in the red means to be in debt.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be in the red".|to avoid the main point|to be in debt|to study late at night|to start a conversation|1|The idiom to be in the red means to be in debt.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be a hard nut to crack" mean?|to start a conversation|to avoid the main point|to study late at night|a difficult problem or person|3|to be a hard nut to crack means a difficult problem or person.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be a hard nut to crack".|a difficult problem or person|to start a conversation|to study late at night|to avoid the main point|0|The idiom to be a hard nut to crack means a difficult problem or person.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be at loggerheads" mean?|to avoid the main point|to be in strong disagreement|to study late at night|to start a conversation|1|to be at loggerheads means to be in strong disagreement.
+Class 9 English|Vocabulary|Idioms|Choose the correct meaning of the idiom "to be at loggerheads".|to be in strong disagreement|to start a conversation|to avoid the main point|to study late at night|0|The idiom to be at loggerheads means to be in strong disagreement.
+Class 9 English|Vocabulary|Idioms|What does the idiom "to be in full swing" mean?|to study late at night|to be at the height of activity|to start a conversation|to avoid the main point|1|to be in full swing means to be at the height of activity.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Honesty is the best policy" mean?|steady effort brings success|honesty always pays in the end|knowledge gives a person strength|a small repair now prevents a big problem later|1|Honesty is the best policy means honesty always pays in the end.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Honesty is the best policy"|A stitch in time saves nine|Slow and steady wins the race|Honesty is the best policy|Knowledge is power|2|The complete proverb is: Honesty is the best policy.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Slow and steady wins the race" mean?|knowledge gives a person strength|steady effort brings success|a small repair now prevents a big problem later|honesty always pays in the end|1|Slow and steady wins the race means steady effort brings success.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Slow and steady wins the race"|Knowledge is power|Honesty is the best policy|A stitch in time saves nine|Slow and steady wins the race|3|The complete proverb is: Slow and steady wins the race.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "A stitch in time saves nine" mean?|a small repair now prevents a big problem later|honesty always pays in the end|knowledge gives a person strength|steady effort brings success|0|A stitch in time saves nine means a small repair now prevents a big problem later.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "A stitch in time saves nine"|Slow and steady wins the race|Honesty is the best policy|A stitch in time saves nine|Knowledge is power|2|The complete proverb is: A stitch in time saves nine.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Knowledge is power" mean?|steady effort brings success|a small repair now prevents a big problem later|honesty always pays in the end|knowledge gives a person strength|3|Knowledge is power means knowledge gives a person strength.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Knowledge is power"|A stitch in time saves nine|Honesty is the best policy|Slow and steady wins the race|Knowledge is power|3|The complete proverb is: Knowledge is power.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Health is wealth" mean?|a small repair now prevents a big problem later|honesty always pays in the end|good health is more valuable than money|steady effort brings success|2|Health is wealth means good health is more valuable than money.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Health is wealth"|Slow and steady wins the race|A stitch in time saves nine|Honesty is the best policy|Health is wealth|3|The complete proverb is: Health is wealth.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Time is money" mean?|steady effort brings success|honesty always pays in the end|time should not be wasted|a small repair now prevents a big problem later|2|Time is money means time should not be wasted.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Time is money"|Slow and steady wins the race|A stitch in time saves nine|Honesty is the best policy|Time is money|3|The complete proverb is: Time is money.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Practice makes a man perfect" mean?|a small repair now prevents a big problem later|honesty always pays in the end|regular practice leads to perfection|steady effort brings success|2|Practice makes a man perfect means regular practice leads to perfection.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Practice makes a man perfect"|Honesty is the best policy|Practice makes a man perfect|Slow and steady wins the race|A stitch in time saves nine|1|The complete proverb is: Practice makes a man perfect.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Where there is a will, there is a way" mean?|determination finds a way to succeed|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|0|Where there is a will, there is a way means determination finds a way to succeed.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Where there is a will"|A stitch in time saves nine|Honesty is the best policy|Slow and steady wins the race|Where there is a will, there is a way|3|The complete proverb is: Where there is a will, there is a way.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "All that glitters is not gold" mean?|honesty always pays in the end|not everything attractive is valuable|a small repair now prevents a big problem later|steady effort brings success|1|All that glitters is not gold means not everything attractive is valuable.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "All that glitters is not gold"|Honesty is the best policy|Slow and steady wins the race|All that glitters is not gold|A stitch in time saves nine|2|The complete proverb is: All that glitters is not gold.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Actions speak louder than words" mean?|steady effort brings success|what we do matters more than what we say|honesty always pays in the end|a small repair now prevents a big problem later|1|Actions speak louder than words means what we do matters more than what we say.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Actions speak louder than words"|A stitch in time saves nine|Honesty is the best policy|Slow and steady wins the race|Actions speak louder than words|3|The complete proverb is: Actions speak louder than words.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "A friend in need is a friend indeed" mean?|a small repair now prevents a big problem later|a true friend helps in difficulty|honesty always pays in the end|steady effort brings success|1|A friend in need is a friend indeed means a true friend helps in difficulty.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "A friend in need is a friend indeed"|Slow and steady wins the race|A friend in need is a friend indeed|A stitch in time saves nine|Honesty is the best policy|1|The complete proverb is: A friend in need is a friend indeed.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Better late than never" mean?|doing something late is better than not doing it|honesty always pays in the end|steady effort brings success|a small repair now prevents a big problem later|0|Better late than never means doing something late is better than not doing it.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Better late than never"|Honesty is the best policy|Slow and steady wins the race|Better late than never|A stitch in time saves nine|2|The complete proverb is: Better late than never.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Birds of a feather flock together" mean?|a small repair now prevents a big problem later|honesty always pays in the end|steady effort brings success|people of the same kind stay together|3|Birds of a feather flock together means people of the same kind stay together.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Birds of a feather flock together"|Slow and steady wins the race|Honesty is the best policy|Birds of a feather flock together|A stitch in time saves nine|2|The complete proverb is: Birds of a feather flock together.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Cleanliness is next to godliness" mean?|a small repair now prevents a big problem later|honesty always pays in the end|being clean is a great virtue|steady effort brings success|2|Cleanliness is next to godliness means being clean is a great virtue.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Cleanliness is next to godliness"|Slow and steady wins the race|Cleanliness is next to godliness|Honesty is the best policy|A stitch in time saves nine|1|The complete proverb is: Cleanliness is next to godliness.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Cut your coat according to your cloth" mean?|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|live within your means|3|Cut your coat according to your cloth means live within your means.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Cut your coat according to your cloth"|Honesty is the best policy|A stitch in time saves nine|Cut your coat according to your cloth|Slow and steady wins the race|2|The complete proverb is: Cut your coat according to your cloth.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Do not count your chickens before they hatch" mean?|a small repair now prevents a big problem later|honesty always pays in the end|steady effort brings success|do not plan on results before they come|3|Do not count your chickens before they hatch means do not plan on results before they come.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Do not count your chickens before they hatch"|Slow and steady wins the race|A stitch in time saves nine|Do not count your chickens before they hatch|Honesty is the best policy|2|The complete proverb is: Do not count your chickens before they hatch.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Early to bed and early to rise makes a man healthy, wealthy and wise" mean?|steady effort brings success|a small repair now prevents a big problem later|honesty always pays in the end|a good routine brings health and success|3|Early to bed and early to rise makes a man healthy, wealthy and wise means a good routine brings health and success.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Early to bed and early to rise makes a man healthy"|Honesty is the best policy|A stitch in time saves nine|Slow and steady wins the race|Early to bed and early to rise makes a man healthy, wealthy and wise|3|The complete proverb is: Early to bed and early to rise makes a man healthy, wealthy and wise.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Empty vessels make much noise" mean?|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|foolish people talk the most|3|Empty vessels make much noise means foolish people talk the most.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Empty vessels make much noise"|A stitch in time saves nine|Empty vessels make much noise|Slow and steady wins the race|Honesty is the best policy|1|The complete proverb is: Empty vessels make much noise.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "God helps those who help themselves" mean?|steady effort brings success|honesty always pays in the end|God helps people who work hard|a small repair now prevents a big problem later|2|God helps those who help themselves means God helps people who work hard.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "God helps those who help themselves"|Slow and steady wins the race|God helps those who help themselves|Honesty is the best policy|A stitch in time saves nine|1|The complete proverb is: God helps those who help themselves.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Haste makes waste" mean?|hurrying causes mistakes|a small repair now prevents a big problem later|steady effort brings success|honesty always pays in the end|0|Haste makes waste means hurrying causes mistakes.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Haste makes waste"|Slow and steady wins the race|Honesty is the best policy|A stitch in time saves nine|Haste makes waste|3|The complete proverb is: Haste makes waste.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "It is never too late to mend" mean?|one can always improve|honesty always pays in the end|steady effort brings success|a small repair now prevents a big problem later|0|It is never too late to mend means one can always improve.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "It is never too late to mend"|Slow and steady wins the race|A stitch in time saves nine|It is never too late to mend|Honesty is the best policy|2|The complete proverb is: It is never too late to mend.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Look before you leap" mean?|honesty always pays in the end|think before you act|steady effort brings success|a small repair now prevents a big problem later|1|Look before you leap means think before you act.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Look before you leap"|Honesty is the best policy|Look before you leap|A stitch in time saves nine|Slow and steady wins the race|1|The complete proverb is: Look before you leap.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Make hay while the sun shines" mean?|use a good chance while it lasts|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|0|Make hay while the sun shines means use a good chance while it lasts.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Make hay while the sun shines"|Honesty is the best policy|Slow and steady wins the race|A stitch in time saves nine|Make hay while the sun shines|3|The complete proverb is: Make hay while the sun shines.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Necessity is the mother of invention" mean?|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|need leads to new ideas|3|Necessity is the mother of invention means need leads to new ideas.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Necessity is the mother of invention"|Necessity is the mother of invention|Slow and steady wins the race|Honesty is the best policy|A stitch in time saves nine|0|The complete proverb is: Necessity is the mother of invention.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "No pain, no gain" mean?|nothing is gained without effort|a small repair now prevents a big problem later|honesty always pays in the end|steady effort brings success|0|No pain, no gain means nothing is gained without effort.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "No pain"|A stitch in time saves nine|Slow and steady wins the race|Honesty is the best policy|No pain, no gain|3|The complete proverb is: No pain, no gain.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Prevention is better than cure" mean?|avoiding a problem is better than treating it|a small repair now prevents a big problem later|steady effort brings success|honesty always pays in the end|0|Prevention is better than cure means avoiding a problem is better than treating it.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Prevention is better than cure"|Honesty is the best policy|Prevention is better than cure|A stitch in time saves nine|Slow and steady wins the race|1|The complete proverb is: Prevention is better than cure.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Rome was not built in a day" mean?|steady effort brings success|a small repair now prevents a big problem later|honesty always pays in the end|great things take time|3|Rome was not built in a day means great things take time.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Rome was not built in a day"|Honesty is the best policy|A stitch in time saves nine|Slow and steady wins the race|Rome was not built in a day|3|The complete proverb is: Rome was not built in a day.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Strike the iron while it is hot" mean?|a small repair now prevents a big problem later|act when the chance is right|steady effort brings success|honesty always pays in the end|1|Strike the iron while it is hot means act when the chance is right.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Strike the iron while it is hot"|A stitch in time saves nine|Strike the iron while it is hot|Slow and steady wins the race|Honesty is the best policy|1|The complete proverb is: Strike the iron while it is hot.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "The pen is mightier than the sword" mean?|a small repair now prevents a big problem later|honesty always pays in the end|steady effort brings success|writing has more power than force|3|The pen is mightier than the sword means writing has more power than force.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "The pen is mightier than the sword"|A stitch in time saves nine|Honesty is the best policy|The pen is mightier than the sword|Slow and steady wins the race|2|The complete proverb is: The pen is mightier than the sword.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Time and tide wait for no man" mean?|steady effort brings success|time does not wait for anyone|honesty always pays in the end|a small repair now prevents a big problem later|1|Time and tide wait for no man means time does not wait for anyone.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Time and tide wait for no man"|Time and tide wait for no man|Honesty is the best policy|A stitch in time saves nine|Slow and steady wins the race|0|The complete proverb is: Time and tide wait for no man.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Too many cooks spoil the broth" mean?|honesty always pays in the end|steady effort brings success|a small repair now prevents a big problem later|too many people spoil a job|3|Too many cooks spoil the broth means too many people spoil a job.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Too many cooks spoil the broth"|Too many cooks spoil the broth|A stitch in time saves nine|Honesty is the best policy|Slow and steady wins the race|0|The complete proverb is: Too many cooks spoil the broth.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Two heads are better than one" mean?|steady effort brings success|two people think better than one|a small repair now prevents a big problem later|honesty always pays in the end|1|Two heads are better than one means two people think better than one.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Two heads are better than one"|A stitch in time saves nine|Slow and steady wins the race|Two heads are better than one|Honesty is the best policy|2|The complete proverb is: Two heads are better than one.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Union is strength" mean?|unity gives power|a small repair now prevents a big problem later|steady effort brings success|honesty always pays in the end|0|Union is strength means unity gives power.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Union is strength"|Slow and steady wins the race|Union is strength|Honesty is the best policy|A stitch in time saves nine|1|The complete proverb is: Union is strength.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Waste not, want not" mean?|saving avoids need|honesty always pays in the end|steady effort brings success|a small repair now prevents a big problem later|0|Waste not, want not means saving avoids need.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Waste not"|Slow and steady wins the race|Honesty is the best policy|Waste not, want not|A stitch in time saves nine|2|The complete proverb is: Waste not, want not.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Well begun is half done" mean?|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|a good start makes the work easier|3|Well begun is half done means a good start makes the work easier.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Well begun is half done"|Slow and steady wins the race|Well begun is half done|A stitch in time saves nine|Honesty is the best policy|1|The complete proverb is: Well begun is half done.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "A bad workman blames his tools" mean?|honesty always pays in the end|steady effort brings success|a small repair now prevents a big problem later|a poor worker blames his equipment|3|A bad workman blames his tools means a poor worker blames his equipment.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "A bad workman blames his tools"|A stitch in time saves nine|Honesty is the best policy|Slow and steady wins the race|A bad workman blames his tools|3|The complete proverb is: A bad workman blames his tools.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "A rolling stone gathers no moss" mean?|a person who keeps moving gains nothing lasting|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|0|A rolling stone gathers no moss means a person who keeps moving gains nothing lasting.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "A rolling stone gathers no moss"|Slow and steady wins the race|Honesty is the best policy|A rolling stone gathers no moss|A stitch in time saves nine|2|The complete proverb is: A rolling stone gathers no moss.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "All work and no play makes Jack a dull boy" mean?|honesty always pays in the end|steady effort brings success|work without rest makes life dull|a small repair now prevents a big problem later|2|All work and no play makes Jack a dull boy means work without rest makes life dull.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "All work and no play makes Jack a dull boy"|Honesty is the best policy|A stitch in time saves nine|All work and no play makes Jack a dull boy|Slow and steady wins the race|2|The complete proverb is: All work and no play makes Jack a dull boy.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Charity begins at home" mean?|honesty always pays in the end|steady effort brings success|help your own family first|a small repair now prevents a big problem later|2|Charity begins at home means help your own family first.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Charity begins at home"|A stitch in time saves nine|Slow and steady wins the race|Honesty is the best policy|Charity begins at home|3|The complete proverb is: Charity begins at home.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Do not judge a book by its cover" mean?|a small repair now prevents a big problem later|steady effort brings success|do not judge by appearance|honesty always pays in the end|2|Do not judge a book by its cover means do not judge by appearance.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Do not judge a book by its cover"|Do not judge a book by its cover|A stitch in time saves nine|Slow and steady wins the race|Honesty is the best policy|0|The complete proverb is: Do not judge a book by its cover.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Every cloud has a silver lining" mean?|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|every difficulty has some hope|3|Every cloud has a silver lining means every difficulty has some hope.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Every cloud has a silver lining"|Honesty is the best policy|Slow and steady wins the race|A stitch in time saves nine|Every cloud has a silver lining|3|The complete proverb is: Every cloud has a silver lining.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Fortune favours the brave" mean?|steady effort brings success|brave people succeed|a small repair now prevents a big problem later|honesty always pays in the end|1|Fortune favours the brave means brave people succeed.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Fortune favours the brave"|Honesty is the best policy|A stitch in time saves nine|Fortune favours the brave|Slow and steady wins the race|2|The complete proverb is: Fortune favours the brave.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Laugh and the world laughs with you" mean?|a cheerful person is liked by all|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|0|Laugh and the world laughs with you means a cheerful person is liked by all.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Laugh and the world laughs with you"|A stitch in time saves nine|Honesty is the best policy|Laugh and the world laughs with you|Slow and steady wins the race|2|The complete proverb is: Laugh and the world laughs with you.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Man proposes, God disposes" mean?|a small repair now prevents a big problem later|people plan, but God decides|steady effort brings success|honesty always pays in the end|1|Man proposes, God disposes means people plan, but God decides.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Man proposes"|Slow and steady wins the race|Man proposes, God disposes|A stitch in time saves nine|Honesty is the best policy|1|The complete proverb is: Man proposes, God disposes.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "No rose without a thorn" mean?|a small repair now prevents a big problem later|honesty always pays in the end|steady effort brings success|nothing is without some difficulty|3|No rose without a thorn means nothing is without some difficulty.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "No rose without a thorn"|Honesty is the best policy|A stitch in time saves nine|No rose without a thorn|Slow and steady wins the race|2|The complete proverb is: No rose without a thorn.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "One good turn deserves another" mean?|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|a kindness should be repaid with kindness|3|One good turn deserves another means a kindness should be repaid with kindness.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "One good turn deserves another"|Honesty is the best policy|A stitch in time saves nine|One good turn deserves another|Slow and steady wins the race|2|The complete proverb is: One good turn deserves another.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Pride goes before a fall" mean?|pride leads to downfall|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|0|Pride goes before a fall means pride leads to downfall.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Pride goes before a fall"|Honesty is the best policy|Pride goes before a fall|Slow and steady wins the race|A stitch in time saves nine|1|The complete proverb is: Pride goes before a fall.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "Spare the rod and spoil the child" mean?|honesty always pays in the end|a small repair now prevents a big problem later|steady effort brings success|a child needs discipline|3|Spare the rod and spoil the child means a child needs discipline.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "Spare the rod and spoil the child"|A stitch in time saves nine|Spare the rod and spoil the child|Slow and steady wins the race|Honesty is the best policy|1|The complete proverb is: Spare the rod and spoil the child.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "The early bird catches the worm" mean?|the person who starts early succeeds|steady effort brings success|honesty always pays in the end|a small repair now prevents a big problem later|0|The early bird catches the worm means the person who starts early succeeds.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "The early bird catches the worm"|The early bird catches the worm|Honesty is the best policy|A stitch in time saves nine|Slow and steady wins the race|0|The complete proverb is: The early bird catches the worm.
+Class 9 English|Vocabulary|Proverbs|What does the proverb "United we stand, divided we fall" mean?|steady effort brings success|a small repair now prevents a big problem later|unity brings strength and division brings ruin|honesty always pays in the end|2|United we stand, divided we fall means unity brings strength and division brings ruin.
+Class 9 English|Vocabulary|Proverbs|Complete the proverb: "United we stand"|Slow and steady wins the race|Honesty is the best policy|United we stand, divided we fall|A stitch in time saves nine|2|The complete proverb is: United we stand, divided we fall.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "abundant"?|exact|plentiful|antique|praise|1|plentiful means the same as abundant.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "abundant"?|exact|antique|plentiful|praise|2|plentiful is the synonym of abundant.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "accurate"?|plentiful|antique|exact|praise|2|exact means the same as accurate.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "accurate"?|plentiful|antique|praise|exact|3|exact is the synonym of accurate.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "admire"?|antique|plentiful|exact|praise|3|praise means the same as admire.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "admire"?|exact|plentiful|praise|antique|2|praise is the synonym of admire.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "arrive"?|exact|praise|reach|plentiful|2|reach means the same as arrive.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "arrive"?|exact|praise|plentiful|reach|3|reach is the synonym of arrive.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "assist"?|support|exact|praise|plentiful|0|support means the same as assist.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "assist"?|plentiful|exact|support|praise|2|support is the synonym of assist.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "attractive"?|praise|charming|exact|plentiful|1|charming means the same as attractive.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "attractive"?|exact|praise|charming|plentiful|2|charming is the synonym of attractive.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "award"?|plentiful|prize|praise|exact|1|prize means the same as award.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "award"?|praise|prize|plentiful|exact|1|prize is the synonym of award.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "battle"?|plentiful|exact|fight|praise|2|fight means the same as battle.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "battle"?|plentiful|exact|praise|fight|3|fight is the synonym of battle.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "build"?|praise|plentiful|construct|exact|2|construct means the same as build.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "build"?|construct|exact|plentiful|praise|0|construct is the synonym of build.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "careful"?|plentiful|praise|cautious|exact|2|cautious means the same as careful.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "careful"?|plentiful|cautious|praise|exact|1|cautious is the synonym of careful.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "celebrate"?|rejoice|praise|exact|plentiful|0|rejoice means the same as celebrate.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "celebrate"?|rejoice|plentiful|exact|praise|0|rejoice is the synonym of celebrate.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "change"?|praise|plentiful|alter|exact|2|alter means the same as change.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "change"?|plentiful|exact|praise|alter|3|alter is the synonym of change.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "choose"?|select|exact|praise|plentiful|0|select means the same as choose.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "choose"?|praise|plentiful|select|exact|2|select is the synonym of choose.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "close"?|exact|praise|shut|plentiful|2|shut means the same as close.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "close"?|plentiful|exact|shut|praise|2|shut is the synonym of close.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "collect"?|exact|plentiful|praise|gather|3|gather means the same as collect.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "collect"?|gather|praise|plentiful|exact|0|gather is the synonym of collect.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "complete"?|finish|praise|plentiful|exact|0|finish means the same as complete.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "complete"?|finish|plentiful|praise|exact|0|finish is the synonym of complete.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "correct"?|exact|plentiful|right|praise|2|right means the same as correct.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "correct"?|right|exact|praise|plentiful|0|right is the synonym of correct.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "courage"?|plentiful|bravery|praise|exact|1|bravery means the same as courage.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "courage"?|praise|exact|plentiful|bravery|3|bravery is the synonym of courage.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "damage"?|exact|praise|plentiful|harm|3|harm means the same as damage.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "damage"?|plentiful|harm|praise|exact|1|harm is the synonym of damage.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "danger"?|peril|plentiful|exact|praise|0|peril means the same as danger.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "danger"?|exact|plentiful|peril|praise|2|peril is the synonym of danger.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "decide"?|exact|plentiful|determine|praise|2|determine means the same as decide.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "decide"?|determine|plentiful|praise|exact|0|determine is the synonym of decide.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "defeat"?|praise|exact|plentiful|conquer|3|conquer means the same as defeat.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "defeat"?|conquer|praise|plentiful|exact|0|conquer is the synonym of defeat.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "delight"?|plentiful|pleasure|praise|exact|1|pleasure means the same as delight.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "delight"?|pleasure|plentiful|exact|praise|0|pleasure is the synonym of delight.
+Class 9 English|Vocabulary|Synonyms II|What is the synonym of "demand"?|praise|plentiful|exact|require|3|require means the same as demand.
+Class 9 English|Vocabulary|Synonyms II|Which word means the same as "demand"?|exact|plentiful|require|praise|2|require is the synonym of demand.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "abundant"?|exact|scarce|plentiful|old|1|scarce is the opposite of abundant.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "accurate"?|inaccurate|plentiful|exact|old|0|inaccurate is the opposite of accurate.
+Class 9 English|Vocabulary|Antonyms II|What is the antonym of "bravery"?|courage|heroism|boldness|cowardice|3|Cowardice is the opposite of bravery.
