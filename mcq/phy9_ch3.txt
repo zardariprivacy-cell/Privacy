@@ -1,0 +1,1000 @@
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is force?|the equal and opposite force exerted back by the second body on the first|a push or a pull that can change the state of rest or motion of a body|the forces that are equal in magnitude and opposite in direction so their resultant is zero|the quantity of matter in a body|1|Force is a push or a pull that can change the state of rest or motion of a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines force?|a push or a pull that can change the state of rest or motion of a body|the forces that are equal in magnitude and opposite in direction so their resultant is zero|the quantity of matter in a body|the equal and opposite force exerted back by the second body on the first|0|Force is a push or a pull that can change the state of rest or motion of a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is inertia?|the quantity of matter in a body|the friction that acts when a body is at rest and a force tries to move it|the resultant of all the forces acting on a body|the property of a body by which it resists any change in its state of rest or motion|3|Inertia is the property of a body by which it resists any change in its state of rest or motion.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines inertia?|the friction that acts when a body is at rest and a force tries to move it|the property of a body by which it resists any change in its state of rest or motion|the resultant of all the forces acting on a body|the quantity of matter in a body|1|Inertia is the property of a body by which it resists any change in its state of rest or motion.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is momentum?|the resultant of all the forces acting on a body|the force exerted by one body on another body|the product of the mass and the velocity of a body|the a push or a pull that can change the state of rest or motion of a body|2|Momentum is the product of the mass and the velocity of a body.
+Class 9 Physics|Dynamics|Momentum and Impulse|Which of the following defines momentum?|the force exerted by one body on another body|the a push or a pull that can change the state of rest or motion of a body|the product of the mass and the velocity of a body|the resultant of all the forces acting on a body|2|Momentum is the product of the mass and the velocity of a body.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is impulse?|the product of force and the time for which it acts on a body|the a push or a pull that can change the state of rest or motion of a body|the forces that are equal in magnitude and opposite in direction so their resultant is zero|the equal and opposite force exerted back by the second body on the first|0|Impulse is the product of force and the time for which it acts on a body.
+Class 9 Physics|Dynamics|Momentum and Impulse|Which of the following defines impulse?|the a push or a pull that can change the state of rest or motion of a body|the forces that are equal in magnitude and opposite in direction so their resultant is zero|the product of force and the time for which it acts on a body|the equal and opposite force exerted back by the second body on the first|2|Impulse is the product of force and the time for which it acts on a body.
+Class 9 Physics|Dynamics|Mass and Weight|What is mass?|the force that opposes the relative motion between two surfaces in contact|the friction that acts when a body is sliding over a surface|the equal and opposite force exerted back by the second body on the first|the quantity of matter in a body|3|Mass is the quantity of matter in a body.
+Class 9 Physics|Dynamics|Mass and Weight|Which of the following defines mass?|the equal and opposite force exerted back by the second body on the first|the friction that acts when a body is sliding over a surface|the force that opposes the relative motion between two surfaces in contact|the quantity of matter in a body|3|Mass is the quantity of matter in a body.
+Class 9 Physics|Dynamics|Mass and Weight|What is weight?|the property of a body by which it resists any change in its state of rest or motion|the product of force and the time for which it acts on a body|the force with which the Earth attracts a body towards its centre|the equal and opposite force exerted back by the second body on the first|2|Weight is the force with which the Earth attracts a body towards its centre.
+Class 9 Physics|Dynamics|Mass and Weight|Which of the following defines weight?|the product of force and the time for which it acts on a body|the force with which the Earth attracts a body towards its centre|the property of a body by which it resists any change in its state of rest or motion|the equal and opposite force exerted back by the second body on the first|1|Weight is the force with which the Earth attracts a body towards its centre.
+Class 9 Physics|Dynamics|Friction|What is friction?|the force that opposes the relative motion between two surfaces in contact|the friction that acts when a body rolls over a surface|the force that keeps a body moving in a circular path and acts towards the centre of the circle|the forces whose resultant is not zero and which change the motion of a body|0|Friction is the force that opposes the relative motion between two surfaces in contact.
+Class 9 Physics|Dynamics|Friction|Which of the following defines friction?|the friction that acts when a body rolls over a surface|the force that keeps a body moving in a circular path and acts towards the centre of the circle|the forces whose resultant is not zero and which change the motion of a body|the force that opposes the relative motion between two surfaces in contact|3|Friction is the force that opposes the relative motion between two surfaces in contact.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is centripetal force?|the force that opposes the relative motion between two surfaces in contact|the force that keeps a body moving in a circular path and acts towards the centre of the circle|the resultant of all the forces acting on a body|the quantity of matter in a body|1|Centripetal force is the force that keeps a body moving in a circular path and acts towards the centre of the circle.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Which of the following defines centripetal force?|the quantity of matter in a body|the force that opposes the relative motion between two surfaces in contact|the force that keeps a body moving in a circular path and acts towards the centre of the circle|the resultant of all the forces acting on a body|2|Centripetal force is the force that keeps a body moving in a circular path and acts towards the centre of the circle.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is centrifugal force?|the force with which the Earth attracts a body towards its centre|the forces whose resultant is not zero and which change the motion of a body|the apparent outward force felt by a body moving in a circular path|the force that opposes the relative motion between two surfaces in contact|2|Centrifugal force is the apparent outward force felt by a body moving in a circular path.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Which of the following defines centrifugal force?|the force that opposes the relative motion between two surfaces in contact|the force with which the Earth attracts a body towards its centre|the apparent outward force felt by a body moving in a circular path|the forces whose resultant is not zero and which change the motion of a body|2|Centrifugal force is the apparent outward force felt by a body moving in a circular path.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is net force?|the resultant of all the forces acting on a body|the forces whose resultant is not zero and which change the motion of a body|the product of the mass and the velocity of a body|the property of a body by which it resists any change in its state of rest or motion|0|Net force is the resultant of all the forces acting on a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines net force?|the product of the mass and the velocity of a body|the resultant of all the forces acting on a body|the property of a body by which it resists any change in its state of rest or motion|the forces whose resultant is not zero and which change the motion of a body|1|Net force is the resultant of all the forces acting on a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is balanced forces?|forces that are equal in magnitude and opposite in direction so their resultant is zero|the friction that acts when a body is at rest and a force tries to move it|the friction that acts when a body rolls over a surface|the resultant of all the forces acting on a body|0|Balanced forces is forces that are equal in magnitude and opposite in direction so their resultant is zero.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines balanced forces?|the friction that acts when a body rolls over a surface|forces that are equal in magnitude and opposite in direction so their resultant is zero|the resultant of all the forces acting on a body|the friction that acts when a body is at rest and a force tries to move it|1|Balanced forces is forces that are equal in magnitude and opposite in direction so their resultant is zero.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is unbalanced forces?|the force exerted by one body on another body|the resultant of all the forces acting on a body|forces whose resultant is not zero and which change the motion of a body|the property of a body by which it resists any change in its state of rest or motion|2|Unbalanced forces is forces whose resultant is not zero and which change the motion of a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines unbalanced forces?|the property of a body by which it resists any change in its state of rest or motion|the force exerted by one body on another body|forces whose resultant is not zero and which change the motion of a body|the resultant of all the forces acting on a body|2|Unbalanced forces is forces whose resultant is not zero and which change the motion of a body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is action?|the property of a body by which it resists any change in its state of rest or motion|the apparent outward force felt by a body moving in a circular path|the product of the mass and the velocity of a body|the force exerted by one body on another body|3|Action is the force exerted by one body on another body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines action?|the force exerted by one body on another body|the product of the mass and the velocity of a body|the apparent outward force felt by a body moving in a circular path|the property of a body by which it resists any change in its state of rest or motion|0|Action is the force exerted by one body on another body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What is reaction?|the equal and opposite force exerted back by the second body on the first|the force that opposes the relative motion between two surfaces in contact|the product of the mass and the velocity of a body|the force that keeps a body moving in a circular path and acts towards the centre of the circle|0|Reaction is the equal and opposite force exerted back by the second body on the first.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following defines reaction?|the product of the mass and the velocity of a body|the force that keeps a body moving in a circular path and acts towards the centre of the circle|the equal and opposite force exerted back by the second body on the first|the force that opposes the relative motion between two surfaces in contact|2|Reaction is the equal and opposite force exerted back by the second body on the first.
+Class 9 Physics|Dynamics|Friction|What is static friction?|the friction that acts when a body is at rest and a force tries to move it|the resultant of all the forces acting on a body|the product of force and the time for which it acts on a body|the forces whose resultant is not zero and which change the motion of a body|0|Static friction is the friction that acts when a body is at rest and a force tries to move it.
+Class 9 Physics|Dynamics|Friction|Which of the following defines static friction?|the resultant of all the forces acting on a body|the friction that acts when a body is at rest and a force tries to move it|the product of force and the time for which it acts on a body|the forces whose resultant is not zero and which change the motion of a body|1|Static friction is the friction that acts when a body is at rest and a force tries to move it.
+Class 9 Physics|Dynamics|Friction|What is kinetic friction?|the friction that acts when a body rolls over a surface|the apparent outward force felt by a body moving in a circular path|the product of the mass and the velocity of a body|the friction that acts when a body is sliding over a surface|3|Kinetic friction is the friction that acts when a body is sliding over a surface.
+Class 9 Physics|Dynamics|Friction|Which of the following defines kinetic friction?|the product of the mass and the velocity of a body|the friction that acts when a body rolls over a surface|the apparent outward force felt by a body moving in a circular path|the friction that acts when a body is sliding over a surface|3|Kinetic friction is the friction that acts when a body is sliding over a surface.
+Class 9 Physics|Dynamics|Friction|What is rolling friction?|the product of force and the time for which it acts on a body|the friction that acts when a body is sliding over a surface|the property of a body by which it resists any change in its state of rest or motion|the friction that acts when a body rolls over a surface|3|Rolling friction is the friction that acts when a body rolls over a surface.
+Class 9 Physics|Dynamics|Friction|Which of the following defines rolling friction?|the friction that acts when a body is sliding over a surface|the friction that acts when a body rolls over a surface|the product of force and the time for which it acts on a body|the property of a body by which it resists any change in its state of rest or motion|1|Rolling friction is the friction that acts when a body rolls over a surface.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Newton's first law of motion is also called the law of:|conservation of momentum|gravitation|action and reaction|inertia|3|Newton's first law is the law of inertia.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Newton's first law of motion states that:|every action has an equal and opposite reaction|momentum is always conserved|force equals mass times acceleration|a body remains at rest or in uniform motion unless an external force acts on it|3|Newton's first law says a body keeps its state of rest or uniform motion unless an unbalanced force acts on it.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Newton's second law of motion states that:|every action has an equal and opposite reaction|the acceleration of a body is directly proportional to the applied force and inversely proportional to its mass|a body remains at rest unless a force acts|momentum is conserved|1|Newton's second law gives F = ma.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Newton's third law of motion states that:|momentum is always conserved|a body remains at rest unless a force acts|force equals mass times acceleration|to every action there is an equal and opposite reaction|3|Newton's third law says action and reaction are equal and opposite.
+Class 9 Physics|Dynamics|Force and Newtons Laws|The formula of Newton's second law of motion is:|F = m/a|F = ma|F = mgh|F = mv|1|Newton's second law is F = ma.
+Class 9 Physics|Dynamics|Force and Newtons Laws|The SI unit of force is:|joule|pascal|newton|watt|2|The SI unit of force is the newton.
+Class 9 Physics|Dynamics|Force and Newtons Laws|One newton is equal to:|1 kg m^2/s^2|1 kg/s|1 kg m/s|1 kg m/s^2|3|1 N = 1 kg x 1 m/s^2 = 1 kg m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A body continues in its state of rest because of:|momentum|friction|inertia|gravity|2|Inertia makes a body resist any change in its state of rest or motion.
+Class 9 Physics|Dynamics|Force and Newtons Laws|When a bus starts suddenly, the passengers fall backwards because of:|inertia of motion|gravity|inertia of rest|friction|2|The body of the passenger stays at rest while the bus moves forward, which is inertia of rest.
+Class 9 Physics|Dynamics|Force and Newtons Laws|When a moving bus stops suddenly, the passengers fall forward because of:|gravity|inertia of rest|friction|inertia of motion|3|The body of the passenger keeps moving forward, which is inertia of motion.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A coin placed on a card falls into the glass when the card is flicked because of:|friction|gravity alone|inertia of motion|inertia of rest|3|The coin stays at rest due to inertia while the card moves away, so the coin falls into the glass.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Dust is removed from a carpet by beating it because of:|friction|inertia of rest|inertia of motion|gravity|1|The dust stays at rest due to inertia while the carpet moves, so the dust falls off.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A rocket moves forward because of:|friction|Newton's first law of motion|Newton's third law of motion|the law of gravitation|2|The rocket pushes gases backwards and the gases push the rocket forwards, which is action and reaction.
+Class 9 Physics|Dynamics|Force and Newtons Laws|When a gun is fired, it recoils because of:|Newton's second law of motion|Newton's first law of motion|the law of conservation of energy|Newton's third law of motion|3|The bullet moves forward and the gun moves backward with equal and opposite momentum, which is action and reaction.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A swimmer pushes water backwards and moves forward because of:|Newton's third law of motion|buoyancy only|Newton's first law of motion|friction|0|The swimmer pushes the water back and the water pushes the swimmer forward, which is action and reaction.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Action and reaction forces act on:|different bodies|the same body|the same point|only one body|0|Action and reaction always act on two different bodies.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Action and reaction forces:|are equal in magnitude and the same in direction|are equal in magnitude and opposite in direction|cancel each other because they act on the same body|act only when bodies are at rest|1|Action and reaction are equal and opposite but act on different bodies, so they do not cancel.
+Class 9 Physics|Dynamics|Force and Newtons Laws|The mass of a body is a measure of its:|volume|inertia|weight|density|1|Greater mass means greater inertia, so mass measures inertia.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Which of the following has the greatest inertia?|A ball at rest|A car at rest|A bicycle at rest|A truck at rest|3|The truck has the greatest mass, so it has the greatest inertia.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Balanced forces acting on a body:|decrease its speed|change its direction|increase its speed|do not change its state of rest or motion|3|Balanced forces have zero resultant, so they do not change the motion.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Unbalanced forces acting on a body:|do not affect it|change its state of rest or motion|have zero resultant|keep it at rest|1|Unbalanced forces have a non-zero resultant, so they accelerate the body.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Force is a:|base quantity|dimensionless quantity|vector quantity|scalar quantity|2|Force has both magnitude and direction, so it is a vector quantity.
+Class 9 Physics|Dynamics|Force and Newtons Laws|The SI unit of momentum is:|kg m/s|kg m/s^2|N s^2|kg m^2/s|0|Momentum = mass x velocity, so its SI unit is kg m/s.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Momentum is a:|vector quantity|base quantity|unit of force|scalar quantity|0|Momentum has both magnitude and direction, so it is a vector quantity.
+Class 9 Physics|Dynamics|Momentum and Impulse|The formula for momentum is:|p = mv|p = m/v|p = F/t|p = ma|0|Momentum p = mass x velocity = mv.
+Class 9 Physics|Dynamics|Momentum and Impulse|If the mass of a body is doubled while its velocity stays the same, its momentum becomes:|unchanged|four times|double|half|2|Momentum is directly proportional to mass, so doubling mass doubles momentum.
+Class 9 Physics|Dynamics|Momentum and Impulse|If the velocity of a body is doubled while its mass stays the same, its momentum becomes:|four times|half|double|unchanged|2|Momentum is directly proportional to velocity, so doubling velocity doubles momentum.
+Class 9 Physics|Dynamics|Momentum and Impulse|The change in momentum of a body is equal to:|its kinetic energy|the impulse applied to it|its mass|its weight|1|Impulse = change in momentum.
+Class 9 Physics|Dynamics|Momentum and Impulse|Impulse is equal to:|force x time|force / time|mass x velocity|mass / time|0|Impulse = F x t.
+Class 9 Physics|Dynamics|Momentum and Impulse|The SI unit of impulse is:|J|N/s|kg m/s^2|N s|3|Impulse = force x time, so its unit is newton second, N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Impulse and momentum have the same:|direction only|unit|value always|formula|1|Impulse (N s) and momentum (kg m/s) have the same unit, since 1 N s = 1 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A cricket player moves his hands backwards while catching a ball in order to:|increase the force|increase the time of impact and reduce the force|increase the speed of the ball|decrease the momentum to zero at once|1|Moving the hands back increases the time over which momentum changes, so the force on the hands is smaller.
+Class 9 Physics|Dynamics|Momentum and Impulse|Air bags in cars reduce injury because they:|increase the force on the passenger|stop the car at once|increase the time of impact and reduce the force|increase the momentum|2|Air bags spread the change in momentum over a longer time, so the force is smaller.
+Class 9 Physics|Dynamics|Momentum and Impulse|The law of conservation of momentum states that:|momentum depends only on mass|momentum increases in every collision|momentum is always zero|the total momentum of an isolated system remains constant|3|In an isolated system with no external force, total momentum before collision equals total momentum after collision.
+Class 9 Physics|Dynamics|Momentum and Impulse|In an elastic collision, which of the following is conserved?|Only kinetic energy|Both momentum and kinetic energy|Neither momentum nor kinetic energy|Only momentum|1|In an elastic collision both momentum and kinetic energy are conserved.
+Class 9 Physics|Dynamics|Momentum and Impulse|In an inelastic collision, which of the following is conserved?|Both momentum and kinetic energy|Neither momentum nor kinetic energy|Momentum only|Kinetic energy only|2|In an inelastic collision momentum is conserved but kinetic energy is not.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of equal mass moving towards each other with equal speeds collide and stick together. Their velocity after collision is:|half|the same as before|double|zero|3|Equal and opposite momenta cancel, so the total momentum after collision is zero.
+Class 9 Physics|Dynamics|Momentum and Impulse|A bullet fired from a gun has a large velocity but small mass, while the gun has a large mass but small velocity, because:|their momenta are equal and opposite|the bullet has more energy|the bullet is faster|the gun is heavier|0|By conservation of momentum, the momentum of the gun equals the momentum of the bullet in the opposite direction.
+Class 9 Physics|Dynamics|Mass and Weight|The mass of a body is:|the density of the body|the volume of the body|the quantity of matter in the body|the force of gravity on the body|2|Mass is the quantity of matter in a body.
+Class 9 Physics|Dynamics|Mass and Weight|The weight of a body is:|the volume of the body|the force with which the Earth attracts the body|the quantity of matter in the body|the density of the body|1|Weight is the gravitational force on a body, W = mg.
+Class 9 Physics|Dynamics|Mass and Weight|The formula for weight is:|W = ma|W = m/g|W = mg|W = mv|2|Weight W = mass x acceleration due to gravity = mg.
+Class 9 Physics|Dynamics|Mass and Weight|The SI unit of mass is:|gram|pound|newton|kilogram|3|The SI unit of mass is the kilogram.
+Class 9 Physics|Dynamics|Mass and Weight|The SI unit of weight is:|joule|newton|kilogram|gram|1|Weight is a force, so its SI unit is the newton.
+Class 9 Physics|Dynamics|Mass and Weight|The mass of a body on the Moon is:|zero|six times that on the Earth|the same as on the Earth|one-sixth of that on the Earth|2|Mass does not change with place, so it is the same on the Moon as on the Earth.
+Class 9 Physics|Dynamics|Mass and Weight|The weight of a body on the Moon is about:|zero|six times its weight on the Earth|the same as on the Earth|one-sixth of its weight on the Earth|3|Gravity on the Moon is about one-sixth of that on the Earth, so weight is one-sixth.
+Class 9 Physics|Dynamics|Mass and Weight|The mass of a body at the centre of the Earth is:|half of that on the surface|zero|the same as on the surface|maximum|2|Mass is the quantity of matter and does not depend on place.
+Class 9 Physics|Dynamics|Mass and Weight|The weight of a body at the centre of the Earth is:|zero|the same as on the surface|maximum|half of that on the surface|0|At the centre of the Earth g is zero, so weight W = mg is zero.
+Class 9 Physics|Dynamics|Mass and Weight|Mass is measured with a:|stopwatch|beam balance|thermometer|spring balance|1|A beam balance compares masses, so it measures mass.
+Class 9 Physics|Dynamics|Mass and Weight|Weight is measured with a:|metre rule|beam balance|spring balance|stopwatch|2|A spring balance measures the gravitational force, so it measures weight.
+Class 9 Physics|Dynamics|Mass and Weight|Mass is a:|vector quantity|force|derived quantity|scalar quantity|3|Mass has magnitude only, so it is a scalar quantity.
+Class 9 Physics|Dynamics|Mass and Weight|Weight is a:|base quantity|dimensionless quantity|scalar quantity|vector quantity|3|Weight is a force with direction towards the Earth, so it is a vector quantity.
+Class 9 Physics|Dynamics|Mass and Weight|The value of g on the surface of the Earth is about:|3.7 m/s^2|1.6 m/s^2|9.8 m/s^2|25 m/s^2|2|The acceleration due to gravity on Earth is about 9.8 m/s^2.
+Class 9 Physics|Dynamics|Mass and Weight|The value of g on the Moon is about:|3.7 m/s^2|9.8 m/s^2|25 m/s^2|1.6 m/s^2|3|The acceleration due to gravity on the Moon is about 1.6 m/s^2.
+Class 9 Physics|Dynamics|Mass and Weight|The value of g on Mars is about:|3.7 m/s^2|9.8 m/s^2|1.6 m/s^2|25 m/s^2|0|The acceleration due to gravity on Mars is about 3.7 m/s^2.
+Class 9 Physics|Dynamics|Friction|Friction acts in the direction:|the same as the motion|opposite to the motion|upwards only|perpendicular to the motion|1|Friction always opposes the relative motion between surfaces.
+Class 9 Physics|Dynamics|Friction|Friction depends on:|the nature of the surfaces and the normal force pressing them together|the colour of the surfaces|the area of contact only|the speed only|0|Friction depends on how rough the surfaces are and how hard they are pressed together.
+Class 9 Physics|Dynamics|Friction|Friction does NOT depend on:|the area of contact between the surfaces|the normal force|the roughness of the surfaces|the nature of the surfaces|0|Friction is independent of the area of contact between the surfaces.
+Class 9 Physics|Dynamics|Friction|Which type of friction is the largest?|Kinetic friction|Fluid friction|Rolling friction|Static friction|3|Static friction is larger than kinetic friction, and rolling friction is the smallest.
+Class 9 Physics|Dynamics|Friction|Which type of friction is the smallest?|Static friction|Rolling friction|Kinetic friction|Sliding friction|1|Rolling friction is much smaller than sliding or static friction.
+Class 9 Physics|Dynamics|Friction|Rolling friction is less than sliding friction because:|rolling stops the motion|rolling increases the weight|rolling replaces sliding between the surfaces|rolling increases the area of contact|2|Rolling avoids the continuous sliding of surfaces, so friction is much less.
+Class 9 Physics|Dynamics|Friction|Ball bearings are used in machines to:|increase the weight|stop the motion|increase friction|reduce friction by rolling instead of sliding|3|Ball bearings turn sliding friction into rolling friction, which is much smaller.
+Class 9 Physics|Dynamics|Friction|Lubricants such as oil reduce friction because they:|make the surfaces dry|increase the normal force|increase the roughness|form a thin layer between the surfaces|3|A lubricant fills the gaps between surfaces so they slide over a liquid layer.
+Class 9 Physics|Dynamics|Friction|Friction is useful because it:|stops all motion|wastes energy only|allows us to walk and vehicles to move without slipping|makes machines wear out|2|Without friction we could not walk, and tyres could not grip the road.
+Class 9 Physics|Dynamics|Friction|Friction is harmful because it:|holds a nail in wood|helps us walk|helps vehicles stop|causes wear and tear and wastes energy as heat|3|Friction wears out machine parts and turns useful energy into heat.
+Class 9 Physics|Dynamics|Friction|Tyres have treads to:|reduce the weight of the tyre|increase friction with the road|decrease friction with the road|make the tyre smooth|1|Treads increase the grip, that is, the friction between the tyre and the road.
+Class 9 Physics|Dynamics|Friction|Walking on a smooth icy surface is difficult because:|the ice is cold|friction is very large|friction is very small|gravity is zero|2|Smooth ice gives very little friction, so the feet slip.
+Class 9 Physics|Dynamics|Friction|A car needs friction to:|save fuel only|fly|start, stop and turn|float|2|Friction between the tyres and the road lets a car start, brake and turn.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|A body moving in a circle with uniform speed has:|acceleration away from the centre|constant velocity|zero acceleration|acceleration towards the centre|3|The direction of velocity keeps changing, so there is acceleration towards the centre.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Centripetal force always acts:|towards the centre of the circle|upwards|along the tangent|away from the centre|0|Centripetal means centre-seeking, so the force acts towards the centre.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|The formula for centripetal force is:|F = mv|F = mv^2/r|F = mg|F = ma|1|Centripetal force F = mv^2/r, where r is the radius of the circle.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|The centripetal acceleration is given by:|a = vr|a = v/r|a = v^2/r|a = v^2 r|2|Centripetal acceleration a = v^2/r.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|When a car turns a corner, the centripetal force is provided by:|gravity|the engine|the brakes|friction between the tyres and the road|3|Friction between the tyres and the road provides the force towards the centre of the turn.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|When the Moon moves around the Earth, the centripetal force is provided by:|the motion of the Moon|friction|the Sun|the gravitational force of the Earth|3|The Earth's gravity pulls the Moon towards the Earth and keeps it in orbit.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|A stone tied to a string and whirled in a circle flies off tangentially when the string breaks because of:|inertia|centripetal force|gravity|friction|0|When the string breaks the centripetal force disappears, so the stone continues in a straight line by inertia.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Centrifugal force is:|the force of gravity|a real force towards the centre|the same as friction|an apparent outward force felt in a rotating frame|3|Centrifugal force is not a real force; it is the apparent outward push felt by a body in circular motion.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|If the speed of a body in a circular path is doubled, the centripetal force becomes:|four times|unchanged|double|half|0|Centripetal force is proportional to v^2, so doubling v makes the force four times larger.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|If the radius of a circular path is doubled at the same speed, the centripetal force becomes:|unchanged|four times|double|half|3|Centripetal force is inversely proportional to r, so doubling r halves the force.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|A washing machine dryer works on the principle of:|centrifugal force|centripetal force|gravity|friction|0|The drum spins and water is thrown outwards through the holes by the apparent centrifugal effect.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N accelerates a mass of 2 kg. What is the acceleration?|7 m/s^2|5 m/s^2|10 m/s^2|2.5 m/s^2|1|a = F/m = 10 / 2 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N produces an acceleration of 5 m/s^2. What is the mass?|1 kg|7 kg|2 kg|4 kg|2|m = F/a = 10 / 5 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 10 kg at 2 m/s^2?|10 N|40 N|30 N|20 N|3|F = ma = 10 x 2 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N produces an acceleration of 2 m/s^2. What is the mass?|10 kg|20 kg|5 kg|15 kg|0|m = F/a = 20 / 2 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 4 kg at 10 m/s^2?|20 N|80 N|50 N|40 N|3|F = ma = 4 x 10 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N accelerates a mass of 4 kg. What is the acceleration?|12 m/s^2|5 m/s^2|10 m/s^2|20 m/s^2|2|a = F/m = 40 / 4 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 10 m/s^2. What is the mass?|8 kg|9 kg|4 kg|2 kg|2|m = F/a = 40 / 10 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 20 kg at 3 m/s^2?|30 N|70 N|120 N|60 N|3|F = ma = 20 x 3 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N accelerates a mass of 20 kg. What is the acceleration?|3 m/s^2|6 m/s^2|5 m/s^2|1.5 m/s^2|0|a = F/m = 60 / 20 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 3 m/s^2. What is the mass?|25 kg|40 kg|20 kg|10 kg|2|m = F/a = 60 / 3 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 3 kg at 6 m/s^2?|28 N|18 N|36 N|9 N|1|F = ma = 3 x 6 = 18 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N accelerates a mass of 3 kg. What is the acceleration?|3 m/s^2|6 m/s^2|12 m/s^2|8 m/s^2|1|a = F/m = 18 / 3 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N produces an acceleration of 6 m/s^2. What is the mass?|6 kg|1.5 kg|8 kg|3 kg|3|m = F/a = 18 / 6 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 8 kg at 4 m/s^2?|64 N|32 N|16 N|42 N|1|F = ma = 8 x 4 = 32 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N accelerates a mass of 8 kg. What is the acceleration?|6 m/s^2|8 m/s^2|2 m/s^2|4 m/s^2|3|a = F/m = 32 / 8 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N produces an acceleration of 4 m/s^2. What is the mass?|16 kg|4 kg|8 kg|13 kg|2|m = F/a = 32 / 4 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 15 kg at 2 m/s^2?|15 N|40 N|60 N|30 N|3|F = ma = 15 x 2 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 2 m/s^2. What is the mass?|7.5 kg|15 kg|20 kg|30 kg|1|m = F/a = 30 / 2 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 6 kg at 5 m/s^2?|40 N|15 N|60 N|30 N|3|F = ma = 6 x 5 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N accelerates a mass of 6 kg. What is the acceleration?|10 m/s^2|7 m/s^2|5 m/s^2|2.5 m/s^2|2|a = F/m = 30 / 6 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 5 m/s^2. What is the mass?|11 kg|6 kg|3 kg|12 kg|1|m = F/a = 30 / 5 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 25 kg at 4 m/s^2?|100 N|50 N|110 N|200 N|0|F = ma = 25 x 4 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N accelerates a mass of 25 kg. What is the acceleration?|6 m/s^2|8 m/s^2|4 m/s^2|2 m/s^2|2|a = F/m = 100 / 25 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N produces an acceleration of 4 m/s^2. What is the mass?|50 kg|12.5 kg|30 kg|25 kg|3|m = F/a = 100 / 4 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 12 kg at 3 m/s^2?|72 N|46 N|18 N|36 N|3|F = ma = 12 x 3 = 36 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N accelerates a mass of 12 kg. What is the acceleration?|3 m/s^2|5 m/s^2|6 m/s^2|1.5 m/s^2|0|a = F/m = 36 / 12 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N produces an acceleration of 3 m/s^2. What is the mass?|24 kg|12 kg|17 kg|6 kg|1|m = F/a = 36 / 3 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 7 kg at 7 m/s^2?|49 N|59 N|24.5 N|98 N|0|F = ma = 7 x 7 = 49 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 49 N accelerates a mass of 7 kg. What is the acceleration?|9 m/s^2|7 m/s^2|3.5 m/s^2|14 m/s^2|1|a = F/m = 49 / 7 = 7 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 49 N produces an acceleration of 7 m/s^2. What is the mass?|7 kg|3.5 kg|12 kg|14 kg|0|m = F/a = 49 / 7 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 40 kg at 2 m/s^2?|160 N|80 N|90 N|40 N|1|F = ma = 40 x 2 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N produces an acceleration of 2 m/s^2. What is the mass?|80 kg|45 kg|40 kg|20 kg|2|m = F/a = 80 / 2 = 40 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 9 kg at 3 m/s^2?|54 N|13.5 N|27 N|37 N|2|F = ma = 9 x 3 = 27 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 27 N accelerates a mass of 9 kg. What is the acceleration?|6 m/s^2|3 m/s^2|1.5 m/s^2|5 m/s^2|1|a = F/m = 27 / 9 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 27 N produces an acceleration of 3 m/s^2. What is the mass?|18 kg|9 kg|4.5 kg|14 kg|1|m = F/a = 27 / 3 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 50 kg at 2 m/s^2?|110 N|100 N|200 N|50 N|1|F = ma = 50 x 2 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N produces an acceleration of 2 m/s^2. What is the mass?|50 kg|100 kg|55 kg|25 kg|0|m = F/a = 100 / 2 = 50 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 11 kg at 4 m/s^2?|44 N|54 N|88 N|22 N|0|F = ma = 11 x 4 = 44 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 44 N accelerates a mass of 11 kg. What is the acceleration?|2 m/s^2|4 m/s^2|6 m/s^2|8 m/s^2|1|a = F/m = 44 / 11 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 44 N produces an acceleration of 4 m/s^2. What is the mass?|5.5 kg|22 kg|16 kg|11 kg|3|m = F/a = 44 / 4 = 11 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 30 kg at 5 m/s^2?|300 N|150 N|160 N|75 N|1|F = ma = 30 x 5 = 150 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N accelerates a mass of 30 kg. What is the acceleration?|5 m/s^2|10 m/s^2|2.5 m/s^2|7 m/s^2|0|a = F/m = 150 / 30 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N produces an acceleration of 5 m/s^2. What is the mass?|35 kg|15 kg|30 kg|60 kg|2|m = F/a = 150 / 5 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 14 kg at 2 m/s^2?|28 N|14 N|56 N|38 N|0|F = ma = 14 x 2 = 28 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 28 N produces an acceleration of 2 m/s^2. What is the mass?|14 kg|28 kg|7 kg|19 kg|0|m = F/a = 28 / 2 = 14 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 60 kg at 1 m/s^2?|70 N|60 N|30 N|120 N|1|F = ma = 60 x 1 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N accelerates a mass of 60 kg. What is the acceleration?|3 m/s^2|1 m/s^2|2 m/s^2|0.5 m/s^2|1|a = F/m = 60 / 60 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 1 m/s^2. What is the mass?|60 kg|30 kg|120 kg|65 kg|0|m = F/a = 60 / 1 = 60 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|What force is needed to accelerate a mass of 18 kg at 2 m/s^2?|36 N|18 N|46 N|72 N|0|F = ma = 18 x 2 = 36 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N produces an acceleration of 2 m/s^2. What is the mass?|23 kg|18 kg|36 kg|9 kg|1|m = F/a = 36 / 2 = 18 kg.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 2 kg moving with velocity 10 m/s?|30 kg m/s|20 kg m/s|40 kg m/s|10 kg m/s|1|p = mv = 2 x 10 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 2 kg has a momentum of 20 kg m/s. What is its velocity?|10 m/s|5 m/s|15 m/s|20 m/s|0|v = p/m = 20 / 2 = 10 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 5 kg moving with velocity 4 m/s?|10 kg m/s|30 kg m/s|40 kg m/s|20 kg m/s|3|p = mv = 5 x 4 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 5 kg has a momentum of 20 kg m/s. What is its velocity?|8 m/s|9 m/s|2 m/s|4 m/s|3|v = p/m = 20 / 5 = 4 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 10 kg moving with velocity 3 m/s?|30 kg m/s|15 kg m/s|40 kg m/s|60 kg m/s|0|p = mv = 10 x 3 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 10 kg has a momentum of 30 kg m/s. What is its velocity?|8 m/s|3 m/s|1.5 m/s|6 m/s|1|v = p/m = 30 / 10 = 3 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 4 kg moving with velocity 20 m/s?|80 kg m/s|90 kg m/s|40 kg m/s|160 kg m/s|0|p = mv = 4 x 20 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 4 kg has a momentum of 80 kg m/s. What is its velocity?|20 m/s|40 m/s|25 m/s|10 m/s|0|v = p/m = 80 / 4 = 20 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 20 kg moving with velocity 2 m/s?|50 kg m/s|20 kg m/s|80 kg m/s|40 kg m/s|3|p = mv = 20 x 2 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 20 kg has a momentum of 40 kg m/s. What is its velocity?|4 m/s|2 m/s|7 m/s|1 m/s|1|v = p/m = 40 / 20 = 2 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 3 kg moving with velocity 15 m/s?|55 kg m/s|90 kg m/s|22.5 kg m/s|45 kg m/s|3|p = mv = 3 x 15 = 45 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 3 kg has a momentum of 45 kg m/s. What is its velocity?|15 m/s|7.5 m/s|30 m/s|20 m/s|0|v = p/m = 45 / 3 = 15 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 8 kg moving with velocity 5 m/s?|80 kg m/s|20 kg m/s|40 kg m/s|50 kg m/s|2|p = mv = 8 x 5 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 15 kg moving with velocity 4 m/s?|30 kg m/s|120 kg m/s|70 kg m/s|60 kg m/s|3|p = mv = 15 x 4 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 15 kg has a momentum of 60 kg m/s. What is its velocity?|9 m/s|2 m/s|8 m/s|4 m/s|3|v = p/m = 60 / 15 = 4 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 6 kg moving with velocity 10 m/s?|30 kg m/s|120 kg m/s|70 kg m/s|60 kg m/s|3|p = mv = 6 x 10 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 6 kg has a momentum of 60 kg m/s. What is its velocity?|20 m/s|10 m/s|15 m/s|5 m/s|1|v = p/m = 60 / 6 = 10 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 25 kg moving with velocity 2 m/s?|100 kg m/s|50 kg m/s|60 kg m/s|25 kg m/s|1|p = mv = 25 x 2 = 50 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 25 kg has a momentum of 50 kg m/s. What is its velocity?|2 m/s|1 m/s|4 m/s|7 m/s|0|v = p/m = 50 / 25 = 2 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 12 kg moving with velocity 6 m/s?|144 kg m/s|82 kg m/s|36 kg m/s|72 kg m/s|3|p = mv = 12 x 6 = 72 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 12 kg has a momentum of 72 kg m/s. What is its velocity?|3 m/s|11 m/s|6 m/s|12 m/s|2|v = p/m = 72 / 12 = 6 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 7 kg moving with velocity 8 m/s?|56 kg m/s|112 kg m/s|66 kg m/s|28 kg m/s|0|p = mv = 7 x 8 = 56 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 7 kg has a momentum of 56 kg m/s. What is its velocity?|4 m/s|16 m/s|13 m/s|8 m/s|3|v = p/m = 56 / 7 = 8 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 40 kg moving with velocity 3 m/s?|130 kg m/s|120 kg m/s|60 kg m/s|240 kg m/s|1|p = mv = 40 x 3 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 40 kg has a momentum of 120 kg m/s. What is its velocity?|6 m/s|1.5 m/s|8 m/s|3 m/s|3|v = p/m = 120 / 40 = 3 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 9 kg moving with velocity 10 m/s?|45 kg m/s|90 kg m/s|100 kg m/s|180 kg m/s|1|p = mv = 9 x 10 = 90 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 9 kg has a momentum of 90 kg m/s. What is its velocity?|20 m/s|10 m/s|5 m/s|15 m/s|1|v = p/m = 90 / 9 = 10 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 50 kg moving with velocity 4 m/s?|210 kg m/s|400 kg m/s|200 kg m/s|100 kg m/s|2|p = mv = 50 x 4 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 50 kg has a momentum of 200 kg m/s. What is its velocity?|2 m/s|8 m/s|4 m/s|9 m/s|2|v = p/m = 200 / 50 = 4 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 11 kg moving with velocity 6 m/s?|76 kg m/s|33 kg m/s|132 kg m/s|66 kg m/s|3|p = mv = 11 x 6 = 66 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 11 kg has a momentum of 66 kg m/s. What is its velocity?|12 m/s|11 m/s|6 m/s|3 m/s|2|v = p/m = 66 / 11 = 6 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 30 kg moving with velocity 5 m/s?|150 kg m/s|75 kg m/s|160 kg m/s|300 kg m/s|0|p = mv = 30 x 5 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 14 kg moving with velocity 7 m/s?|98 kg m/s|108 kg m/s|49 kg m/s|196 kg m/s|0|p = mv = 14 x 7 = 98 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 14 kg has a momentum of 98 kg m/s. What is its velocity?|7 m/s|12 m/s|3.5 m/s|14 m/s|0|v = p/m = 98 / 14 = 7 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 60 kg moving with velocity 2 m/s?|60 kg m/s|120 kg m/s|240 kg m/s|130 kg m/s|1|p = mv = 60 x 2 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 60 kg has a momentum of 120 kg m/s. What is its velocity?|2 m/s|1 m/s|4 m/s|7 m/s|0|v = p/m = 120 / 60 = 2 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|What is the momentum of a body of mass 18 kg moving with velocity 4 m/s?|36 kg m/s|144 kg m/s|82 kg m/s|72 kg m/s|3|p = mv = 18 x 4 = 72 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A body of mass 18 kg has a momentum of 72 kg m/s. What is its velocity?|9 m/s|2 m/s|4 m/s|8 m/s|2|v = p/m = 72 / 18 = 4 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 10 N acts on a body for 2 s. What is the impulse?|10 N s|30 N s|20 N s|40 N s|2|Impulse = F x t = 10 x 2 = 20 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 20 N s is produced by a force acting for 2 s. What is the force?|10 N|5 N|20 N|15 N|0|F = Impulse / t = 20 / 2 = 10 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 20 N acts on a body for 3 s. What is the impulse?|120 N s|70 N s|30 N s|60 N s|3|Impulse = F x t = 20 x 3 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 60 N s is produced by a force acting for 3 s. What is the force?|10 N|20 N|40 N|25 N|1|F = Impulse / t = 60 / 3 = 20 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 5 N acts on a body for 4 s. What is the impulse?|30 N s|20 N s|40 N s|10 N s|1|Impulse = F x t = 5 x 4 = 20 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 50 N acts on a body for 2 s. What is the impulse?|50 N s|100 N s|110 N s|200 N s|1|Impulse = F x t = 50 x 2 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 100 N s is produced by a force acting for 2 s. What is the force?|55 N|25 N|100 N|50 N|3|F = Impulse / t = 100 / 2 = 50 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 15 N acts on a body for 5 s. What is the impulse?|85 N s|150 N s|37.5 N s|75 N s|3|Impulse = F x t = 15 x 5 = 75 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 75 N s is produced by a force acting for 5 s. What is the force?|20 N|30 N|7.5 N|15 N|3|F = Impulse / t = 75 / 5 = 15 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 100 N acts on a body for 1 s. What is the impulse?|100 N s|50 N s|110 N s|200 N s|0|Impulse = F x t = 100 x 1 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 100 N s is produced by a force acting for 1 s. What is the force?|200 N|50 N|100 N|105 N|2|F = Impulse / t = 100 / 1 = 100 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 30 N acts on a body for 4 s. What is the impulse?|240 N s|60 N s|130 N s|120 N s|3|Impulse = F x t = 30 x 4 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 120 N s is produced by a force acting for 4 s. What is the force?|30 N|35 N|60 N|15 N|0|F = Impulse / t = 120 / 4 = 30 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 8 N acts on a body for 5 s. What is the impulse?|50 N s|80 N s|20 N s|40 N s|3|Impulse = F x t = 8 x 5 = 40 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 40 N s is produced by a force acting for 5 s. What is the force?|8 N|16 N|4 N|13 N|0|F = Impulse / t = 40 / 5 = 8 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 25 N acts on a body for 2 s. What is the impulse?|100 N s|25 N s|60 N s|50 N s|3|Impulse = F x t = 25 x 2 = 50 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 50 N s is produced by a force acting for 2 s. What is the force?|30 N|50 N|25 N|12.5 N|2|F = Impulse / t = 50 / 2 = 25 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 60 N acts on a body for 3 s. What is the impulse?|190 N s|180 N s|360 N s|90 N s|1|Impulse = F x t = 60 x 3 = 180 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 180 N s is produced by a force acting for 3 s. What is the force?|60 N|30 N|65 N|120 N|0|F = Impulse / t = 180 / 3 = 60 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 12 N acts on a body for 6 s. What is the impulse?|72 N s|144 N s|82 N s|36 N s|0|Impulse = F x t = 12 x 6 = 72 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 72 N s is produced by a force acting for 6 s. What is the force?|12 N|17 N|24 N|6 N|0|F = Impulse / t = 72 / 6 = 12 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|A force of 40 N acts on a body for 5 s. What is the impulse?|200 N s|210 N s|100 N s|400 N s|0|Impulse = F x t = 40 x 5 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|An impulse of 200 N s is produced by a force acting for 5 s. What is the force?|45 N|80 N|20 N|40 N|3|F = Impulse / t = 200 / 5 = 40 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 5 kg mass on the Earth? (g = 10 m/s^2)|60 N|25 N|100 N|50 N|3|W = mg = 5 x 10 = 50 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 5 kg mass on the Moon? (g = 1.6 m/s^2)|18 N|8 N|16 N|48 N|1|W = mg = 5 x 1.6 = 8 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 10 kg mass on the Earth? (g = 10 m/s^2)|200 N|100 N|50 N|110 N|1|W = mg = 10 x 10 = 100 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 10 kg mass on the Moon? (g = 1.6 m/s^2)|16 N|32 N|26 N|96 N|0|W = mg = 10 x 1.6 = 16 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 100 N on the Earth. What is its mass? (g = 10 m/s^2)|5 kg|10 kg|20 kg|15 kg|1|m = W/g = 100 / 10 = 10 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 20 kg mass on the Earth? (g = 10 m/s^2)|200 N|100 N|400 N|210 N|0|W = mg = 20 x 10 = 200 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 20 kg mass on the Moon? (g = 1.6 m/s^2)|32 N|42 N|64 N|192 N|0|W = mg = 20 x 1.6 = 32 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 200 N on the Earth. What is its mass? (g = 10 m/s^2)|20 kg|40 kg|10 kg|25 kg|0|m = W/g = 200 / 10 = 20 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 30 kg mass on the Earth? (g = 10 m/s^2)|310 N|600 N|300 N|150 N|2|W = mg = 30 x 10 = 300 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 30 kg mass on the Moon? (g = 1.6 m/s^2)|48 N|288 N|58 N|96 N|0|W = mg = 30 x 1.6 = 48 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 300 N on the Earth. What is its mass? (g = 10 m/s^2)|60 kg|35 kg|30 kg|15 kg|2|m = W/g = 300 / 10 = 30 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 50 kg mass on the Earth? (g = 10 m/s^2)|250 N|510 N|1000 N|500 N|3|W = mg = 50 x 10 = 500 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 50 kg mass on the Moon? (g = 1.6 m/s^2)|160 N|90 N|80 N|480 N|2|W = mg = 50 x 1.6 = 80 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 500 N on the Earth. What is its mass? (g = 10 m/s^2)|55 kg|50 kg|25 kg|100 kg|1|m = W/g = 500 / 10 = 50 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 60 kg mass on the Earth? (g = 10 m/s^2)|1200 N|610 N|300 N|600 N|3|W = mg = 60 x 10 = 600 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 60 kg mass on the Moon? (g = 1.6 m/s^2)|96 N|576 N|106 N|192 N|0|W = mg = 60 x 1.6 = 96 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 600 N on the Earth. What is its mass? (g = 10 m/s^2)|120 kg|60 kg|30 kg|65 kg|1|m = W/g = 600 / 10 = 60 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 70 kg mass on the Earth? (g = 10 m/s^2)|700 N|350 N|710 N|1400 N|0|W = mg = 70 x 10 = 700 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 70 kg mass on the Moon? (g = 1.6 m/s^2)|112 N|122 N|224 N|672 N|0|W = mg = 70 x 1.6 = 112 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 700 N on the Earth. What is its mass? (g = 10 m/s^2)|35 kg|75 kg|70 kg|140 kg|2|m = W/g = 700 / 10 = 70 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 100 kg mass on the Earth? (g = 10 m/s^2)|500 N|1010 N|1000 N|2000 N|2|W = mg = 100 x 10 = 1000 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 100 kg mass on the Moon? (g = 1.6 m/s^2)|160 N|320 N|960 N|170 N|0|W = mg = 100 x 1.6 = 160 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 1000 N on the Earth. What is its mass? (g = 10 m/s^2)|50 kg|105 kg|100 kg|200 kg|2|m = W/g = 1000 / 10 = 100 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 2 kg mass on the Earth? (g = 10 m/s^2)|30 N|20 N|10 N|40 N|1|W = mg = 2 x 10 = 20 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 2 kg mass on the Moon? (g = 1.6 m/s^2)|6.4 N|3.2 N|13.2 N|19.2 N|1|W = mg = 2 x 1.6 = 3.2 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 20 N on the Earth. What is its mass? (g = 10 m/s^2)|7 kg|4 kg|2 kg|1 kg|2|m = W/g = 20 / 10 = 2 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 15 kg mass on the Earth? (g = 10 m/s^2)|75 N|150 N|300 N|160 N|1|W = mg = 15 x 10 = 150 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 15 kg mass on the Moon? (g = 1.6 m/s^2)|144 N|48 N|24 N|34 N|2|W = mg = 15 x 1.6 = 24 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 150 N on the Earth. What is its mass? (g = 10 m/s^2)|15 kg|30 kg|20 kg|7.5 kg|0|m = W/g = 150 / 10 = 15 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 40 kg mass on the Earth? (g = 10 m/s^2)|200 N|410 N|400 N|800 N|2|W = mg = 40 x 10 = 400 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 40 kg mass on the Moon? (g = 1.6 m/s^2)|74 N|64 N|128 N|384 N|1|W = mg = 40 x 1.6 = 64 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 400 N on the Earth. What is its mass? (g = 10 m/s^2)|45 kg|40 kg|80 kg|20 kg|1|m = W/g = 400 / 10 = 40 kg.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 80 kg mass on the Earth? (g = 10 m/s^2)|800 N|400 N|1600 N|810 N|0|W = mg = 80 x 10 = 800 N.
+Class 9 Physics|Dynamics|Mass and Weight|What is the weight of a 80 kg mass on the Moon? (g = 1.6 m/s^2)|256 N|128 N|138 N|768 N|1|W = mg = 80 x 1.6 = 128 N.
+Class 9 Physics|Dynamics|Mass and Weight|A body weighs 800 N on the Earth. What is its mass? (g = 10 m/s^2)|40 kg|160 kg|85 kg|80 kg|3|m = W/g = 800 / 10 = 80 kg.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 2 kg body moving at 10 m/s in a circle of radius 5 m?|40 N|50 N|20 N|80 N|0|F = mv^2/r = 2 x 100 / 5 = 40 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 10 m/s in a circle of radius 5 m?|25 m/s^2|10 m/s^2|40 m/s^2|20 m/s^2|3|a = v^2/r = 100 / 5 = 20 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 5 kg body moving at 10 m/s in a circle of radius 10 m?|25 N|60 N|100 N|50 N|3|F = mv^2/r = 5 x 100 / 10 = 50 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 10 m/s in a circle of radius 10 m?|15 m/s^2|10 m/s^2|5 m/s^2|20 m/s^2|1|a = v^2/r = 100 / 10 = 10 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 4 kg body moving at 20 m/s in a circle of radius 8 m?|100 N|400 N|200 N|210 N|2|F = mv^2/r = 4 x 400 / 8 = 200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 20 m/s in a circle of radius 8 m?|55 m/s^2|100 m/s^2|25 m/s^2|50 m/s^2|3|a = v^2/r = 400 / 8 = 50 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 10 kg body moving at 5 m/s in a circle of radius 5 m?|50 N|25 N|100 N|60 N|0|F = mv^2/r = 10 x 25 / 5 = 50 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 1 kg body moving at 10 m/s in a circle of radius 2 m?|25 N|60 N|50 N|100 N|2|F = mv^2/r = 1 x 100 / 2 = 50 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 10 m/s in a circle of radius 2 m?|55 m/s^2|25 m/s^2|100 m/s^2|50 m/s^2|3|a = v^2/r = 100 / 2 = 50 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 8 kg body moving at 10 m/s in a circle of radius 4 m?|400 N|100 N|200 N|210 N|2|F = mv^2/r = 8 x 100 / 4 = 200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 10 m/s in a circle of radius 4 m?|30 m/s^2|12.5 m/s^2|50 m/s^2|25 m/s^2|3|a = v^2/r = 100 / 4 = 25 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 2 kg body moving at 20 m/s in a circle of radius 10 m?|80 N|90 N|160 N|40 N|0|F = mv^2/r = 2 x 400 / 10 = 80 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 20 m/s in a circle of radius 10 m?|20 m/s^2|40 m/s^2|80 m/s^2|45 m/s^2|1|a = v^2/r = 400 / 10 = 40 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 6 kg body moving at 10 m/s in a circle of radius 3 m?|100 N|400 N|210 N|200 N|3|F = mv^2/r = 6 x 100 / 3 = 200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 10 m/s in a circle of radius 3 m?|38.33 m/s^2|16.67 m/s^2|33.33 m/s^2|66.67 m/s^2|2|a = v^2/r = 100 / 3 = 33.33 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 3 kg body moving at 30 m/s in a circle of radius 9 m?|310 N|150 N|300 N|600 N|2|F = mv^2/r = 3 x 900 / 9 = 300 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 30 m/s in a circle of radius 9 m?|105 m/s^2|50 m/s^2|100 m/s^2|200 m/s^2|2|a = v^2/r = 900 / 9 = 100 m/s^2.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal force on a 5 kg body moving at 20 m/s in a circle of radius 20 m?|200 N|50 N|110 N|100 N|3|F = mv^2/r = 5 x 400 / 20 = 100 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|What is the centripetal acceleration of a body moving at 20 m/s in a circle of radius 20 m?|10 m/s^2|25 m/s^2|20 m/s^2|40 m/s^2|2|a = v^2/r = 400 / 20 = 20 m/s^2.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 2 kg and 2 kg move in the same direction with velocities 10 m/s and 5 m/s. What is their total momentum?|40 kg m/s|15 kg m/s|60 kg m/s|30 kg m/s|3|Total p = m1v1 + m2v2 = 2 x 10 + 2 x 5 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 5 kg and 5 kg move in the same direction with velocities 4 m/s and 2 m/s. What is their total momentum?|40 kg m/s|30 kg m/s|60 kg m/s|15 kg m/s|1|Total p = m1v1 + m2v2 = 5 x 4 + 5 x 2 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 10 kg and 5 kg move in the same direction with velocities 3 m/s and 6 m/s. What is their total momentum?|70 kg m/s|30 kg m/s|120 kg m/s|60 kg m/s|3|Total p = m1v1 + m2v2 = 10 x 3 + 5 x 6 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 4 kg and 4 kg move in the same direction with velocities 20 m/s and 10 m/s. What is their total momentum?|130 kg m/s|240 kg m/s|120 kg m/s|60 kg m/s|2|Total p = m1v1 + m2v2 = 4 x 20 + 4 x 10 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 3 kg and 6 kg move in the same direction with velocities 10 m/s and 5 m/s. What is their total momentum?|70 kg m/s|30 kg m/s|120 kg m/s|60 kg m/s|3|Total p = m1v1 + m2v2 = 3 x 10 + 6 x 5 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 8 kg and 2 kg move in the same direction with velocities 5 m/s and 10 m/s. What is their total momentum?|60 kg m/s|120 kg m/s|30 kg m/s|70 kg m/s|0|Total p = m1v1 + m2v2 = 8 x 5 + 2 x 10 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 6 kg and 3 kg move in the same direction with velocities 6 m/s and 12 m/s. What is their total momentum?|82 kg m/s|144 kg m/s|72 kg m/s|36 kg m/s|2|Total p = m1v1 + m2v2 = 6 x 6 + 3 x 12 = 72 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two bodies of masses 20 kg and 10 kg move in the same direction with velocities 2 m/s and 4 m/s. What is their total momentum?|40 kg m/s|90 kg m/s|160 kg m/s|80 kg m/s|3|Total p = m1v1 + m2v2 = 20 x 2 + 10 x 4 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 2 kg body moving at 10 m/s collides elastically with an identical 2 kg body at rest. What is the velocity of the second body after the collision?|10 m/s|5 m/s|20 m/s|0 m/s|0|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 10 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 4 kg body moving at 5 m/s collides elastically with an identical 4 kg body at rest. What is the velocity of the second body after the collision?|5 m/s|10 m/s|2.5 m/s|0 m/s|0|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 5 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 5 kg body moving at 20 m/s collides elastically with an identical 5 kg body at rest. What is the velocity of the second body after the collision?|40 m/s|20 m/s|10 m/s|0 m/s|1|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 20 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 10 kg body moving at 6 m/s collides elastically with an identical 10 kg body at rest. What is the velocity of the second body after the collision?|12 m/s|0 m/s|6 m/s|3 m/s|2|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 6 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 3 kg body moving at 30 m/s collides elastically with an identical 3 kg body at rest. What is the velocity of the second body after the collision?|15 m/s|0 m/s|30 m/s|60 m/s|2|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 30 m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|A 6 kg body moving at 10 m/s collides elastically with an identical 6 kg body at rest. What is the velocity of the second body after the collision?|5 m/s|0 m/s|10 m/s|20 m/s|2|In an elastic collision of identical masses, the moving body stops and the body at rest moves off with 10 m/s.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 5 s and changes the velocity of a 2 kg body from 0 m/s to 10 m/s. What is the force?|9 N|8 N|4 N|2 N|2|F = change in momentum / time = 2 x (10 - 0) / 5 = 4 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 10 s and changes the velocity of a 5 kg body from 0 m/s to 20 m/s. What is the force?|5 N|20 N|15 N|10 N|3|F = change in momentum / time = 5 x (20 - 0) / 10 = 10 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 5 s and changes the velocity of a 10 kg body from 0 m/s to 30 m/s. What is the force?|60 N|65 N|120 N|30 N|0|F = change in momentum / time = 10 x (30 - 0) / 5 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 4 s and changes the velocity of a 4 kg body from 10 m/s to 30 m/s. What is the force?|40 N|25 N|20 N|10 N|2|F = change in momentum / time = 4 x (30 - 10) / 4 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 10 s and changes the velocity of a 20 kg body from 5 m/s to 25 m/s. What is the force?|40 N|80 N|45 N|20 N|0|F = change in momentum / time = 20 x (25 - 5) / 10 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 3 s and changes the velocity of a 3 kg body from 0 m/s to 15 m/s. What is the force?|15 N|30 N|20 N|7.5 N|0|F = change in momentum / time = 3 x (15 - 0) / 3 = 15 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force acts for 8 s and changes the velocity of a 8 kg body from 10 m/s to 50 m/s. What is the force?|20 N|80 N|40 N|45 N|2|F = change in momentum / time = 8 x (50 - 10) / 8 = 40 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.2 and the normal reaction is 100 N. What is the force of friction?|40 N|30 N|20 N|10 N|2|F = mu x R = 0.2 x 100 = 20 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.5 and the normal reaction is 200 N. What is the force of friction?|50 N|110 N|200 N|100 N|3|F = mu x R = 0.5 x 200 = 100 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.4 and the normal reaction is 50 N. What is the force of friction?|20 N|30 N|10 N|40 N|0|F = mu x R = 0.4 x 50 = 20 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.3 and the normal reaction is 300 N. What is the force of friction?|90 N|180 N|45 N|100 N|0|F = mu x R = 0.3 x 300 = 90 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.6 and the normal reaction is 100 N. What is the force of friction?|70 N|120 N|30 N|60 N|3|F = mu x R = 0.6 x 100 = 60 N.
+Class 9 Physics|Dynamics|Friction|The coefficient of friction is 0.25 and the normal reaction is 400 N. What is the force of friction?|110 N|100 N|200 N|50 N|1|F = mu x R = 0.25 x 400 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 1 m/s^2.|2 N|1 N|11 N|0.5 N|1|F = ma = 1 x 1 = 1 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 2 m/s^2.|12 N|2 N|1 N|4 N|1|F = ma = 1 x 2 = 2 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 3 m/s^2.|13 N|6 N|3 N|1.5 N|2|F = ma = 1 x 3 = 3 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 4 m/s^2.|4 N|8 N|14 N|2 N|0|F = ma = 1 x 4 = 4 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 5 m/s^2.|15 N|5 N|2.5 N|10 N|1|F = ma = 1 x 5 = 5 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 6 m/s^2.|3 N|16 N|6 N|12 N|2|F = ma = 1 x 6 = 6 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 1 kg at 8 m/s^2.|4 N|8 N|18 N|16 N|1|F = ma = 1 x 8 = 8 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 1 m/s^2.|12 N|4 N|1 N|2 N|3|F = ma = 2 x 1 = 2 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 2 m/s^2.|8 N|4 N|2 N|14 N|1|F = ma = 2 x 2 = 4 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 3 m/s^2.|6 N|16 N|3 N|12 N|0|F = ma = 2 x 3 = 6 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 4 m/s^2.|8 N|4 N|16 N|18 N|0|F = ma = 2 x 4 = 8 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 6 m/s^2.|24 N|6 N|12 N|22 N|2|F = ma = 2 x 6 = 12 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 8 m/s^2.|16 N|26 N|8 N|32 N|0|F = ma = 2 x 8 = 16 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 2 kg at 10 m/s^2.|30 N|20 N|40 N|10 N|1|F = ma = 2 x 10 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 1 m/s^2.|13 N|1.5 N|6 N|3 N|3|F = ma = 3 x 1 = 3 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 2 m/s^2.|3 N|12 N|6 N|16 N|2|F = ma = 3 x 2 = 6 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 3 m/s^2.|9 N|18 N|19 N|4.5 N|0|F = ma = 3 x 3 = 9 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 4 m/s^2.|6 N|22 N|24 N|12 N|3|F = ma = 3 x 4 = 12 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 5 m/s^2.|30 N|25 N|7.5 N|15 N|3|F = ma = 3 x 5 = 15 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 6 m/s^2.|36 N|18 N|9 N|28 N|1|F = ma = 3 x 6 = 18 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 8 m/s^2.|48 N|34 N|24 N|12 N|2|F = ma = 3 x 8 = 24 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 3 kg at 10 m/s^2.|15 N|30 N|60 N|40 N|1|F = ma = 3 x 10 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 1 m/s^2.|2 N|8 N|4 N|14 N|2|F = ma = 4 x 1 = 4 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 2 m/s^2.|4 N|18 N|16 N|8 N|3|F = ma = 4 x 2 = 8 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 3 m/s^2.|24 N|6 N|22 N|12 N|3|F = ma = 4 x 3 = 12 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 4 m/s^2.|16 N|26 N|32 N|8 N|0|F = ma = 4 x 4 = 16 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 5 m/s^2.|20 N|10 N|30 N|40 N|0|F = ma = 4 x 5 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 6 m/s^2.|12 N|48 N|24 N|34 N|2|F = ma = 4 x 6 = 24 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 8 m/s^2.|32 N|64 N|16 N|42 N|0|F = ma = 4 x 8 = 32 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 4 kg at 10 m/s^2.|40 N|80 N|50 N|20 N|0|F = ma = 4 x 10 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 1 m/s^2.|10 N|2.5 N|15 N|5 N|3|F = ma = 5 x 1 = 5 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 3 m/s^2.|7.5 N|25 N|30 N|15 N|3|F = ma = 5 x 3 = 15 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 4 m/s^2.|10 N|20 N|40 N|30 N|1|F = ma = 5 x 4 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 5 m/s^2.|25 N|12.5 N|50 N|35 N|0|F = ma = 5 x 5 = 25 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 6 m/s^2.|15 N|30 N|60 N|40 N|1|F = ma = 5 x 6 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 8 m/s^2.|50 N|80 N|40 N|20 N|2|F = ma = 5 x 8 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 5 kg at 10 m/s^2.|100 N|25 N|60 N|50 N|3|F = ma = 5 x 10 = 50 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 1 m/s^2.|16 N|6 N|12 N|3 N|1|F = ma = 6 x 1 = 6 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 2 m/s^2.|12 N|22 N|24 N|6 N|0|F = ma = 6 x 2 = 12 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 3 m/s^2.|9 N|18 N|28 N|36 N|1|F = ma = 6 x 3 = 18 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 4 m/s^2.|48 N|34 N|12 N|24 N|3|F = ma = 6 x 4 = 24 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 5 m/s^2.|40 N|60 N|30 N|15 N|2|F = ma = 6 x 5 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 6 m/s^2.|18 N|72 N|46 N|36 N|3|F = ma = 6 x 6 = 36 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 8 m/s^2.|96 N|24 N|48 N|58 N|2|F = ma = 6 x 8 = 48 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 6 kg at 10 m/s^2.|70 N|60 N|30 N|120 N|1|F = ma = 6 x 10 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 1 m/s^2.|7 N|17 N|14 N|3.5 N|0|F = ma = 7 x 1 = 7 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 2 m/s^2.|28 N|7 N|24 N|14 N|3|F = ma = 7 x 2 = 14 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 3 m/s^2.|21 N|31 N|10.5 N|42 N|0|F = ma = 7 x 3 = 21 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 4 m/s^2.|28 N|38 N|14 N|56 N|0|F = ma = 7 x 4 = 28 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 5 m/s^2.|70 N|17.5 N|35 N|45 N|2|F = ma = 7 x 5 = 35 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 6 m/s^2.|21 N|84 N|42 N|52 N|2|F = ma = 7 x 6 = 42 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 8 m/s^2.|66 N|28 N|112 N|56 N|3|F = ma = 7 x 8 = 56 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 7 kg at 10 m/s^2.|140 N|80 N|70 N|35 N|2|F = ma = 7 x 10 = 70 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 1 m/s^2.|8 N|16 N|4 N|18 N|0|F = ma = 8 x 1 = 8 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 2 m/s^2.|16 N|8 N|32 N|26 N|0|F = ma = 8 x 2 = 16 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 3 m/s^2.|48 N|24 N|12 N|34 N|1|F = ma = 8 x 3 = 24 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 4 m/s^2.|16 N|32 N|42 N|64 N|1|F = ma = 8 x 4 = 32 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 5 m/s^2.|80 N|40 N|50 N|20 N|1|F = ma = 8 x 5 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 6 m/s^2.|48 N|96 N|24 N|58 N|0|F = ma = 8 x 6 = 48 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 8 m/s^2.|74 N|64 N|128 N|32 N|1|F = ma = 8 x 8 = 64 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 8 kg at 10 m/s^2.|80 N|40 N|160 N|90 N|0|F = ma = 8 x 10 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 1 m/s^2.|19 N|18 N|9 N|4.5 N|2|F = ma = 9 x 1 = 9 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 2 m/s^2.|36 N|9 N|28 N|18 N|3|F = ma = 9 x 2 = 18 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 3 m/s^2.|54 N|37 N|27 N|13.5 N|2|F = ma = 9 x 3 = 27 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 4 m/s^2.|46 N|72 N|36 N|18 N|2|F = ma = 9 x 4 = 36 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 5 m/s^2.|90 N|22.5 N|45 N|55 N|2|F = ma = 9 x 5 = 45 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 6 m/s^2.|54 N|27 N|64 N|108 N|0|F = ma = 9 x 6 = 54 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 8 m/s^2.|144 N|82 N|72 N|36 N|2|F = ma = 9 x 8 = 72 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 9 kg at 10 m/s^2.|45 N|90 N|100 N|180 N|1|F = ma = 9 x 10 = 90 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 2 m/s^2.|20 N|40 N|30 N|10 N|0|F = ma = 10 x 2 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 3 m/s^2.|30 N|15 N|40 N|60 N|0|F = ma = 10 x 3 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 4 m/s^2.|80 N|20 N|40 N|50 N|2|F = ma = 10 x 4 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 5 m/s^2.|25 N|50 N|60 N|100 N|1|F = ma = 10 x 5 = 50 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 6 m/s^2.|120 N|60 N|70 N|30 N|1|F = ma = 10 x 6 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 8 m/s^2.|90 N|160 N|80 N|40 N|2|F = ma = 10 x 8 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 10 kg at 10 m/s^2.|100 N|110 N|200 N|50 N|0|F = ma = 10 x 10 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 1 m/s^2.|24 N|22 N|12 N|6 N|2|F = ma = 12 x 1 = 12 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 2 m/s^2.|24 N|12 N|48 N|34 N|0|F = ma = 12 x 2 = 24 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 3 m/s^2.|18 N|36 N|72 N|46 N|1|F = ma = 12 x 3 = 36 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 4 m/s^2.|24 N|58 N|96 N|48 N|3|F = ma = 12 x 4 = 48 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 5 m/s^2.|120 N|60 N|70 N|30 N|1|F = ma = 12 x 5 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 6 m/s^2.|82 N|144 N|72 N|36 N|2|F = ma = 12 x 6 = 72 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 8 m/s^2.|192 N|106 N|96 N|48 N|2|F = ma = 12 x 8 = 96 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 12 kg at 10 m/s^2.|240 N|120 N|60 N|130 N|1|F = ma = 12 x 10 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 1 m/s^2.|7.5 N|30 N|15 N|25 N|2|F = ma = 15 x 1 = 15 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 2 m/s^2.|15 N|40 N|30 N|60 N|2|F = ma = 15 x 2 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 3 m/s^2.|55 N|45 N|90 N|22.5 N|1|F = ma = 15 x 3 = 45 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 4 m/s^2.|60 N|30 N|120 N|70 N|0|F = ma = 15 x 4 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 5 m/s^2.|150 N|37.5 N|75 N|85 N|2|F = ma = 15 x 5 = 75 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 6 m/s^2.|100 N|180 N|90 N|45 N|2|F = ma = 15 x 6 = 90 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 8 m/s^2.|130 N|60 N|240 N|120 N|3|F = ma = 15 x 8 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 15 kg at 10 m/s^2.|75 N|160 N|150 N|300 N|2|F = ma = 15 x 10 = 150 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 1 m/s^2.|30 N|10 N|40 N|20 N|3|F = ma = 20 x 1 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 2 m/s^2.|20 N|80 N|40 N|50 N|2|F = ma = 20 x 2 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 3 m/s^2.|30 N|60 N|120 N|70 N|1|F = ma = 20 x 3 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 4 m/s^2.|90 N|40 N|80 N|160 N|2|F = ma = 20 x 4 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 5 m/s^2.|100 N|110 N|50 N|200 N|0|F = ma = 20 x 5 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 6 m/s^2.|130 N|60 N|120 N|240 N|2|F = ma = 20 x 6 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 8 m/s^2.|160 N|170 N|320 N|80 N|0|F = ma = 20 x 8 = 160 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 20 kg at 10 m/s^2.|210 N|200 N|400 N|100 N|1|F = ma = 20 x 10 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 1 m/s^2.|25 N|12.5 N|35 N|50 N|0|F = ma = 25 x 1 = 25 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 2 m/s^2.|50 N|25 N|100 N|60 N|0|F = ma = 25 x 2 = 50 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 3 m/s^2.|150 N|37.5 N|85 N|75 N|3|F = ma = 25 x 3 = 75 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 4 m/s^2.|100 N|200 N|110 N|50 N|0|F = ma = 25 x 4 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 5 m/s^2.|125 N|250 N|62.5 N|135 N|0|F = ma = 25 x 5 = 125 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 6 m/s^2.|75 N|300 N|150 N|160 N|2|F = ma = 25 x 6 = 150 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 8 m/s^2.|100 N|400 N|200 N|210 N|2|F = ma = 25 x 8 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 25 kg at 10 m/s^2.|260 N|500 N|250 N|125 N|2|F = ma = 25 x 10 = 250 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 1 m/s^2.|15 N|40 N|30 N|60 N|2|F = ma = 30 x 1 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 2 m/s^2.|120 N|30 N|70 N|60 N|3|F = ma = 30 x 2 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 3 m/s^2.|90 N|180 N|100 N|45 N|0|F = ma = 30 x 3 = 90 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 4 m/s^2.|120 N|240 N|130 N|60 N|0|F = ma = 30 x 4 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 5 m/s^2.|75 N|160 N|150 N|300 N|2|F = ma = 30 x 5 = 150 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 6 m/s^2.|90 N|190 N|180 N|360 N|2|F = ma = 30 x 6 = 180 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 8 m/s^2.|250 N|240 N|480 N|120 N|1|F = ma = 30 x 8 = 240 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 30 kg at 10 m/s^2.|600 N|300 N|310 N|150 N|1|F = ma = 30 x 10 = 300 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 1 m/s^2.|20 N|80 N|40 N|50 N|2|F = ma = 40 x 1 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 2 m/s^2.|80 N|160 N|40 N|90 N|0|F = ma = 40 x 2 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 3 m/s^2.|130 N|60 N|240 N|120 N|3|F = ma = 40 x 3 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 4 m/s^2.|170 N|80 N|160 N|320 N|2|F = ma = 40 x 4 = 160 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 5 m/s^2.|200 N|210 N|100 N|400 N|0|F = ma = 40 x 5 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 6 m/s^2.|480 N|250 N|240 N|120 N|2|F = ma = 40 x 6 = 240 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 8 m/s^2.|330 N|320 N|160 N|640 N|1|F = ma = 40 x 8 = 320 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 40 kg at 10 m/s^2.|400 N|800 N|410 N|200 N|0|F = ma = 40 x 10 = 400 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 1 m/s^2.|100 N|25 N|50 N|60 N|2|F = ma = 50 x 1 = 50 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 2 m/s^2.|50 N|200 N|110 N|100 N|3|F = ma = 50 x 2 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 3 m/s^2.|160 N|75 N|300 N|150 N|3|F = ma = 50 x 3 = 150 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 4 m/s^2.|200 N|400 N|210 N|100 N|0|F = ma = 50 x 4 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 5 m/s^2.|260 N|250 N|125 N|500 N|1|F = ma = 50 x 5 = 250 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 6 m/s^2.|150 N|300 N|600 N|310 N|1|F = ma = 50 x 6 = 300 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 8 m/s^2.|400 N|800 N|410 N|200 N|0|F = ma = 50 x 8 = 400 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 50 kg at 10 m/s^2.|510 N|500 N|1000 N|250 N|1|F = ma = 50 x 10 = 500 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 1 m/s^2.|120 N|30 N|70 N|60 N|3|F = ma = 60 x 1 = 60 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 2 m/s^2.|240 N|60 N|130 N|120 N|3|F = ma = 60 x 2 = 120 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 3 m/s^2.|190 N|180 N|360 N|90 N|1|F = ma = 60 x 3 = 180 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 4 m/s^2.|120 N|480 N|250 N|240 N|3|F = ma = 60 x 4 = 240 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 5 m/s^2.|150 N|300 N|600 N|310 N|1|F = ma = 60 x 5 = 300 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 6 m/s^2.|180 N|360 N|720 N|370 N|1|F = ma = 60 x 6 = 360 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 8 m/s^2.|240 N|480 N|960 N|490 N|1|F = ma = 60 x 8 = 480 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 60 kg at 10 m/s^2.|300 N|610 N|1200 N|600 N|3|F = ma = 60 x 10 = 600 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 1 m/s^2.|40 N|160 N|90 N|80 N|3|F = ma = 80 x 1 = 80 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 2 m/s^2.|80 N|170 N|320 N|160 N|3|F = ma = 80 x 2 = 160 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 3 m/s^2.|240 N|250 N|120 N|480 N|0|F = ma = 80 x 3 = 240 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 4 m/s^2.|330 N|160 N|640 N|320 N|3|F = ma = 80 x 4 = 320 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 5 m/s^2.|200 N|400 N|410 N|800 N|1|F = ma = 80 x 5 = 400 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 6 m/s^2.|960 N|240 N|480 N|490 N|2|F = ma = 80 x 6 = 480 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 8 m/s^2.|1280 N|640 N|650 N|320 N|1|F = ma = 80 x 8 = 640 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 80 kg at 10 m/s^2.|810 N|800 N|400 N|1600 N|1|F = ma = 80 x 10 = 800 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 1 m/s^2.|110 N|200 N|50 N|100 N|3|F = ma = 100 x 1 = 100 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 2 m/s^2.|400 N|210 N|200 N|100 N|2|F = ma = 100 x 2 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 3 m/s^2.|600 N|300 N|150 N|310 N|1|F = ma = 100 x 3 = 300 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 4 m/s^2.|410 N|200 N|400 N|800 N|2|F = ma = 100 x 4 = 400 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 5 m/s^2.|510 N|250 N|1000 N|500 N|3|F = ma = 100 x 5 = 500 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 6 m/s^2.|600 N|1200 N|300 N|610 N|0|F = ma = 100 x 6 = 600 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 8 m/s^2.|810 N|1600 N|400 N|800 N|3|F = ma = 100 x 8 = 800 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|Calculate the force needed to accelerate 100 kg at 10 m/s^2.|500 N|1000 N|1010 N|2000 N|1|F = ma = 100 x 10 = 1000 N.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 2 m/s.|2 kg m/s|4 kg m/s|12 kg m/s|1 kg m/s|0|p = mv = 1 x 2 = 2 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 4 m/s.|14 kg m/s|8 kg m/s|2 kg m/s|4 kg m/s|3|p = mv = 1 x 4 = 4 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 5 m/s.|10 kg m/s|2.5 kg m/s|15 kg m/s|5 kg m/s|3|p = mv = 1 x 5 = 5 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 6 m/s.|16 kg m/s|6 kg m/s|3 kg m/s|12 kg m/s|1|p = mv = 1 x 6 = 6 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 8 m/s.|16 kg m/s|18 kg m/s|8 kg m/s|4 kg m/s|2|p = mv = 1 x 8 = 8 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 12 m/s.|6 kg m/s|22 kg m/s|12 kg m/s|24 kg m/s|2|p = mv = 1 x 12 = 12 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 15 m/s.|25 kg m/s|15 kg m/s|30 kg m/s|7.5 kg m/s|1|p = mv = 1 x 15 = 15 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 20 m/s.|40 kg m/s|20 kg m/s|30 kg m/s|10 kg m/s|1|p = mv = 1 x 20 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 1 kg body moving at 25 m/s.|25 kg m/s|12.5 kg m/s|50 kg m/s|35 kg m/s|0|p = mv = 1 x 25 = 25 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 2 m/s.|2 kg m/s|4 kg m/s|8 kg m/s|14 kg m/s|1|p = mv = 2 x 2 = 4 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 4 m/s.|16 kg m/s|4 kg m/s|8 kg m/s|18 kg m/s|2|p = mv = 2 x 4 = 8 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 6 m/s.|24 kg m/s|6 kg m/s|22 kg m/s|12 kg m/s|3|p = mv = 2 x 6 = 12 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 8 m/s.|16 kg m/s|26 kg m/s|8 kg m/s|32 kg m/s|0|p = mv = 2 x 8 = 16 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 10 m/s.|10 kg m/s|20 kg m/s|40 kg m/s|30 kg m/s|1|p = mv = 2 x 10 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 12 m/s.|12 kg m/s|24 kg m/s|48 kg m/s|34 kg m/s|1|p = mv = 2 x 12 = 24 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 15 m/s.|40 kg m/s|30 kg m/s|60 kg m/s|15 kg m/s|1|p = mv = 2 x 15 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 20 m/s.|20 kg m/s|50 kg m/s|80 kg m/s|40 kg m/s|3|p = mv = 2 x 20 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 2 kg body moving at 25 m/s.|25 kg m/s|100 kg m/s|60 kg m/s|50 kg m/s|3|p = mv = 2 x 25 = 50 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 2 m/s.|12 kg m/s|3 kg m/s|16 kg m/s|6 kg m/s|3|p = mv = 3 x 2 = 6 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 4 m/s.|12 kg m/s|6 kg m/s|22 kg m/s|24 kg m/s|0|p = mv = 3 x 4 = 12 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 5 m/s.|7.5 kg m/s|30 kg m/s|15 kg m/s|25 kg m/s|2|p = mv = 3 x 5 = 15 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 6 m/s.|28 kg m/s|9 kg m/s|18 kg m/s|36 kg m/s|2|p = mv = 3 x 6 = 18 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 8 m/s.|34 kg m/s|24 kg m/s|12 kg m/s|48 kg m/s|1|p = mv = 3 x 8 = 24 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 10 m/s.|30 kg m/s|15 kg m/s|40 kg m/s|60 kg m/s|0|p = mv = 3 x 10 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 12 m/s.|46 kg m/s|36 kg m/s|18 kg m/s|72 kg m/s|1|p = mv = 3 x 12 = 36 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 15 m/s.|22.5 kg m/s|55 kg m/s|90 kg m/s|45 kg m/s|3|p = mv = 3 x 15 = 45 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 20 m/s.|70 kg m/s|120 kg m/s|30 kg m/s|60 kg m/s|3|p = mv = 3 x 20 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 3 kg body moving at 25 m/s.|75 kg m/s|37.5 kg m/s|85 kg m/s|150 kg m/s|0|p = mv = 3 x 25 = 75 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 2 m/s.|4 kg m/s|8 kg m/s|18 kg m/s|16 kg m/s|1|p = mv = 4 x 2 = 8 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 4 m/s.|8 kg m/s|16 kg m/s|26 kg m/s|32 kg m/s|1|p = mv = 4 x 4 = 16 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 5 m/s.|30 kg m/s|20 kg m/s|10 kg m/s|40 kg m/s|1|p = mv = 4 x 5 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 6 m/s.|48 kg m/s|34 kg m/s|12 kg m/s|24 kg m/s|3|p = mv = 4 x 6 = 24 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 8 m/s.|64 kg m/s|16 kg m/s|42 kg m/s|32 kg m/s|3|p = mv = 4 x 8 = 32 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 10 m/s.|20 kg m/s|50 kg m/s|40 kg m/s|80 kg m/s|2|p = mv = 4 x 10 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 12 m/s.|48 kg m/s|58 kg m/s|24 kg m/s|96 kg m/s|0|p = mv = 4 x 12 = 48 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 15 m/s.|120 kg m/s|60 kg m/s|30 kg m/s|70 kg m/s|1|p = mv = 4 x 15 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 20 m/s.|80 kg m/s|160 kg m/s|90 kg m/s|40 kg m/s|0|p = mv = 4 x 20 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 4 kg body moving at 25 m/s.|50 kg m/s|110 kg m/s|200 kg m/s|100 kg m/s|3|p = mv = 4 x 25 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 4 m/s.|10 kg m/s|30 kg m/s|40 kg m/s|20 kg m/s|3|p = mv = 5 x 4 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 5 m/s.|25 kg m/s|12.5 kg m/s|50 kg m/s|35 kg m/s|0|p = mv = 5 x 5 = 25 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 6 m/s.|30 kg m/s|60 kg m/s|15 kg m/s|40 kg m/s|0|p = mv = 5 x 6 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 8 m/s.|20 kg m/s|40 kg m/s|50 kg m/s|80 kg m/s|1|p = mv = 5 x 8 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 10 m/s.|100 kg m/s|50 kg m/s|25 kg m/s|60 kg m/s|1|p = mv = 5 x 10 = 50 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 12 m/s.|120 kg m/s|30 kg m/s|70 kg m/s|60 kg m/s|3|p = mv = 5 x 12 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 15 m/s.|37.5 kg m/s|150 kg m/s|75 kg m/s|85 kg m/s|2|p = mv = 5 x 15 = 75 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 20 m/s.|200 kg m/s|100 kg m/s|50 kg m/s|110 kg m/s|1|p = mv = 5 x 20 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 5 kg body moving at 25 m/s.|135 kg m/s|250 kg m/s|62.5 kg m/s|125 kg m/s|3|p = mv = 5 x 25 = 125 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 2 m/s.|24 kg m/s|22 kg m/s|12 kg m/s|6 kg m/s|2|p = mv = 6 x 2 = 12 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 4 m/s.|12 kg m/s|48 kg m/s|24 kg m/s|34 kg m/s|2|p = mv = 6 x 4 = 24 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 5 m/s.|15 kg m/s|60 kg m/s|30 kg m/s|40 kg m/s|2|p = mv = 6 x 5 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 6 m/s.|46 kg m/s|18 kg m/s|36 kg m/s|72 kg m/s|2|p = mv = 6 x 6 = 36 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 8 m/s.|96 kg m/s|48 kg m/s|24 kg m/s|58 kg m/s|1|p = mv = 6 x 8 = 48 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 10 m/s.|30 kg m/s|120 kg m/s|70 kg m/s|60 kg m/s|3|p = mv = 6 x 10 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 12 m/s.|72 kg m/s|144 kg m/s|82 kg m/s|36 kg m/s|0|p = mv = 6 x 12 = 72 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 15 m/s.|180 kg m/s|45 kg m/s|90 kg m/s|100 kg m/s|2|p = mv = 6 x 15 = 90 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 20 m/s.|120 kg m/s|240 kg m/s|130 kg m/s|60 kg m/s|0|p = mv = 6 x 20 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 6 kg body moving at 25 m/s.|75 kg m/s|150 kg m/s|300 kg m/s|160 kg m/s|1|p = mv = 6 x 25 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 2 m/s.|32 kg m/s|26 kg m/s|8 kg m/s|16 kg m/s|3|p = mv = 8 x 2 = 16 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 4 m/s.|64 kg m/s|42 kg m/s|16 kg m/s|32 kg m/s|3|p = mv = 8 x 4 = 32 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 5 m/s.|40 kg m/s|20 kg m/s|50 kg m/s|80 kg m/s|0|p = mv = 8 x 5 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 6 m/s.|48 kg m/s|96 kg m/s|58 kg m/s|24 kg m/s|0|p = mv = 8 x 6 = 48 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 8 m/s.|64 kg m/s|32 kg m/s|74 kg m/s|128 kg m/s|0|p = mv = 8 x 8 = 64 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 10 m/s.|160 kg m/s|90 kg m/s|40 kg m/s|80 kg m/s|3|p = mv = 8 x 10 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 12 m/s.|106 kg m/s|192 kg m/s|48 kg m/s|96 kg m/s|3|p = mv = 8 x 12 = 96 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 15 m/s.|60 kg m/s|130 kg m/s|240 kg m/s|120 kg m/s|3|p = mv = 8 x 15 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 20 m/s.|160 kg m/s|320 kg m/s|80 kg m/s|170 kg m/s|0|p = mv = 8 x 20 = 160 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 8 kg body moving at 25 m/s.|210 kg m/s|100 kg m/s|200 kg m/s|400 kg m/s|2|p = mv = 8 x 25 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 2 m/s.|10 kg m/s|20 kg m/s|30 kg m/s|40 kg m/s|1|p = mv = 10 x 2 = 20 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 4 m/s.|50 kg m/s|80 kg m/s|20 kg m/s|40 kg m/s|3|p = mv = 10 x 4 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 5 m/s.|100 kg m/s|60 kg m/s|50 kg m/s|25 kg m/s|2|p = mv = 10 x 5 = 50 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 6 m/s.|60 kg m/s|30 kg m/s|70 kg m/s|120 kg m/s|0|p = mv = 10 x 6 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 8 m/s.|90 kg m/s|80 kg m/s|40 kg m/s|160 kg m/s|1|p = mv = 10 x 8 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 10 m/s.|100 kg m/s|50 kg m/s|200 kg m/s|110 kg m/s|0|p = mv = 10 x 10 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 12 m/s.|130 kg m/s|120 kg m/s|60 kg m/s|240 kg m/s|1|p = mv = 10 x 12 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 15 m/s.|75 kg m/s|160 kg m/s|300 kg m/s|150 kg m/s|3|p = mv = 10 x 15 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 20 m/s.|210 kg m/s|200 kg m/s|100 kg m/s|400 kg m/s|1|p = mv = 10 x 20 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 10 kg body moving at 25 m/s.|500 kg m/s|260 kg m/s|250 kg m/s|125 kg m/s|2|p = mv = 10 x 25 = 250 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 2 m/s.|48 kg m/s|12 kg m/s|34 kg m/s|24 kg m/s|3|p = mv = 12 x 2 = 24 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 4 m/s.|24 kg m/s|96 kg m/s|48 kg m/s|58 kg m/s|2|p = mv = 12 x 4 = 48 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 5 m/s.|60 kg m/s|120 kg m/s|30 kg m/s|70 kg m/s|0|p = mv = 12 x 5 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 6 m/s.|82 kg m/s|72 kg m/s|36 kg m/s|144 kg m/s|1|p = mv = 12 x 6 = 72 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 8 m/s.|96 kg m/s|48 kg m/s|192 kg m/s|106 kg m/s|0|p = mv = 12 x 8 = 96 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 10 m/s.|240 kg m/s|130 kg m/s|60 kg m/s|120 kg m/s|3|p = mv = 12 x 10 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 12 m/s.|144 kg m/s|72 kg m/s|288 kg m/s|154 kg m/s|0|p = mv = 12 x 12 = 144 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 15 m/s.|190 kg m/s|360 kg m/s|90 kg m/s|180 kg m/s|3|p = mv = 12 x 15 = 180 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 20 m/s.|250 kg m/s|120 kg m/s|480 kg m/s|240 kg m/s|3|p = mv = 12 x 20 = 240 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 12 kg body moving at 25 m/s.|600 kg m/s|310 kg m/s|300 kg m/s|150 kg m/s|2|p = mv = 12 x 25 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 2 m/s.|40 kg m/s|15 kg m/s|60 kg m/s|30 kg m/s|3|p = mv = 15 x 2 = 30 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 4 m/s.|70 kg m/s|120 kg m/s|30 kg m/s|60 kg m/s|3|p = mv = 15 x 4 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 5 m/s.|75 kg m/s|85 kg m/s|150 kg m/s|37.5 kg m/s|0|p = mv = 15 x 5 = 75 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 6 m/s.|180 kg m/s|100 kg m/s|45 kg m/s|90 kg m/s|3|p = mv = 15 x 6 = 90 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 8 m/s.|240 kg m/s|60 kg m/s|130 kg m/s|120 kg m/s|3|p = mv = 15 x 8 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 10 m/s.|300 kg m/s|160 kg m/s|75 kg m/s|150 kg m/s|3|p = mv = 15 x 10 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 12 m/s.|90 kg m/s|360 kg m/s|190 kg m/s|180 kg m/s|3|p = mv = 15 x 12 = 180 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 15 m/s.|225 kg m/s|235 kg m/s|450 kg m/s|112.5 kg m/s|0|p = mv = 15 x 15 = 225 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 20 m/s.|600 kg m/s|150 kg m/s|310 kg m/s|300 kg m/s|3|p = mv = 15 x 20 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 15 kg body moving at 25 m/s.|187.5 kg m/s|375 kg m/s|385 kg m/s|750 kg m/s|1|p = mv = 15 x 25 = 375 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 2 m/s.|80 kg m/s|20 kg m/s|40 kg m/s|50 kg m/s|2|p = mv = 20 x 2 = 40 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 4 m/s.|160 kg m/s|40 kg m/s|90 kg m/s|80 kg m/s|3|p = mv = 20 x 4 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 5 m/s.|50 kg m/s|110 kg m/s|100 kg m/s|200 kg m/s|2|p = mv = 20 x 5 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 6 m/s.|60 kg m/s|240 kg m/s|130 kg m/s|120 kg m/s|3|p = mv = 20 x 6 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 8 m/s.|80 kg m/s|320 kg m/s|160 kg m/s|170 kg m/s|2|p = mv = 20 x 8 = 160 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 10 m/s.|210 kg m/s|200 kg m/s|100 kg m/s|400 kg m/s|1|p = mv = 20 x 10 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 12 m/s.|250 kg m/s|120 kg m/s|240 kg m/s|480 kg m/s|2|p = mv = 20 x 12 = 240 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 15 m/s.|300 kg m/s|310 kg m/s|150 kg m/s|600 kg m/s|0|p = mv = 20 x 15 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 20 m/s.|200 kg m/s|400 kg m/s|800 kg m/s|410 kg m/s|1|p = mv = 20 x 20 = 400 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 20 kg body moving at 25 m/s.|250 kg m/s|1000 kg m/s|500 kg m/s|510 kg m/s|2|p = mv = 20 x 25 = 500 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 2 m/s.|25 kg m/s|100 kg m/s|50 kg m/s|60 kg m/s|2|p = mv = 25 x 2 = 50 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 4 m/s.|110 kg m/s|100 kg m/s|50 kg m/s|200 kg m/s|1|p = mv = 25 x 4 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 5 m/s.|250 kg m/s|125 kg m/s|62.5 kg m/s|135 kg m/s|1|p = mv = 25 x 5 = 125 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 6 m/s.|150 kg m/s|160 kg m/s|75 kg m/s|300 kg m/s|0|p = mv = 25 x 6 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 8 m/s.|200 kg m/s|400 kg m/s|210 kg m/s|100 kg m/s|0|p = mv = 25 x 8 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 10 m/s.|250 kg m/s|260 kg m/s|500 kg m/s|125 kg m/s|0|p = mv = 25 x 10 = 250 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 12 m/s.|310 kg m/s|150 kg m/s|300 kg m/s|600 kg m/s|2|p = mv = 25 x 12 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 15 m/s.|375 kg m/s|750 kg m/s|385 kg m/s|187.5 kg m/s|0|p = mv = 25 x 15 = 375 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 20 m/s.|1000 kg m/s|250 kg m/s|500 kg m/s|510 kg m/s|2|p = mv = 25 x 20 = 500 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 25 kg body moving at 25 m/s.|635 kg m/s|312.5 kg m/s|625 kg m/s|1250 kg m/s|2|p = mv = 25 x 25 = 625 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 2 m/s.|30 kg m/s|60 kg m/s|120 kg m/s|70 kg m/s|1|p = mv = 30 x 2 = 60 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 4 m/s.|130 kg m/s|120 kg m/s|60 kg m/s|240 kg m/s|1|p = mv = 30 x 4 = 120 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 5 m/s.|300 kg m/s|75 kg m/s|160 kg m/s|150 kg m/s|3|p = mv = 30 x 5 = 150 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 6 m/s.|360 kg m/s|190 kg m/s|180 kg m/s|90 kg m/s|2|p = mv = 30 x 6 = 180 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 8 m/s.|250 kg m/s|240 kg m/s|120 kg m/s|480 kg m/s|1|p = mv = 30 x 8 = 240 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 10 m/s.|600 kg m/s|150 kg m/s|300 kg m/s|310 kg m/s|2|p = mv = 30 x 10 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 12 m/s.|720 kg m/s|370 kg m/s|180 kg m/s|360 kg m/s|3|p = mv = 30 x 12 = 360 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 15 m/s.|460 kg m/s|225 kg m/s|450 kg m/s|900 kg m/s|2|p = mv = 30 x 15 = 450 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 20 m/s.|1200 kg m/s|610 kg m/s|300 kg m/s|600 kg m/s|3|p = mv = 30 x 20 = 600 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 30 kg body moving at 25 m/s.|750 kg m/s|1500 kg m/s|760 kg m/s|375 kg m/s|0|p = mv = 30 x 25 = 750 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 2 m/s.|90 kg m/s|160 kg m/s|80 kg m/s|40 kg m/s|2|p = mv = 40 x 2 = 80 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 4 m/s.|170 kg m/s|80 kg m/s|160 kg m/s|320 kg m/s|2|p = mv = 40 x 4 = 160 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 5 m/s.|100 kg m/s|200 kg m/s|400 kg m/s|210 kg m/s|1|p = mv = 40 x 5 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 6 m/s.|480 kg m/s|250 kg m/s|240 kg m/s|120 kg m/s|2|p = mv = 40 x 6 = 240 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 8 m/s.|640 kg m/s|330 kg m/s|320 kg m/s|160 kg m/s|2|p = mv = 40 x 8 = 320 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 10 m/s.|200 kg m/s|410 kg m/s|800 kg m/s|400 kg m/s|3|p = mv = 40 x 10 = 400 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 12 m/s.|490 kg m/s|240 kg m/s|960 kg m/s|480 kg m/s|3|p = mv = 40 x 12 = 480 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 15 m/s.|1200 kg m/s|600 kg m/s|300 kg m/s|610 kg m/s|1|p = mv = 40 x 15 = 600 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 20 m/s.|400 kg m/s|810 kg m/s|800 kg m/s|1600 kg m/s|2|p = mv = 40 x 20 = 800 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 40 kg body moving at 25 m/s.|1000 kg m/s|500 kg m/s|1010 kg m/s|2000 kg m/s|0|p = mv = 40 x 25 = 1000 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 2 m/s.|100 kg m/s|110 kg m/s|50 kg m/s|200 kg m/s|0|p = mv = 50 x 2 = 100 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 4 m/s.|400 kg m/s|100 kg m/s|210 kg m/s|200 kg m/s|3|p = mv = 50 x 4 = 200 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 5 m/s.|125 kg m/s|250 kg m/s|500 kg m/s|260 kg m/s|1|p = mv = 50 x 5 = 250 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 6 m/s.|300 kg m/s|600 kg m/s|310 kg m/s|150 kg m/s|0|p = mv = 50 x 6 = 300 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 8 m/s.|400 kg m/s|410 kg m/s|200 kg m/s|800 kg m/s|0|p = mv = 50 x 8 = 400 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 10 m/s.|510 kg m/s|250 kg m/s|500 kg m/s|1000 kg m/s|2|p = mv = 50 x 10 = 500 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 12 m/s.|600 kg m/s|610 kg m/s|1200 kg m/s|300 kg m/s|0|p = mv = 50 x 12 = 600 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 15 m/s.|750 kg m/s|760 kg m/s|1500 kg m/s|375 kg m/s|0|p = mv = 50 x 15 = 750 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 20 m/s.|500 kg m/s|1000 kg m/s|1010 kg m/s|2000 kg m/s|1|p = mv = 50 x 20 = 1000 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Calculate the momentum of a 50 kg body moving at 25 m/s.|1260 kg m/s|625 kg m/s|2500 kg m/s|1250 kg m/s|3|p = mv = 50 x 25 = 1250 kg m/s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 1 s.|2.5 N s|10 N s|5 N s|15 N s|2|Impulse = 5 x 1 = 5 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 3 s.|30 N s|7.5 N s|25 N s|15 N s|3|Impulse = 5 x 3 = 15 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 4 s.|30 N s|10 N s|40 N s|20 N s|3|Impulse = 5 x 4 = 20 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 5 s.|12.5 N s|35 N s|50 N s|25 N s|3|Impulse = 5 x 5 = 25 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 6 s.|60 N s|40 N s|15 N s|30 N s|3|Impulse = 5 x 6 = 30 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 8 s.|40 N s|50 N s|20 N s|80 N s|0|Impulse = 5 x 8 = 40 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 5 N force acting for 10 s.|100 N s|60 N s|50 N s|25 N s|2|Impulse = 5 x 10 = 50 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 2 s.|20 N s|40 N s|30 N s|10 N s|0|Impulse = 10 x 2 = 20 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 3 s.|30 N s|60 N s|40 N s|15 N s|0|Impulse = 10 x 3 = 30 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 4 s.|80 N s|50 N s|40 N s|20 N s|2|Impulse = 10 x 4 = 40 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 5 s.|25 N s|50 N s|60 N s|100 N s|1|Impulse = 10 x 5 = 50 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 6 s.|60 N s|30 N s|70 N s|120 N s|0|Impulse = 10 x 6 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 8 s.|90 N s|160 N s|40 N s|80 N s|3|Impulse = 10 x 8 = 80 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 10 N force acting for 10 s.|50 N s|200 N s|100 N s|110 N s|2|Impulse = 10 x 10 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 1 s.|25 N s|30 N s|7.5 N s|15 N s|3|Impulse = 15 x 1 = 15 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 2 s.|15 N s|40 N s|60 N s|30 N s|3|Impulse = 15 x 2 = 30 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 3 s.|45 N s|22.5 N s|55 N s|90 N s|0|Impulse = 15 x 3 = 45 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 4 s.|30 N s|120 N s|60 N s|70 N s|2|Impulse = 15 x 4 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 5 s.|150 N s|85 N s|75 N s|37.5 N s|2|Impulse = 15 x 5 = 75 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 6 s.|45 N s|100 N s|90 N s|180 N s|2|Impulse = 15 x 6 = 90 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 8 s.|240 N s|120 N s|130 N s|60 N s|1|Impulse = 15 x 8 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 15 N force acting for 10 s.|160 N s|300 N s|150 N s|75 N s|2|Impulse = 15 x 10 = 150 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 1 s.|20 N s|40 N s|30 N s|10 N s|0|Impulse = 20 x 1 = 20 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 2 s.|40 N s|20 N s|80 N s|50 N s|0|Impulse = 20 x 2 = 40 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 3 s.|30 N s|120 N s|60 N s|70 N s|2|Impulse = 20 x 3 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 4 s.|40 N s|160 N s|80 N s|90 N s|2|Impulse = 20 x 4 = 80 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 5 s.|100 N s|110 N s|200 N s|50 N s|0|Impulse = 20 x 5 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 6 s.|130 N s|60 N s|240 N s|120 N s|3|Impulse = 20 x 6 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 8 s.|320 N s|80 N s|160 N s|170 N s|2|Impulse = 20 x 8 = 160 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 20 N force acting for 10 s.|100 N s|210 N s|200 N s|400 N s|2|Impulse = 20 x 10 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 1 s.|25 N s|50 N s|35 N s|12.5 N s|0|Impulse = 25 x 1 = 25 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 2 s.|50 N s|100 N s|25 N s|60 N s|0|Impulse = 25 x 2 = 50 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 3 s.|37.5 N s|75 N s|85 N s|150 N s|1|Impulse = 25 x 3 = 75 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 4 s.|200 N s|100 N s|50 N s|110 N s|1|Impulse = 25 x 4 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 5 s.|250 N s|125 N s|135 N s|62.5 N s|1|Impulse = 25 x 5 = 125 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 6 s.|75 N s|160 N s|300 N s|150 N s|3|Impulse = 25 x 6 = 150 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 8 s.|100 N s|400 N s|210 N s|200 N s|3|Impulse = 25 x 8 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 25 N force acting for 10 s.|260 N s|125 N s|250 N s|500 N s|2|Impulse = 25 x 10 = 250 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 1 s.|40 N s|15 N s|30 N s|60 N s|2|Impulse = 30 x 1 = 30 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 2 s.|70 N s|120 N s|30 N s|60 N s|3|Impulse = 30 x 2 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 3 s.|90 N s|180 N s|100 N s|45 N s|0|Impulse = 30 x 3 = 90 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 4 s.|60 N s|130 N s|240 N s|120 N s|3|Impulse = 30 x 4 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 5 s.|300 N s|150 N s|160 N s|75 N s|1|Impulse = 30 x 5 = 150 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 6 s.|90 N s|180 N s|360 N s|190 N s|1|Impulse = 30 x 6 = 180 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 8 s.|250 N s|120 N s|240 N s|480 N s|2|Impulse = 30 x 8 = 240 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 30 N force acting for 10 s.|300 N s|150 N s|600 N s|310 N s|0|Impulse = 30 x 10 = 300 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 1 s.|40 N s|20 N s|50 N s|80 N s|0|Impulse = 40 x 1 = 40 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 2 s.|40 N s|160 N s|80 N s|90 N s|2|Impulse = 40 x 2 = 80 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 3 s.|130 N s|240 N s|120 N s|60 N s|2|Impulse = 40 x 3 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 4 s.|170 N s|160 N s|80 N s|320 N s|1|Impulse = 40 x 4 = 160 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 5 s.|210 N s|400 N s|100 N s|200 N s|3|Impulse = 40 x 5 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 6 s.|480 N s|120 N s|250 N s|240 N s|3|Impulse = 40 x 6 = 240 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 8 s.|640 N s|320 N s|160 N s|330 N s|1|Impulse = 40 x 8 = 320 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 40 N force acting for 10 s.|800 N s|400 N s|200 N s|410 N s|1|Impulse = 40 x 10 = 400 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 1 s.|60 N s|100 N s|25 N s|50 N s|3|Impulse = 50 x 1 = 50 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 2 s.|50 N s|100 N s|110 N s|200 N s|1|Impulse = 50 x 2 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 3 s.|300 N s|75 N s|150 N s|160 N s|2|Impulse = 50 x 3 = 150 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 4 s.|200 N s|100 N s|210 N s|400 N s|0|Impulse = 50 x 4 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 5 s.|260 N s|250 N s|125 N s|500 N s|1|Impulse = 50 x 5 = 250 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 6 s.|300 N s|150 N s|310 N s|600 N s|0|Impulse = 50 x 6 = 300 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 8 s.|400 N s|800 N s|200 N s|410 N s|0|Impulse = 50 x 8 = 400 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 50 N force acting for 10 s.|1000 N s|500 N s|510 N s|250 N s|1|Impulse = 50 x 10 = 500 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 1 s.|60 N s|30 N s|120 N s|70 N s|0|Impulse = 60 x 1 = 60 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 2 s.|120 N s|130 N s|60 N s|240 N s|0|Impulse = 60 x 2 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 3 s.|360 N s|180 N s|90 N s|190 N s|1|Impulse = 60 x 3 = 180 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 4 s.|240 N s|120 N s|480 N s|250 N s|0|Impulse = 60 x 4 = 240 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 5 s.|310 N s|300 N s|150 N s|600 N s|1|Impulse = 60 x 5 = 300 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 6 s.|180 N s|720 N s|370 N s|360 N s|3|Impulse = 60 x 6 = 360 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 8 s.|480 N s|960 N s|490 N s|240 N s|0|Impulse = 60 x 8 = 480 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 60 N force acting for 10 s.|600 N s|300 N s|610 N s|1200 N s|0|Impulse = 60 x 10 = 600 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 1 s.|90 N s|160 N s|40 N s|80 N s|3|Impulse = 80 x 1 = 80 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 2 s.|160 N s|320 N s|170 N s|80 N s|0|Impulse = 80 x 2 = 160 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 3 s.|250 N s|120 N s|480 N s|240 N s|3|Impulse = 80 x 3 = 240 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 4 s.|640 N s|320 N s|160 N s|330 N s|1|Impulse = 80 x 4 = 320 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 5 s.|400 N s|800 N s|200 N s|410 N s|0|Impulse = 80 x 5 = 400 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 6 s.|960 N s|480 N s|240 N s|490 N s|1|Impulse = 80 x 6 = 480 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 8 s.|320 N s|1280 N s|650 N s|640 N s|3|Impulse = 80 x 8 = 640 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 80 N force acting for 10 s.|810 N s|1600 N s|800 N s|400 N s|2|Impulse = 80 x 10 = 800 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 1 s.|100 N s|50 N s|110 N s|200 N s|0|Impulse = 100 x 1 = 100 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 2 s.|210 N s|100 N s|200 N s|400 N s|2|Impulse = 100 x 2 = 200 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 3 s.|600 N s|310 N s|300 N s|150 N s|2|Impulse = 100 x 3 = 300 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 4 s.|400 N s|200 N s|800 N s|410 N s|0|Impulse = 100 x 4 = 400 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 5 s.|510 N s|500 N s|250 N s|1000 N s|1|Impulse = 100 x 5 = 500 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 6 s.|300 N s|1200 N s|600 N s|610 N s|2|Impulse = 100 x 6 = 600 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 8 s.|810 N s|800 N s|1600 N s|400 N s|1|Impulse = 100 x 8 = 800 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 100 N force acting for 10 s.|2000 N s|1010 N s|1000 N s|500 N s|2|Impulse = 100 x 10 = 1000 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 1 s.|60 N s|120 N s|240 N s|130 N s|1|Impulse = 120 x 1 = 120 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 2 s.|250 N s|240 N s|480 N s|120 N s|1|Impulse = 120 x 2 = 240 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 3 s.|370 N s|180 N s|360 N s|720 N s|2|Impulse = 120 x 3 = 360 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 4 s.|240 N s|480 N s|490 N s|960 N s|1|Impulse = 120 x 4 = 480 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 5 s.|610 N s|300 N s|1200 N s|600 N s|3|Impulse = 120 x 5 = 600 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 6 s.|1440 N s|720 N s|360 N s|730 N s|1|Impulse = 120 x 6 = 720 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 8 s.|970 N s|480 N s|1920 N s|960 N s|3|Impulse = 120 x 8 = 960 N s.
+Class 9 Physics|Dynamics|Momentum and Impulse|Find the impulse of a 120 N force acting for 10 s.|1210 N s|1200 N s|600 N s|2400 N s|1|Impulse = 120 x 10 = 1200 N s.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 1 kg on Mars. (g = 3.7 m/s^2)|13.7 N|7.4 N|10 N|3.7 N|3|W = 1 x 3.7 = 3.7 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 2 kg on the Earth. (g = 10 m/s^2)|30 N|20 N|40 N|10 N|1|W = 2 x 10 = 20 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 2 kg on Mars. (g = 3.7 m/s^2)|20 N|17.4 N|14.8 N|7.4 N|3|W = 2 x 3.7 = 7.4 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 3 kg on the Earth. (g = 10 m/s^2)|40 N|60 N|15 N|30 N|3|W = 3 x 10 = 30 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 3 kg on Mars. (g = 3.7 m/s^2)|22.2 N|21.1 N|11.1 N|30 N|2|W = 3 x 3.7 = 11.1 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 4 kg on the Earth. (g = 10 m/s^2)|80 N|50 N|40 N|20 N|2|W = 4 x 10 = 40 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 4 kg on Mars. (g = 3.7 m/s^2)|24.8 N|40 N|29.6 N|14.8 N|3|W = 4 x 3.7 = 14.8 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 6 kg on the Earth. (g = 10 m/s^2)|120 N|30 N|60 N|70 N|2|W = 6 x 10 = 60 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 6 kg on Mars. (g = 3.7 m/s^2)|22.2 N|44.4 N|32.2 N|60 N|0|W = 6 x 3.7 = 22.2 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 8 kg on the Earth. (g = 10 m/s^2)|90 N|40 N|160 N|80 N|3|W = 8 x 10 = 80 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 8 kg on Mars. (g = 3.7 m/s^2)|59.2 N|80 N|39.6 N|29.6 N|3|W = 8 x 3.7 = 29.6 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 12 kg on the Earth. (g = 10 m/s^2)|240 N|130 N|60 N|120 N|3|W = 12 x 10 = 120 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 12 kg on Mars. (g = 3.7 m/s^2)|88.8 N|120 N|44.4 N|54.4 N|2|W = 12 x 3.7 = 44.4 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 15 kg on the Earth. (g = 10 m/s^2)|75 N|150 N|160 N|300 N|1|W = 15 x 10 = 150 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 15 kg on Mars. (g = 3.7 m/s^2)|55.5 N|111 N|65.5 N|150 N|0|W = 15 x 3.7 = 55.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 25 kg on the Earth. (g = 10 m/s^2)|500 N|125 N|260 N|250 N|3|W = 25 x 10 = 250 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 25 kg on Mars. (g = 3.7 m/s^2)|102.5 N|185 N|250 N|92.5 N|3|W = 25 x 3.7 = 92.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 35 kg on the Earth. (g = 10 m/s^2)|175 N|700 N|350 N|360 N|2|W = 35 x 10 = 350 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 35 kg on Mars. (g = 3.7 m/s^2)|139.5 N|259 N|129.5 N|350 N|2|W = 35 x 3.7 = 129.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 45 kg on the Earth. (g = 10 m/s^2)|460 N|450 N|225 N|900 N|1|W = 45 x 10 = 450 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 45 kg on Mars. (g = 3.7 m/s^2)|450 N|166.5 N|176.5 N|333 N|1|W = 45 x 3.7 = 166.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 55 kg on the Earth. (g = 10 m/s^2)|550 N|1100 N|275 N|560 N|0|W = 55 x 10 = 550 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 55 kg on Mars. (g = 3.7 m/s^2)|550 N|213.5 N|203.5 N|407 N|2|W = 55 x 3.7 = 203.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 65 kg on the Earth. (g = 10 m/s^2)|1300 N|650 N|660 N|325 N|1|W = 65 x 10 = 650 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 65 kg on Mars. (g = 3.7 m/s^2)|240.5 N|481 N|650 N|250.5 N|0|W = 65 x 3.7 = 240.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 75 kg on the Earth. (g = 10 m/s^2)|750 N|1500 N|375 N|760 N|0|W = 75 x 10 = 750 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 75 kg on Mars. (g = 3.7 m/s^2)|750 N|555 N|287.5 N|277.5 N|3|W = 75 x 3.7 = 277.5 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 90 kg on the Earth. (g = 10 m/s^2)|450 N|1800 N|910 N|900 N|3|W = 90 x 10 = 900 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 90 kg on Mars. (g = 3.7 m/s^2)|666 N|900 N|333 N|343 N|2|W = 90 x 3.7 = 333 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 120 kg on the Earth. (g = 10 m/s^2)|1200 N|1210 N|600 N|2400 N|0|W = 120 x 10 = 1200 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 120 kg on Mars. (g = 3.7 m/s^2)|444 N|454 N|1200 N|888 N|0|W = 120 x 3.7 = 444 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 150 kg on the Earth. (g = 10 m/s^2)|750 N|1500 N|1510 N|3000 N|1|W = 150 x 10 = 1500 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 150 kg on Mars. (g = 3.7 m/s^2)|555 N|1500 N|1110 N|565 N|0|W = 150 x 3.7 = 555 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 200 kg on the Earth. (g = 10 m/s^2)|2010 N|2000 N|1000 N|4000 N|1|W = 200 x 10 = 2000 N.
+Class 9 Physics|Dynamics|Mass and Weight|Find the weight of a body of mass 200 kg on Mars. (g = 3.7 m/s^2)|740 N|2000 N|750 N|1480 N|0|W = 200 x 3.7 = 740 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 1 kg body moving at 20 m/s in a circle of radius 4 m.|110 N|200 N|100 N|50 N|2|F = 1 x 400 / 4 = 100 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 2 kg body moving at 20 m/s in a circle of radius 8 m.|200 N|110 N|50 N|100 N|3|F = 2 x 400 / 8 = 100 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 3 kg body moving at 10 m/s in a circle of radius 5 m.|70 N|30 N|60 N|120 N|2|F = 3 x 100 / 5 = 60 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 4 kg body moving at 10 m/s in a circle of radius 2 m.|200 N|400 N|100 N|210 N|0|F = 4 x 100 / 2 = 200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 5 kg body moving at 30 m/s in a circle of radius 15 m.|300 N|150 N|600 N|310 N|0|F = 5 x 900 / 15 = 300 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 6 kg body moving at 20 m/s in a circle of radius 6 m.|400 N|410 N|800 N|200 N|0|F = 6 x 400 / 6 = 400 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 10 kg body moving at 10 m/s in a circle of radius 10 m.|200 N|100 N|50 N|110 N|1|F = 10 x 100 / 10 = 100 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 12 kg body moving at 5 m/s in a circle of radius 5 m.|30 N|120 N|60 N|70 N|2|F = 12 x 25 / 5 = 60 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 15 kg body moving at 20 m/s in a circle of radius 20 m.|310 N|600 N|300 N|150 N|2|F = 15 x 400 / 20 = 300 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 20 kg body moving at 10 m/s in a circle of radius 10 m.|400 N|100 N|210 N|200 N|3|F = 20 x 100 / 10 = 200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 25 kg body moving at 10 m/s in a circle of radius 25 m.|200 N|100 N|110 N|50 N|1|F = 25 x 100 / 25 = 100 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 30 kg body moving at 20 m/s in a circle of radius 40 m.|310 N|300 N|600 N|150 N|1|F = 30 x 400 / 40 = 300 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 8 kg body moving at 30 m/s in a circle of radius 9 m.|810 N|800 N|400 N|1600 N|1|F = 8 x 900 / 9 = 800 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 9 kg body moving at 20 m/s in a circle of radius 3 m.|1210 N|1200 N|600 N|2400 N|1|F = 9 x 400 / 3 = 1200 N.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|Find the centripetal force on a 18 kg body moving at 10 m/s in a circle of radius 9 m.|210 N|100 N|200 N|400 N|2|F = 18 x 100 / 9 = 200 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A book stays at rest on a table until someone pushes it. This is explained by:|Newton's third law|Newton's second law|the law of gravitation|Newton's first law|3|The book keeps its state of rest until a force acts, which is Newton's first law.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A football moves further when kicked harder. This is explained by:|Newton's first law|Newton's second law|the law of conservation of energy|Newton's third law|1|A larger force gives a larger acceleration, which is Newton's second law, F = ma.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A jet engine pushes hot gases backwards and the aeroplane moves forwards. This is explained by:|the law of gravitation|Newton's first law|Newton's third law|Newton's second law|2|The gases are pushed back and the engine is pushed forward, which is action and reaction.
+Class 9 Physics|Dynamics|Force and Newtons Laws|An astronaut in space throws a tool away and moves in the opposite direction. This is explained by:|Newton's second law|friction|Newton's first law|Newton's third law|3|Throwing the tool one way pushes the astronaut the other way, which is action and reaction.
+Class 9 Physics|Dynamics|Force and Newtons Laws|It is harder to push a loaded truck than an empty truck. This is because the loaded truck has:|less inertia|less mass|greater mass and greater inertia|greater friction only|2|Greater mass means greater inertia, so more force is needed to accelerate it.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A car needs a seat belt because, when the car stops suddenly, the passenger:|falls due to gravity|keeps moving forward due to inertia|is pushed backwards by the seat|is pulled by friction|1|The passenger's body keeps moving forward due to inertia of motion, so the belt stops it safely.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A hammer head is tightened on its handle by hitting the handle on the ground because of:|inertia of the hammer head|momentum|gravity|friction|0|The handle stops but the head keeps moving down due to inertia and fits tightly.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A goalkeeper pulls his hands back while catching a fast ball to:|increase the force of impact|stop the ball at once|reduce the force of impact|increase the momentum|2|Pulling the hands back increases the time of impact, so the force is smaller.
+Class 9 Physics|Dynamics|Momentum and Impulse|A truck moving at 20 m/s has more momentum than a car moving at 20 m/s because the truck has:|greater speed|greater mass|greater weight only|greater size|1|Momentum = mass x velocity, so at the same speed the heavier truck has more momentum.
+Class 9 Physics|Dynamics|Momentum and Impulse|Two balls of the same mass are thrown at the same speed. The one thrown harder has more momentum because:|it has greater mass|it is larger|it is heavier|it has greater velocity|3|Momentum depends on velocity as well as mass, so the faster ball has more momentum.
+Class 9 Physics|Dynamics|Momentum and Impulse|A fast-moving bullet can pierce a wooden board because it has:|large momentum|large weight|large size|large mass|0|The bullet's high velocity gives it large momentum, so it can pierce the board.
+Class 9 Physics|Dynamics|Friction|A matchstick lights when rubbed against the matchbox because friction produces:|light directly|heat|electricity|sound|1|Friction turns kinetic energy into heat, which lights the match.
+Class 9 Physics|Dynamics|Friction|Soles of shoes are made rough to:|decrease friction|make them last longer|increase friction and prevent slipping|look better|2|Rough soles increase friction with the ground, so we do not slip.
+Class 9 Physics|Dynamics|Friction|Oil is put in the engines of vehicles to:|increase friction|cool the fuel|increase the speed|reduce friction between moving parts|3|Oil lubricates the moving parts and reduces friction and wear.
+Class 9 Physics|Dynamics|Friction|A heavy box is easier to move on rollers than by sliding because rolling friction is:|equal to sliding friction|greater than sliding friction|less than sliding friction|zero|2|Rolling friction is much smaller than sliding friction.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|A cyclist leans inwards while turning a corner to:|reduce speed|increase friction|balance the bicycle|provide the centripetal force|3|Leaning inwards lets the friction and the normal force provide the centripetal force for the turn.
+Class 9 Physics|Dynamics|Circular Motion and Centripetal Force|The Moon does not fall to the Earth although gravity pulls it because:|there is no gravity on the Moon|the Sun holds it|the Moon is too far|its circular motion balances the pull of gravity|3|The Moon is in continuous free fall around the Earth, and its motion provides the centripetal effect.
+Class 9 Physics|Dynamics|Force and Newtons Laws|If no external force acts on a moving body, it will:|speed up|keep moving with uniform velocity|stop at once|slow down gradually|1|Newton's first law says a body keeps its uniform motion unless a force acts on it.
+Class 9 Physics|Dynamics|Force and Newtons Laws|The acceleration of a body is doubled when the force is doubled, provided the mass stays the same. This follows from:|F = ma|F = m/a|F = mv|F = mg|0|From F = ma, acceleration is directly proportional to force at constant mass.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 1 kg body speeds up from 0 m/s to 20 m/s in 2 s. Find the force acting on it.|10 N|5 N|20 N|15 N|0|F = m(v - u)/t = 1 x 20 / 2 = 10 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 2 kg body speeds up from 10 m/s to 30 m/s in 5 s. Find the force acting on it.|16 N|8 N|4 N|13 N|1|F = m(v - u)/t = 2 x 20 / 5 = 8 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 5 kg body speeds up from 5 m/s to 25 m/s in 4 s. Find the force acting on it.|30 N|12.5 N|25 N|50 N|2|F = m(v - u)/t = 5 x 20 / 4 = 25 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 10 kg body speeds up from 0 m/s to 10 m/s in 2 s. Find the force acting on it.|100 N|25 N|55 N|50 N|3|F = m(v - u)/t = 10 x 10 / 2 = 50 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 4 kg body speeds up from 0 m/s to 40 m/s in 8 s. Find the force acting on it.|10 N|20 N|40 N|25 N|1|F = m(v - u)/t = 4 x 40 / 8 = 20 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 20 kg body speeds up from 10 m/s to 30 m/s in 10 s. Find the force acting on it.|40 N|20 N|45 N|80 N|0|F = m(v - u)/t = 20 x 20 / 10 = 40 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 6 kg body speeds up from 20 m/s to 50 m/s in 6 s. Find the force acting on it.|15 N|60 N|35 N|30 N|3|F = m(v - u)/t = 6 x 30 / 6 = 30 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A 15 kg body speeds up from 0 m/s to 45 m/s in 9 s. Find the force acting on it.|75 N|37.5 N|80 N|150 N|0|F = m(v - u)/t = 15 x 45 / 9 = 75 N.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 1 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|1 kg|6 kg|2 kg|0.5 kg|0|m = F/a = 1 / 1 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 1 N acts on a mass of 1 kg. What acceleration does it produce?|0.5 m/s^2|3 m/s^2|1 m/s^2|2 m/s^2|2|a = F/m = 1 / 1 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 2 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|2 kg|6 kg|1 kg|0.5 kg|2|m = F/a = 2 / 2 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 3 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|0.5 kg|1 kg|6 kg|2 kg|1|m = F/a = 3 / 3 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 3 N acts on a mass of 1 kg. What acceleration does it produce?|5 m/s^2|6 m/s^2|1.5 m/s^2|3 m/s^2|3|a = F/m = 3 / 1 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 4 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|1 kg|2 kg|6 kg|0.5 kg|0|m = F/a = 4 / 4 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 4 N acts on a mass of 1 kg. What acceleration does it produce?|8 m/s^2|2 m/s^2|6 m/s^2|4 m/s^2|3|a = F/m = 4 / 1 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 5 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|1 kg|2 kg|0.5 kg|6 kg|0|m = F/a = 5 / 5 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 5 N acts on a mass of 1 kg. What acceleration does it produce?|7 m/s^2|10 m/s^2|5 m/s^2|2.5 m/s^2|2|a = F/m = 5 / 1 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|2 kg|6 kg|1 kg|0.5 kg|2|m = F/a = 6 / 6 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N acts on a mass of 1 kg. What acceleration does it produce?|6 m/s^2|8 m/s^2|3 m/s^2|12 m/s^2|0|a = F/m = 6 / 1 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|2 kg|1 kg|6 kg|0.5 kg|1|m = F/a = 8 / 8 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N acts on a mass of 1 kg. What acceleration does it produce?|8 m/s^2|4 m/s^2|10 m/s^2|16 m/s^2|0|a = F/m = 8 / 1 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|1 kg|6 kg|2 kg|0.5 kg|0|m = F/a = 10 / 10 = 1 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N acts on a mass of 1 kg. What acceleration does it produce?|20 m/s^2|12 m/s^2|5 m/s^2|10 m/s^2|3|a = F/m = 10 / 1 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 2 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|4 kg|2 kg|7 kg|1 kg|1|m = F/a = 2 / 1 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 2 N acts on a mass of 2 kg. What acceleration does it produce?|3 m/s^2|2 m/s^2|0.5 m/s^2|1 m/s^2|3|a = F/m = 2 / 2 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 4 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|2 kg|1 kg|7 kg|4 kg|0|m = F/a = 4 / 2 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|1 kg|2 kg|4 kg|7 kg|1|m = F/a = 6 / 3 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N acts on a mass of 2 kg. What acceleration does it produce?|6 m/s^2|5 m/s^2|3 m/s^2|1.5 m/s^2|2|a = F/m = 6 / 2 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|1 kg|4 kg|2 kg|7 kg|2|m = F/a = 8 / 4 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N acts on a mass of 2 kg. What acceleration does it produce?|8 m/s^2|4 m/s^2|2 m/s^2|6 m/s^2|1|a = F/m = 8 / 2 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|4 kg|1 kg|2 kg|7 kg|2|m = F/a = 10 / 5 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N acts on a mass of 2 kg. What acceleration does it produce?|2.5 m/s^2|7 m/s^2|10 m/s^2|5 m/s^2|3|a = F/m = 10 / 2 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|2 kg|1 kg|4 kg|7 kg|0|m = F/a = 12 / 6 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N acts on a mass of 2 kg. What acceleration does it produce?|6 m/s^2|3 m/s^2|12 m/s^2|8 m/s^2|0|a = F/m = 12 / 2 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 16 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|2 kg|7 kg|4 kg|1 kg|0|m = F/a = 16 / 8 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 16 N acts on a mass of 2 kg. What acceleration does it produce?|16 m/s^2|8 m/s^2|10 m/s^2|4 m/s^2|1|a = F/m = 16 / 2 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|2 kg|4 kg|1 kg|7 kg|0|m = F/a = 20 / 10 = 2 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N acts on a mass of 2 kg. What acceleration does it produce?|5 m/s^2|12 m/s^2|20 m/s^2|10 m/s^2|3|a = F/m = 20 / 2 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 3 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|6 kg|8 kg|1.5 kg|3 kg|3|m = F/a = 3 / 1 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 3 N acts on a mass of 3 kg. What acceleration does it produce?|1 m/s^2|0.5 m/s^2|3 m/s^2|2 m/s^2|0|a = F/m = 3 / 3 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|8 kg|3 kg|6 kg|1.5 kg|1|m = F/a = 6 / 2 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 9 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|1.5 kg|8 kg|3 kg|6 kg|2|m = F/a = 9 / 3 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 9 N acts on a mass of 3 kg. What acceleration does it produce?|1.5 m/s^2|5 m/s^2|3 m/s^2|6 m/s^2|2|a = F/m = 9 / 3 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|6 kg|3 kg|8 kg|1.5 kg|1|m = F/a = 12 / 4 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N acts on a mass of 3 kg. What acceleration does it produce?|4 m/s^2|8 m/s^2|2 m/s^2|6 m/s^2|0|a = F/m = 12 / 3 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 15 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|3 kg|6 kg|8 kg|1.5 kg|0|m = F/a = 15 / 5 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 15 N acts on a mass of 3 kg. What acceleration does it produce?|10 m/s^2|7 m/s^2|5 m/s^2|2.5 m/s^2|2|a = F/m = 15 / 3 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|6 kg|8 kg|3 kg|1.5 kg|2|m = F/a = 18 / 6 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N acts on a mass of 3 kg. What acceleration does it produce?|3 m/s^2|12 m/s^2|6 m/s^2|8 m/s^2|2|a = F/m = 18 / 3 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|8 kg|1.5 kg|6 kg|3 kg|3|m = F/a = 24 / 8 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N acts on a mass of 3 kg. What acceleration does it produce?|16 m/s^2|10 m/s^2|4 m/s^2|8 m/s^2|3|a = F/m = 24 / 3 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|8 kg|1.5 kg|6 kg|3 kg|3|m = F/a = 30 / 10 = 3 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N acts on a mass of 3 kg. What acceleration does it produce?|20 m/s^2|10 m/s^2|12 m/s^2|5 m/s^2|1|a = F/m = 30 / 3 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 4 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|8 kg|9 kg|4 kg|2 kg|2|m = F/a = 4 / 1 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 4 N acts on a mass of 4 kg. What acceleration does it produce?|2 m/s^2|0.5 m/s^2|3 m/s^2|1 m/s^2|3|a = F/m = 4 / 4 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|4 kg|8 kg|9 kg|2 kg|0|m = F/a = 8 / 2 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|4 kg|9 kg|2 kg|8 kg|0|m = F/a = 12 / 3 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N acts on a mass of 4 kg. What acceleration does it produce?|3 m/s^2|6 m/s^2|1.5 m/s^2|5 m/s^2|0|a = F/m = 12 / 4 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 16 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|8 kg|9 kg|4 kg|2 kg|2|m = F/a = 16 / 4 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 16 N acts on a mass of 4 kg. What acceleration does it produce?|4 m/s^2|8 m/s^2|6 m/s^2|2 m/s^2|0|a = F/m = 16 / 4 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|4 kg|9 kg|2 kg|8 kg|0|m = F/a = 20 / 5 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N acts on a mass of 4 kg. What acceleration does it produce?|10 m/s^2|2.5 m/s^2|5 m/s^2|7 m/s^2|2|a = F/m = 20 / 4 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|9 kg|8 kg|4 kg|2 kg|2|m = F/a = 24 / 6 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N acts on a mass of 4 kg. What acceleration does it produce?|3 m/s^2|8 m/s^2|12 m/s^2|6 m/s^2|3|a = F/m = 24 / 4 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|2 kg|4 kg|8 kg|9 kg|1|m = F/a = 32 / 8 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N acts on a mass of 4 kg. What acceleration does it produce?|4 m/s^2|8 m/s^2|10 m/s^2|16 m/s^2|1|a = F/m = 32 / 4 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|8 kg|4 kg|9 kg|2 kg|1|m = F/a = 40 / 10 = 4 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N acts on a mass of 4 kg. What acceleration does it produce?|5 m/s^2|10 m/s^2|20 m/s^2|12 m/s^2|1|a = F/m = 40 / 4 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 5 N acts on a mass of 5 kg. What acceleration does it produce?|3 m/s^2|2 m/s^2|1 m/s^2|0.5 m/s^2|2|a = F/m = 5 / 5 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 15 N acts on a mass of 5 kg. What acceleration does it produce?|5 m/s^2|1.5 m/s^2|3 m/s^2|6 m/s^2|2|a = F/m = 15 / 5 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N acts on a mass of 5 kg. What acceleration does it produce?|4 m/s^2|2 m/s^2|6 m/s^2|8 m/s^2|0|a = F/m = 20 / 5 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 25 N acts on a mass of 5 kg. What acceleration does it produce?|10 m/s^2|5 m/s^2|7 m/s^2|2.5 m/s^2|1|a = F/m = 25 / 5 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N acts on a mass of 5 kg. What acceleration does it produce?|3 m/s^2|8 m/s^2|12 m/s^2|6 m/s^2|3|a = F/m = 30 / 5 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N acts on a mass of 5 kg. What acceleration does it produce?|16 m/s^2|10 m/s^2|8 m/s^2|4 m/s^2|2|a = F/m = 40 / 5 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 50 N acts on a mass of 5 kg. What acceleration does it produce?|10 m/s^2|12 m/s^2|5 m/s^2|20 m/s^2|0|a = F/m = 50 / 5 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|3 kg|12 kg|11 kg|6 kg|3|m = F/a = 6 / 1 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 6 N acts on a mass of 6 kg. What acceleration does it produce?|1 m/s^2|3 m/s^2|2 m/s^2|0.5 m/s^2|0|a = F/m = 6 / 6 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|3 kg|6 kg|11 kg|12 kg|1|m = F/a = 12 / 2 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|11 kg|6 kg|3 kg|12 kg|1|m = F/a = 18 / 3 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N acts on a mass of 6 kg. What acceleration does it produce?|6 m/s^2|3 m/s^2|5 m/s^2|1.5 m/s^2|1|a = F/m = 18 / 6 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|11 kg|6 kg|12 kg|3 kg|1|m = F/a = 24 / 4 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N acts on a mass of 6 kg. What acceleration does it produce?|6 m/s^2|4 m/s^2|2 m/s^2|8 m/s^2|1|a = F/m = 24 / 6 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|11 kg|12 kg|6 kg|3 kg|2|m = F/a = 30 / 5 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N acts on a mass of 6 kg. What acceleration does it produce?|5 m/s^2|2.5 m/s^2|7 m/s^2|10 m/s^2|0|a = F/m = 30 / 6 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|11 kg|6 kg|12 kg|3 kg|1|m = F/a = 36 / 6 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N acts on a mass of 6 kg. What acceleration does it produce?|3 m/s^2|12 m/s^2|6 m/s^2|8 m/s^2|2|a = F/m = 36 / 6 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|3 kg|6 kg|11 kg|12 kg|1|m = F/a = 48 / 8 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N acts on a mass of 6 kg. What acceleration does it produce?|8 m/s^2|10 m/s^2|4 m/s^2|16 m/s^2|0|a = F/m = 48 / 6 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|12 kg|3 kg|11 kg|6 kg|3|m = F/a = 60 / 10 = 6 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N acts on a mass of 6 kg. What acceleration does it produce?|5 m/s^2|12 m/s^2|20 m/s^2|10 m/s^2|3|a = F/m = 60 / 6 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 7 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|7 kg|3.5 kg|12 kg|14 kg|0|m = F/a = 7 / 1 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 7 N acts on a mass of 7 kg. What acceleration does it produce?|2 m/s^2|1 m/s^2|3 m/s^2|0.5 m/s^2|1|a = F/m = 7 / 7 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 14 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|7 kg|14 kg|3.5 kg|12 kg|0|m = F/a = 14 / 2 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 21 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|12 kg|7 kg|14 kg|3.5 kg|1|m = F/a = 21 / 3 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 21 N acts on a mass of 7 kg. What acceleration does it produce?|1.5 m/s^2|6 m/s^2|5 m/s^2|3 m/s^2|3|a = F/m = 21 / 7 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 28 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|3.5 kg|14 kg|12 kg|7 kg|3|m = F/a = 28 / 4 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 28 N acts on a mass of 7 kg. What acceleration does it produce?|8 m/s^2|4 m/s^2|2 m/s^2|6 m/s^2|1|a = F/m = 28 / 7 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 35 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|3.5 kg|14 kg|12 kg|7 kg|3|m = F/a = 35 / 5 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 35 N acts on a mass of 7 kg. What acceleration does it produce?|10 m/s^2|2.5 m/s^2|7 m/s^2|5 m/s^2|3|a = F/m = 35 / 7 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 42 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|14 kg|7 kg|12 kg|3.5 kg|1|m = F/a = 42 / 6 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 42 N acts on a mass of 7 kg. What acceleration does it produce?|8 m/s^2|6 m/s^2|3 m/s^2|12 m/s^2|1|a = F/m = 42 / 7 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 56 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|3.5 kg|14 kg|7 kg|12 kg|2|m = F/a = 56 / 8 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 56 N acts on a mass of 7 kg. What acceleration does it produce?|4 m/s^2|10 m/s^2|8 m/s^2|16 m/s^2|2|a = F/m = 56 / 7 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 70 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|3.5 kg|12 kg|7 kg|14 kg|2|m = F/a = 70 / 10 = 7 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 70 N acts on a mass of 7 kg. What acceleration does it produce?|20 m/s^2|5 m/s^2|10 m/s^2|12 m/s^2|2|a = F/m = 70 / 7 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|13 kg|8 kg|16 kg|4 kg|1|m = F/a = 8 / 1 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 8 N acts on a mass of 8 kg. What acceleration does it produce?|3 m/s^2|1 m/s^2|0.5 m/s^2|2 m/s^2|1|a = F/m = 8 / 8 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 16 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|13 kg|8 kg|16 kg|4 kg|1|m = F/a = 16 / 2 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|8 kg|4 kg|16 kg|13 kg|0|m = F/a = 24 / 3 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N acts on a mass of 8 kg. What acceleration does it produce?|3 m/s^2|5 m/s^2|6 m/s^2|1.5 m/s^2|0|a = F/m = 24 / 8 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|8 kg|16 kg|4 kg|13 kg|0|m = F/a = 32 / 4 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 32 N acts on a mass of 8 kg. What acceleration does it produce?|4 m/s^2|6 m/s^2|8 m/s^2|2 m/s^2|0|a = F/m = 32 / 8 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|16 kg|4 kg|8 kg|13 kg|2|m = F/a = 40 / 5 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N acts on a mass of 8 kg. What acceleration does it produce?|5 m/s^2|7 m/s^2|2.5 m/s^2|10 m/s^2|0|a = F/m = 40 / 8 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|8 kg|4 kg|13 kg|16 kg|0|m = F/a = 48 / 6 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N acts on a mass of 8 kg. What acceleration does it produce?|12 m/s^2|3 m/s^2|6 m/s^2|8 m/s^2|2|a = F/m = 48 / 8 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 64 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|8 kg|16 kg|13 kg|4 kg|0|m = F/a = 64 / 8 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 64 N acts on a mass of 8 kg. What acceleration does it produce?|10 m/s^2|4 m/s^2|16 m/s^2|8 m/s^2|3|a = F/m = 64 / 8 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|8 kg|4 kg|16 kg|13 kg|0|m = F/a = 80 / 10 = 8 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N acts on a mass of 8 kg. What acceleration does it produce?|20 m/s^2|12 m/s^2|5 m/s^2|10 m/s^2|3|a = F/m = 80 / 8 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 9 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|14 kg|18 kg|9 kg|4.5 kg|2|m = F/a = 9 / 1 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 9 N acts on a mass of 9 kg. What acceleration does it produce?|3 m/s^2|2 m/s^2|0.5 m/s^2|1 m/s^2|3|a = F/m = 9 / 9 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 18 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|4.5 kg|18 kg|14 kg|9 kg|3|m = F/a = 18 / 2 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 27 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|18 kg|14 kg|4.5 kg|9 kg|3|m = F/a = 27 / 3 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 27 N acts on a mass of 9 kg. What acceleration does it produce?|1.5 m/s^2|3 m/s^2|5 m/s^2|6 m/s^2|1|a = F/m = 27 / 9 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|4.5 kg|9 kg|14 kg|18 kg|1|m = F/a = 36 / 4 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N acts on a mass of 9 kg. What acceleration does it produce?|4 m/s^2|6 m/s^2|2 m/s^2|8 m/s^2|0|a = F/m = 36 / 9 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 45 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|18 kg|14 kg|4.5 kg|9 kg|3|m = F/a = 45 / 5 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 45 N acts on a mass of 9 kg. What acceleration does it produce?|5 m/s^2|10 m/s^2|7 m/s^2|2.5 m/s^2|0|a = F/m = 45 / 9 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 54 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|18 kg|4.5 kg|9 kg|14 kg|2|m = F/a = 54 / 6 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 54 N acts on a mass of 9 kg. What acceleration does it produce?|3 m/s^2|12 m/s^2|6 m/s^2|8 m/s^2|2|a = F/m = 54 / 9 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 72 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|4.5 kg|14 kg|9 kg|18 kg|2|m = F/a = 72 / 8 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 72 N acts on a mass of 9 kg. What acceleration does it produce?|4 m/s^2|16 m/s^2|8 m/s^2|10 m/s^2|2|a = F/m = 72 / 9 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|4.5 kg|14 kg|18 kg|9 kg|3|m = F/a = 90 / 10 = 9 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N acts on a mass of 9 kg. What acceleration does it produce?|12 m/s^2|20 m/s^2|10 m/s^2|5 m/s^2|2|a = F/m = 90 / 9 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|20 kg|5 kg|10 kg|15 kg|2|m = F/a = 10 / 1 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 10 N acts on a mass of 10 kg. What acceleration does it produce?|0.5 m/s^2|3 m/s^2|2 m/s^2|1 m/s^2|3|a = F/m = 10 / 10 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|20 kg|10 kg|5 kg|15 kg|1|m = F/a = 20 / 2 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|15 kg|20 kg|10 kg|5 kg|2|m = F/a = 30 / 3 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N acts on a mass of 10 kg. What acceleration does it produce?|5 m/s^2|3 m/s^2|6 m/s^2|1.5 m/s^2|1|a = F/m = 30 / 10 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|20 kg|15 kg|10 kg|5 kg|2|m = F/a = 40 / 4 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N acts on a mass of 10 kg. What acceleration does it produce?|8 m/s^2|4 m/s^2|6 m/s^2|2 m/s^2|1|a = F/m = 40 / 10 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 50 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|20 kg|15 kg|5 kg|10 kg|3|m = F/a = 50 / 5 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 50 N acts on a mass of 10 kg. What acceleration does it produce?|2.5 m/s^2|10 m/s^2|5 m/s^2|7 m/s^2|2|a = F/m = 50 / 10 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|15 kg|10 kg|5 kg|20 kg|1|m = F/a = 60 / 6 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N acts on a mass of 10 kg. What acceleration does it produce?|8 m/s^2|3 m/s^2|6 m/s^2|12 m/s^2|2|a = F/m = 60 / 10 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|20 kg|5 kg|15 kg|10 kg|3|m = F/a = 80 / 8 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N acts on a mass of 10 kg. What acceleration does it produce?|4 m/s^2|8 m/s^2|10 m/s^2|16 m/s^2|1|a = F/m = 80 / 10 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|20 kg|10 kg|15 kg|5 kg|1|m = F/a = 100 / 10 = 10 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N acts on a mass of 10 kg. What acceleration does it produce?|10 m/s^2|12 m/s^2|20 m/s^2|5 m/s^2|0|a = F/m = 100 / 10 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|17 kg|6 kg|24 kg|12 kg|3|m = F/a = 12 / 1 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 12 N acts on a mass of 12 kg. What acceleration does it produce?|3 m/s^2|1 m/s^2|0.5 m/s^2|2 m/s^2|1|a = F/m = 12 / 12 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 24 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|24 kg|12 kg|17 kg|6 kg|1|m = F/a = 24 / 2 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|24 kg|6 kg|17 kg|12 kg|3|m = F/a = 36 / 3 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 36 N acts on a mass of 12 kg. What acceleration does it produce?|1.5 m/s^2|3 m/s^2|5 m/s^2|6 m/s^2|1|a = F/m = 36 / 12 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|24 kg|17 kg|6 kg|12 kg|3|m = F/a = 48 / 4 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 48 N acts on a mass of 12 kg. What acceleration does it produce?|8 m/s^2|2 m/s^2|4 m/s^2|6 m/s^2|2|a = F/m = 48 / 12 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|6 kg|12 kg|24 kg|17 kg|1|m = F/a = 60 / 5 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N acts on a mass of 12 kg. What acceleration does it produce?|7 m/s^2|2.5 m/s^2|5 m/s^2|10 m/s^2|2|a = F/m = 60 / 12 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 72 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|24 kg|17 kg|6 kg|12 kg|3|m = F/a = 72 / 6 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 72 N acts on a mass of 12 kg. What acceleration does it produce?|8 m/s^2|12 m/s^2|3 m/s^2|6 m/s^2|3|a = F/m = 72 / 12 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 96 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|12 kg|24 kg|17 kg|6 kg|0|m = F/a = 96 / 8 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 96 N acts on a mass of 12 kg. What acceleration does it produce?|10 m/s^2|4 m/s^2|16 m/s^2|8 m/s^2|3|a = F/m = 96 / 12 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|24 kg|17 kg|6 kg|12 kg|3|m = F/a = 120 / 10 = 12 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N acts on a mass of 12 kg. What acceleration does it produce?|10 m/s^2|5 m/s^2|20 m/s^2|12 m/s^2|0|a = F/m = 120 / 12 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 15 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|30 kg|7.5 kg|15 kg|20 kg|2|m = F/a = 15 / 1 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 15 N acts on a mass of 15 kg. What acceleration does it produce?|0.5 m/s^2|3 m/s^2|2 m/s^2|1 m/s^2|3|a = F/m = 15 / 15 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|15 kg|20 kg|30 kg|7.5 kg|0|m = F/a = 30 / 2 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 45 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|7.5 kg|30 kg|15 kg|20 kg|2|m = F/a = 45 / 3 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 45 N acts on a mass of 15 kg. What acceleration does it produce?|6 m/s^2|5 m/s^2|1.5 m/s^2|3 m/s^2|3|a = F/m = 45 / 15 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|7.5 kg|30 kg|20 kg|15 kg|3|m = F/a = 60 / 4 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N acts on a mass of 15 kg. What acceleration does it produce?|6 m/s^2|4 m/s^2|8 m/s^2|2 m/s^2|1|a = F/m = 60 / 15 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 75 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|15 kg|20 kg|30 kg|7.5 kg|0|m = F/a = 75 / 5 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 75 N acts on a mass of 15 kg. What acceleration does it produce?|7 m/s^2|10 m/s^2|2.5 m/s^2|5 m/s^2|3|a = F/m = 75 / 15 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|7.5 kg|30 kg|15 kg|20 kg|2|m = F/a = 90 / 6 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N acts on a mass of 15 kg. What acceleration does it produce?|8 m/s^2|3 m/s^2|12 m/s^2|6 m/s^2|3|a = F/m = 90 / 15 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|20 kg|7.5 kg|30 kg|15 kg|3|m = F/a = 120 / 8 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N acts on a mass of 15 kg. What acceleration does it produce?|4 m/s^2|16 m/s^2|8 m/s^2|10 m/s^2|2|a = F/m = 120 / 15 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|7.5 kg|15 kg|30 kg|20 kg|1|m = F/a = 150 / 10 = 15 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N acts on a mass of 15 kg. What acceleration does it produce?|10 m/s^2|5 m/s^2|12 m/s^2|20 m/s^2|0|a = F/m = 150 / 15 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|40 kg|20 kg|10 kg|25 kg|1|m = F/a = 20 / 1 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 20 N acts on a mass of 20 kg. What acceleration does it produce?|0.5 m/s^2|3 m/s^2|2 m/s^2|1 m/s^2|3|a = F/m = 20 / 20 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|10 kg|25 kg|20 kg|40 kg|2|m = F/a = 40 / 2 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|20 kg|40 kg|25 kg|10 kg|0|m = F/a = 60 / 3 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N acts on a mass of 20 kg. What acceleration does it produce?|5 m/s^2|6 m/s^2|1.5 m/s^2|3 m/s^2|3|a = F/m = 60 / 20 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|40 kg|20 kg|25 kg|10 kg|1|m = F/a = 80 / 4 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N acts on a mass of 20 kg. What acceleration does it produce?|8 m/s^2|4 m/s^2|2 m/s^2|6 m/s^2|1|a = F/m = 80 / 20 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|20 kg|10 kg|40 kg|25 kg|0|m = F/a = 100 / 5 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N acts on a mass of 20 kg. What acceleration does it produce?|7 m/s^2|5 m/s^2|10 m/s^2|2.5 m/s^2|1|a = F/m = 100 / 20 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|10 kg|40 kg|20 kg|25 kg|2|m = F/a = 120 / 6 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N acts on a mass of 20 kg. What acceleration does it produce?|6 m/s^2|3 m/s^2|8 m/s^2|12 m/s^2|0|a = F/m = 120 / 20 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 160 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|25 kg|40 kg|20 kg|10 kg|2|m = F/a = 160 / 8 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 160 N acts on a mass of 20 kg. What acceleration does it produce?|10 m/s^2|8 m/s^2|16 m/s^2|4 m/s^2|1|a = F/m = 160 / 20 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 200 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|40 kg|25 kg|20 kg|10 kg|2|m = F/a = 200 / 10 = 20 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 200 N acts on a mass of 20 kg. What acceleration does it produce?|5 m/s^2|10 m/s^2|20 m/s^2|12 m/s^2|1|a = F/m = 200 / 20 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 25 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|30 kg|12.5 kg|50 kg|25 kg|3|m = F/a = 25 / 1 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 25 N acts on a mass of 25 kg. What acceleration does it produce?|0.5 m/s^2|1 m/s^2|2 m/s^2|3 m/s^2|1|a = F/m = 25 / 25 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 50 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|25 kg|50 kg|30 kg|12.5 kg|0|m = F/a = 50 / 2 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 75 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|30 kg|25 kg|12.5 kg|50 kg|1|m = F/a = 75 / 3 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 75 N acts on a mass of 25 kg. What acceleration does it produce?|1.5 m/s^2|3 m/s^2|5 m/s^2|6 m/s^2|1|a = F/m = 75 / 25 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|50 kg|25 kg|12.5 kg|30 kg|1|m = F/a = 100 / 4 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 100 N acts on a mass of 25 kg. What acceleration does it produce?|4 m/s^2|2 m/s^2|8 m/s^2|6 m/s^2|0|a = F/m = 100 / 25 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 125 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|30 kg|25 kg|12.5 kg|50 kg|1|m = F/a = 125 / 5 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 125 N acts on a mass of 25 kg. What acceleration does it produce?|7 m/s^2|5 m/s^2|2.5 m/s^2|10 m/s^2|1|a = F/m = 125 / 25 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|12.5 kg|50 kg|30 kg|25 kg|3|m = F/a = 150 / 6 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N acts on a mass of 25 kg. What acceleration does it produce?|6 m/s^2|8 m/s^2|3 m/s^2|12 m/s^2|0|a = F/m = 150 / 25 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 200 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|25 kg|50 kg|12.5 kg|30 kg|0|m = F/a = 200 / 8 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 200 N acts on a mass of 25 kg. What acceleration does it produce?|4 m/s^2|16 m/s^2|10 m/s^2|8 m/s^2|3|a = F/m = 200 / 25 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 250 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|50 kg|30 kg|12.5 kg|25 kg|3|m = F/a = 250 / 10 = 25 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 250 N acts on a mass of 25 kg. What acceleration does it produce?|5 m/s^2|20 m/s^2|10 m/s^2|12 m/s^2|2|a = F/m = 250 / 25 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|30 kg|35 kg|15 kg|60 kg|0|m = F/a = 30 / 1 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 30 N acts on a mass of 30 kg. What acceleration does it produce?|0.5 m/s^2|2 m/s^2|3 m/s^2|1 m/s^2|3|a = F/m = 30 / 30 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 60 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|60 kg|30 kg|35 kg|15 kg|1|m = F/a = 60 / 2 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|60 kg|15 kg|35 kg|30 kg|3|m = F/a = 90 / 3 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 90 N acts on a mass of 30 kg. What acceleration does it produce?|6 m/s^2|3 m/s^2|5 m/s^2|1.5 m/s^2|1|a = F/m = 90 / 30 = 3 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N produces an acceleration of 4 m/s^2. What mass is being accelerated?|15 kg|35 kg|30 kg|60 kg|2|m = F/a = 120 / 4 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N acts on a mass of 30 kg. What acceleration does it produce?|4 m/s^2|2 m/s^2|8 m/s^2|6 m/s^2|0|a = F/m = 120 / 30 = 4 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N produces an acceleration of 5 m/s^2. What mass is being accelerated?|30 kg|60 kg|35 kg|15 kg|0|m = F/a = 150 / 5 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 150 N acts on a mass of 30 kg. What acceleration does it produce?|7 m/s^2|10 m/s^2|2.5 m/s^2|5 m/s^2|3|a = F/m = 150 / 30 = 5 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 180 N produces an acceleration of 6 m/s^2. What mass is being accelerated?|35 kg|15 kg|30 kg|60 kg|2|m = F/a = 180 / 6 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 180 N acts on a mass of 30 kg. What acceleration does it produce?|8 m/s^2|6 m/s^2|3 m/s^2|12 m/s^2|1|a = F/m = 180 / 30 = 6 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 240 N produces an acceleration of 8 m/s^2. What mass is being accelerated?|35 kg|30 kg|15 kg|60 kg|1|m = F/a = 240 / 8 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 240 N acts on a mass of 30 kg. What acceleration does it produce?|16 m/s^2|8 m/s^2|10 m/s^2|4 m/s^2|1|a = F/m = 240 / 30 = 8 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 300 N produces an acceleration of 10 m/s^2. What mass is being accelerated?|15 kg|60 kg|35 kg|30 kg|3|m = F/a = 300 / 10 = 30 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 300 N acts on a mass of 30 kg. What acceleration does it produce?|12 m/s^2|5 m/s^2|20 m/s^2|10 m/s^2|3|a = F/m = 300 / 30 = 10 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N produces an acceleration of 1 m/s^2. What mass is being accelerated?|20 kg|80 kg|45 kg|40 kg|3|m = F/a = 40 / 1 = 40 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 40 N acts on a mass of 40 kg. What acceleration does it produce?|0.5 m/s^2|2 m/s^2|3 m/s^2|1 m/s^2|3|a = F/m = 40 / 40 = 1 m/s^2.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 80 N produces an acceleration of 2 m/s^2. What mass is being accelerated?|40 kg|20 kg|80 kg|45 kg|0|m = F/a = 80 / 2 = 40 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N produces an acceleration of 3 m/s^2. What mass is being accelerated?|45 kg|80 kg|20 kg|40 kg|3|m = F/a = 120 / 3 = 40 kg.
+Class 9 Physics|Dynamics|Force and Newtons Laws|A force of 120 N acts on a mass of 40 kg. What acceleration does it produce?|5 m/s^2|3 m/s^2|6 m/s^2|1.5 m/s^2|1|a = F/m = 120 / 40 = 3 m/s^2.

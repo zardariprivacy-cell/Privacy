@@ -1,0 +1,1000 @@
+Class 9 Physics|Work and Energy|Work|What is work?|the energy released from the nucleus of an atom|the product of the force applied on a body and the distance moved in the direction of the force|the ratio of useful output energy to total input energy, expressed as a percentage|the energy received from the Sun|1|Work is the product of the force applied on a body and the distance moved in the direction of the force.
+Class 9 Physics|Work and Energy|Work|Which of the following defines work?|the energy released from the nucleus of an atom|the energy received from the Sun|the ratio of useful output energy to total input energy, expressed as a percentage|the product of the force applied on a body and the distance moved in the direction of the force|3|Work is the product of the force applied on a body and the distance moved in the direction of the force.
+Class 9 Physics|Work and Energy|Energy|What is energy?|the rate of doing work|the energy possessed by a body due to its position or state|the ability of a body to do work|the energy possessed by a body due to the motion of its molecules|2|Energy is the ability of a body to do work.
+Class 9 Physics|Work and Energy|Energy|Which of the following defines energy?|the ability of a body to do work|the energy possessed by a body due to the motion of its molecules|the rate of doing work|the energy possessed by a body due to its position or state|0|Energy is the ability of a body to do work.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is kinetic energy?|the sum of the kinetic and potential energy of a body|the energy of moving electric charges|the ratio of useful output energy to total input energy, expressed as a percentage|the energy possessed by a body due to its motion|3|Kinetic energy is the energy possessed by a body due to its motion.
+Class 9 Physics|Work and Energy|Kinetic Energy|Which of the following defines kinetic energy?|the ratio of useful output energy to total input energy, expressed as a percentage|the energy possessed by a body due to its motion|the sum of the kinetic and potential energy of a body|the energy of moving electric charges|1|Kinetic energy is the energy possessed by a body due to its motion.
+Class 9 Physics|Work and Energy|Potential Energy|What is potential energy?|the rate of doing work|the energy of moving electric charges|the energy possessed by a body due to its position or state|the product of the force applied on a body and the distance moved in the direction of the force|2|Potential energy is the energy possessed by a body due to its position or state.
+Class 9 Physics|Work and Energy|Potential Energy|Which of the following defines potential energy?|the rate of doing work|the energy possessed by a body due to its position or state|the energy of moving electric charges|the product of the force applied on a body and the distance moved in the direction of the force|1|Potential energy is the energy possessed by a body due to its position or state.
+Class 9 Physics|Work and Energy|Potential Energy|What is gravitational potential energy?|the energy received from the Sun|the energy possessed by a body due to its height above the ground|the energy stored in a stretched or compressed spring|the rate of doing work|1|Gravitational potential energy is the energy possessed by a body due to its height above the ground.
+Class 9 Physics|Work and Energy|Potential Energy|Which of the following defines gravitational potential energy?|the energy possessed by a body due to its height above the ground|the rate of doing work|the energy stored in a stretched or compressed spring|the energy received from the Sun|0|Gravitational potential energy is the energy possessed by a body due to its height above the ground.
+Class 9 Physics|Work and Energy|Potential Energy|What is elastic potential energy?|the energy stored in a stretched or compressed spring|the energy possessed by a body due to the motion of its molecules|the energy possessed by a body due to its height above the ground|the rate of doing work|0|Elastic potential energy is the energy stored in a stretched or compressed spring.
+Class 9 Physics|Work and Energy|Potential Energy|Which of the following defines elastic potential energy?|the energy stored in a stretched or compressed spring|the rate of doing work|the energy possessed by a body due to its height above the ground|the energy possessed by a body due to the motion of its molecules|0|Elastic potential energy is the energy stored in a stretched or compressed spring.
+Class 9 Physics|Work and Energy|Power|What is power?|the energy possessed by a body due to the motion of its molecules|the energy possessed by a body due to its height above the ground|the product of the force applied on a body and the distance moved in the direction of the force|the rate of doing work|3|Power is the rate of doing work.
+Class 9 Physics|Work and Energy|Power|Which of the following defines power?|the energy possessed by a body due to the motion of its molecules|the rate of doing work|the product of the force applied on a body and the distance moved in the direction of the force|the energy possessed by a body due to its height above the ground|1|Power is the rate of doing work.
+Class 9 Physics|Work and Energy|Efficiency|What is efficiency?|the ratio of useful output energy to total input energy, expressed as a percentage|the energy possessed by a body due to its position or state|the ability of a body to do work|the energy from sources that are naturally replenished and never run out|0|Efficiency is the ratio of useful output energy to total input energy, expressed as a percentage.
+Class 9 Physics|Work and Energy|Efficiency|Which of the following defines efficiency?|the ratio of useful output energy to total input energy, expressed as a percentage|the energy possessed by a body due to its position or state|the ability of a body to do work|the energy from sources that are naturally replenished and never run out|0|Efficiency is the ratio of useful output energy to total input energy, expressed as a percentage.
+Class 9 Physics|Work and Energy|Energy Sources|What is renewable energy?|the energy stored in food, fuels and batteries|the energy possessed by a body due to its height above the ground|energy from sources that are naturally replenished and never run out|the sum of the kinetic and potential energy of a body|2|Renewable energy is energy from sources that are naturally replenished and never run out.
+Class 9 Physics|Work and Energy|Energy Sources|Which of the following defines renewable energy?|the sum of the kinetic and potential energy of a body|the energy possessed by a body due to its height above the ground|energy from sources that are naturally replenished and never run out|the energy stored in food, fuels and batteries|2|Renewable energy is energy from sources that are naturally replenished and never run out.
+Class 9 Physics|Work and Energy|Energy Sources|What is non-renewable energy?|the product of the force applied on a body and the distance moved in the direction of the force|the energy released from the nucleus of an atom|energy from sources that are limited and will run out one day|the energy possessed by a body due to the motion of its molecules|2|Non-renewable energy is energy from sources that are limited and will run out one day.
+Class 9 Physics|Work and Energy|Energy Sources|Which of the following defines non-renewable energy?|the energy released from the nucleus of an atom|the product of the force applied on a body and the distance moved in the direction of the force|the energy possessed by a body due to the motion of its molecules|energy from sources that are limited and will run out one day|3|Non-renewable energy is energy from sources that are limited and will run out one day.
+Class 9 Physics|Work and Energy|Forms of Energy|What is chemical energy?|the energy possessed by a body due to its position or state|the product of the force applied on a body and the distance moved in the direction of the force|the energy stored in food, fuels and batteries|the energy released from the nucleus of an atom|2|Chemical energy is the energy stored in food, fuels and batteries.
+Class 9 Physics|Work and Energy|Forms of Energy|Which of the following defines chemical energy?|the energy possessed by a body due to its position or state|the product of the force applied on a body and the distance moved in the direction of the force|the energy stored in food, fuels and batteries|the energy released from the nucleus of an atom|2|Chemical energy is the energy stored in food, fuels and batteries.
+Class 9 Physics|Work and Energy|Forms of Energy|What is heat energy?|the energy from sources that are naturally replenished and never run out|the energy received from the Sun|the energy possessed by a body due to the motion of its molecules|the product of the force applied on a body and the distance moved in the direction of the force|2|Heat energy is the energy possessed by a body due to the motion of its molecules.
+Class 9 Physics|Work and Energy|Forms of Energy|Which of the following defines heat energy?|the energy from sources that are naturally replenished and never run out|the product of the force applied on a body and the distance moved in the direction of the force|the energy possessed by a body due to the motion of its molecules|the energy received from the Sun|2|Heat energy is the energy possessed by a body due to the motion of its molecules.
+Class 9 Physics|Work and Energy|Forms of Energy|What is electrical energy?|the energy possessed by a body due to its position or state|the sum of the kinetic and potential energy of a body|the energy of moving electric charges|the energy stored in food, fuels and batteries|2|Electrical energy is the energy of moving electric charges.
+Class 9 Physics|Work and Energy|Forms of Energy|Which of the following defines electrical energy?|the sum of the kinetic and potential energy of a body|the energy stored in food, fuels and batteries|the energy possessed by a body due to its position or state|the energy of moving electric charges|3|Electrical energy is the energy of moving electric charges.
+Class 9 Physics|Work and Energy|Forms of Energy|What is nuclear energy?|the energy stored in food, fuels and batteries|the energy from sources that are naturally replenished and never run out|the product of the force applied on a body and the distance moved in the direction of the force|the energy released from the nucleus of an atom|3|Nuclear energy is the energy released from the nucleus of an atom.
+Class 9 Physics|Work and Energy|Forms of Energy|Which of the following defines nuclear energy?|the product of the force applied on a body and the distance moved in the direction of the force|the energy stored in food, fuels and batteries|the energy released from the nucleus of an atom|the energy from sources that are naturally replenished and never run out|2|Nuclear energy is the energy released from the nucleus of an atom.
+Class 9 Physics|Work and Energy|Energy Sources|What is solar energy?|the sum of the kinetic and potential energy of a body|the energy received from the Sun|the energy from sources that are naturally replenished and never run out|the energy possessed by a body due to its height above the ground|1|Solar energy is the energy received from the Sun.
+Class 9 Physics|Work and Energy|Energy Sources|Which of the following defines solar energy?|the energy from sources that are naturally replenished and never run out|the energy possessed by a body due to its height above the ground|the sum of the kinetic and potential energy of a body|the energy received from the Sun|3|Solar energy is the energy received from the Sun.
+Class 9 Physics|Work and Energy|Forms of Energy|What is mechanical energy?|the energy possessed by a body due to its position or state|the sum of the kinetic and potential energy of a body|the energy possessed by a body due to its motion|the energy of moving electric charges|1|Mechanical energy is the sum of the kinetic and potential energy of a body.
+Class 9 Physics|Work and Energy|Forms of Energy|Which of the following defines mechanical energy?|the energy possessed by a body due to its motion|the energy of moving electric charges|the energy possessed by a body due to its position or state|the sum of the kinetic and potential energy of a body|3|Mechanical energy is the sum of the kinetic and potential energy of a body.
+Class 9 Physics|Work and Energy|Work|The formula for work done is:|W = Fd|W = Ft|W = F/d|W = Fd^2|0|Work = force x distance moved in the direction of the force.
+Class 9 Physics|Work and Energy|Work|The SI unit of work is:|watt|newton|joule|pascal|2|The SI unit of work is the joule.
+Class 9 Physics|Work and Energy|Work|One joule is equal to:|1 N/m|1 kg m/s|1 W|1 N m|3|1 J = 1 N x 1 m = 1 N m.
+Class 9 Physics|Work and Energy|Work|Work is done when:|a body moves without any force|a body is at rest|a force acts but the body does not move|a force moves a body in the direction of the force|3|Work needs both a force and a displacement in the direction of the force.
+Class 9 Physics|Work and Energy|Work|No work is done when:|the body moves in the direction of the force|a large force is applied|the force is perpendicular to the displacement|the force moves the body|2|When the force is perpendicular to the displacement, W = Fd cos 90 = 0.
+Class 9 Physics|Work and Energy|Work|Work is a:|base quantity|dimensionless quantity|vector quantity|scalar quantity|3|Work has magnitude only, so it is a scalar quantity.
+Class 9 Physics|Work and Energy|Work|A man pushing a wall that does not move does:|no work|negative work|double work|maximum work|0|The wall does not move, so displacement is zero and work is zero.
+Class 9 Physics|Work and Energy|Work|A porter carrying a load on his head while walking on level ground does:|negative work|work equal to the weight times the distance|maximum work|no work against gravity|3|The force of gravity is vertical while the displacement is horizontal, so no work is done against gravity.
+Class 9 Physics|Work and Energy|Work|The work done by a force is positive when the displacement is:|in the direction of the force|zero|perpendicular to the force|opposite to the force|0|Work is positive when the body moves in the direction of the applied force.
+Class 9 Physics|Work and Energy|Work|The work done against gravity in lifting a body depends on:|the speed of lifting|the path taken|the horizontal distance|the vertical height through which it is lifted|3|Work against gravity = mgh, which depends only on the vertical height.
+Class 9 Physics|Work and Energy|Kinetic Energy|The formula for kinetic energy is:|K.E. = 1/2 mv^2|K.E. = 1/2 mv|K.E. = mv^2|K.E. = mgh|0|Kinetic energy = 1/2 x mass x velocity squared.
+Class 9 Physics|Work and Energy|Kinetic Energy|The SI unit of kinetic energy is:|pascal|watt|joule|newton|2|Kinetic energy is a form of energy, so its SI unit is the joule.
+Class 9 Physics|Work and Energy|Kinetic Energy|If the velocity of a body is doubled, its kinetic energy becomes:|double|eight times|four times|half|2|Kinetic energy is proportional to v^2, so doubling v makes it four times larger.
+Class 9 Physics|Work and Energy|Kinetic Energy|If the mass of a body is doubled, its kinetic energy becomes:|four times|unchanged|half|double|3|Kinetic energy is directly proportional to mass, so doubling mass doubles it.
+Class 9 Physics|Work and Energy|Kinetic Energy|If the velocity of a body is halved, its kinetic energy becomes:|one-fourth|double|unchanged|half|0|Kinetic energy is proportional to v^2, so halving v makes it one-fourth.
+Class 9 Physics|Work and Energy|Kinetic Energy|A moving car has kinetic energy because of its:|temperature|position|height|motion|3|Kinetic energy is the energy of motion.
+Class 9 Physics|Work and Energy|Kinetic Energy|Which body has the greatest kinetic energy if all move with the same velocity?|The smallest body|The lightest body|All have the same|The heaviest body|3|Kinetic energy is proportional to mass, so the heaviest body has the most.
+Class 9 Physics|Work and Energy|Potential Energy|The formula for gravitational potential energy is:|P.E. = mgh|P.E. = mg/h|P.E. = 1/2 mv^2|P.E. = mh|0|Gravitational potential energy = mass x g x height = mgh.
+Class 9 Physics|Work and Energy|Potential Energy|The SI unit of potential energy is:|newton|watt|joule|pascal|2|Potential energy is a form of energy, so its SI unit is the joule.
+Class 9 Physics|Work and Energy|Potential Energy|If the height of a body is doubled, its gravitational potential energy becomes:|double|unchanged|four times|half|0|Potential energy is directly proportional to height, so doubling height doubles it.
+Class 9 Physics|Work and Energy|Potential Energy|A body at the ground has gravitational potential energy equal to:|mgh|maximum|half of its kinetic energy|zero|3|At the ground the height is zero, so P.E. = mgh = 0.
+Class 9 Physics|Work and Energy|Potential Energy|Water stored in a dam has:|heat energy|kinetic energy|sound energy|potential energy|3|Water at a height has gravitational potential energy.
+Class 9 Physics|Work and Energy|Potential Energy|A stretched rubber band has:|heat energy|kinetic energy|gravitational potential energy|elastic potential energy|3|A stretched rubber band stores elastic potential energy.
+Class 9 Physics|Work and Energy|Potential Energy|A compressed spring has:|chemical energy|heat energy|elastic potential energy|kinetic energy|2|A compressed spring stores elastic potential energy.
+Class 9 Physics|Work and Energy|Energy|The law of conservation of energy states that:|energy can neither be created nor destroyed, it can only change from one form to another|energy is always lost|energy is always kinetic|energy can be created|0|Energy is conserved: the total energy of an isolated system stays constant.
+Class 9 Physics|Work and Energy|Energy|When a ball falls freely, its potential energy:|is destroyed|remains the same|changes into heat only|changes into kinetic energy|3|As the ball falls, its height decreases and its speed increases, so potential energy becomes kinetic energy.
+Class 9 Physics|Work and Energy|Energy|When a ball is thrown upwards, its kinetic energy:|is destroyed|remains the same|changes into potential energy|becomes zero at once|2|As the ball rises, its speed decreases and its height increases, so kinetic energy becomes potential energy.
+Class 9 Physics|Work and Energy|Energy|At the highest point of its flight, a thrown ball has:|zero potential energy|maximum potential energy and zero kinetic energy|equal kinetic and potential energy|maximum kinetic energy|1|At the top the velocity is zero, so kinetic energy is zero and potential energy is maximum.
+Class 9 Physics|Work and Energy|Energy|Energy and work have the same:|value always|direction|SI unit|formula|2|Both energy and work are measured in joules.
+Class 9 Physics|Work and Energy|Power|The formula for power is:|P = Wt|P = W x t|P = W/t|P = Fd|2|Power = work done / time taken.
+Class 9 Physics|Work and Energy|Power|The SI unit of power is:|watt|newton|joule|pascal|0|The SI unit of power is the watt.
+Class 9 Physics|Work and Energy|Power|One watt is equal to:|1 joule per second|1 kilowatt|1 newton metre|1 joule|0|1 W = 1 J/s.
+Class 9 Physics|Work and Energy|Power|One kilowatt is equal to:|10 watts|10000 watts|100 watts|1000 watts|3|1 kW = 1000 W.
+Class 9 Physics|Work and Energy|Power|One horsepower is about:|100 watts|746 watts|746 kilowatts|1000 watts|1|1 horsepower = 746 W.
+Class 9 Physics|Work and Energy|Power|Power is a:|base quantity|scalar quantity|force|vector quantity|1|Power has magnitude only, so it is a scalar quantity.
+Class 9 Physics|Work and Energy|Power|A machine that does the same work in less time has:|the same power|greater power|zero power|less power|1|Power = work / time, so less time means greater power.
+Class 9 Physics|Work and Energy|Efficiency|The efficiency of a machine is:|input energy - output energy|input energy / output energy|output energy + input energy|useful output energy / total input energy x 100 percent|3|Efficiency = (useful output / total input) x 100 percent.
+Class 9 Physics|Work and Energy|Efficiency|The efficiency of a machine is always:|zero|100 percent|less than 100 percent|more than 100 percent|2|Some input energy is always lost as heat and friction, so efficiency is always below 100 percent.
+Class 9 Physics|Work and Energy|Efficiency|Energy is lost in machines mainly as:|light|heat due to friction|kinetic energy|sound only|1|Friction in machines turns part of the input energy into heat.
+Class 9 Physics|Work and Energy|Efficiency|A machine with 80 percent efficiency wastes:|100 percent of the input energy|no energy|20 percent of the input energy|80 percent of the input energy|2|80 percent is useful output, so 20 percent of the input is wasted.
+Class 9 Physics|Work and Energy|Energy Sources|Which of the following is a non-renewable source of energy?|Hydroelectric energy|Wind energy|Coal|Solar energy|2|Coal is a fossil fuel that will run out, so it is non-renewable.
+Class 9 Physics|Work and Energy|Energy Sources|Which of the following is a fossil fuel?|Coal|Wind energy|Solar energy|Wood|0|Coal, oil and natural gas are fossil fuels.
+Class 9 Physics|Work and Energy|Energy Sources|Fossil fuels are formed from:|the remains of plants and animals buried millions of years ago|the Sun|the wind|water|0|Fossil fuels formed from dead plants and animals under heat and pressure over millions of years.
+Class 9 Physics|Work and Energy|Energy Sources|Hydroelectric energy is produced from:|the Sun|flowing water|coal|the wind|1|Hydroelectric power comes from water falling from a height and turning turbines.
+Class 9 Physics|Work and Energy|Energy Sources|Wind energy is produced from:|flowing water|coal|the Sun|moving air|3|Wind turbines turn the kinetic energy of moving air into electricity.
+Class 9 Physics|Work and Energy|Energy Sources|Geothermal energy comes from:|heat inside the Earth|the wind|the Sun|the sea|0|Geothermal energy is heat from inside the Earth.
+Class 9 Physics|Work and Energy|Energy Sources|Tidal energy comes from:|the rise and fall of sea tides|coal|the wind|the Sun|0|Tidal energy uses the movement of sea water in tides.
+Class 9 Physics|Work and Energy|Energy Sources|Biomass energy comes from:|the wind|coal|plants and animal waste|the Sun|2|Biomass is energy from plants, wood and animal waste.
+Class 9 Physics|Work and Energy|Energy Sources|Which energy source does NOT pollute the air?|Solar energy|Coal|Petrol|Natural gas|0|Solar energy produces no smoke or harmful gases.
+Class 9 Physics|Work and Energy|Energy Sources|Burning fossil fuels causes:|floods only|earthquakes|air pollution and global warming|rain|2|Burning coal, oil and gas releases carbon dioxide and smoke, which pollute the air and warm the Earth.
+Class 9 Physics|Work and Energy|Forms of Energy|The energy stored in food is:|chemical energy|kinetic energy|nuclear energy|heat energy|0|Food stores chemical energy, which the body uses for work.
+Class 9 Physics|Work and Energy|Forms of Energy|A battery stores:|kinetic energy|heat energy|chemical energy|solar energy|2|A battery stores chemical energy and changes it into electrical energy.
+Class 9 Physics|Work and Energy|Forms of Energy|The energy of the Sun comes from:|burning coal|chemical reactions|nuclear fusion|friction|2|The Sun produces energy by nuclear fusion of hydrogen into helium.
+Class 9 Physics|Work and Energy|Forms of Energy|In a torch, chemical energy is changed into:|kinetic energy|heat energy only|electrical energy and then light energy|sound energy|2|A torch changes chemical energy into electrical energy and then into light energy.
+Class 9 Physics|Work and Energy|Forms of Energy|In an electric motor, electrical energy is changed into:|mechanical energy|light energy|chemical energy|heat energy|0|An electric motor changes electrical energy into mechanical energy.
+Class 9 Physics|Work and Energy|Forms of Energy|In a generator, mechanical energy is changed into:|light energy|heat energy|electrical energy|chemical energy|2|A generator changes mechanical energy into electrical energy.
+Class 9 Physics|Work and Energy|Forms of Energy|In a loudspeaker, electrical energy is changed into:|heat energy|chemical energy|sound energy|light energy|2|A loudspeaker changes electrical energy into sound energy.
+Class 9 Physics|Work and Energy|Forms of Energy|In a microphone, sound energy is changed into:|electrical energy|mechanical energy|heat energy|light energy|0|A microphone changes sound energy into electrical energy.
+Class 9 Physics|Work and Energy|Forms of Energy|In a solar cell, light energy is changed into:|heat energy|kinetic energy|electrical energy|chemical energy|2|A solar cell changes light energy from the Sun into electrical energy.
+Class 9 Physics|Work and Energy|Work|A force of 20 N moves a body 10 m in the direction of the force. How much work is done?|100 J|400 J|200 J|250 J|2|W = Fd = 20 x 10 = 200 J.
+Class 9 Physics|Work and Energy|Work|Work of 200 J is done by a force of 20 N. Through what distance does the body move?|10 m|15 m|20 m|5 m|0|d = W/F = 200 / 20 = 10 m.
+Class 9 Physics|Work and Energy|Work|A force of 50 N moves a body 2 m in the direction of the force. How much work is done?|150 J|100 J|50 J|200 J|1|W = Fd = 50 x 2 = 100 J.
+Class 9 Physics|Work and Energy|Work|Work of 100 J is done by a force of 50 N. Through what distance does the body move?|7 m|1 m|2 m|4 m|2|d = W/F = 100 / 50 = 2 m.
+Class 9 Physics|Work and Energy|Work|A force of 100 N moves a body 3 m in the direction of the force. How much work is done?|350 J|300 J|150 J|600 J|1|W = Fd = 100 x 3 = 300 J.
+Class 9 Physics|Work and Energy|Work|Work of 300 J is done by a force of 100 N. Through what distance does the body move?|8 m|3 m|1.5 m|6 m|1|d = W/F = 300 / 100 = 3 m.
+Class 9 Physics|Work and Energy|Work|A force of 25 N moves a body 4 m in the direction of the force. How much work is done?|100 J|50 J|200 J|150 J|0|W = Fd = 25 x 4 = 100 J.
+Class 9 Physics|Work and Energy|Work|Work of 100 J is done by a force of 25 N. Through what distance does the body move?|2 m|8 m|9 m|4 m|3|d = W/F = 100 / 25 = 4 m.
+Class 9 Physics|Work and Energy|Work|A force of 40 N moves a body 5 m in the direction of the force. How much work is done?|400 J|250 J|200 J|100 J|2|W = Fd = 40 x 5 = 200 J.
+Class 9 Physics|Work and Energy|Work|A force of 60 N moves a body 2 m in the direction of the force. How much work is done?|240 J|60 J|170 J|120 J|3|W = Fd = 60 x 2 = 120 J.
+Class 9 Physics|Work and Energy|Work|Work of 120 J is done by a force of 60 N. Through what distance does the body move?|2 m|7 m|1 m|4 m|0|d = W/F = 120 / 60 = 2 m.
+Class 9 Physics|Work and Energy|Work|A force of 15 N moves a body 10 m in the direction of the force. How much work is done?|200 J|150 J|300 J|75 J|1|W = Fd = 15 x 10 = 150 J.
+Class 9 Physics|Work and Energy|Work|Work of 150 J is done by a force of 15 N. Through what distance does the body move?|10 m|20 m|15 m|5 m|0|d = W/F = 150 / 15 = 10 m.
+Class 9 Physics|Work and Energy|Work|A force of 30 N moves a body 8 m in the direction of the force. How much work is done?|240 J|120 J|480 J|290 J|0|W = Fd = 30 x 8 = 240 J.
+Class 9 Physics|Work and Energy|Work|Work of 240 J is done by a force of 30 N. Through what distance does the body move?|4 m|13 m|8 m|16 m|2|d = W/F = 240 / 30 = 8 m.
+Class 9 Physics|Work and Energy|Work|A force of 80 N moves a body 2.5 m in the direction of the force. How much work is done?|200 J|400 J|250 J|100 J|0|W = Fd = 80 x 2.5 = 200 J.
+Class 9 Physics|Work and Energy|Work|Work of 200 J is done by a force of 80 N. Through what distance does the body move?|1.25 m|2.5 m|5 m|7.5 m|1|d = W/F = 200 / 80 = 2.5 m.
+Class 9 Physics|Work and Energy|Work|A force of 45 N moves a body 4 m in the direction of the force. How much work is done?|90 J|230 J|180 J|360 J|2|W = Fd = 45 x 4 = 180 J.
+Class 9 Physics|Work and Energy|Work|Work of 180 J is done by a force of 45 N. Through what distance does the body move?|8 m|4 m|9 m|2 m|1|d = W/F = 180 / 45 = 4 m.
+Class 9 Physics|Work and Energy|Work|A force of 12 N moves a body 20 m in the direction of the force. How much work is done?|120 J|240 J|290 J|480 J|1|W = Fd = 12 x 20 = 240 J.
+Class 9 Physics|Work and Energy|Work|Work of 240 J is done by a force of 12 N. Through what distance does the body move?|25 m|20 m|10 m|40 m|1|d = W/F = 240 / 12 = 20 m.
+Class 9 Physics|Work and Energy|Work|A force of 200 N moves a body 1 m in the direction of the force. How much work is done?|400 J|200 J|100 J|250 J|1|W = Fd = 200 x 1 = 200 J.
+Class 9 Physics|Work and Energy|Work|Work of 200 J is done by a force of 200 N. Through what distance does the body move?|2 m|0.5 m|1 m|6 m|2|d = W/F = 200 / 200 = 1 m.
+Class 9 Physics|Work and Energy|Work|A force of 35 N moves a body 6 m in the direction of the force. How much work is done?|260 J|210 J|105 J|420 J|1|W = Fd = 35 x 6 = 210 J.
+Class 9 Physics|Work and Energy|Work|Work of 210 J is done by a force of 35 N. Through what distance does the body move?|3 m|11 m|6 m|12 m|2|d = W/F = 210 / 35 = 6 m.
+Class 9 Physics|Work and Energy|Work|A force of 90 N moves a body 3 m in the direction of the force. How much work is done?|540 J|270 J|135 J|320 J|1|W = Fd = 90 x 3 = 270 J.
+Class 9 Physics|Work and Energy|Work|Work of 270 J is done by a force of 90 N. Through what distance does the body move?|3 m|6 m|1.5 m|8 m|0|d = W/F = 270 / 90 = 3 m.
+Class 9 Physics|Work and Energy|Work|A force of 55 N moves a body 4 m in the direction of the force. How much work is done?|220 J|110 J|270 J|440 J|0|W = Fd = 55 x 4 = 220 J.
+Class 9 Physics|Work and Energy|Work|Work of 220 J is done by a force of 55 N. Through what distance does the body move?|2 m|9 m|8 m|4 m|3|d = W/F = 220 / 55 = 4 m.
+Class 9 Physics|Work and Energy|Work|A force of 18 N moves a body 10 m in the direction of the force. How much work is done?|230 J|360 J|180 J|90 J|2|W = Fd = 18 x 10 = 180 J.
+Class 9 Physics|Work and Energy|Work|Work of 180 J is done by a force of 18 N. Through what distance does the body move?|5 m|15 m|10 m|20 m|2|d = W/F = 180 / 18 = 10 m.
+Class 9 Physics|Work and Energy|Work|A force of 70 N moves a body 5 m in the direction of the force. How much work is done?|175 J|700 J|400 J|350 J|3|W = Fd = 70 x 5 = 350 J.
+Class 9 Physics|Work and Energy|Work|A force of 5 N moves a body 100 m in the direction of the force. How much work is done?|550 J|500 J|250 J|1000 J|1|W = Fd = 5 x 100 = 500 J.
+Class 9 Physics|Work and Energy|Work|Work of 500 J is done by a force of 5 N. Through what distance does the body move?|100 m|200 m|50 m|105 m|0|d = W/F = 500 / 5 = 100 m.
+Class 9 Physics|Work and Energy|Work|A force of 150 N moves a body 2 m in the direction of the force. How much work is done?|350 J|150 J|300 J|600 J|2|W = Fd = 150 x 2 = 300 J.
+Class 9 Physics|Work and Energy|Work|Work of 300 J is done by a force of 150 N. Through what distance does the body move?|7 m|1 m|2 m|4 m|2|d = W/F = 300 / 150 = 2 m.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 10 kg mass to a height of 5 m? (g = 10 m/s^2)|500 J|250 J|1000 J|600 J|0|W = mgh = 10 x 10 x 5 = 500 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 20 kg mass to a height of 10 m? (g = 10 m/s^2)|2000 J|2100 J|4000 J|1000 J|0|W = mgh = 20 x 10 x 10 = 2000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 5 kg mass to a height of 20 m? (g = 10 m/s^2)|1000 J|2000 J|1100 J|500 J|0|W = mgh = 5 x 10 x 20 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 50 kg mass to a height of 2 m? (g = 10 m/s^2)|1000 J|1100 J|500 J|2000 J|0|W = mgh = 50 x 10 x 2 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 2 kg mass to a height of 50 m? (g = 10 m/s^2)|1100 J|500 J|1000 J|2000 J|2|W = mgh = 2 x 10 x 50 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 100 kg mass to a height of 1 m? (g = 10 m/s^2)|1000 J|1100 J|500 J|2000 J|0|W = mgh = 100 x 10 x 1 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 25 kg mass to a height of 4 m? (g = 10 m/s^2)|1100 J|1000 J|500 J|2000 J|1|W = mgh = 25 x 10 x 4 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 40 kg mass to a height of 5 m? (g = 10 m/s^2)|2000 J|4000 J|2100 J|1000 J|0|W = mgh = 40 x 10 x 5 = 2000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 60 kg mass to a height of 3 m? (g = 10 m/s^2)|1800 J|1900 J|3600 J|900 J|0|W = mgh = 60 x 10 x 3 = 1800 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 15 kg mass to a height of 10 m? (g = 10 m/s^2)|1500 J|750 J|1600 J|3000 J|0|W = mgh = 15 x 10 x 10 = 1500 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 30 kg mass to a height of 8 m? (g = 10 m/s^2)|2500 J|1200 J|4800 J|2400 J|3|W = mgh = 30 x 10 x 8 = 2400 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 80 kg mass to a height of 2 m? (g = 10 m/s^2)|800 J|1700 J|3200 J|1600 J|3|W = mgh = 80 x 10 x 2 = 1600 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 4 kg mass to a height of 25 m? (g = 10 m/s^2)|1000 J|2000 J|500 J|1100 J|0|W = mgh = 4 x 10 x 25 = 1000 J.
+Class 9 Physics|Work and Energy|Work|How much work is done in lifting a 12 kg mass to a height of 15 m? (g = 10 m/s^2)|1900 J|3600 J|1800 J|900 J|2|W = mgh = 12 x 10 x 15 = 1800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 2 kg body moving with velocity 10 m/s?|200 J|150 J|50 J|100 J|3|K.E. = 1/2 mv^2 = 1/2 x 2 x 100 = 100 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 2 kg has kinetic energy 100 J. What is its velocity?|10 m/s|20 m/s|15 m/s|5 m/s|0|v^2 = 2 x K.E. / m = 2 x 100 / 2 = 100, so v = 10 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 5 kg body moving with velocity 4 m/s?|40 J|90 J|80 J|20 J|0|K.E. = 1/2 mv^2 = 1/2 x 5 x 16 = 40 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 5 kg has kinetic energy 40 J. What is its velocity?|8 m/s|2 m/s|9 m/s|4 m/s|3|v^2 = 2 x K.E. / m = 2 x 40 / 5 = 16, so v = 4 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 10 kg body moving with velocity 3 m/s?|22.5 J|95 J|90 J|45 J|3|K.E. = 1/2 mv^2 = 1/2 x 10 x 9 = 45 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 10 kg has kinetic energy 45 J. What is its velocity?|1.5 m/s|8 m/s|3 m/s|6 m/s|2|v^2 = 2 x K.E. / m = 2 x 45 / 10 = 9, so v = 3 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 4 kg body moving with velocity 20 m/s?|400 J|850 J|800 J|1600 J|2|K.E. = 1/2 mv^2 = 1/2 x 4 x 400 = 800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 4 kg has kinetic energy 800 J. What is its velocity?|25 m/s|40 m/s|20 m/s|10 m/s|2|v^2 = 2 x K.E. / m = 2 x 800 / 4 = 400, so v = 20 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 20 kg body moving with velocity 2 m/s?|80 J|40 J|20 J|90 J|1|K.E. = 1/2 mv^2 = 1/2 x 20 x 4 = 40 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 20 kg has kinetic energy 40 J. What is its velocity?|7 m/s|1 m/s|4 m/s|2 m/s|3|v^2 = 2 x K.E. / m = 2 x 40 / 20 = 4, so v = 2 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 3 kg body moving with velocity 10 m/s?|150 J|300 J|200 J|75 J|0|K.E. = 1/2 mv^2 = 1/2 x 3 x 100 = 150 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 3 kg has kinetic energy 150 J. What is its velocity?|20 m/s|5 m/s|10 m/s|15 m/s|2|v^2 = 2 x K.E. / m = 2 x 150 / 3 = 100, so v = 10 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 8 kg body moving with velocity 5 m/s?|200 J|50 J|100 J|150 J|2|K.E. = 1/2 mv^2 = 1/2 x 8 x 25 = 100 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 15 kg body moving with velocity 4 m/s?|240 J|170 J|120 J|60 J|2|K.E. = 1/2 mv^2 = 1/2 x 15 x 16 = 120 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 15 kg has kinetic energy 120 J. What is its velocity?|4 m/s|9 m/s|8 m/s|2 m/s|0|v^2 = 2 x K.E. / m = 2 x 120 / 15 = 16, so v = 4 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 6 kg body moving with velocity 10 m/s?|150 J|600 J|300 J|350 J|2|K.E. = 1/2 mv^2 = 1/2 x 6 x 100 = 300 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 6 kg has kinetic energy 300 J. What is its velocity?|5 m/s|15 m/s|10 m/s|20 m/s|2|v^2 = 2 x K.E. / m = 2 x 300 / 6 = 100, so v = 10 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 25 kg has kinetic energy 50 J. What is its velocity?|7 m/s|1 m/s|2 m/s|4 m/s|2|v^2 = 2 x K.E. / m = 2 x 50 / 25 = 4, so v = 2 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 12 kg body moving with velocity 6 m/s?|216 J|108 J|266 J|432 J|0|K.E. = 1/2 mv^2 = 1/2 x 12 x 36 = 216 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 12 kg has kinetic energy 216 J. What is its velocity?|6 m/s|11 m/s|3 m/s|12 m/s|0|v^2 = 2 x K.E. / m = 2 x 216 / 12 = 36, so v = 6 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 7 kg body moving with velocity 8 m/s?|448 J|224 J|274 J|112 J|1|K.E. = 1/2 mv^2 = 1/2 x 7 x 64 = 224 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 7 kg has kinetic energy 224 J. What is its velocity?|4 m/s|13 m/s|8 m/s|16 m/s|2|v^2 = 2 x K.E. / m = 2 x 224 / 7 = 64, so v = 8 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 40 kg body moving with velocity 3 m/s?|180 J|90 J|230 J|360 J|0|K.E. = 1/2 mv^2 = 1/2 x 40 x 9 = 180 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 40 kg has kinetic energy 180 J. What is its velocity?|1.5 m/s|8 m/s|6 m/s|3 m/s|3|v^2 = 2 x K.E. / m = 2 x 180 / 40 = 9, so v = 3 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 9 kg body moving with velocity 10 m/s?|900 J|450 J|225 J|500 J|1|K.E. = 1/2 mv^2 = 1/2 x 9 x 100 = 450 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 9 kg has kinetic energy 450 J. What is its velocity?|20 m/s|5 m/s|15 m/s|10 m/s|3|v^2 = 2 x K.E. / m = 2 x 450 / 9 = 100, so v = 10 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 50 kg body moving with velocity 4 m/s?|800 J|400 J|450 J|200 J|1|K.E. = 1/2 mv^2 = 1/2 x 50 x 16 = 400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 50 kg has kinetic energy 400 J. What is its velocity?|8 m/s|2 m/s|9 m/s|4 m/s|3|v^2 = 2 x K.E. / m = 2 x 400 / 50 = 16, so v = 4 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 11 kg body moving with velocity 6 m/s?|396 J|99 J|198 J|248 J|2|K.E. = 1/2 mv^2 = 1/2 x 11 x 36 = 198 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 11 kg has kinetic energy 198 J. What is its velocity?|12 m/s|3 m/s|6 m/s|11 m/s|2|v^2 = 2 x K.E. / m = 2 x 198 / 11 = 36, so v = 6 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 30 kg body moving with velocity 5 m/s?|750 J|425 J|187.5 J|375 J|3|K.E. = 1/2 mv^2 = 1/2 x 30 x 25 = 375 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 14 kg body moving with velocity 7 m/s?|171.5 J|686 J|393 J|343 J|3|K.E. = 1/2 mv^2 = 1/2 x 14 x 49 = 343 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 14 kg has kinetic energy 343 J. What is its velocity?|7 m/s|12 m/s|14 m/s|3.5 m/s|0|v^2 = 2 x K.E. / m = 2 x 343 / 14 = 49, so v = 7 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 60 kg body moving with velocity 2 m/s?|240 J|60 J|120 J|170 J|2|K.E. = 1/2 mv^2 = 1/2 x 60 x 4 = 120 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 60 kg has kinetic energy 120 J. What is its velocity?|2 m/s|7 m/s|4 m/s|1 m/s|0|v^2 = 2 x K.E. / m = 2 x 120 / 60 = 4, so v = 2 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 18 kg body moving with velocity 4 m/s?|194 J|144 J|72 J|288 J|1|K.E. = 1/2 mv^2 = 1/2 x 18 x 16 = 144 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 18 kg has kinetic energy 144 J. What is its velocity?|8 m/s|9 m/s|4 m/s|2 m/s|2|v^2 = 2 x K.E. / m = 2 x 144 / 18 = 16, so v = 4 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 100 kg body moving with velocity 2 m/s?|200 J|250 J|400 J|100 J|0|K.E. = 1/2 mv^2 = 1/2 x 100 x 4 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 100 kg has kinetic energy 200 J. What is its velocity?|1 m/s|7 m/s|4 m/s|2 m/s|3|v^2 = 2 x K.E. / m = 2 x 200 / 100 = 4, so v = 2 m/s.
+Class 9 Physics|Work and Energy|Kinetic Energy|What is the kinetic energy of a 1 kg body moving with velocity 20 m/s?|200 J|250 J|100 J|400 J|0|K.E. = 1/2 mv^2 = 1/2 x 1 x 400 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|A body of mass 1 kg has kinetic energy 200 J. What is its velocity?|40 m/s|10 m/s|20 m/s|25 m/s|2|v^2 = 2 x K.E. / m = 2 x 200 / 1 = 400, so v = 20 m/s.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 2 kg body at a height of 10 m? (g = 10 m/s^2)|100 J|200 J|400 J|300 J|1|P.E. = mgh = 2 x 10 x 10 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 2 kg body has potential energy 200 J. At what height is it? (g = 10 m/s^2)|20 m|10 m|5 m|15 m|1|h = P.E. / mg = 200 / (2 x 10) = 10 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 5 kg body at a height of 20 m? (g = 10 m/s^2)|500 J|1000 J|2000 J|1100 J|1|P.E. = mgh = 5 x 10 x 20 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 5 kg body has potential energy 1000 J. At what height is it? (g = 10 m/s^2)|25 m|10 m|20 m|40 m|2|h = P.E. / mg = 1000 / (5 x 10) = 20 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 10 kg body at a height of 5 m? (g = 10 m/s^2)|250 J|500 J|600 J|1000 J|1|P.E. = mgh = 10 x 10 x 5 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 4 kg body at a height of 25 m? (g = 10 m/s^2)|1100 J|2000 J|1000 J|500 J|2|P.E. = mgh = 4 x 10 x 25 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 4 kg body has potential energy 1000 J. At what height is it? (g = 10 m/s^2)|12.5 m|25 m|50 m|30 m|1|h = P.E. / mg = 1000 / (4 x 10) = 25 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 20 kg body at a height of 3 m? (g = 10 m/s^2)|600 J|700 J|1200 J|300 J|0|P.E. = mgh = 20 x 10 x 3 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 20 kg body has potential energy 600 J. At what height is it? (g = 10 m/s^2)|1.5 m|6 m|3 m|8 m|2|h = P.E. / mg = 600 / (20 x 10) = 3 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 3 kg body at a height of 30 m? (g = 10 m/s^2)|1800 J|1000 J|450 J|900 J|3|P.E. = mgh = 3 x 10 x 30 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 3 kg body has potential energy 900 J. At what height is it? (g = 10 m/s^2)|30 m|15 m|35 m|60 m|0|h = P.E. / mg = 900 / (3 x 10) = 30 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 8 kg body at a height of 10 m? (g = 10 m/s^2)|400 J|1600 J|900 J|800 J|3|P.E. = mgh = 8 x 10 x 10 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 8 kg body has potential energy 800 J. At what height is it? (g = 10 m/s^2)|5 m|10 m|20 m|15 m|1|h = P.E. / mg = 800 / (8 x 10) = 10 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 15 kg body at a height of 6 m? (g = 10 m/s^2)|1800 J|1000 J|900 J|450 J|2|P.E. = mgh = 15 x 10 x 6 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 15 kg body has potential energy 900 J. At what height is it? (g = 10 m/s^2)|12 m|11 m|6 m|3 m|2|h = P.E. / mg = 900 / (15 x 10) = 6 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 6 kg body at a height of 15 m? (g = 10 m/s^2)|1800 J|450 J|1000 J|900 J|3|P.E. = mgh = 6 x 10 x 15 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 6 kg body has potential energy 900 J. At what height is it? (g = 10 m/s^2)|15 m|7.5 m|30 m|20 m|0|h = P.E. / mg = 900 / (6 x 10) = 15 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 25 kg body at a height of 4 m? (g = 10 m/s^2)|500 J|2000 J|1100 J|1000 J|3|P.E. = mgh = 25 x 10 x 4 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 25 kg body has potential energy 1000 J. At what height is it? (g = 10 m/s^2)|2 m|8 m|4 m|9 m|2|h = P.E. / mg = 1000 / (25 x 10) = 4 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 12 kg body at a height of 8 m? (g = 10 m/s^2)|1060 J|960 J|480 J|1920 J|1|P.E. = mgh = 12 x 10 x 8 = 960 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 12 kg body has potential energy 960 J. At what height is it? (g = 10 m/s^2)|4 m|13 m|16 m|8 m|3|h = P.E. / mg = 960 / (12 x 10) = 8 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 7 kg body at a height of 20 m? (g = 10 m/s^2)|2800 J|700 J|1500 J|1400 J|3|P.E. = mgh = 7 x 10 x 20 = 1400 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 7 kg body has potential energy 1400 J. At what height is it? (g = 10 m/s^2)|25 m|40 m|10 m|20 m|3|h = P.E. / mg = 1400 / (7 x 10) = 20 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 40 kg body at a height of 2 m? (g = 10 m/s^2)|900 J|400 J|1600 J|800 J|3|P.E. = mgh = 40 x 10 x 2 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 40 kg body has potential energy 800 J. At what height is it? (g = 10 m/s^2)|4 m|2 m|1 m|7 m|1|h = P.E. / mg = 800 / (40 x 10) = 2 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 9 kg body at a height of 10 m? (g = 10 m/s^2)|1000 J|1800 J|450 J|900 J|3|P.E. = mgh = 9 x 10 x 10 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 9 kg body has potential energy 900 J. At what height is it? (g = 10 m/s^2)|5 m|15 m|10 m|20 m|2|h = P.E. / mg = 900 / (9 x 10) = 10 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 50 kg body at a height of 5 m? (g = 10 m/s^2)|2600 J|2500 J|5000 J|1250 J|1|P.E. = mgh = 50 x 10 x 5 = 2500 J.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 11 kg body at a height of 10 m? (g = 10 m/s^2)|550 J|1100 J|2200 J|1200 J|1|P.E. = mgh = 11 x 10 x 10 = 1100 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 11 kg body has potential energy 1100 J. At what height is it? (g = 10 m/s^2)|10 m|15 m|20 m|5 m|0|h = P.E. / mg = 1100 / (11 x 10) = 10 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 30 kg body at a height of 3 m? (g = 10 m/s^2)|450 J|1800 J|1000 J|900 J|3|P.E. = mgh = 30 x 10 x 3 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 30 kg body has potential energy 900 J. At what height is it? (g = 10 m/s^2)|6 m|1.5 m|3 m|8 m|2|h = P.E. / mg = 900 / (30 x 10) = 3 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 14 kg body at a height of 5 m? (g = 10 m/s^2)|800 J|1400 J|700 J|350 J|2|P.E. = mgh = 14 x 10 x 5 = 700 J.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 60 kg body at a height of 2 m? (g = 10 m/s^2)|2400 J|1300 J|1200 J|600 J|2|P.E. = mgh = 60 x 10 x 2 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 60 kg body has potential energy 1200 J. At what height is it? (g = 10 m/s^2)|2 m|7 m|1 m|4 m|0|h = P.E. / mg = 1200 / (60 x 10) = 2 m.
+Class 9 Physics|Work and Energy|Potential Energy|What is the potential energy of a 100 kg body at a height of 10 m? (g = 10 m/s^2)|10100 J|5000 J|20000 J|10000 J|3|P.E. = mgh = 100 x 10 x 10 = 10000 J.
+Class 9 Physics|Work and Energy|Potential Energy|A 100 kg body has potential energy 10000 J. At what height is it? (g = 10 m/s^2)|5 m|20 m|10 m|15 m|2|h = P.E. / mg = 10000 / (100 x 10) = 10 m.
+Class 9 Physics|Work and Energy|Power|A machine of power 10 W works for 20 s. How much work does it do?|200 J|400 J|300 J|100 J|0|W = P x t = 10 x 20 = 200 J.
+Class 9 Physics|Work and Energy|Power|A machine does 500 J of work in 10 s. What is its power?|100 W|60 W|50 W|25 W|2|P = W/t = 500 / 10 = 50 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 50 W works for 10 s. How much work does it do?|500 J|250 J|600 J|1000 J|0|W = P x t = 50 x 10 = 500 J.
+Class 9 Physics|Work and Energy|Power|A machine does 1000 J of work in 20 s. What is its power?|100 W|60 W|50 W|25 W|2|P = W/t = 1000 / 20 = 50 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 50 W works for 20 s. How much work does it do?|500 J|2000 J|1100 J|1000 J|3|W = P x t = 50 x 20 = 1000 J.
+Class 9 Physics|Work and Energy|Power|A machine of power 10 W works for 5 s. How much work does it do?|50 J|100 J|25 J|150 J|0|W = P x t = 10 x 5 = 50 J.
+Class 9 Physics|Work and Energy|Power|A machine does 300 J of work in 15 s. What is its power?|10 W|20 W|40 W|30 W|1|P = W/t = 300 / 15 = 20 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 20 W works for 15 s. How much work does it do?|300 J|400 J|150 J|600 J|0|W = P x t = 20 x 15 = 300 J.
+Class 9 Physics|Work and Energy|Power|A machine does 120 J of work in 6 s. What is its power?|40 W|20 W|10 W|30 W|1|P = W/t = 120 / 6 = 20 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 20 W works for 6 s. How much work does it do?|60 J|120 J|240 J|220 J|1|W = P x t = 20 x 6 = 120 J.
+Class 9 Physics|Work and Energy|Power|A machine does 600 J of work in 30 s. What is its power?|40 W|10 W|20 W|30 W|2|P = W/t = 600 / 30 = 20 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 20 W works for 30 s. How much work does it do?|600 J|700 J|1200 J|300 J|0|W = P x t = 20 x 30 = 600 J.
+Class 9 Physics|Work and Energy|Power|A machine does 80 J of work in 4 s. What is its power?|20 W|10 W|40 W|30 W|0|P = W/t = 80 / 4 = 20 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 20 W works for 4 s. How much work does it do?|160 J|180 J|40 J|80 J|3|W = P x t = 20 x 4 = 80 J.
+Class 9 Physics|Work and Energy|Power|A machine does 400 J of work in 8 s. What is its power?|100 W|50 W|60 W|25 W|1|P = W/t = 400 / 8 = 50 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 50 W works for 8 s. How much work does it do?|400 J|800 J|500 J|200 J|0|W = P x t = 50 x 8 = 400 J.
+Class 9 Physics|Work and Energy|Power|A machine does 150 J of work in 3 s. What is its power?|50 W|100 W|60 W|25 W|0|P = W/t = 150 / 3 = 50 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 50 W works for 3 s. How much work does it do?|250 J|150 J|75 J|300 J|1|W = P x t = 50 x 3 = 150 J.
+Class 9 Physics|Work and Energy|Power|A machine does 1000 J of work in 50 s. What is its power?|10 W|20 W|40 W|30 W|1|P = W/t = 1000 / 50 = 20 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 20 W works for 50 s. How much work does it do?|1000 J|1100 J|2000 J|500 J|0|W = P x t = 20 x 50 = 1000 J.
+Class 9 Physics|Work and Energy|Power|A machine does 2000 J of work in 10 s. What is its power?|210 W|100 W|200 W|400 W|2|P = W/t = 2000 / 10 = 200 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 200 W works for 10 s. How much work does it do?|2000 J|2100 J|1000 J|4000 J|0|W = P x t = 200 x 10 = 2000 J.
+Class 9 Physics|Work and Energy|Power|A machine does 75 J of work in 5 s. What is its power?|7.5 W|15 W|30 W|25 W|1|P = W/t = 75 / 5 = 15 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 15 W works for 5 s. How much work does it do?|175 J|150 J|75 J|37.5 J|2|W = P x t = 15 x 5 = 75 J.
+Class 9 Physics|Work and Energy|Power|A machine does 900 J of work in 30 s. What is its power?|60 W|15 W|30 W|40 W|2|P = W/t = 900 / 30 = 30 W.
+Class 9 Physics|Work and Energy|Power|A machine of power 30 W works for 30 s. How much work does it do?|1800 J|1000 J|900 J|450 J|2|W = P x t = 30 x 30 = 900 J.
+Class 9 Physics|Work and Energy|Power|A machine of power 10 W works for 25 s. How much work does it do?|350 J|250 J|125 J|500 J|1|W = P x t = 10 x 25 = 250 J.
+Class 9 Physics|Work and Energy|Power|An appliance of 2 kW is used for 3600 s. How much energy does it use?|1 kWh|2 kWh|4 kWh|3 kWh|1|Energy = power x time = 2 kW x 1 h = 2 kWh.
+Class 9 Physics|Work and Energy|Power|An appliance of 5 kW is used for 3600 s. How much energy does it use?|5 kWh|10 kWh|6 kWh|2.5 kWh|0|Energy = power x time = 5 kW x 1 h = 5 kWh.
+Class 9 Physics|Work and Energy|Power|An appliance of 0.5 kW is used for 3600 s. How much energy does it use?|1 kWh|0.5 kWh|0.25 kWh|1.5 kWh|1|Energy = power x time = 0.5 kW x 1 h = 0.5 kWh.
+Class 9 Physics|Work and Energy|Power|An appliance of 3 kW is used for 1800 s. How much energy does it use?|2.5 kWh|3 kWh|0.75 kWh|1.5 kWh|3|Energy = power x time = 3 kW x 0.5 h = 1.5 kWh.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 100 J of energy and gives out 80 J of useful energy. What is its efficiency?|40 %|20 %|90 %|80 %|3|Efficiency = output / input x 100 = 80 / 100 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 100 J of energy. How much useful energy does it give out?|130 J|40 J|160 J|80 J|3|Output = efficiency x input / 100 = 80 x 100 / 100 = 80 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 200 J of energy and gives out 150 J of useful energy. What is its efficiency?|37.5 %|75 %|85 %|25 %|1|Efficiency = output / input x 100 = 150 / 200 x 100 = 75 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 75 percent efficiency takes in 200 J of energy. How much useful energy does it give out?|150 J|300 J|200 J|75 J|0|Output = efficiency x input / 100 = 75 x 200 / 100 = 150 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 500 J of energy and gives out 400 J of useful energy. What is its efficiency?|80 %|40 %|20 %|90 %|0|Efficiency = output / input x 100 = 400 / 500 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 500 J of energy. How much useful energy does it give out?|800 J|200 J|450 J|400 J|3|Output = efficiency x input / 100 = 80 x 500 / 100 = 400 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 1000 J of energy and gives out 750 J of useful energy. What is its efficiency?|85 %|75 %|37.5 %|25 %|1|Efficiency = output / input x 100 = 750 / 1000 x 100 = 75 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 75 percent efficiency takes in 1000 J of energy. How much useful energy does it give out?|1500 J|375 J|800 J|750 J|3|Output = efficiency x input / 100 = 75 x 1000 / 100 = 750 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 250 J of energy and gives out 200 J of useful energy. What is its efficiency?|20 %|80 %|90 %|40 %|1|Efficiency = output / input x 100 = 200 / 250 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 250 J of energy. How much useful energy does it give out?|100 J|250 J|400 J|200 J|3|Output = efficiency x input / 100 = 80 x 250 / 100 = 200 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 400 J of energy and gives out 300 J of useful energy. What is its efficiency?|75 %|37.5 %|25 %|85 %|0|Efficiency = output / input x 100 = 300 / 400 x 100 = 75 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 75 percent efficiency takes in 400 J of energy. How much useful energy does it give out?|300 J|150 J|600 J|350 J|0|Output = efficiency x input / 100 = 75 x 400 / 100 = 300 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 50 J of energy and gives out 40 J of useful energy. What is its efficiency?|90 %|40 %|20 %|80 %|3|Efficiency = output / input x 100 = 40 / 50 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 50 J of energy. How much useful energy does it give out?|20 J|90 J|40 J|80 J|2|Output = efficiency x input / 100 = 80 x 50 / 100 = 40 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 600 J of energy and gives out 450 J of useful energy. What is its efficiency?|75 %|25 %|37.5 %|85 %|0|Efficiency = output / input x 100 = 450 / 600 x 100 = 75 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 75 percent efficiency takes in 600 J of energy. How much useful energy does it give out?|500 J|450 J|225 J|900 J|1|Output = efficiency x input / 100 = 75 x 600 / 100 = 450 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 800 J of energy and gives out 600 J of useful energy. What is its efficiency?|25 %|75 %|37.5 %|85 %|1|Efficiency = output / input x 100 = 600 / 800 x 100 = 75 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 75 percent efficiency takes in 800 J of energy. How much useful energy does it give out?|600 J|1200 J|650 J|300 J|0|Output = efficiency x input / 100 = 75 x 800 / 100 = 600 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 150 J of energy and gives out 120 J of useful energy. What is its efficiency?|20 %|40 %|90 %|80 %|3|Efficiency = output / input x 100 = 120 / 150 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 150 J of energy. How much useful energy does it give out?|240 J|60 J|120 J|170 J|2|Output = efficiency x input / 100 = 80 x 150 / 100 = 120 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 1000 J of energy and gives out 900 J of useful energy. What is its efficiency?|45 %|90 %|10 %|100 %|1|Efficiency = output / input x 100 = 900 / 1000 x 100 = 90 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 90 percent efficiency takes in 1000 J of energy. How much useful energy does it give out?|1800 J|450 J|900 J|950 J|2|Output = efficiency x input / 100 = 90 x 1000 / 100 = 900 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 300 J of energy and gives out 240 J of useful energy. What is its efficiency?|40 %|20 %|90 %|80 %|3|Efficiency = output / input x 100 = 240 / 300 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 300 J of energy. How much useful energy does it give out?|240 J|480 J|290 J|120 J|0|Output = efficiency x input / 100 = 80 x 300 / 100 = 240 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 50 percent efficiency takes in 200 J of energy. How much useful energy does it give out?|150 J|200 J|100 J|50 J|2|Output = efficiency x input / 100 = 50 x 200 / 100 = 100 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 50 percent efficiency takes in 1000 J of energy. How much useful energy does it give out?|500 J|250 J|550 J|1000 J|0|Output = efficiency x input / 100 = 50 x 1000 / 100 = 500 J.
+Class 9 Physics|Work and Energy|Efficiency|A machine takes in 700 J of energy and gives out 560 J of useful energy. What is its efficiency?|90 %|20 %|40 %|80 %|3|Efficiency = output / input x 100 = 560 / 700 x 100 = 80 percent.
+Class 9 Physics|Work and Energy|Efficiency|A machine of 80 percent efficiency takes in 700 J of energy. How much useful energy does it give out?|560 J|610 J|280 J|1120 J|0|Output = efficiency x input / 100 = 80 x 700 / 100 = 560 J.
+Class 9 Physics|Work and Energy|Energy|In a hydroelectric power station, the potential energy of water is changed into:|chemical energy|heat energy|sound energy|kinetic energy and then electrical energy|3|Falling water gains kinetic energy and turns turbines to make electrical energy.
+Class 9 Physics|Work and Energy|Energy|In a thermal power station, chemical energy of fuel is changed into:|heat energy and then electrical energy|kinetic energy only|sound energy|solar energy|0|Burning fuel gives heat, which makes steam to drive turbines and generators.
+Class 9 Physics|Work and Energy|Energy|When a bulb glows, electrical energy is changed into:|light and heat energy|sound energy|chemical energy|kinetic energy|0|A bulb changes electrical energy into light energy and heat energy.
+Class 9 Physics|Work and Energy|Energy|When a car brakes, its kinetic energy is changed into:|heat energy|chemical energy|light energy|potential energy|0|Friction in the brakes turns kinetic energy into heat energy.
+Class 9 Physics|Work and Energy|Energy|In photosynthesis, light energy is changed into:|electrical energy|chemical energy|kinetic energy|heat energy|1|Plants store light energy as chemical energy in food.
+Class 9 Physics|Work and Energy|Energy|In a stretched bow, the energy stored is changed into kinetic energy of the arrow when released. This is:|electrical energy to kinetic energy|elastic potential energy to kinetic energy|heat energy to kinetic energy|chemical energy to heat energy|1|A stretched bow stores elastic potential energy, which becomes the kinetic energy of the arrow.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 0.5 m.|2.5 J|1.25 J|52.5 J|5 J|0|W = 5 x 0.5 = 2.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 1 m.|10 J|5 J|2.5 J|55 J|1|W = 5 x 1 = 5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 2 m.|20 J|5 J|10 J|60 J|2|W = 5 x 2 = 10 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 2.5 m.|12.5 J|25 J|6.25 J|62.5 J|0|W = 5 x 2.5 = 12.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 3 m.|15 J|7.5 J|30 J|65 J|0|W = 5 x 3 = 15 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 4 m.|20 J|10 J|70 J|40 J|0|W = 5 x 4 = 20 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 5 m.|12.5 J|25 J|75 J|50 J|1|W = 5 x 5 = 25 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 6 m.|15 J|60 J|30 J|80 J|2|W = 5 x 6 = 30 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 8 m.|20 J|40 J|90 J|80 J|1|W = 5 x 8 = 40 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 12 m.|110 J|30 J|60 J|120 J|2|W = 5 x 12 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 15 m.|125 J|75 J|150 J|37.5 J|1|W = 5 x 15 = 75 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 5 N force moving a body 20 m.|50 J|100 J|150 J|200 J|1|W = 5 x 20 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 0.5 m.|55 J|2.5 J|5 J|10 J|2|W = 10 x 0.5 = 5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 1 m.|60 J|5 J|10 J|20 J|2|W = 10 x 1 = 10 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 2 m.|20 J|70 J|10 J|40 J|0|W = 10 x 2 = 20 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 2.5 m.|25 J|75 J|50 J|12.5 J|0|W = 10 x 2.5 = 25 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 3 m.|60 J|80 J|30 J|15 J|2|W = 10 x 3 = 30 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 4 m.|90 J|40 J|80 J|20 J|1|W = 10 x 4 = 40 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 6 m.|30 J|120 J|110 J|60 J|3|W = 10 x 6 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 8 m.|80 J|160 J|40 J|130 J|0|W = 10 x 8 = 80 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 10 m.|200 J|100 J|50 J|150 J|1|W = 10 x 10 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 12 m.|170 J|60 J|240 J|120 J|3|W = 10 x 12 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 15 m.|200 J|300 J|150 J|75 J|2|W = 10 x 15 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 10 N force moving a body 20 m.|100 J|200 J|250 J|400 J|1|W = 10 x 20 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 0.5 m.|3.75 J|15 J|7.5 J|57.5 J|2|W = 15 x 0.5 = 7.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 1 m.|7.5 J|15 J|30 J|65 J|1|W = 15 x 1 = 15 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 2 m.|30 J|80 J|15 J|60 J|0|W = 15 x 2 = 30 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 2.5 m.|37.5 J|87.5 J|18.75 J|75 J|0|W = 15 x 2.5 = 37.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 3 m.|22.5 J|90 J|45 J|95 J|2|W = 15 x 3 = 45 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 4 m.|120 J|60 J|30 J|110 J|1|W = 15 x 4 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 5 m.|75 J|150 J|37.5 J|125 J|0|W = 15 x 5 = 75 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 6 m.|90 J|180 J|140 J|45 J|0|W = 15 x 6 = 90 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 8 m.|240 J|60 J|170 J|120 J|3|W = 15 x 8 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 10 m.|300 J|200 J|75 J|150 J|3|W = 15 x 10 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 12 m.|230 J|180 J|90 J|360 J|1|W = 15 x 12 = 180 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 15 m.|450 J|275 J|112.5 J|225 J|3|W = 15 x 15 = 225 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 15 N force moving a body 20 m.|150 J|300 J|600 J|350 J|1|W = 15 x 20 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 0.5 m.|5 J|60 J|20 J|10 J|3|W = 20 x 0.5 = 10 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 1 m.|70 J|20 J|40 J|10 J|1|W = 20 x 1 = 20 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 2 m.|80 J|90 J|20 J|40 J|3|W = 20 x 2 = 40 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 3 m.|30 J|110 J|120 J|60 J|3|W = 20 x 3 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 4 m.|130 J|160 J|40 J|80 J|3|W = 20 x 4 = 80 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 5 m.|50 J|200 J|150 J|100 J|3|W = 20 x 5 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 6 m.|240 J|170 J|60 J|120 J|3|W = 20 x 6 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 8 m.|160 J|80 J|210 J|320 J|0|W = 20 x 8 = 160 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 10 m.|400 J|200 J|100 J|250 J|1|W = 20 x 10 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 12 m.|290 J|480 J|120 J|240 J|3|W = 20 x 12 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 15 m.|300 J|600 J|150 J|350 J|0|W = 20 x 15 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 20 N force moving a body 20 m.|400 J|200 J|450 J|800 J|0|W = 20 x 20 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 0.5 m.|12.5 J|25 J|62.5 J|6.25 J|0|W = 25 x 0.5 = 12.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 1 m.|25 J|75 J|12.5 J|50 J|0|W = 25 x 1 = 25 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 2.5 m.|31.25 J|112.5 J|62.5 J|125 J|2|W = 25 x 2.5 = 62.5 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 3 m.|125 J|37.5 J|75 J|150 J|2|W = 25 x 3 = 75 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 4 m.|100 J|150 J|200 J|50 J|0|W = 25 x 4 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 5 m.|125 J|62.5 J|175 J|250 J|0|W = 25 x 5 = 125 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 6 m.|150 J|300 J|75 J|200 J|0|W = 25 x 6 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 8 m.|100 J|250 J|400 J|200 J|3|W = 25 x 8 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 10 m.|500 J|125 J|250 J|300 J|2|W = 25 x 10 = 250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 12 m.|350 J|150 J|600 J|300 J|3|W = 25 x 12 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 15 m.|750 J|187.5 J|375 J|425 J|2|W = 25 x 15 = 375 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 25 N force moving a body 20 m.|250 J|500 J|1000 J|550 J|1|W = 25 x 20 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 0.5 m.|65 J|30 J|15 J|7.5 J|2|W = 30 x 0.5 = 15 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 1 m.|80 J|15 J|30 J|60 J|2|W = 30 x 1 = 30 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 2 m.|120 J|60 J|110 J|30 J|1|W = 30 x 2 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 2.5 m.|125 J|150 J|37.5 J|75 J|3|W = 30 x 2.5 = 75 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 3 m.|180 J|140 J|90 J|45 J|2|W = 30 x 3 = 90 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 4 m.|60 J|240 J|120 J|170 J|2|W = 30 x 4 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 5 m.|75 J|150 J|300 J|200 J|1|W = 30 x 5 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 6 m.|360 J|180 J|230 J|90 J|1|W = 30 x 6 = 180 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 8 m.|240 J|290 J|120 J|480 J|0|W = 30 x 8 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 10 m.|300 J|350 J|150 J|600 J|0|W = 30 x 10 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 12 m.|720 J|410 J|180 J|360 J|3|W = 30 x 12 = 360 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 15 m.|225 J|900 J|450 J|500 J|2|W = 30 x 15 = 450 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 30 N force moving a body 20 m.|600 J|1200 J|650 J|300 J|0|W = 30 x 20 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 0.5 m.|20 J|40 J|10 J|70 J|0|W = 40 x 0.5 = 20 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 1 m.|80 J|20 J|40 J|90 J|2|W = 40 x 1 = 40 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 2 m.|130 J|160 J|80 J|40 J|2|W = 40 x 2 = 80 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 2.5 m.|50 J|200 J|100 J|150 J|2|W = 40 x 2.5 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 3 m.|60 J|120 J|170 J|240 J|1|W = 40 x 3 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 4 m.|80 J|210 J|160 J|320 J|2|W = 40 x 4 = 160 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 5 m.|100 J|250 J|200 J|400 J|2|W = 40 x 5 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 6 m.|480 J|290 J|240 J|120 J|2|W = 40 x 6 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 8 m.|160 J|640 J|320 J|370 J|2|W = 40 x 8 = 320 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 10 m.|450 J|800 J|400 J|200 J|2|W = 40 x 10 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 12 m.|480 J|530 J|240 J|960 J|0|W = 40 x 12 = 480 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 15 m.|650 J|300 J|1200 J|600 J|3|W = 40 x 15 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 40 N force moving a body 20 m.|1600 J|800 J|850 J|400 J|1|W = 40 x 20 = 800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 0.5 m.|25 J|75 J|50 J|12.5 J|0|W = 50 x 0.5 = 25 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 2 m.|100 J|150 J|50 J|200 J|0|W = 50 x 2 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 2.5 m.|62.5 J|125 J|250 J|175 J|1|W = 50 x 2.5 = 125 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 3 m.|75 J|200 J|300 J|150 J|3|W = 50 x 3 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 4 m.|250 J|200 J|100 J|400 J|1|W = 50 x 4 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 5 m.|300 J|125 J|250 J|500 J|2|W = 50 x 5 = 250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 6 m.|350 J|150 J|600 J|300 J|3|W = 50 x 6 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 8 m.|200 J|800 J|450 J|400 J|3|W = 50 x 8 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 10 m.|1000 J|250 J|500 J|550 J|2|W = 50 x 10 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 12 m.|1200 J|650 J|600 J|300 J|2|W = 50 x 12 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 15 m.|750 J|1500 J|375 J|800 J|0|W = 50 x 15 = 750 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 50 N force moving a body 20 m.|2000 J|500 J|1000 J|1050 J|2|W = 50 x 20 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 0.5 m.|80 J|15 J|60 J|30 J|3|W = 60 x 0.5 = 30 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 1 m.|120 J|60 J|110 J|30 J|1|W = 60 x 1 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 2 m.|120 J|240 J|170 J|60 J|0|W = 60 x 2 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 2.5 m.|75 J|150 J|200 J|300 J|1|W = 60 x 2.5 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 3 m.|230 J|360 J|180 J|90 J|2|W = 60 x 3 = 180 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 4 m.|120 J|290 J|240 J|480 J|2|W = 60 x 4 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 5 m.|350 J|150 J|300 J|600 J|2|W = 60 x 5 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 6 m.|410 J|720 J|180 J|360 J|3|W = 60 x 6 = 360 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 8 m.|960 J|530 J|240 J|480 J|3|W = 60 x 8 = 480 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 10 m.|600 J|650 J|1200 J|300 J|0|W = 60 x 10 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 12 m.|720 J|360 J|770 J|1440 J|0|W = 60 x 12 = 720 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 15 m.|950 J|900 J|1800 J|450 J|1|W = 60 x 15 = 900 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 60 N force moving a body 20 m.|1250 J|600 J|1200 J|2400 J|2|W = 60 x 20 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 0.5 m.|20 J|40 J|80 J|90 J|1|W = 80 x 0.5 = 40 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 1 m.|80 J|160 J|130 J|40 J|0|W = 80 x 1 = 80 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 2 m.|320 J|160 J|210 J|80 J|1|W = 80 x 2 = 160 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 2.5 m.|100 J|200 J|250 J|400 J|1|W = 80 x 2.5 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 3 m.|290 J|240 J|120 J|480 J|1|W = 80 x 3 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 4 m.|320 J|640 J|370 J|160 J|0|W = 80 x 4 = 320 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 5 m.|800 J|400 J|450 J|200 J|1|W = 80 x 5 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 6 m.|530 J|480 J|960 J|240 J|1|W = 80 x 6 = 480 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 8 m.|1280 J|640 J|320 J|690 J|1|W = 80 x 8 = 640 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 10 m.|800 J|850 J|1600 J|400 J|0|W = 80 x 10 = 800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 12 m.|480 J|960 J|1010 J|1920 J|1|W = 80 x 12 = 960 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 15 m.|600 J|2400 J|1250 J|1200 J|3|W = 80 x 15 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 80 N force moving a body 20 m.|3200 J|1650 J|1600 J|800 J|2|W = 80 x 20 = 1600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 1 m.|200 J|150 J|100 J|50 J|2|W = 100 x 1 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 2 m.|100 J|250 J|400 J|200 J|3|W = 100 x 2 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 2.5 m.|250 J|125 J|500 J|300 J|0|W = 100 x 2.5 = 250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 3 m.|600 J|350 J|300 J|150 J|2|W = 100 x 3 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 4 m.|450 J|200 J|400 J|800 J|2|W = 100 x 4 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 5 m.|250 J|1000 J|500 J|550 J|2|W = 100 x 5 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 6 m.|650 J|1200 J|300 J|600 J|3|W = 100 x 6 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 8 m.|800 J|850 J|1600 J|400 J|0|W = 100 x 8 = 800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 10 m.|1050 J|500 J|1000 J|2000 J|2|W = 100 x 10 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 12 m.|1250 J|2400 J|600 J|1200 J|3|W = 100 x 12 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 15 m.|1500 J|1550 J|750 J|3000 J|0|W = 100 x 15 = 1500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 100 N force moving a body 20 m.|2000 J|1000 J|2050 J|4000 J|0|W = 100 x 20 = 2000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 0.5 m.|60 J|120 J|110 J|30 J|0|W = 120 x 0.5 = 60 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 1 m.|60 J|240 J|170 J|120 J|3|W = 120 x 1 = 120 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 2 m.|480 J|240 J|290 J|120 J|1|W = 120 x 2 = 240 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 2.5 m.|150 J|350 J|300 J|600 J|2|W = 120 x 2.5 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 3 m.|360 J|720 J|180 J|410 J|0|W = 120 x 3 = 360 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 4 m.|480 J|960 J|240 J|530 J|0|W = 120 x 4 = 480 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 5 m.|1200 J|600 J|650 J|300 J|1|W = 120 x 5 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 6 m.|1440 J|770 J|720 J|360 J|2|W = 120 x 6 = 720 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 8 m.|1010 J|480 J|960 J|1920 J|2|W = 120 x 8 = 960 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 10 m.|1250 J|1200 J|600 J|2400 J|1|W = 120 x 10 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 12 m.|1490 J|1440 J|2880 J|720 J|1|W = 120 x 12 = 1440 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 15 m.|3600 J|900 J|1850 J|1800 J|3|W = 120 x 15 = 1800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 120 N force moving a body 20 m.|1200 J|4800 J|2450 J|2400 J|3|W = 120 x 20 = 2400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 0.5 m.|37.5 J|150 J|125 J|75 J|3|W = 150 x 0.5 = 75 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 1 m.|300 J|75 J|150 J|200 J|2|W = 150 x 1 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 2 m.|350 J|300 J|150 J|600 J|1|W = 150 x 2 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 2.5 m.|375 J|187.5 J|425 J|750 J|0|W = 150 x 2.5 = 375 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 3 m.|500 J|450 J|900 J|225 J|1|W = 150 x 3 = 450 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 4 m.|650 J|600 J|300 J|1200 J|1|W = 150 x 4 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 5 m.|800 J|1500 J|750 J|375 J|2|W = 150 x 5 = 750 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 6 m.|450 J|950 J|1800 J|900 J|3|W = 150 x 6 = 900 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 8 m.|600 J|1200 J|2400 J|1250 J|1|W = 150 x 8 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 10 m.|1550 J|750 J|3000 J|1500 J|3|W = 150 x 10 = 1500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 12 m.|1850 J|3600 J|900 J|1800 J|3|W = 150 x 12 = 1800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 15 m.|1125 J|4500 J|2250 J|2300 J|2|W = 150 x 15 = 2250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 150 N force moving a body 20 m.|6000 J|1500 J|3000 J|3050 J|2|W = 150 x 20 = 3000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 0.5 m.|200 J|50 J|100 J|150 J|2|W = 200 x 0.5 = 100 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 1 m.|250 J|200 J|400 J|100 J|1|W = 200 x 1 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 2 m.|200 J|450 J|800 J|400 J|3|W = 200 x 2 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 2.5 m.|550 J|500 J|250 J|1000 J|1|W = 200 x 2.5 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 3 m.|1200 J|300 J|600 J|650 J|2|W = 200 x 3 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 4 m.|400 J|800 J|850 J|1600 J|1|W = 200 x 4 = 800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 5 m.|1000 J|1050 J|500 J|2000 J|0|W = 200 x 5 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 6 m.|1250 J|2400 J|1200 J|600 J|2|W = 200 x 6 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 8 m.|1600 J|800 J|1650 J|3200 J|0|W = 200 x 8 = 1600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 10 m.|2000 J|4000 J|2050 J|1000 J|0|W = 200 x 10 = 2000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 12 m.|4800 J|1200 J|2450 J|2400 J|3|W = 200 x 12 = 2400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 15 m.|1500 J|3000 J|3050 J|6000 J|1|W = 200 x 15 = 3000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 200 N force moving a body 20 m.|4050 J|4000 J|8000 J|2000 J|1|W = 200 x 20 = 4000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 0.5 m.|62.5 J|125 J|250 J|175 J|1|W = 250 x 0.5 = 125 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 1 m.|125 J|500 J|250 J|300 J|2|W = 250 x 1 = 250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 2 m.|250 J|550 J|1000 J|500 J|3|W = 250 x 2 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 2.5 m.|625 J|675 J|1250 J|312.5 J|0|W = 250 x 2.5 = 625 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 3 m.|800 J|750 J|375 J|1500 J|1|W = 250 x 3 = 750 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 4 m.|1050 J|1000 J|500 J|2000 J|1|W = 250 x 4 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 5 m.|625 J|2500 J|1250 J|1300 J|2|W = 250 x 5 = 1250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 6 m.|3000 J|1500 J|1550 J|750 J|1|W = 250 x 6 = 1500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 8 m.|4000 J|1000 J|2050 J|2000 J|3|W = 250 x 8 = 2000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 10 m.|2500 J|5000 J|2550 J|1250 J|0|W = 250 x 10 = 2500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 12 m.|3000 J|3050 J|6000 J|1500 J|0|W = 250 x 12 = 3000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 15 m.|1875 J|7500 J|3800 J|3750 J|3|W = 250 x 15 = 3750 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 250 N force moving a body 20 m.|5050 J|5000 J|2500 J|10000 J|1|W = 250 x 20 = 5000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 0.5 m.|200 J|75 J|150 J|300 J|2|W = 300 x 0.5 = 150 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 1 m.|300 J|350 J|150 J|600 J|0|W = 300 x 1 = 300 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 2 m.|300 J|600 J|650 J|1200 J|1|W = 300 x 2 = 600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 2.5 m.|375 J|1500 J|800 J|750 J|3|W = 300 x 2.5 = 750 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 3 m.|900 J|1800 J|950 J|450 J|0|W = 300 x 3 = 900 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 4 m.|600 J|1200 J|2400 J|1250 J|1|W = 300 x 4 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 5 m.|750 J|3000 J|1500 J|1550 J|2|W = 300 x 5 = 1500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 6 m.|900 J|1850 J|1800 J|3600 J|2|W = 300 x 6 = 1800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 8 m.|2450 J|4800 J|2400 J|1200 J|2|W = 300 x 8 = 2400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 10 m.|3000 J|1500 J|6000 J|3050 J|0|W = 300 x 10 = 3000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 12 m.|3650 J|3600 J|1800 J|7200 J|1|W = 300 x 12 = 3600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 15 m.|4500 J|9000 J|2250 J|4550 J|0|W = 300 x 15 = 4500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 300 N force moving a body 20 m.|6000 J|12000 J|3000 J|6050 J|0|W = 300 x 20 = 6000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 0.5 m.|400 J|250 J|100 J|200 J|3|W = 400 x 0.5 = 200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 1 m.|450 J|800 J|200 J|400 J|3|W = 400 x 1 = 400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 2 m.|400 J|1600 J|800 J|850 J|2|W = 400 x 2 = 800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 2.5 m.|1000 J|2000 J|1050 J|500 J|0|W = 400 x 2.5 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 3 m.|1200 J|600 J|1250 J|2400 J|0|W = 400 x 3 = 1200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 4 m.|800 J|3200 J|1650 J|1600 J|3|W = 400 x 4 = 1600 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 5 m.|2050 J|1000 J|2000 J|4000 J|2|W = 400 x 5 = 2000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 6 m.|2400 J|2450 J|1200 J|4800 J|0|W = 400 x 6 = 2400 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 8 m.|1600 J|6400 J|3200 J|3250 J|2|W = 400 x 8 = 3200 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 10 m.|8000 J|4000 J|4050 J|2000 J|1|W = 400 x 10 = 4000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 12 m.|4850 J|4800 J|2400 J|9600 J|1|W = 400 x 12 = 4800 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 15 m.|12000 J|6000 J|6050 J|3000 J|1|W = 400 x 15 = 6000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 400 N force moving a body 20 m.|16000 J|8050 J|4000 J|8000 J|3|W = 400 x 20 = 8000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 0.5 m.|125 J|300 J|500 J|250 J|3|W = 500 x 0.5 = 250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 1 m.|500 J|550 J|250 J|1000 J|0|W = 500 x 1 = 500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 2 m.|500 J|2000 J|1000 J|1050 J|2|W = 500 x 2 = 1000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 2.5 m.|1300 J|1250 J|2500 J|625 J|1|W = 500 x 2.5 = 1250 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 3 m.|750 J|1550 J|3000 J|1500 J|3|W = 500 x 3 = 1500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 4 m.|2050 J|4000 J|1000 J|2000 J|3|W = 500 x 4 = 2000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 5 m.|5000 J|2500 J|1250 J|2550 J|1|W = 500 x 5 = 2500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 6 m.|6000 J|1500 J|3050 J|3000 J|3|W = 500 x 6 = 3000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 8 m.|4000 J|8000 J|2000 J|4050 J|0|W = 500 x 8 = 4000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 10 m.|5000 J|10000 J|5050 J|2500 J|0|W = 500 x 10 = 5000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 12 m.|6000 J|12000 J|3000 J|6050 J|0|W = 500 x 12 = 6000 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 15 m.|15000 J|7500 J|7550 J|3750 J|1|W = 500 x 15 = 7500 J.
+Class 9 Physics|Work and Energy|Work|Calculate the work done by a 500 N force moving a body 20 m.|10000 J|20000 J|10050 J|5000 J|0|W = 500 x 20 = 10000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 2 m/s.|1 J|4 J|52 J|2 J|3|K.E. = 1/2 x 1 x 4 = 2 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 3 m/s.|4.5 J|2.25 J|54.5 J|9 J|0|K.E. = 1/2 x 1 x 9 = 4.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 4 m/s.|4 J|8 J|16 J|58 J|1|K.E. = 1/2 x 1 x 16 = 8 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 5 m/s.|6.25 J|62.5 J|12.5 J|25 J|2|K.E. = 1/2 x 1 x 25 = 12.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 6 m/s.|18 J|68 J|36 J|9 J|0|K.E. = 1/2 x 1 x 36 = 18 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 8 m/s.|16 J|64 J|82 J|32 J|3|K.E. = 1/2 x 1 x 64 = 32 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 12 m/s.|36 J|72 J|144 J|122 J|1|K.E. = 1/2 x 1 x 144 = 72 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 15 m/s.|112.5 J|56.25 J|225 J|162.5 J|0|K.E. = 1/2 x 1 x 225 = 112.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 20 m/s.|250 J|200 J|100 J|400 J|1|K.E. = 1/2 x 1 x 400 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 25 m/s.|156.25 J|625 J|312.5 J|362.5 J|2|K.E. = 1/2 x 1 x 625 = 312.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 1 kg body moving at 30 m/s.|900 J|500 J|225 J|450 J|3|K.E. = 1/2 x 1 x 900 = 450 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 2 m/s.|8 J|4 J|2 J|54 J|1|K.E. = 1/2 x 2 x 4 = 4 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 3 m/s.|18 J|9 J|59 J|4.5 J|1|K.E. = 1/2 x 2 x 9 = 9 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 4 m/s.|16 J|66 J|32 J|8 J|0|K.E. = 1/2 x 2 x 16 = 16 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 5 m/s.|25 J|50 J|12.5 J|75 J|0|K.E. = 1/2 x 2 x 25 = 25 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 6 m/s.|86 J|18 J|36 J|72 J|2|K.E. = 1/2 x 2 x 36 = 36 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 8 m/s.|32 J|114 J|128 J|64 J|3|K.E. = 1/2 x 2 x 64 = 64 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 10 m/s.|150 J|50 J|200 J|100 J|3|K.E. = 1/2 x 2 x 100 = 100 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 12 m/s.|194 J|144 J|72 J|288 J|1|K.E. = 1/2 x 2 x 144 = 144 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 15 m/s.|275 J|112.5 J|225 J|450 J|2|K.E. = 1/2 x 2 x 225 = 225 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 20 m/s.|200 J|450 J|800 J|400 J|3|K.E. = 1/2 x 2 x 400 = 400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 25 m/s.|312.5 J|1250 J|675 J|625 J|3|K.E. = 1/2 x 2 x 625 = 625 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 2 kg body moving at 30 m/s.|950 J|1800 J|900 J|450 J|2|K.E. = 1/2 x 2 x 900 = 900 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 2 m/s.|12 J|3 J|6 J|56 J|2|K.E. = 1/2 x 3 x 4 = 6 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 3 m/s.|63.5 J|6.75 J|13.5 J|27 J|2|K.E. = 1/2 x 3 x 9 = 13.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 4 m/s.|74 J|48 J|24 J|12 J|2|K.E. = 1/2 x 3 x 16 = 24 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 5 m/s.|18.75 J|87.5 J|75 J|37.5 J|3|K.E. = 1/2 x 3 x 25 = 37.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 6 m/s.|27 J|104 J|108 J|54 J|3|K.E. = 1/2 x 3 x 36 = 54 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 8 m/s.|48 J|96 J|146 J|192 J|1|K.E. = 1/2 x 3 x 64 = 96 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 10 m/s.|75 J|150 J|300 J|200 J|1|K.E. = 1/2 x 3 x 100 = 150 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 12 m/s.|432 J|266 J|216 J|108 J|2|K.E. = 1/2 x 3 x 144 = 216 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 15 m/s.|675 J|387.5 J|337.5 J|168.75 J|2|K.E. = 1/2 x 3 x 225 = 337.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 20 m/s.|1200 J|650 J|300 J|600 J|3|K.E. = 1/2 x 3 x 400 = 600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 25 m/s.|937.5 J|1875 J|468.75 J|987.5 J|0|K.E. = 1/2 x 3 x 625 = 937.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 3 kg body moving at 30 m/s.|2700 J|1400 J|1350 J|675 J|2|K.E. = 1/2 x 3 x 900 = 1350 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 2 m/s.|8 J|4 J|58 J|16 J|0|K.E. = 1/2 x 4 x 4 = 8 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 3 m/s.|68 J|36 J|18 J|9 J|2|K.E. = 1/2 x 4 x 9 = 18 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 4 m/s.|82 J|64 J|32 J|16 J|2|K.E. = 1/2 x 4 x 16 = 32 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 6 m/s.|36 J|122 J|144 J|72 J|3|K.E. = 1/2 x 4 x 36 = 72 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 8 m/s.|128 J|178 J|256 J|64 J|0|K.E. = 1/2 x 4 x 64 = 128 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 10 m/s.|400 J|100 J|250 J|200 J|3|K.E. = 1/2 x 4 x 100 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 12 m/s.|576 J|288 J|338 J|144 J|1|K.E. = 1/2 x 4 x 144 = 288 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 15 m/s.|500 J|225 J|900 J|450 J|3|K.E. = 1/2 x 4 x 225 = 450 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 20 m/s.|400 J|1600 J|800 J|850 J|2|K.E. = 1/2 x 4 x 400 = 800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 25 m/s.|625 J|1250 J|2500 J|1300 J|1|K.E. = 1/2 x 4 x 625 = 1250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 4 kg body moving at 30 m/s.|1850 J|3600 J|1800 J|900 J|2|K.E. = 1/2 x 4 x 900 = 1800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 2 m/s.|5 J|20 J|60 J|10 J|3|K.E. = 1/2 x 5 x 4 = 10 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 3 m/s.|22.5 J|72.5 J|45 J|11.25 J|0|K.E. = 1/2 x 5 x 9 = 22.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 4 m/s.|90 J|20 J|40 J|80 J|2|K.E. = 1/2 x 5 x 16 = 40 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 5 m/s.|125 J|62.5 J|112.5 J|31.25 J|1|K.E. = 1/2 x 5 x 25 = 62.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 6 m/s.|180 J|140 J|90 J|45 J|2|K.E. = 1/2 x 5 x 36 = 90 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 8 m/s.|210 J|160 J|320 J|80 J|1|K.E. = 1/2 x 5 x 64 = 160 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 10 m/s.|500 J|300 J|125 J|250 J|3|K.E. = 1/2 x 5 x 100 = 250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 12 m/s.|720 J|360 J|410 J|180 J|1|K.E. = 1/2 x 5 x 144 = 360 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 15 m/s.|612.5 J|562.5 J|1125 J|281.25 J|1|K.E. = 1/2 x 5 x 225 = 562.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 20 m/s.|1050 J|1000 J|500 J|2000 J|1|K.E. = 1/2 x 5 x 400 = 1000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 25 m/s.|3125 J|1612.5 J|781.25 J|1562.5 J|3|K.E. = 1/2 x 5 x 625 = 1562.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 5 kg body moving at 30 m/s.|2300 J|2250 J|1125 J|4500 J|1|K.E. = 1/2 x 5 x 900 = 2250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 2 m/s.|12 J|62 J|6 J|24 J|0|K.E. = 1/2 x 6 x 4 = 12 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 3 m/s.|54 J|13.5 J|27 J|77 J|2|K.E. = 1/2 x 6 x 9 = 27 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 4 m/s.|24 J|48 J|98 J|96 J|1|K.E. = 1/2 x 6 x 16 = 48 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 5 m/s.|125 J|75 J|150 J|37.5 J|1|K.E. = 1/2 x 6 x 25 = 75 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 6 m/s.|216 J|158 J|108 J|54 J|2|K.E. = 1/2 x 6 x 36 = 108 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 8 m/s.|192 J|384 J|96 J|242 J|0|K.E. = 1/2 x 6 x 64 = 192 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 10 m/s.|150 J|300 J|600 J|350 J|1|K.E. = 1/2 x 6 x 100 = 300 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 12 m/s.|432 J|482 J|864 J|216 J|0|K.E. = 1/2 x 6 x 144 = 432 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 15 m/s.|1350 J|725 J|675 J|337.5 J|2|K.E. = 1/2 x 6 x 225 = 675 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 20 m/s.|2400 J|600 J|1200 J|1250 J|2|K.E. = 1/2 x 6 x 400 = 1200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 25 m/s.|1925 J|937.5 J|3750 J|1875 J|3|K.E. = 1/2 x 6 x 625 = 1875 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 6 kg body moving at 30 m/s.|2700 J|5400 J|2750 J|1350 J|0|K.E. = 1/2 x 6 x 900 = 2700 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 2 m/s.|66 J|32 J|16 J|8 J|2|K.E. = 1/2 x 8 x 4 = 16 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 3 m/s.|36 J|18 J|86 J|72 J|0|K.E. = 1/2 x 8 x 9 = 36 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 4 m/s.|32 J|128 J|64 J|114 J|2|K.E. = 1/2 x 8 x 16 = 64 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 5 m/s.|200 J|100 J|150 J|50 J|1|K.E. = 1/2 x 8 x 25 = 100 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 6 m/s.|288 J|144 J|72 J|194 J|1|K.E. = 1/2 x 8 x 36 = 144 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 8 m/s.|256 J|512 J|128 J|306 J|0|K.E. = 1/2 x 8 x 64 = 256 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 10 m/s.|800 J|200 J|450 J|400 J|3|K.E. = 1/2 x 8 x 100 = 400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 12 m/s.|1152 J|288 J|576 J|626 J|2|K.E. = 1/2 x 8 x 144 = 576 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 15 m/s.|450 J|950 J|900 J|1800 J|2|K.E. = 1/2 x 8 x 225 = 900 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 20 m/s.|1600 J|800 J|1650 J|3200 J|0|K.E. = 1/2 x 8 x 400 = 1600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 25 m/s.|2500 J|5000 J|1250 J|2550 J|0|K.E. = 1/2 x 8 x 625 = 2500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 8 kg body moving at 30 m/s.|3650 J|3600 J|7200 J|1800 J|1|K.E. = 1/2 x 8 x 900 = 3600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 2 m/s.|70 J|10 J|40 J|20 J|3|K.E. = 1/2 x 10 x 4 = 20 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 3 m/s.|90 J|22.5 J|95 J|45 J|3|K.E. = 1/2 x 10 x 9 = 45 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 4 m/s.|160 J|130 J|80 J|40 J|2|K.E. = 1/2 x 10 x 16 = 80 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 5 m/s.|125 J|175 J|250 J|62.5 J|0|K.E. = 1/2 x 10 x 25 = 125 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 6 m/s.|180 J|90 J|230 J|360 J|0|K.E. = 1/2 x 10 x 36 = 180 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 8 m/s.|370 J|160 J|320 J|640 J|2|K.E. = 1/2 x 10 x 64 = 320 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 10 m/s.|1000 J|550 J|500 J|250 J|2|K.E. = 1/2 x 10 x 100 = 500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 12 m/s.|1440 J|360 J|770 J|720 J|3|K.E. = 1/2 x 10 x 144 = 720 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 15 m/s.|1125 J|562.5 J|2250 J|1175 J|0|K.E. = 1/2 x 10 x 225 = 1125 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 20 m/s.|4000 J|2000 J|2050 J|1000 J|1|K.E. = 1/2 x 10 x 400 = 2000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 25 m/s.|3175 J|3125 J|6250 J|1562.5 J|1|K.E. = 1/2 x 10 x 625 = 3125 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 10 kg body moving at 30 m/s.|4500 J|4550 J|2250 J|9000 J|0|K.E. = 1/2 x 10 x 900 = 4500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 2 m/s.|12 J|74 J|48 J|24 J|3|K.E. = 1/2 x 12 x 4 = 24 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 3 m/s.|27 J|108 J|104 J|54 J|3|K.E. = 1/2 x 12 x 9 = 54 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 4 m/s.|48 J|146 J|96 J|192 J|2|K.E. = 1/2 x 12 x 16 = 96 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 5 m/s.|300 J|75 J|200 J|150 J|3|K.E. = 1/2 x 12 x 25 = 150 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 6 m/s.|216 J|266 J|432 J|108 J|0|K.E. = 1/2 x 12 x 36 = 216 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 8 m/s.|768 J|434 J|384 J|192 J|2|K.E. = 1/2 x 12 x 64 = 384 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 10 m/s.|650 J|1200 J|600 J|300 J|2|K.E. = 1/2 x 12 x 100 = 600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 12 m/s.|432 J|914 J|864 J|1728 J|2|K.E. = 1/2 x 12 x 144 = 864 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 15 m/s.|675 J|1400 J|1350 J|2700 J|2|K.E. = 1/2 x 12 x 225 = 1350 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 20 m/s.|1200 J|2400 J|4800 J|2450 J|1|K.E. = 1/2 x 12 x 400 = 2400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 25 m/s.|7500 J|1875 J|3750 J|3800 J|2|K.E. = 1/2 x 12 x 625 = 3750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 12 kg body moving at 30 m/s.|5450 J|5400 J|2700 J|10800 J|1|K.E. = 1/2 x 12 x 900 = 5400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 2 m/s.|80 J|30 J|60 J|15 J|1|K.E. = 1/2 x 15 x 4 = 30 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 3 m/s.|117.5 J|135 J|33.75 J|67.5 J|3|K.E. = 1/2 x 15 x 9 = 67.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 4 m/s.|170 J|240 J|60 J|120 J|3|K.E. = 1/2 x 15 x 16 = 120 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 5 m/s.|237.5 J|375 J|93.75 J|187.5 J|3|K.E. = 1/2 x 15 x 25 = 187.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 6 m/s.|270 J|540 J|320 J|135 J|0|K.E. = 1/2 x 15 x 36 = 270 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 8 m/s.|240 J|480 J|960 J|530 J|1|K.E. = 1/2 x 15 x 64 = 480 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 10 m/s.|1500 J|375 J|750 J|800 J|2|K.E. = 1/2 x 15 x 100 = 750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 12 m/s.|2160 J|1080 J|1130 J|540 J|1|K.E. = 1/2 x 15 x 144 = 1080 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 15 m/s.|1737.5 J|3375 J|1687.5 J|843.75 J|2|K.E. = 1/2 x 15 x 225 = 1687.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 20 m/s.|6000 J|1500 J|3050 J|3000 J|3|K.E. = 1/2 x 15 x 400 = 3000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 25 m/s.|2343.75 J|9375 J|4687.5 J|4737.5 J|2|K.E. = 1/2 x 15 x 625 = 4687.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 15 kg body moving at 30 m/s.|6750 J|6800 J|3375 J|13500 J|0|K.E. = 1/2 x 15 x 900 = 6750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 2 m/s.|20 J|80 J|90 J|40 J|3|K.E. = 1/2 x 20 x 4 = 40 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 3 m/s.|90 J|45 J|180 J|140 J|0|K.E. = 1/2 x 20 x 9 = 90 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 4 m/s.|320 J|160 J|80 J|210 J|1|K.E. = 1/2 x 20 x 16 = 160 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 5 m/s.|300 J|500 J|250 J|125 J|2|K.E. = 1/2 x 20 x 25 = 250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 6 m/s.|180 J|360 J|720 J|410 J|1|K.E. = 1/2 x 20 x 36 = 360 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 8 m/s.|320 J|690 J|640 J|1280 J|2|K.E. = 1/2 x 20 x 64 = 640 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 10 m/s.|1050 J|2000 J|1000 J|500 J|2|K.E. = 1/2 x 20 x 100 = 1000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 12 m/s.|1490 J|720 J|1440 J|2880 J|2|K.E. = 1/2 x 20 x 144 = 1440 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 15 m/s.|2300 J|4500 J|1125 J|2250 J|3|K.E. = 1/2 x 20 x 225 = 2250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 20 m/s.|4050 J|4000 J|8000 J|2000 J|1|K.E. = 1/2 x 20 x 400 = 4000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 25 m/s.|6300 J|3125 J|12500 J|6250 J|3|K.E. = 1/2 x 20 x 625 = 6250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 20 kg body moving at 30 m/s.|9000 J|18000 J|4500 J|9050 J|0|K.E. = 1/2 x 20 x 900 = 9000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 3 m/s.|162.5 J|56.25 J|225 J|112.5 J|3|K.E. = 1/2 x 25 x 9 = 112.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 4 m/s.|200 J|100 J|250 J|400 J|0|K.E. = 1/2 x 25 x 16 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 5 m/s.|312.5 J|362.5 J|156.25 J|625 J|0|K.E. = 1/2 x 25 x 25 = 312.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 6 m/s.|225 J|900 J|450 J|500 J|2|K.E. = 1/2 x 25 x 36 = 450 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 8 m/s.|400 J|1600 J|850 J|800 J|3|K.E. = 1/2 x 25 x 64 = 800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 10 m/s.|2500 J|1300 J|1250 J|625 J|2|K.E. = 1/2 x 25 x 100 = 1250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 12 m/s.|900 J|1850 J|3600 J|1800 J|3|K.E. = 1/2 x 25 x 144 = 1800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 15 m/s.|5625 J|2862.5 J|1406.25 J|2812.5 J|3|K.E. = 1/2 x 25 x 225 = 2812.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 20 m/s.|5000 J|10000 J|5050 J|2500 J|0|K.E. = 1/2 x 25 x 400 = 5000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 25 m/s.|7862.5 J|7812.5 J|3906.25 J|15625 J|1|K.E. = 1/2 x 25 x 625 = 7812.5 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 25 kg body moving at 30 m/s.|11250 J|11300 J|5625 J|22500 J|0|K.E. = 1/2 x 25 x 900 = 11250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 2 m/s.|110 J|120 J|30 J|60 J|3|K.E. = 1/2 x 30 x 4 = 60 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 3 m/s.|270 J|135 J|185 J|67.5 J|1|K.E. = 1/2 x 30 x 9 = 135 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 4 m/s.|290 J|120 J|240 J|480 J|2|K.E. = 1/2 x 30 x 16 = 240 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 5 m/s.|750 J|425 J|187.5 J|375 J|3|K.E. = 1/2 x 30 x 25 = 375 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 6 m/s.|270 J|540 J|1080 J|590 J|1|K.E. = 1/2 x 30 x 36 = 540 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 8 m/s.|1010 J|960 J|480 J|1920 J|1|K.E. = 1/2 x 30 x 64 = 960 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 10 m/s.|1500 J|750 J|1550 J|3000 J|0|K.E. = 1/2 x 30 x 100 = 1500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 12 m/s.|4320 J|2160 J|2210 J|1080 J|1|K.E. = 1/2 x 30 x 144 = 2160 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 15 m/s.|6750 J|1687.5 J|3375 J|3425 J|2|K.E. = 1/2 x 30 x 225 = 3375 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 20 m/s.|12000 J|3000 J|6000 J|6050 J|2|K.E. = 1/2 x 30 x 400 = 6000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 25 m/s.|9375 J|18750 J|4687.5 J|9425 J|0|K.E. = 1/2 x 30 x 625 = 9375 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 30 kg body moving at 30 m/s.|6750 J|13500 J|27000 J|13550 J|1|K.E. = 1/2 x 30 x 900 = 13500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 2 m/s.|130 J|160 J|40 J|80 J|3|K.E. = 1/2 x 40 x 4 = 80 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 3 m/s.|90 J|180 J|360 J|230 J|1|K.E. = 1/2 x 40 x 9 = 180 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 4 m/s.|640 J|160 J|370 J|320 J|3|K.E. = 1/2 x 40 x 16 = 320 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 5 m/s.|550 J|250 J|1000 J|500 J|3|K.E. = 1/2 x 40 x 25 = 500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 6 m/s.|1440 J|360 J|770 J|720 J|3|K.E. = 1/2 x 40 x 36 = 720 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 8 m/s.|2560 J|640 J|1330 J|1280 J|3|K.E. = 1/2 x 40 x 64 = 1280 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 10 m/s.|4000 J|2000 J|1000 J|2050 J|1|K.E. = 1/2 x 40 x 100 = 2000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 12 m/s.|5760 J|2930 J|1440 J|2880 J|3|K.E. = 1/2 x 40 x 144 = 2880 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 15 m/s.|2250 J|9000 J|4550 J|4500 J|3|K.E. = 1/2 x 40 x 225 = 4500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 20 m/s.|4000 J|8050 J|16000 J|8000 J|3|K.E. = 1/2 x 40 x 400 = 8000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 25 m/s.|6250 J|12550 J|25000 J|12500 J|3|K.E. = 1/2 x 40 x 625 = 12500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 40 kg body moving at 30 m/s.|18000 J|9000 J|18050 J|36000 J|0|K.E. = 1/2 x 40 x 900 = 18000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 2 m/s.|50 J|100 J|150 J|200 J|1|K.E. = 1/2 x 50 x 4 = 100 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 3 m/s.|450 J|275 J|225 J|112.5 J|2|K.E. = 1/2 x 50 x 9 = 225 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 4 m/s.|400 J|200 J|450 J|800 J|0|K.E. = 1/2 x 50 x 16 = 400 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 5 m/s.|675 J|625 J|312.5 J|1250 J|1|K.E. = 1/2 x 50 x 25 = 625 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 6 m/s.|1800 J|950 J|900 J|450 J|2|K.E. = 1/2 x 50 x 36 = 900 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 8 m/s.|1600 J|3200 J|1650 J|800 J|0|K.E. = 1/2 x 50 x 64 = 1600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 10 m/s.|2500 J|1250 J|2550 J|5000 J|0|K.E. = 1/2 x 50 x 100 = 2500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 12 m/s.|7200 J|3600 J|1800 J|3650 J|1|K.E. = 1/2 x 50 x 144 = 3600 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 15 m/s.|5625 J|5675 J|2812.5 J|11250 J|0|K.E. = 1/2 x 50 x 225 = 5625 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 20 m/s.|10000 J|10050 J|20000 J|5000 J|0|K.E. = 1/2 x 50 x 400 = 10000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 25 m/s.|15625 J|7812.5 J|31250 J|15675 J|0|K.E. = 1/2 x 50 x 625 = 15625 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 50 kg body moving at 30 m/s.|11250 J|45000 J|22550 J|22500 J|3|K.E. = 1/2 x 50 x 900 = 22500 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 2 m/s.|240 J|120 J|60 J|170 J|1|K.E. = 1/2 x 60 x 4 = 120 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 3 m/s.|270 J|320 J|540 J|135 J|0|K.E. = 1/2 x 60 x 9 = 270 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 4 m/s.|480 J|240 J|960 J|530 J|0|K.E. = 1/2 x 60 x 16 = 480 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 5 m/s.|1500 J|750 J|375 J|800 J|1|K.E. = 1/2 x 60 x 25 = 750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 6 m/s.|2160 J|540 J|1130 J|1080 J|3|K.E. = 1/2 x 60 x 36 = 1080 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 8 m/s.|960 J|1970 J|1920 J|3840 J|2|K.E. = 1/2 x 60 x 64 = 1920 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 10 m/s.|3000 J|6000 J|3050 J|1500 J|0|K.E. = 1/2 x 60 x 100 = 3000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 12 m/s.|4320 J|4370 J|2160 J|8640 J|0|K.E. = 1/2 x 60 x 144 = 4320 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 15 m/s.|3375 J|13500 J|6800 J|6750 J|3|K.E. = 1/2 x 60 x 225 = 6750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 20 m/s.|6000 J|12050 J|24000 J|12000 J|3|K.E. = 1/2 x 60 x 400 = 12000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 25 m/s.|18800 J|18750 J|37500 J|9375 J|1|K.E. = 1/2 x 60 x 625 = 18750 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 60 kg body moving at 30 m/s.|27050 J|27000 J|13500 J|54000 J|1|K.E. = 1/2 x 60 x 900 = 27000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 2 m/s.|80 J|320 J|160 J|210 J|2|K.E. = 1/2 x 80 x 4 = 160 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 3 m/s.|180 J|720 J|360 J|410 J|2|K.E. = 1/2 x 80 x 9 = 360 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 4 m/s.|1280 J|640 J|690 J|320 J|1|K.E. = 1/2 x 80 x 16 = 640 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 5 m/s.|2000 J|1050 J|1000 J|500 J|2|K.E. = 1/2 x 80 x 25 = 1000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 6 m/s.|1440 J|1490 J|2880 J|720 J|0|K.E. = 1/2 x 80 x 36 = 1440 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 8 m/s.|1280 J|5120 J|2560 J|2610 J|2|K.E. = 1/2 x 80 x 64 = 2560 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 10 m/s.|4000 J|2000 J|8000 J|4050 J|0|K.E. = 1/2 x 80 x 100 = 4000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 12 m/s.|2880 J|5760 J|11520 J|5810 J|1|K.E. = 1/2 x 80 x 144 = 5760 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 15 m/s.|9050 J|18000 J|9000 J|4500 J|2|K.E. = 1/2 x 80 x 225 = 9000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 20 m/s.|16050 J|8000 J|32000 J|16000 J|3|K.E. = 1/2 x 80 x 400 = 16000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 25 m/s.|12500 J|50000 J|25000 J|25050 J|2|K.E. = 1/2 x 80 x 625 = 25000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 80 kg body moving at 30 m/s.|36050 J|36000 J|18000 J|72000 J|1|K.E. = 1/2 x 80 x 900 = 36000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 2 m/s.|100 J|400 J|200 J|250 J|2|K.E. = 1/2 x 100 x 4 = 200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 3 m/s.|900 J|450 J|225 J|500 J|1|K.E. = 1/2 x 100 x 9 = 450 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 4 m/s.|850 J|400 J|800 J|1600 J|2|K.E. = 1/2 x 100 x 16 = 800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 5 m/s.|625 J|1250 J|2500 J|1300 J|1|K.E. = 1/2 x 100 x 25 = 1250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 6 m/s.|3600 J|1800 J|1850 J|900 J|1|K.E. = 1/2 x 100 x 36 = 1800 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 8 m/s.|3200 J|1600 J|3250 J|6400 J|0|K.E. = 1/2 x 100 x 64 = 3200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 10 m/s.|2500 J|10000 J|5000 J|5050 J|2|K.E. = 1/2 x 100 x 100 = 5000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 12 m/s.|7200 J|7250 J|3600 J|14400 J|0|K.E. = 1/2 x 100 x 144 = 7200 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 15 m/s.|11300 J|5625 J|11250 J|22500 J|2|K.E. = 1/2 x 100 x 225 = 11250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 20 m/s.|40000 J|20050 J|20000 J|10000 J|2|K.E. = 1/2 x 100 x 400 = 20000 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 25 m/s.|31250 J|15625 J|31300 J|62500 J|0|K.E. = 1/2 x 100 x 625 = 31250 J.
+Class 9 Physics|Work and Energy|Kinetic Energy|Calculate the kinetic energy of a 100 kg body moving at 30 m/s.|45000 J|90000 J|22500 J|45050 J|0|K.E. = 1/2 x 100 x 900 = 45000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 1 m. (g = 10 m/s^2)|5 J|20 J|110 J|10 J|3|P.E. = 1 x 10 x 1 = 10 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 2 m. (g = 10 m/s^2)|10 J|120 J|40 J|20 J|3|P.E. = 1 x 10 x 2 = 20 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 3 m. (g = 10 m/s^2)|60 J|30 J|130 J|15 J|1|P.E. = 1 x 10 x 3 = 30 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 4 m. (g = 10 m/s^2)|20 J|140 J|80 J|40 J|3|P.E. = 1 x 10 x 4 = 40 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 5 m. (g = 10 m/s^2)|150 J|50 J|100 J|25 J|1|P.E. = 1 x 10 x 5 = 50 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 6 m. (g = 10 m/s^2)|120 J|30 J|160 J|60 J|3|P.E. = 1 x 10 x 6 = 60 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 8 m. (g = 10 m/s^2)|160 J|180 J|80 J|40 J|2|P.E. = 1 x 10 x 8 = 80 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 12 m. (g = 10 m/s^2)|240 J|60 J|120 J|220 J|2|P.E. = 1 x 10 x 12 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 15 m. (g = 10 m/s^2)|300 J|150 J|250 J|75 J|1|P.E. = 1 x 10 x 15 = 150 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 20 m. (g = 10 m/s^2)|400 J|100 J|200 J|300 J|2|P.E. = 1 x 10 x 20 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 25 m. (g = 10 m/s^2)|350 J|500 J|125 J|250 J|3|P.E. = 1 x 10 x 25 = 250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 30 m. (g = 10 m/s^2)|600 J|400 J|150 J|300 J|3|P.E. = 1 x 10 x 30 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 1 kg body at a height of 50 m. (g = 10 m/s^2)|1000 J|250 J|600 J|500 J|3|P.E. = 1 x 10 x 50 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 1 m. (g = 10 m/s^2)|20 J|40 J|10 J|120 J|0|P.E. = 2 x 10 x 1 = 20 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 2 m. (g = 10 m/s^2)|80 J|140 J|20 J|40 J|3|P.E. = 2 x 10 x 2 = 40 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 3 m. (g = 10 m/s^2)|30 J|160 J|60 J|120 J|2|P.E. = 2 x 10 x 3 = 60 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 4 m. (g = 10 m/s^2)|160 J|180 J|80 J|40 J|2|P.E. = 2 x 10 x 4 = 80 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 6 m. (g = 10 m/s^2)|60 J|120 J|240 J|220 J|1|P.E. = 2 x 10 x 6 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 8 m. (g = 10 m/s^2)|160 J|80 J|260 J|320 J|0|P.E. = 2 x 10 x 8 = 160 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 10 m. (g = 10 m/s^2)|300 J|100 J|400 J|200 J|3|P.E. = 2 x 10 x 10 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 12 m. (g = 10 m/s^2)|240 J|120 J|340 J|480 J|0|P.E. = 2 x 10 x 12 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 15 m. (g = 10 m/s^2)|300 J|150 J|400 J|600 J|0|P.E. = 2 x 10 x 15 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 20 m. (g = 10 m/s^2)|200 J|500 J|400 J|800 J|2|P.E. = 2 x 10 x 20 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 25 m. (g = 10 m/s^2)|500 J|250 J|1000 J|600 J|0|P.E. = 2 x 10 x 25 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 30 m. (g = 10 m/s^2)|700 J|300 J|1200 J|600 J|3|P.E. = 2 x 10 x 30 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 2 kg body at a height of 50 m. (g = 10 m/s^2)|1000 J|2000 J|500 J|1100 J|0|P.E. = 2 x 10 x 50 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 1 m. (g = 10 m/s^2)|15 J|30 J|130 J|60 J|1|P.E. = 3 x 10 x 1 = 30 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 2 m. (g = 10 m/s^2)|30 J|160 J|120 J|60 J|3|P.E. = 3 x 10 x 2 = 60 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 3 m. (g = 10 m/s^2)|45 J|180 J|190 J|90 J|3|P.E. = 3 x 10 x 3 = 90 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 4 m. (g = 10 m/s^2)|220 J|120 J|60 J|240 J|1|P.E. = 3 x 10 x 4 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 5 m. (g = 10 m/s^2)|150 J|75 J|250 J|300 J|0|P.E. = 3 x 10 x 5 = 150 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 6 m. (g = 10 m/s^2)|90 J|360 J|180 J|280 J|2|P.E. = 3 x 10 x 6 = 180 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 8 m. (g = 10 m/s^2)|240 J|120 J|340 J|480 J|0|P.E. = 3 x 10 x 8 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 10 m. (g = 10 m/s^2)|400 J|600 J|150 J|300 J|3|P.E. = 3 x 10 x 10 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 12 m. (g = 10 m/s^2)|720 J|180 J|460 J|360 J|3|P.E. = 3 x 10 x 12 = 360 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 15 m. (g = 10 m/s^2)|225 J|450 J|900 J|550 J|1|P.E. = 3 x 10 x 15 = 450 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 20 m. (g = 10 m/s^2)|600 J|1200 J|700 J|300 J|0|P.E. = 3 x 10 x 20 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 25 m. (g = 10 m/s^2)|375 J|750 J|850 J|1500 J|1|P.E. = 3 x 10 x 25 = 750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 30 m. (g = 10 m/s^2)|1800 J|1000 J|450 J|900 J|3|P.E. = 3 x 10 x 30 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 3 kg body at a height of 50 m. (g = 10 m/s^2)|750 J|1500 J|1600 J|3000 J|1|P.E. = 3 x 10 x 50 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 1 m. (g = 10 m/s^2)|80 J|40 J|140 J|20 J|1|P.E. = 4 x 10 x 1 = 40 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 2 m. (g = 10 m/s^2)|80 J|40 J|180 J|160 J|0|P.E. = 4 x 10 x 2 = 80 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 3 m. (g = 10 m/s^2)|240 J|120 J|60 J|220 J|1|P.E. = 4 x 10 x 3 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 4 m. (g = 10 m/s^2)|80 J|160 J|320 J|260 J|1|P.E. = 4 x 10 x 4 = 160 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 5 m. (g = 10 m/s^2)|400 J|100 J|300 J|200 J|3|P.E. = 4 x 10 x 5 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 6 m. (g = 10 m/s^2)|480 J|340 J|240 J|120 J|2|P.E. = 4 x 10 x 6 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 8 m. (g = 10 m/s^2)|160 J|420 J|640 J|320 J|3|P.E. = 4 x 10 x 8 = 320 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 10 m. (g = 10 m/s^2)|500 J|400 J|800 J|200 J|1|P.E. = 4 x 10 x 10 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 12 m. (g = 10 m/s^2)|240 J|480 J|580 J|960 J|1|P.E. = 4 x 10 x 12 = 480 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 15 m. (g = 10 m/s^2)|700 J|300 J|600 J|1200 J|2|P.E. = 4 x 10 x 15 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 20 m. (g = 10 m/s^2)|900 J|400 J|1600 J|800 J|3|P.E. = 4 x 10 x 20 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 25 m. (g = 10 m/s^2)|2000 J|1100 J|1000 J|500 J|2|P.E. = 4 x 10 x 25 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 30 m. (g = 10 m/s^2)|600 J|1300 J|1200 J|2400 J|2|P.E. = 4 x 10 x 30 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 4 kg body at a height of 50 m. (g = 10 m/s^2)|4000 J|2100 J|1000 J|2000 J|3|P.E. = 4 x 10 x 50 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 1 m. (g = 10 m/s^2)|100 J|25 J|50 J|150 J|2|P.E. = 5 x 10 x 1 = 50 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 3 m. (g = 10 m/s^2)|75 J|150 J|300 J|250 J|1|P.E. = 5 x 10 x 3 = 150 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 4 m. (g = 10 m/s^2)|300 J|200 J|400 J|100 J|1|P.E. = 5 x 10 x 4 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 5 m. (g = 10 m/s^2)|250 J|350 J|125 J|500 J|0|P.E. = 5 x 10 x 5 = 250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 6 m. (g = 10 m/s^2)|400 J|300 J|150 J|600 J|1|P.E. = 5 x 10 x 6 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 8 m. (g = 10 m/s^2)|400 J|800 J|500 J|200 J|0|P.E. = 5 x 10 x 8 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 10 m. (g = 10 m/s^2)|500 J|250 J|600 J|1000 J|0|P.E. = 5 x 10 x 10 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 12 m. (g = 10 m/s^2)|600 J|1200 J|300 J|700 J|0|P.E. = 5 x 10 x 12 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 15 m. (g = 10 m/s^2)|375 J|1500 J|750 J|850 J|2|P.E. = 5 x 10 x 15 = 750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 20 m. (g = 10 m/s^2)|1000 J|2000 J|500 J|1100 J|0|P.E. = 5 x 10 x 20 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 25 m. (g = 10 m/s^2)|625 J|1350 J|1250 J|2500 J|2|P.E. = 5 x 10 x 25 = 1250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 30 m. (g = 10 m/s^2)|1600 J|750 J|3000 J|1500 J|3|P.E. = 5 x 10 x 30 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 5 kg body at a height of 50 m. (g = 10 m/s^2)|2600 J|2500 J|5000 J|1250 J|1|P.E. = 5 x 10 x 50 = 2500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 1 m. (g = 10 m/s^2)|60 J|30 J|160 J|120 J|0|P.E. = 6 x 10 x 1 = 60 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 2 m. (g = 10 m/s^2)|120 J|240 J|220 J|60 J|0|P.E. = 6 x 10 x 2 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 3 m. (g = 10 m/s^2)|180 J|90 J|360 J|280 J|0|P.E. = 6 x 10 x 3 = 180 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 4 m. (g = 10 m/s^2)|340 J|120 J|240 J|480 J|2|P.E. = 6 x 10 x 4 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 5 m. (g = 10 m/s^2)|150 J|600 J|300 J|400 J|2|P.E. = 6 x 10 x 5 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 6 m. (g = 10 m/s^2)|180 J|360 J|460 J|720 J|1|P.E. = 6 x 10 x 6 = 360 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 8 m. (g = 10 m/s^2)|580 J|240 J|480 J|960 J|2|P.E. = 6 x 10 x 8 = 480 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 10 m. (g = 10 m/s^2)|700 J|300 J|1200 J|600 J|3|P.E. = 6 x 10 x 10 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 12 m. (g = 10 m/s^2)|1440 J|720 J|820 J|360 J|1|P.E. = 6 x 10 x 12 = 720 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 15 m. (g = 10 m/s^2)|450 J|900 J|1000 J|1800 J|1|P.E. = 6 x 10 x 15 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 20 m. (g = 10 m/s^2)|2400 J|600 J|1200 J|1300 J|2|P.E. = 6 x 10 x 20 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 25 m. (g = 10 m/s^2)|1500 J|3000 J|750 J|1600 J|0|P.E. = 6 x 10 x 25 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 30 m. (g = 10 m/s^2)|1800 J|3600 J|1900 J|900 J|0|P.E. = 6 x 10 x 30 = 1800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 6 kg body at a height of 50 m. (g = 10 m/s^2)|6000 J|1500 J|3000 J|3100 J|2|P.E. = 6 x 10 x 50 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 1 m. (g = 10 m/s^2)|40 J|160 J|180 J|80 J|3|P.E. = 8 x 10 x 1 = 80 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 2 m. (g = 10 m/s^2)|80 J|160 J|260 J|320 J|1|P.E. = 8 x 10 x 2 = 160 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 3 m. (g = 10 m/s^2)|240 J|340 J|120 J|480 J|0|P.E. = 8 x 10 x 3 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 4 m. (g = 10 m/s^2)|420 J|320 J|640 J|160 J|1|P.E. = 8 x 10 x 4 = 320 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 5 m. (g = 10 m/s^2)|800 J|400 J|500 J|200 J|1|P.E. = 8 x 10 x 5 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 6 m. (g = 10 m/s^2)|580 J|240 J|480 J|960 J|2|P.E. = 8 x 10 x 6 = 480 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 8 m. (g = 10 m/s^2)|740 J|1280 J|320 J|640 J|3|P.E. = 8 x 10 x 8 = 640 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 10 m. (g = 10 m/s^2)|1600 J|800 J|400 J|900 J|1|P.E. = 8 x 10 x 10 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 12 m. (g = 10 m/s^2)|1060 J|960 J|1920 J|480 J|1|P.E. = 8 x 10 x 12 = 960 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 15 m. (g = 10 m/s^2)|600 J|2400 J|1300 J|1200 J|3|P.E. = 8 x 10 x 15 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 20 m. (g = 10 m/s^2)|1700 J|1600 J|800 J|3200 J|1|P.E. = 8 x 10 x 20 = 1600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 25 m. (g = 10 m/s^2)|4000 J|1000 J|2000 J|2100 J|2|P.E. = 8 x 10 x 25 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 30 m. (g = 10 m/s^2)|4800 J|2500 J|1200 J|2400 J|3|P.E. = 8 x 10 x 30 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 8 kg body at a height of 50 m. (g = 10 m/s^2)|4100 J|8000 J|4000 J|2000 J|2|P.E. = 8 x 10 x 50 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 2 m. (g = 10 m/s^2)|300 J|200 J|100 J|400 J|1|P.E. = 10 x 10 x 2 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 3 m. (g = 10 m/s^2)|300 J|400 J|600 J|150 J|0|P.E. = 10 x 10 x 3 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 4 m. (g = 10 m/s^2)|500 J|200 J|400 J|800 J|2|P.E. = 10 x 10 x 4 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 5 m. (g = 10 m/s^2)|500 J|250 J|1000 J|600 J|0|P.E. = 10 x 10 x 5 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 6 m. (g = 10 m/s^2)|1200 J|600 J|300 J|700 J|1|P.E. = 10 x 10 x 6 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 8 m. (g = 10 m/s^2)|800 J|1600 J|400 J|900 J|0|P.E. = 10 x 10 x 8 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 10 m. (g = 10 m/s^2)|1000 J|2000 J|500 J|1100 J|0|P.E. = 10 x 10 x 10 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 12 m. (g = 10 m/s^2)|1300 J|600 J|2400 J|1200 J|3|P.E. = 10 x 10 x 12 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 15 m. (g = 10 m/s^2)|1500 J|3000 J|1600 J|750 J|0|P.E. = 10 x 10 x 15 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 20 m. (g = 10 m/s^2)|1000 J|2100 J|2000 J|4000 J|2|P.E. = 10 x 10 x 20 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 25 m. (g = 10 m/s^2)|2500 J|2600 J|1250 J|5000 J|0|P.E. = 10 x 10 x 25 = 2500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 30 m. (g = 10 m/s^2)|1500 J|6000 J|3000 J|3100 J|2|P.E. = 10 x 10 x 30 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 10 kg body at a height of 50 m. (g = 10 m/s^2)|5100 J|5000 J|2500 J|10000 J|1|P.E. = 10 x 10 x 50 = 5000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 1 m. (g = 10 m/s^2)|120 J|60 J|240 J|220 J|0|P.E. = 12 x 10 x 1 = 120 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 2 m. (g = 10 m/s^2)|480 J|120 J|240 J|340 J|2|P.E. = 12 x 10 x 2 = 240 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 3 m. (g = 10 m/s^2)|180 J|720 J|460 J|360 J|3|P.E. = 12 x 10 x 3 = 360 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 4 m. (g = 10 m/s^2)|960 J|240 J|580 J|480 J|3|P.E. = 12 x 10 x 4 = 480 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 5 m. (g = 10 m/s^2)|600 J|1200 J|300 J|700 J|0|P.E. = 12 x 10 x 5 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 6 m. (g = 10 m/s^2)|1440 J|720 J|360 J|820 J|1|P.E. = 12 x 10 x 6 = 720 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 8 m. (g = 10 m/s^2)|1920 J|1060 J|480 J|960 J|3|P.E. = 12 x 10 x 8 = 960 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 10 m. (g = 10 m/s^2)|1200 J|1300 J|600 J|2400 J|0|P.E. = 12 x 10 x 10 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 12 m. (g = 10 m/s^2)|1540 J|1440 J|720 J|2880 J|1|P.E. = 12 x 10 x 12 = 1440 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 15 m. (g = 10 m/s^2)|900 J|3600 J|1900 J|1800 J|3|P.E. = 12 x 10 x 15 = 1800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 20 m. (g = 10 m/s^2)|2400 J|4800 J|1200 J|2500 J|0|P.E. = 12 x 10 x 20 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 25 m. (g = 10 m/s^2)|3000 J|1500 J|3100 J|6000 J|0|P.E. = 12 x 10 x 25 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 30 m. (g = 10 m/s^2)|3700 J|7200 J|3600 J|1800 J|2|P.E. = 12 x 10 x 30 = 3600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 12 kg body at a height of 50 m. (g = 10 m/s^2)|6100 J|6000 J|12000 J|3000 J|1|P.E. = 12 x 10 x 50 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 1 m. (g = 10 m/s^2)|150 J|250 J|75 J|300 J|0|P.E. = 15 x 10 x 1 = 150 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 2 m. (g = 10 m/s^2)|150 J|600 J|300 J|400 J|2|P.E. = 15 x 10 x 2 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 3 m. (g = 10 m/s^2)|550 J|900 J|450 J|225 J|2|P.E. = 15 x 10 x 3 = 450 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 4 m. (g = 10 m/s^2)|1200 J|600 J|300 J|700 J|1|P.E. = 15 x 10 x 4 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 5 m. (g = 10 m/s^2)|750 J|375 J|1500 J|850 J|0|P.E. = 15 x 10 x 5 = 750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 6 m. (g = 10 m/s^2)|450 J|900 J|1800 J|1000 J|1|P.E. = 15 x 10 x 6 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 8 m. (g = 10 m/s^2)|1200 J|1300 J|2400 J|600 J|0|P.E. = 15 x 10 x 8 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 10 m. (g = 10 m/s^2)|1500 J|1600 J|750 J|3000 J|0|P.E. = 15 x 10 x 10 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 12 m. (g = 10 m/s^2)|900 J|3600 J|1800 J|1900 J|2|P.E. = 15 x 10 x 12 = 1800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 15 m. (g = 10 m/s^2)|2250 J|2350 J|4500 J|1125 J|0|P.E. = 15 x 10 x 15 = 2250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 20 m. (g = 10 m/s^2)|1500 J|6000 J|3000 J|3100 J|2|P.E. = 15 x 10 x 20 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 25 m. (g = 10 m/s^2)|3850 J|1875 J|7500 J|3750 J|3|P.E. = 15 x 10 x 25 = 3750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 30 m. (g = 10 m/s^2)|4600 J|4500 J|9000 J|2250 J|1|P.E. = 15 x 10 x 30 = 4500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 15 kg body at a height of 50 m. (g = 10 m/s^2)|15000 J|7600 J|3750 J|7500 J|3|P.E. = 15 x 10 x 50 = 7500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 1 m. (g = 10 m/s^2)|300 J|400 J|200 J|100 J|2|P.E. = 20 x 10 x 1 = 200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 2 m. (g = 10 m/s^2)|500 J|800 J|400 J|200 J|2|P.E. = 20 x 10 x 2 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 3 m. (g = 10 m/s^2)|700 J|1200 J|600 J|300 J|2|P.E. = 20 x 10 x 3 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 4 m. (g = 10 m/s^2)|900 J|1600 J|800 J|400 J|2|P.E. = 20 x 10 x 4 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 5 m. (g = 10 m/s^2)|500 J|1000 J|1100 J|2000 J|1|P.E. = 20 x 10 x 5 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 6 m. (g = 10 m/s^2)|600 J|2400 J|1300 J|1200 J|3|P.E. = 20 x 10 x 6 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 8 m. (g = 10 m/s^2)|1700 J|1600 J|3200 J|800 J|1|P.E. = 20 x 10 x 8 = 1600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 10 m. (g = 10 m/s^2)|2100 J|2000 J|4000 J|1000 J|1|P.E. = 20 x 10 x 10 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 12 m. (g = 10 m/s^2)|1200 J|2500 J|2400 J|4800 J|2|P.E. = 20 x 10 x 12 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 15 m. (g = 10 m/s^2)|3000 J|1500 J|3100 J|6000 J|0|P.E. = 20 x 10 x 15 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 20 m. (g = 10 m/s^2)|4100 J|4000 J|8000 J|2000 J|1|P.E. = 20 x 10 x 20 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 25 m. (g = 10 m/s^2)|10000 J|5100 J|2500 J|5000 J|3|P.E. = 20 x 10 x 25 = 5000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 30 m. (g = 10 m/s^2)|6100 J|12000 J|3000 J|6000 J|3|P.E. = 20 x 10 x 30 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 20 kg body at a height of 50 m. (g = 10 m/s^2)|10100 J|20000 J|5000 J|10000 J|3|P.E. = 20 x 10 x 50 = 10000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 1 m. (g = 10 m/s^2)|350 J|500 J|125 J|250 J|3|P.E. = 25 x 10 x 1 = 250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 2 m. (g = 10 m/s^2)|600 J|250 J|500 J|1000 J|2|P.E. = 25 x 10 x 2 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 3 m. (g = 10 m/s^2)|1500 J|750 J|375 J|850 J|1|P.E. = 25 x 10 x 3 = 750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 4 m. (g = 10 m/s^2)|1000 J|500 J|2000 J|1100 J|0|P.E. = 25 x 10 x 4 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 5 m. (g = 10 m/s^2)|1250 J|625 J|1350 J|2500 J|0|P.E. = 25 x 10 x 5 = 1250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 6 m. (g = 10 m/s^2)|750 J|1600 J|3000 J|1500 J|3|P.E. = 25 x 10 x 6 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 8 m. (g = 10 m/s^2)|2000 J|2100 J|4000 J|1000 J|0|P.E. = 25 x 10 x 8 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 10 m. (g = 10 m/s^2)|5000 J|2600 J|2500 J|1250 J|2|P.E. = 25 x 10 x 10 = 2500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 12 m. (g = 10 m/s^2)|1500 J|3000 J|3100 J|6000 J|1|P.E. = 25 x 10 x 12 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 15 m. (g = 10 m/s^2)|3750 J|3850 J|1875 J|7500 J|0|P.E. = 25 x 10 x 15 = 3750 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 20 m. (g = 10 m/s^2)|10000 J|5100 J|5000 J|2500 J|2|P.E. = 25 x 10 x 20 = 5000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 25 m. (g = 10 m/s^2)|6350 J|12500 J|3125 J|6250 J|3|P.E. = 25 x 10 x 25 = 6250 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 30 m. (g = 10 m/s^2)|7600 J|7500 J|3750 J|15000 J|1|P.E. = 25 x 10 x 30 = 7500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 25 kg body at a height of 50 m. (g = 10 m/s^2)|12500 J|25000 J|12600 J|6250 J|0|P.E. = 25 x 10 x 50 = 12500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 1 m. (g = 10 m/s^2)|400 J|600 J|150 J|300 J|3|P.E. = 30 x 10 x 1 = 300 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 2 m. (g = 10 m/s^2)|1200 J|700 J|300 J|600 J|3|P.E. = 30 x 10 x 2 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 3 m. (g = 10 m/s^2)|1000 J|900 J|1800 J|450 J|1|P.E. = 30 x 10 x 3 = 900 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 4 m. (g = 10 m/s^2)|1200 J|2400 J|1300 J|600 J|0|P.E. = 30 x 10 x 4 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 5 m. (g = 10 m/s^2)|750 J|1500 J|1600 J|3000 J|1|P.E. = 30 x 10 x 5 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 6 m. (g = 10 m/s^2)|1800 J|3600 J|1900 J|900 J|0|P.E. = 30 x 10 x 6 = 1800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 8 m. (g = 10 m/s^2)|4800 J|2500 J|2400 J|1200 J|2|P.E. = 30 x 10 x 8 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 10 m. (g = 10 m/s^2)|1500 J|6000 J|3100 J|3000 J|3|P.E. = 30 x 10 x 10 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 12 m. (g = 10 m/s^2)|1800 J|3700 J|7200 J|3600 J|3|P.E. = 30 x 10 x 12 = 3600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 15 m. (g = 10 m/s^2)|2250 J|4600 J|4500 J|9000 J|2|P.E. = 30 x 10 x 15 = 4500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 20 m. (g = 10 m/s^2)|3000 J|12000 J|6100 J|6000 J|3|P.E. = 30 x 10 x 20 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 25 m. (g = 10 m/s^2)|3750 J|7600 J|15000 J|7500 J|3|P.E. = 30 x 10 x 25 = 7500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 30 m. (g = 10 m/s^2)|9000 J|4500 J|9100 J|18000 J|0|P.E. = 30 x 10 x 30 = 9000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 30 kg body at a height of 50 m. (g = 10 m/s^2)|15000 J|15100 J|7500 J|30000 J|0|P.E. = 30 x 10 x 50 = 15000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 1 m. (g = 10 m/s^2)|500 J|200 J|800 J|400 J|3|P.E. = 40 x 10 x 1 = 400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 2 m. (g = 10 m/s^2)|400 J|1600 J|900 J|800 J|3|P.E. = 40 x 10 x 2 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 3 m. (g = 10 m/s^2)|2400 J|1300 J|600 J|1200 J|3|P.E. = 40 x 10 x 3 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 4 m. (g = 10 m/s^2)|1700 J|3200 J|800 J|1600 J|3|P.E. = 40 x 10 x 4 = 1600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 5 m. (g = 10 m/s^2)|2000 J|1000 J|2100 J|4000 J|0|P.E. = 40 x 10 x 5 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 6 m. (g = 10 m/s^2)|4800 J|2400 J|1200 J|2500 J|1|P.E. = 40 x 10 x 6 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 8 m. (g = 10 m/s^2)|1600 J|6400 J|3200 J|3300 J|2|P.E. = 40 x 10 x 8 = 3200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 10 m. (g = 10 m/s^2)|4100 J|2000 J|8000 J|4000 J|3|P.E. = 40 x 10 x 10 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 12 m. (g = 10 m/s^2)|9600 J|4800 J|4900 J|2400 J|1|P.E. = 40 x 10 x 12 = 4800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 15 m. (g = 10 m/s^2)|12000 J|6000 J|3000 J|6100 J|1|P.E. = 40 x 10 x 15 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 20 m. (g = 10 m/s^2)|8100 J|16000 J|4000 J|8000 J|3|P.E. = 40 x 10 x 20 = 8000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 25 m. (g = 10 m/s^2)|20000 J|10000 J|5000 J|10100 J|1|P.E. = 40 x 10 x 25 = 10000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 30 m. (g = 10 m/s^2)|24000 J|6000 J|12000 J|12100 J|2|P.E. = 40 x 10 x 30 = 12000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 40 kg body at a height of 50 m. (g = 10 m/s^2)|10000 J|40000 J|20100 J|20000 J|3|P.E. = 40 x 10 x 50 = 20000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 1 m. (g = 10 m/s^2)|1000 J|600 J|500 J|250 J|2|P.E. = 50 x 10 x 1 = 500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 2 m. (g = 10 m/s^2)|1100 J|500 J|1000 J|2000 J|2|P.E. = 50 x 10 x 2 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 3 m. (g = 10 m/s^2)|750 J|3000 J|1600 J|1500 J|3|P.E. = 50 x 10 x 3 = 1500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 4 m. (g = 10 m/s^2)|4000 J|2000 J|2100 J|1000 J|1|P.E. = 50 x 10 x 4 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 5 m. (g = 10 m/s^2)|1250 J|5000 J|2500 J|2600 J|2|P.E. = 50 x 10 x 5 = 2500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 6 m. (g = 10 m/s^2)|3100 J|3000 J|1500 J|6000 J|1|P.E. = 50 x 10 x 6 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 8 m. (g = 10 m/s^2)|8000 J|4000 J|4100 J|2000 J|1|P.E. = 50 x 10 x 8 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 10 m. (g = 10 m/s^2)|10000 J|5100 J|2500 J|5000 J|3|P.E. = 50 x 10 x 10 = 5000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 12 m. (g = 10 m/s^2)|6000 J|3000 J|12000 J|6100 J|0|P.E. = 50 x 10 x 12 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 15 m. (g = 10 m/s^2)|7600 J|3750 J|7500 J|15000 J|2|P.E. = 50 x 10 x 15 = 7500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 20 m. (g = 10 m/s^2)|10100 J|10000 J|5000 J|20000 J|1|P.E. = 50 x 10 x 20 = 10000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 25 m. (g = 10 m/s^2)|12500 J|12600 J|25000 J|6250 J|0|P.E. = 50 x 10 x 25 = 12500 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 30 m. (g = 10 m/s^2)|15000 J|15100 J|7500 J|30000 J|0|P.E. = 50 x 10 x 30 = 15000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 50 kg body at a height of 50 m. (g = 10 m/s^2)|12500 J|25000 J|50000 J|25100 J|1|P.E. = 50 x 10 x 50 = 25000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 1 m. (g = 10 m/s^2)|600 J|700 J|300 J|1200 J|0|P.E. = 60 x 10 x 1 = 600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 2 m. (g = 10 m/s^2)|1300 J|2400 J|1200 J|600 J|2|P.E. = 60 x 10 x 2 = 1200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 3 m. (g = 10 m/s^2)|1800 J|1900 J|900 J|3600 J|0|P.E. = 60 x 10 x 3 = 1800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 4 m. (g = 10 m/s^2)|4800 J|2400 J|2500 J|1200 J|1|P.E. = 60 x 10 x 4 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 5 m. (g = 10 m/s^2)|6000 J|1500 J|3100 J|3000 J|3|P.E. = 60 x 10 x 5 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 6 m. (g = 10 m/s^2)|3700 J|3600 J|1800 J|7200 J|1|P.E. = 60 x 10 x 6 = 3600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 8 m. (g = 10 m/s^2)|9600 J|4900 J|2400 J|4800 J|3|P.E. = 60 x 10 x 8 = 4800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 10 m. (g = 10 m/s^2)|6000 J|3000 J|12000 J|6100 J|0|P.E. = 60 x 10 x 10 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 12 m. (g = 10 m/s^2)|7200 J|7300 J|3600 J|14400 J|0|P.E. = 60 x 10 x 12 = 7200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 15 m. (g = 10 m/s^2)|4500 J|9100 J|9000 J|18000 J|2|P.E. = 60 x 10 x 15 = 9000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 20 m. (g = 10 m/s^2)|12100 J|6000 J|24000 J|12000 J|3|P.E. = 60 x 10 x 20 = 12000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 25 m. (g = 10 m/s^2)|15000 J|30000 J|7500 J|15100 J|0|P.E. = 60 x 10 x 25 = 15000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 30 m. (g = 10 m/s^2)|18000 J|18100 J|36000 J|9000 J|0|P.E. = 60 x 10 x 30 = 18000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 60 kg body at a height of 50 m. (g = 10 m/s^2)|15000 J|30000 J|60000 J|30100 J|1|P.E. = 60 x 10 x 50 = 30000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 1 m. (g = 10 m/s^2)|800 J|400 J|900 J|1600 J|0|P.E. = 80 x 10 x 1 = 800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 2 m. (g = 10 m/s^2)|1600 J|800 J|3200 J|1700 J|0|P.E. = 80 x 10 x 2 = 1600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 3 m. (g = 10 m/s^2)|2500 J|1200 J|2400 J|4800 J|2|P.E. = 80 x 10 x 3 = 2400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 4 m. (g = 10 m/s^2)|3300 J|6400 J|3200 J|1600 J|2|P.E. = 80 x 10 x 4 = 3200 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 5 m. (g = 10 m/s^2)|4000 J|4100 J|2000 J|8000 J|0|P.E. = 80 x 10 x 5 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 6 m. (g = 10 m/s^2)|4800 J|2400 J|4900 J|9600 J|0|P.E. = 80 x 10 x 6 = 4800 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 8 m. (g = 10 m/s^2)|3200 J|6500 J|6400 J|12800 J|2|P.E. = 80 x 10 x 8 = 6400 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 10 m. (g = 10 m/s^2)|8100 J|16000 J|4000 J|8000 J|3|P.E. = 80 x 10 x 10 = 8000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 12 m. (g = 10 m/s^2)|19200 J|9600 J|4800 J|9700 J|1|P.E. = 80 x 10 x 12 = 9600 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 15 m. (g = 10 m/s^2)|6000 J|24000 J|12100 J|12000 J|3|P.E. = 80 x 10 x 15 = 12000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 20 m. (g = 10 m/s^2)|16100 J|32000 J|8000 J|16000 J|3|P.E. = 80 x 10 x 20 = 16000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 25 m. (g = 10 m/s^2)|10000 J|20100 J|40000 J|20000 J|3|P.E. = 80 x 10 x 25 = 20000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 30 m. (g = 10 m/s^2)|48000 J|24100 J|24000 J|12000 J|2|P.E. = 80 x 10 x 30 = 24000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 80 kg body at a height of 50 m. (g = 10 m/s^2)|20000 J|80000 J|40100 J|40000 J|3|P.E. = 80 x 10 x 50 = 40000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 1 m. (g = 10 m/s^2)|1100 J|2000 J|500 J|1000 J|3|P.E. = 100 x 10 x 1 = 1000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 2 m. (g = 10 m/s^2)|2000 J|4000 J|1000 J|2100 J|0|P.E. = 100 x 10 x 2 = 2000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 3 m. (g = 10 m/s^2)|6000 J|3100 J|3000 J|1500 J|2|P.E. = 100 x 10 x 3 = 3000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 4 m. (g = 10 m/s^2)|4100 J|8000 J|4000 J|2000 J|2|P.E. = 100 x 10 x 4 = 4000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 5 m. (g = 10 m/s^2)|2500 J|10000 J|5000 J|5100 J|2|P.E. = 100 x 10 x 5 = 5000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 6 m. (g = 10 m/s^2)|6100 J|12000 J|6000 J|3000 J|2|P.E. = 100 x 10 x 6 = 6000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 8 m. (g = 10 m/s^2)|4000 J|8100 J|8000 J|16000 J|2|P.E. = 100 x 10 x 8 = 8000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 10 m. (g = 10 m/s^2)|5000 J|10000 J|20000 J|10100 J|1|P.E. = 100 x 10 x 10 = 10000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 12 m. (g = 10 m/s^2)|24000 J|12000 J|12100 J|6000 J|1|P.E. = 100 x 10 x 12 = 12000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 15 m. (g = 10 m/s^2)|30000 J|15100 J|15000 J|7500 J|2|P.E. = 100 x 10 x 15 = 15000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 20 m. (g = 10 m/s^2)|20000 J|20100 J|40000 J|10000 J|0|P.E. = 100 x 10 x 20 = 20000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 25 m. (g = 10 m/s^2)|25000 J|12500 J|25100 J|50000 J|0|P.E. = 100 x 10 x 25 = 25000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 30 m. (g = 10 m/s^2)|30000 J|15000 J|60000 J|30100 J|0|P.E. = 100 x 10 x 30 = 30000 J.
+Class 9 Physics|Work and Energy|Potential Energy|Calculate the potential energy of a 100 kg body at a height of 50 m. (g = 10 m/s^2)|50000 J|50100 J|100000 J|25000 J|0|P.E. = 100 x 10 x 50 = 50000 J.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 1 s.|60 W|50 W|100 W|25 W|1|P = 50 / 1 = 50 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 2 s.|25 W|50 W|12.5 W|35 W|0|P = 50 / 2 = 25 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 3 s.|26.67 W|16.67 W|33.33 W|8.33 W|1|P = 50 / 3 = 16.67 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 4 s.|22.5 W|6.25 W|25 W|12.5 W|3|P = 50 / 4 = 12.5 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 6 s.|8.33 W|16.67 W|4.17 W|18.33 W|0|P = 50 / 6 = 8.33 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 8 s.|3.12 W|12.5 W|6.25 W|16.25 W|2|P = 50 / 8 = 6.25 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 10 s.|15 W|5 W|10 W|2.5 W|1|P = 50 / 10 = 5 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 12 s.|8.33 W|2.08 W|4.17 W|14.17 W|2|P = 50 / 12 = 4.17 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 15 s.|3.33 W|1.67 W|6.67 W|13.33 W|0|P = 50 / 15 = 3.33 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 20 s.|12.5 W|2.5 W|1.25 W|5 W|1|P = 50 / 20 = 2.5 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 25 s.|2 W|4 W|12 W|1 W|0|P = 50 / 25 = 2 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 30 s.|11.67 W|1.67 W|0.83 W|3.33 W|1|P = 50 / 30 = 1.67 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 50 s.|1 W|2 W|11 W|0.5 W|0|P = 50 / 50 = 1 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 50 J of work in 60 s.|0.42 W|1.67 W|0.83 W|10.83 W|2|P = 50 / 60 = 0.83 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 1 s.|50 W|110 W|100 W|200 W|2|P = 100 / 1 = 100 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 2 s.|60 W|25 W|50 W|100 W|2|P = 100 / 2 = 50 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 3 s.|16.67 W|43.33 W|33.33 W|66.67 W|2|P = 100 / 3 = 33.33 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 4 s.|35 W|12.5 W|25 W|50 W|2|P = 100 / 4 = 25 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 5 s.|20 W|10 W|40 W|30 W|0|P = 100 / 5 = 20 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 6 s.|8.33 W|33.33 W|16.67 W|26.67 W|2|P = 100 / 6 = 16.67 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 8 s.|22.5 W|25 W|6.25 W|12.5 W|3|P = 100 / 8 = 12.5 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 12 s.|4.17 W|16.67 W|18.33 W|8.33 W|3|P = 100 / 12 = 8.33 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 15 s.|6.67 W|3.33 W|16.67 W|13.33 W|0|P = 100 / 15 = 6.67 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 20 s.|2.5 W|10 W|15 W|5 W|3|P = 100 / 20 = 5 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 25 s.|14 W|4 W|8 W|2 W|1|P = 100 / 25 = 4 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 30 s.|1.67 W|6.67 W|3.33 W|13.33 W|2|P = 100 / 30 = 3.33 W.
+Class 9 Physics|Work and Energy|Power|Find the power of a machine that does 100 J of work in 50 s.|2 W|1 W|12 W|4 W|0|P = 100 / 50 = 2 W.
