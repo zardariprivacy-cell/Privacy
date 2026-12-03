@@ -18,38 +18,66 @@
   },
   {
    "name": "bio9_ch1.txt",
-   "version": 1,
-   "sha256": "7a671c1fe3f5b6cd5a36196104a3089f2cd6dffbcb45b168ce9812fd7a093919",
+   "version": 2,
+   "sha256": "d0c2fae13c0626f3817447302d6744d3889362171df6781fd5710327d79c71f3",
    "url": "bio9_ch1.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "bio9_ch2.txt",
-   "version": 1,
-   "sha256": "7b2cfe3815697782481ce8a445b372c38054d6eeb80a04f58c9599f8656fc6b9",
+   "version": 2,
+   "sha256": "ac1f10949a4437c8f449ea61361a3bd535ad32a9ec2cdc180bcec009f6f086b1",
    "url": "bio9_ch2.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "bio9_ch3.txt",
-   "version": 1,
-   "sha256": "1e6234f245d85cdc25d8ccb303e94ff1fa6874de6240b4b7290b995106c1339b",
+   "version": 2,
+   "sha256": "8d97d83871b11d882de29b6d74cb653f732476cd7a00a9ca9dd9e7bcafe91344",
    "url": "bio9_ch3.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "bio9_ch4.txt",
-   "version": 1,
-   "sha256": "9b1142269d35155e89a6268985f48a3c334a9f7aada334e9899cbc99f3cfc083",
+   "version": 2,
+   "sha256": "c08dd96d93db0faf1dfede1aa7a182beef54dd397da01f1d00fd1eed2780d011",
    "url": "bio9_ch4.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "bio9_ch5.txt",
-   "version": 1,
-   "sha256": "d92e2e88921f29c6fea5f0e7c3a9f1f977c09b1c2e3fe42d4c2d2167433a2618",
+   "version": 2,
+   "sha256": "56ca70773d614e880689cd8fb78b1614522659a670c8e304ec412bdaf9a2c654",
    "url": "bio9_ch5.txt",
-   "count": 100
+   "count": 1000
+  },
+  {
+   "name": "bio9_ch6.txt",
+   "version": 1,
+   "sha256": "3d58195e1bcd82d4af00ed657502f225d04084fda89065e290a607c30606c212",
+   "url": "bio9_ch6.txt",
+   "count": 1000
+  },
+  {
+   "name": "bio9_ch7.txt",
+   "version": 1,
+   "sha256": "5b039558fd2b24405c2984c53f74008e73a5f17e6120bf9bda31f19d3a93947d",
+   "url": "bio9_ch7.txt",
+   "count": 1000
+  },
+  {
+   "name": "bio9_ch8.txt",
+   "version": 1,
+   "sha256": "d198a5ae87e95c6f9b60d15737b386a665fe284033f5c82bd610d783856183f0",
+   "url": "bio9_ch8.txt",
+   "count": 1000
+  },
+  {
+   "name": "bio9_ch9.txt",
+   "version": 1,
+   "sha256": "e3fc7d9f27ecc89348999df79c596937643789f8b881132e5f80a383fca0dad8",
+   "url": "bio9_ch9.txt",
+   "count": 1000
   },
   {
    "name": "bio9_extra.txt",
@@ -102,17 +130,59 @@
   },
   {
    "name": "chem9_ch1.txt",
-   "version": 1,
-   "sha256": "4f1f7a882d6614fbbfae3351160d5d78ef2879cb4a1e2e81c33e26de6f68d6fc",
+   "version": 2,
+   "sha256": "a03afed3085891c50872efb567a528c3949fb568f4fb3382da7089ff5c96ae0b",
    "url": "chem9_ch1.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "chem9_ch2.txt",
-   "version": 1,
-   "sha256": "faa371d647343967e7e5e9f0ad4cbecdbe6d796387ee8008af7712f1ca831326",
+   "version": 2,
+   "sha256": "192a2fe6be381c3436de907203a181c4eb2c4b93445608eeae5b86d798882c46",
    "url": "chem9_ch2.txt",
-   "count": 100
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch3.txt",
+   "version": 1,
+   "sha256": "d99dce756d2b03035f0028bde1c05a50ee600cd9024e10a8660cc5087842fbdf",
+   "url": "chem9_ch3.txt",
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch4.txt",
+   "version": 1,
+   "sha256": "15d3efe47b759b3cfc59e4ae965dbb8351aa6b8deb066ca8737346720d381f74",
+   "url": "chem9_ch4.txt",
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch5.txt",
+   "version": 1,
+   "sha256": "3b8d339c0d8d38c6b4a7fe5c4aa13ff30758e0251cd166ff28a10ddebc7a91ad",
+   "url": "chem9_ch5.txt",
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch6.txt",
+   "version": 1,
+   "sha256": "55387eee456ceb02562ceb0ae6247526f0ae5b4fb9a8de0c09d8eb124d882853",
+   "url": "chem9_ch6.txt",
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch7.txt",
+   "version": 1,
+   "sha256": "40ff0f6d3431913c78118bd080ec6bfa1b20ce2972c212444a7d11ad40ceeafb",
+   "url": "chem9_ch7.txt",
+   "count": 1000
+  },
+  {
+   "name": "chem9_ch8.txt",
+   "version": 1,
+   "sha256": "138534296f30d0323b6502d0c44cfa35530bc928c0b6e79ed08ddff39b5d219b",
+   "url": "chem9_ch8.txt",
+   "count": 1000
   },
   {
    "name": "chem9_extra.txt",
@@ -130,10 +200,73 @@
   },
   {
    "name": "eng9_ch1.txt",
-   "version": 1,
-   "sha256": "6d438802aa7df0c2c4450ffa15a59b11e6226c47811bc125cfe70a52e008f34e",
+   "version": 2,
+   "sha256": "589885b6083ee79828408b1220e10c8c30ca31aa0af76f301f37c2ee92880b88",
    "url": "eng9_ch1.txt",
-   "count": 100
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch10.txt",
+   "version": 1,
+   "sha256": "659d446403ecfe98366c55f44254aff94bdbec13f6ccb06308159b26a7b76b5d",
+   "url": "eng9_ch10.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch2.txt",
+   "version": 1,
+   "sha256": "4bbafac1c7beff05c905162336381f96618d5fd6a56b6837e12c7a9ece590026",
+   "url": "eng9_ch2.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch3.txt",
+   "version": 1,
+   "sha256": "ffdec42ab8698a727cc2f28e77ef14e0e35324f0bcee90dedcca5ca93f87438e",
+   "url": "eng9_ch3.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch4.txt",
+   "version": 1,
+   "sha256": "e73f160658f82d344d323a74af9dcabd606d553c6e0fe39ad97baad789cd352e",
+   "url": "eng9_ch4.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch5.txt",
+   "version": 1,
+   "sha256": "eea8b91b6baa36af90db1ab377c7e8d2786d5bf8fd803fab9510ee95506cc6cc",
+   "url": "eng9_ch5.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch6.txt",
+   "version": 1,
+   "sha256": "d37d91dceb3386f41ad35243546bbc9fbf628f14f2913693b2e69370f1f238fd",
+   "url": "eng9_ch6.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch7.txt",
+   "version": 1,
+   "sha256": "d52649550ef13f0ea3c44667379cb66bb1a6a87a0317c03d3ba63f9e7500cdb5",
+   "url": "eng9_ch7.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch8.txt",
+   "version": 1,
+   "sha256": "65c48ba73d128b92c9040b2c575d43381c4a6206271385c7e966afbb522801eb",
+   "url": "eng9_ch8.txt",
+   "count": 1000
+  },
+  {
+   "name": "eng9_ch9.txt",
+   "version": 1,
+   "sha256": "a4292c972836b4802602aa1f7db289e7637abcb5159e4cc77e275421618421d1",
+   "url": "eng9_ch9.txt",
+   "count": 1000
   },
   {
    "name": "eng9_extra2.txt",
@@ -389,17 +522,66 @@
   },
   {
    "name": "phy9_ch1.txt",
-   "version": 1,
-   "sha256": "13721f427c81f4afe432c0cf72c90cc310f501aacc554d037e97fa1e53359d12",
+   "version": 2,
+   "sha256": "8add243fb5b146941307861fc6263ab296438c4889ee743e4941ae3a0072d150",
    "url": "phy9_ch1.txt",
-   "count": 100
+   "count": 1000
   },
   {
    "name": "phy9_ch2.txt",
-   "version": 1,
-   "sha256": "e2b4d022ed4e8257024223a51e61c3bb88cae264b763f39c0b68a4bc1e3f45a6",
+   "version": 2,
+   "sha256": "6c87ea2f5a09db224e842ab05c0fef25e963a954468807d0f6442d0e599a568b",
    "url": "phy9_ch2.txt",
-   "count": 100
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch3.txt",
+   "version": 1,
+   "sha256": "306ee38a62eb2580a54513d8c04bd11bf50f6320a8b80e7bfd98b4404487101d",
+   "url": "phy9_ch3.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch4.txt",
+   "version": 1,
+   "sha256": "0ee5683b493c9066dbc1be210801a687e1c650baf9efbf06e3ae90378ee011a3",
+   "url": "phy9_ch4.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch5.txt",
+   "version": 1,
+   "sha256": "00ebf3887f51411505376f183ca9eac0609effd15589d7267df96d1801c7e7d0",
+   "url": "phy9_ch5.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch6.txt",
+   "version": 1,
+   "sha256": "313fe087ce78c5095cc2372a7b8996d1ab14b82cd95a1428dc79454e22ff6ad6",
+   "url": "phy9_ch6.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch7.txt",
+   "version": 1,
+   "sha256": "0313616d1fbba2579df063fd0178499e6f802953db57a4d463f1dfa18fd0f378",
+   "url": "phy9_ch7.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch8.txt",
+   "version": 1,
+   "sha256": "a2d511f9f86419ba3aa2bd7364bb25027a5cc032c27538b4e7ddd17550b70901",
+   "url": "phy9_ch8.txt",
+   "count": 1000
+  },
+  {
+   "name": "phy9_ch9.txt",
+   "version": 1,
+   "sha256": "04cfbceddb0d03d182efcb012a2e5a31c3fc984bc5feb94cd18ea6fd9fdd00cb",
+   "url": "phy9_ch9.txt",
+   "count": 1000
   },
   {
    "name": "phy9_extra.txt",
