@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1067,9 +1067,9 @@
    ],
    "who": "IST Islamabad ke students — primarily freshmen BS students; senior students bhi special circumstances (guardian ki death, job loss waghera) mein consider ho sakte hain",
    "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount IST notice mein nahi bataya gaya)",
-   "deadline": "2 December 2026 (Student Login Portal se apply karein)",
+   "deadline": "2 December 2026 (band ho chuki hai — agli cycle ka elaan nahi hua)",
    "deadlineDate": "2026-12-02",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://www.ist.edu.pk/research",
    "added": "2026-11-28"
   },
@@ -1226,6 +1226,51 @@
    "status": "Closed",
    "url": "https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSD-BESCD_eng.asp?wbdisable=false",
    "added": "2026-12-01"
+  },
+  {
+   "name": "American University Emerging Global Leader Scholarship (USA)",
+   "scope": "International",
+   "country": "United States",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "International secondary-school students (US citizens / permanent residents eligible nahi) — June 2027 tak secondary school se graduate hon; leadership, volunteerism aur community service ka record; English test (TOEFL/IELTS/Duolingo waghera) zaroori; pehle Common Application, phir EGLS application dono 15 January 2027 tak",
+   "coverage": "Full — full tuition + room & board (sirf 2 full awards, 4 saal renewable); is ke ilawa AU EGL Partial Scholarships bhi hain (US $40,000/year tak); health insurance, books aur airfare khud uthane hote hain (taqreeban US $4,000/year)",
+   "deadline": "15 January 2027 (Common Application + EGLS application dono is date tak)",
+   "deadlineDate": "2027-01-15",
+   "status": "Open now",
+   "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Reach Oxford Scholarship (UK)",
+   "scope": "International",
+   "country": "United Kingdom",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "OECD DAC list ke low-income countries ke nationals (Pakistan shamil hai) — sirf woh students jo Oxford se admission offer le chuke hon (UCAS deadline 15 October 2026 guzar gayi, is liye sirf 2027-entry offer-holders apply kar sakte hain); highest academic ability + financial need + social commitment zaroori",
+   "coverage": "Full — course fees + living grant + aik return airfare har saal (3 ya 4 saal, course par munhasir); sirf 2-3 awards har saal",
+   "deadline": "26 January 2027 (12 noon UK time — scholarship form January 2027 mein khulega)",
+   "deadlineDate": "2027-01-26",
+   "status": "Opening soon",
+   "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "NUS Master of Economics Scholarship (Singapore)",
+   "scope": "International",
+   "country": "Singapore",
+   "levels": [
+    "Master"
+   ],
+   "who": "NUS Master of Economics (coursework) programme mein August 2027 intake ke liye admitted students — academic excellence aur leadership potential; alag scholarship form nahi, admission application se hi automatic consideration hoti hai (3 awards non-ASEAN international applicants ke liye reserved hain)",
+   "coverage": "Full tuition fee waiver + SGD 6,000 per semester stipend (2 semesters); kul 9 merit scholarships",
+   "deadline": "15 January 2027 (August 2027 intake — application window 1 July 2026 se 15 January 2027)",
+   "deadlineDate": "2027-01-15",
+   "status": "Open now",
+   "url": "https://nusgs.nus.edu.sg/scholarships/memaster-of-economics-scholarship",
+   "added": "2026-12-03"
   }
  ]
 }
