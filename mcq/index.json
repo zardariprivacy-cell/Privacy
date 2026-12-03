@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-17",
+ "generated": "2026-12-03",
  "packs": [
   {
    "name": "bio10_ch1.txt",
@@ -190,6 +190,125 @@
    "sha256": "f7212be27093c29978192a8fa0b36092d07ee91e9aac7dc89e3db9db707bc4d9",
    "url": "math9.txt",
    "count": 230
+  },
+  {
+   "name": "math9_ch1.txt",
+   "version": 1,
+   "sha256": "9def945edf3ff3ed06fed55929822aa38da7c23219072591a45ef81e6c37d571",
+   "url": "math9_ch1.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch10.txt",
+   "version": 1,
+   "sha256": "5a2f48509bd0ec45d7bba51bc0709e44825a672895f19196f3ed4162ff6051d8",
+   "url": "math9_ch10.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch11.txt",
+   "version": 1,
+   "sha256": "64f90da9da1e5bac0b80c813eab49470e92a914e2f804d49bf2b521dce47c181",
+   "url": "math9_ch11.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch12.txt",
+   "version": 1,
+   "sha256": "280ffe3c299d57c43073544ad76de5026186c76dca291a7bfbbc418760c64ade",
+   "url": "math9_ch12.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch13.txt",
+   "version": 1,
+   "sha256": "fdf602ee841beb94046a96f039c1755be1c897ba5bd1fd163afae73c3d9f2cdd",
+   "url": "math9_ch13.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch14.txt",
+   "version": 1,
+   "sha256": "3686dc20f962fcc22f945e6c7b8e0dc70eb5daa7c8d74e41e1a7eb51e2cdeb2d",
+   "url": "math9_ch14.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch15.txt",
+   "version": 1,
+   "sha256": "5fe9616496eb81950d29571dd09e345d965753dd8b2a33bba8175849703a5f11",
+   "url": "math9_ch15.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch16.txt",
+   "version": 1,
+   "sha256": "7bd10f836f3d43362502471f8cf08677442997fdcd0716bb7191a8368c84d77d",
+   "url": "math9_ch16.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch17.txt",
+   "version": 1,
+   "sha256": "249ad65447c679e471a59ba14e95f16fae104a68de5ebcae7b96365c5645f30e",
+   "url": "math9_ch17.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch2.txt",
+   "version": 1,
+   "sha256": "f242c6c4ded6e07ff5835cf10d7c8dc07a806f89f73ef3cddf7f98b023aa4fe1",
+   "url": "math9_ch2.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch3.txt",
+   "version": 1,
+   "sha256": "3adcf860b38a4ccb4886a4f95b518f4cde1e9bb7b1e85b3bc3b3eee5a55bd6eb",
+   "url": "math9_ch3.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch4.txt",
+   "version": 1,
+   "sha256": "5e21b5ed1248453260123d5d7d222b884f10a3ff22313b0b5ccb293ab6533bb4",
+   "url": "math9_ch4.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch5.txt",
+   "version": 1,
+   "sha256": "c05fcf8d4d5799c6029f155c28759cd4914da4d4772cc569f01333dc36a6a75c",
+   "url": "math9_ch5.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch6.txt",
+   "version": 1,
+   "sha256": "4de63a7940a16954e500f9f524846bbf04b609af47a8251695d1fe651c46a85f",
+   "url": "math9_ch6.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch7.txt",
+   "version": 1,
+   "sha256": "5ec13d43eb0858d0d99ec347436a0f57eea1be5db8eff20cac89b6af2a7ae0d5",
+   "url": "math9_ch7.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch8.txt",
+   "version": 1,
+   "sha256": "240d24c0e2bdc1e6204729defd4535dcdc22ad82df61948f45b603d20b7353bc",
+   "url": "math9_ch8.txt",
+   "count": 1000
+  },
+  {
+   "name": "math9_ch9.txt",
+   "version": 1,
+   "sha256": "1f5e5a48c57ca77722f01374342fc5d3b6781ce4891e4e4575d844300b3e977a",
+   "url": "math9_ch9.txt",
+   "count": 1000
   },
   {
    "name": "pak_computer.txt",

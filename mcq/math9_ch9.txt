@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 1) and (6, 4)?|6|7|4|5|3|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (5, 12)?|15|14|12|13|3|Distance = sqrt(5 squared + 12 squared) = sqrt(169) = 13.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (6, 5)?|sqrt(8)|sqrt(34)|8|sqrt(16)|1|Distance = sqrt(5 squared + 3 squared) = sqrt(34).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (3, 9) in the ratio 1:2. What is the point?|(3, 9)|(1, 4)|(2, 3)|(1, 3)|3|Section formula gives (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 1), (1, 4) and (1, 7)?|(6, 12)|(3, 4)|(2, 4)|(2, 5)|2|Centroid = ((4+1+1)/3, (1+4+7)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 4)?|13|16|14|15|2|Area = 1/2 x base x height = 1/2 x 7 x 4 = 14.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Collinear points|Three points are collinear if what is true?|The area of the triangle formed by them is zero|Their midpoint is the origin|The distance between them is zero|Their slopes are different|0|Collinear points lie on one straight line, so the triangle they form has zero area.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (2, 6)?|1/2|-2|5/2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|In the Cartesian plane, in which quadrant is the point (-3, -4)?|Third quadrant|Second quadrant|First quadrant|Fourth quadrant|0|The signs of the coordinates place (-3, -4) in the third quadrant.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 1) lie?|At the origin|In the first quadrant|On the x-axis|On the y-axis|3|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (8, 0) lie?|In the second quadrant|On the y-axis|On the x-axis|At the origin|2|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance of the point (6, 8) from the origin?|10|9|12|11|0|Distance from origin = sqrt(6 squared + 8 squared) = 10.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of a line segment divides it in what ratio?|2:1|1:2|1:1|1:3|2|The midpoint is equidistant from the ends, so it divides the segment in ratio 1:1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (7, 7)?|4|5|7|6|1|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (3, 4)?|7|4|5|6|2|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (4, 7)?|8|sqrt(34)|sqrt(16)|sqrt(8)|1|Distance = sqrt(3 squared + 5 squared) = sqrt(34).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 2) and (4, 6)?|(4, 4)|(8, 8)|(5, 4)|(0, 4)|0|Midpoint = ((4+4)/2, (2+6)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (7, 4) and (3, 6) has x-coordinate what?|4|6|7|5|3|x-coordinate of midpoint = (7 + 3)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (9, 9) in the ratio 1:2. What is the point?|(4, 4)|(3, 3)|(4, 3)|(9, 9)|1|Section formula gives (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (6, 0) and (0, 6)?|(6, 6)|(2, 2)|(3, 2)|(2, 3)|1|Centroid = ((0+6+0)/3, (0+0+6)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 4)?|5|7|8|6|3|Area = 1/2 x base x height = 1/2 x 3 x 4 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (3, 1)?|1|1/2|2|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 4) lie?|In the first quadrant|At the origin|On the y-axis|On the x-axis|2|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (6, 0) lie?|At the origin|On the y-axis|In the second quadrant|On the x-axis|3|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance of the point (3, 4) from the origin?|6|4|7|5|3|Distance from origin = sqrt(3 squared + 4 squared) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 2) and (8, 2)?|7|6|5|8|1|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (3, 6)?|sqrt(6)|6|sqrt(12)|sqrt(20)|3|Distance = sqrt(2 squared + 4 squared) = sqrt(20).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (8, 4) and (2, 6) has x-coordinate what?|4|7|6|5|3|x-coordinate of midpoint = (8 + 2)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 7)?|53/2|47/2|51/2|49/2|3|Area = 1/2 x base x height = 1/2 x 7 x 7 = 49/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (4, 3)?|-1/3|3|2/3|1/3|3|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (1, 0) lie?|On the x-axis|On the y-axis|In the second quadrant|At the origin|0|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance of the point (5, 12) from the origin?|15|14|12|13|3|Distance from origin = sqrt(5 squared + 12 squared) = 13.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (2, 7)?|sqrt(26)|sqrt(24)|sqrt(6)|6|0|Distance = sqrt(1 squared + 5 squared) = sqrt(26).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (4, 4) and (6, 6) has x-coordinate what?|6|5|7|4|1|x-coordinate of midpoint = (4 + 6)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 2), (5, 0) and (2, 7)?|(5, 3)|(4, 4)|(12, 9)|(4, 3)|3|Centroid = ((5+5+2)/3, (2+0+7)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 2)?|3|5|6|4|3|Area = 1/2 x base x height = 1/2 x 4 x 2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (6, 10)?|-5/3|3/5|5/3|2|2|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 2) lie?|In the first quadrant|On the x-axis|At the origin|On the y-axis|3|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (2, 0) lie?|On the x-axis|On the y-axis|In the second quadrant|At the origin|0|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (4, 3)?|4|sqrt(4)|sqrt(10)|sqrt(8)|2|Distance = sqrt(3 squared + 1 squared) = sqrt(10).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 5)?|6|4|7|5|3|Area = 1/2 x base x height = 1/2 x 2 x 5 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (5, 3)?|1|2/3|3/2|-2/3|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (3, 2)?|1|2|3|4|1|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (5, 4)?|6|sqrt(6)|sqrt(12)|sqrt(20)|3|Distance = sqrt(4 squared + 2 squared) = sqrt(20).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (3, 4) and (3, 6) has x-coordinate what?|3|5|2|4|0|x-coordinate of midpoint = (3 + 3)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (3, 3) and (5, 0)?|(9, 6)|(3, 3)|(4, 2)|(3, 2)|3|Centroid = ((1+3+5)/3, (3+3+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 4)?|12|11|13|14|0|Area = 1/2 x base x height = 1/2 x 6 x 4 = 12.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (4, 7)?|1/5|5|6|-5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 9) lie?|On the y-axis|At the origin|On the x-axis|In the first quadrant|0|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (4, 0) lie?|On the x-axis|At the origin|In the second quadrant|On the y-axis|0|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 8) and (6, 2)?|(6, -6)|(3, 5)|(4, 5)|(6, 10)|1|Midpoint = ((0+6)/2, (8+2)/2) = (3, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (3, 4) and (5, 6) has x-coordinate what?|4|6|3|5|0|x-coordinate of midpoint = (3 + 5)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 9)?|49/2|43/2|45/2|47/2|2|Area = 1/2 x base x height = 1/2 x 5 x 9 = 45/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (5, 5)?|3/4|-3/4|4/3|1|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (6, 8)?|10|12|9|11|0|Distance = sqrt(6 squared + 8 squared) = sqrt(100) = 10.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (8, 6)?|4|-1/4|1/2|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (9, 0) lie?|On the x-axis|In the second quadrant|At the origin|On the y-axis|0|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (6, 4)?|sqrt(7)|sqrt(21)|sqrt(29)|7|2|Distance = sqrt(5 squared + 2 squared) = sqrt(29).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (9, 6) in the ratio 1:2. What is the point?|(4, 3)|(4, 2)|(9, 6)|(3, 2)|3|Section formula gives (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (1, 3) and (0, 3)?|(1, 3)|(1, 4)|(2, 3)|(3, 9)|0|Centroid = ((2+1+0)/3, (3+3+3)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 3)?|23/2|19/2|21/2|25/2|2|Area = 1/2 x base x height = 1/2 x 7 x 3 = 21/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (5, 5)?|2|1/2|-1/2|3/4|1|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (8, 15)?|19|16|17|18|2|Distance = sqrt(8 squared + 15 squared) = sqrt(289) = 17.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 2) and (2, 0)?|(4, 1)|(5, 1)|(8, 2)|(-4, -2)|0|Midpoint = ((6+2)/2, (2+0)/2) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (1, 4) and (3, 6) has x-coordinate what?|3|1|2|4|2|x-coordinate of midpoint = (1 + 3)/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (3, 6) in the ratio 1:2. What is the point?|(2, 2)|(1, 3)|(3, 6)|(1, 2)|3|Section formula gives (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 3)?|2|3|5|4|1|Area = 1/2 x base x height = 1/2 x 2 x 3 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (4, 5)?|1|4/3|3/4|-3/4|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 7) lie?|On the x-axis|At the origin|In the first quadrant|On the y-axis|3|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (3, 0) lie?|On the y-axis|On the x-axis|At the origin|In the second quadrant|1|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 5)?|14|15|16|17|1|Area = 1/2 x base x height = 1/2 x 6 x 5 = 15.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (2, 8)?|2/5|3|5/2|-5/2|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 6) lie?|On the x-axis|In the first quadrant|On the y-axis|At the origin|2|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 3)?|8|10|11|9|3|Area = 1/2 x base x height = 1/2 x 6 x 3 = 9.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 8) lie?|In the first quadrant|On the x-axis|At the origin|On the y-axis|3|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (6, 4) and (4, 6) has x-coordinate what?|5|4|6|7|0|x-coordinate of midpoint = (6 + 4)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 8)?|17|15|16|18|2|Area = 1/2 x base x height = 1/2 x 4 x 8 = 16.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (8, 4)?|3/4|1|4/3|-3/4|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (5, 0) lie?|At the origin|On the x-axis|On the y-axis|In the second quadrant|1|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 1) and (9, 4)?|6|7|5|4|2|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (4, 4) and (8, 6) has x-coordinate what?|7|6|5|8|1|x-coordinate of midpoint = (4 + 8)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (2, 6) and (6, 0)?|(4, 2)|(3, 3)|(9, 6)|(3, 2)|3|Centroid = ((1+2+6)/3, (0+6+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 9)?|67/2|61/2|65/2|63/2|3|Area = 1/2 x base x height = 1/2 x 7 x 9 = 63/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (8, 4)?|3/4|-1/2|1/2|2|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 3) and (4, 3)?|1|3|2|0|0|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (2, 6)?|5|sqrt(5)|sqrt(17)|sqrt(15)|2|Distance = sqrt(1 squared + 4 squared) = sqrt(17).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (7, 4) and (7, 6) has x-coordinate what?|8|6|7|9|2|x-coordinate of midpoint = (7 + 7)/2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 1), (5, 6) and (3, 5)?|(3, 5)|(4, 4)|(3, 4)|(9, 12)|2|Centroid = ((1+5+3)/3, (1+6+5)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 4)?|5|3|4|6|2|Area = 1/2 x base x height = 1/2 x 2 x 4 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (5, 3)?|1/2|4|-1/4|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (6, 9) in the ratio 1:2. What is the point?|(6, 9)|(3, 4)|(2, 3)|(3, 3)|2|Section formula gives (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (4, 1)?|1/4|1/2|-1/4|4|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 2) and (6, 8)?|(10, 10)|(2, 6)|(5, 5)|(6, 5)|2|Midpoint = ((4+6)/2, (2+8)/2) = (5, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 5)?|23/2|29/2|25/2|27/2|2|Area = 1/2 x base x height = 1/2 x 5 x 5 = 25/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (4, 6)?|4/3|-4/3|3/4|5/3|0|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Section formula|A point divides the segment joining (0, 0) and (6, 6) in the ratio 1:2. What is the point?|(6, 6)|(2, 2)|(3, 3)|(3, 2)|1|Section formula gives (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (0, 2) and (1, 5)?|(3, 9)|(1, 4)|(1, 3)|(2, 3)|2|Centroid = ((2+0+1)/3, (2+2+5)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 8)?|37|38|35|36|3|Area = 1/2 x base x height = 1/2 x 9 x 8 = 36.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (1, 4)?|1/4|-4|5|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 5) lie?|At the origin|In the first quadrant|On the y-axis|On the x-axis|2|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (6, 4) and (2, 6) has x-coordinate what?|3|6|5|4|3|x-coordinate of midpoint = (6 + 2)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 3), (2, 3) and (7, 3)?|(5, 3)|(4, 3)|(4, 4)|(12, 9)|1|Centroid = ((3+2+7)/3, (3+3+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 2)?|4|5|2|3|3|Area = 1/2 x base x height = 1/2 x 3 x 2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (5, 8)?|3/4|-3/4|1|4/3|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 3) and (2, 7)?|(2, 5)|(4, 10)|(0, 4)|(3, 5)|0|Midpoint = ((2+2)/2, (3+7)/2) = (2, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 6)?|8|10|9|11|2|Area = 1/2 x base x height = 1/2 x 3 x 6 = 9.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (6, 10)?|-5/4|4/5|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (6, 7)?|sqrt(10)|sqrt(50)|10|sqrt(0)|1|Distance = sqrt(5 squared + 5 squared) = sqrt(50).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (1, 4) and (7, 6) has x-coordinate what?|6|5|4|3|2|x-coordinate of midpoint = (1 + 7)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 8)?|11|12|14|13|1|Area = 1/2 x base x height = 1/2 x 3 x 8 = 12.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (5, 5)?|1/2|2|3|-2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 4) and (8, 0)?|(4, -4)|(12, 4)|(6, 2)|(7, 2)|2|Midpoint = ((4+8)/2, (4+0)/2) = (6, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (4, 4) and (2, 6) has x-coordinate what?|5|2|4|3|3|x-coordinate of midpoint = (4 + 2)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 7)?|19/2|25/2|21/2|23/2|2|Area = 1/2 x base x height = 1/2 x 3 x 7 = 21/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (5, 8)?|-3/2|2/3|3/2|2|2|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (4, 2)?|1/2|2|3|-2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 5), (0, 0) and (5, 4)?|(9, 9)|(3, 4)|(4, 3)|(3, 3)|3|Centroid = ((4+0+5)/3, (5+0+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 4)?|17|16|18|15|1|Area = 1/2 x base x height = 1/2 x 8 x 4 = 16.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (4, 3)?|-1/2|1/2|3/4|2|1|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (3, 2)?|-1/3|1/3|3|2/3|1|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (5, 6)?|8|sqrt(8)|sqrt(0)|sqrt(32)|3|Distance = sqrt(4 squared + 4 squared) = sqrt(32).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (2, 6)?|6|1/5|5|-5|2|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 6)?|17|20|19|18|3|Area = 1/2 x base x height = 1/2 x 6 x 6 = 18.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 2) and (6, 2)?|6|4|3|5|1|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (3, 4)?|-4/3|3/4|4/3|5/3|2|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 2), (1, 3) and (3, 7)?|(3, 5)|(9, 12)|(4, 4)|(3, 4)|3|Centroid = ((5+1+3)/3, (2+3+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 4)?|10|7|9|8|3|Area = 1/2 x base x height = 1/2 x 4 x 4 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (3, 4)?|1/2|2|-2|3|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (6, 3)?|sqrt(24)|6|sqrt(6)|sqrt(26)|3|Distance = sqrt(5 squared + 1 squared) = sqrt(26).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (3, 4) and (7, 6) has x-coordinate what?|4|6|7|5|3|x-coordinate of midpoint = (3 + 7)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (0, 3) and (6, 7)?|(3, 4)|(9, 12)|(4, 4)|(3, 5)|0|Centroid = ((3+0+6)/3, (2+3+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 5)?|12|11|10|9|2|Area = 1/2 x base x height = 1/2 x 4 x 5 = 10.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (6, 9)?|-4/3|3/4|5/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (7, 0) lie?|On the x-axis|On the y-axis|At the origin|In the second quadrant|0|A point with y-coordinate 0 lies on the x-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (7, 4) and (5, 6) has x-coordinate what?|8|5|7|6|3|x-coordinate of midpoint = (7 + 5)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 6)?|13|14|12|11|2|Area = 1/2 x base x height = 1/2 x 4 x 6 = 12.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (2, 7)?|-3|1/3|4|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (8, 7)?|(8, 14)|(8, 0)|(5, 7)|(4, 7)|3|Midpoint = ((0+8)/2, (7+7)/2) = (4, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (4, 4) and (0, 6) has x-coordinate what?|4|3|2|1|2|x-coordinate of midpoint = (4 + 0)/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 7)?|61/2|63/2|65/2|67/2|1|Area = 1/2 x base x height = 1/2 x 9 x 7 = 63/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (5, 8)?|3|1/3|-3|4|0|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (3, 7)?|sqrt(29)|sqrt(7)|7|sqrt(21)|0|Distance = sqrt(2 squared + 5 squared) = sqrt(29).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 2)?|11|9|8|10|1|Area = 1/2 x base x height = 1/2 x 9 x 2 = 9.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (4, 4)?|1/2|4|-1/4|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (2, 4) and (4, 6) has x-coordinate what?|4|5|2|3|3|x-coordinate of midpoint = (2 + 4)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (3, 7)?|3/4|-4/3|5/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 7)?|16|13|14|15|2|Area = 1/2 x base x height = 1/2 x 4 x 7 = 14.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (7, 5)?|4/3|5/3|3/4|-4/3|0|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (7, 2)?|8|6|5|7|1|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (5, 2) and (1, 4)?|(3, 2)|(2, 3)|(2, 2)|(6, 6)|2|Centroid = ((0+5+1)/3, (0+2+4)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 9)?|31/2|29/2|27/2|25/2|2|Area = 1/2 x base x height = 1/2 x 3 x 9 = 27/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (7, 3)?|-1/3|2/3|1/3|3|2|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (2, 4) and (0, 6) has x-coordinate what?|3|2|0|1|3|x-coordinate of midpoint = (2 + 0)/2 = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 6), (3, 0) and (3, 3)?|(3, 3)|(6, 9)|(2, 4)|(2, 3)|3|Centroid = ((0+3+3)/3, (6+0+3)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 2)?|7|10|8|9|2|Area = 1/2 x base x height = 1/2 x 8 x 2 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (4, 7)?|-3/4|3/4|1|4/3|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 2), (2, 3) and (6, 4)?|(4, 4)|(12, 9)|(4, 3)|(5, 3)|2|Centroid = ((4+2+6)/3, (2+3+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 8)?|23|25|26|24|3|Area = 1/2 x base x height = 1/2 x 6 x 8 = 24.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (5, 10)?|5/2|-5/2|2/5|3|0|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (7, 6)?|3/2|2/3|-2/3|1|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (4, 5)?|sqrt(0)|sqrt(6)|6|sqrt(18)|3|Distance = sqrt(3 squared + 3 squared) = sqrt(18).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 8) and (6, 2)?|(8, 5)|(-2, -6)|(14, 10)|(7, 5)|3|Midpoint = ((8+6)/2, (8+2)/2) = (7, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (3, 5)?|1/2|2|-1/2|1|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (3, 4) and (1, 6) has x-coordinate what?|2|1|3|4|0|x-coordinate of midpoint = (3 + 1)/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (4, 9)?|3/5|-5/3|2|5/3|3|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (2, 0)?|1|4|2|3|2|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 4) and (2, 6)?|(2, 5)|(2, 2)|(2, 10)|(1, 5)|3|Midpoint = ((0+2)/2, (4+6)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 3)?|9/2|13/2|11/2|7/2|0|Area = 1/2 x base x height = 1/2 x 3 x 3 = 9/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (6, 5)?|3|-5/2|5/2|2/5|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 2), (4, 3) and (4, 4)?|(12, 9)|(5, 3)|(4, 4)|(4, 3)|3|Centroid = ((4+4+4)/3, (2+3+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (6, 8)?|3/4|4/3|1|-3/4|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (6, 4) and (1, 3)?|(9, 12)|(3, 4)|(4, 4)|(3, 5)|1|Centroid = ((2+6+1)/3, (5+4+3)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 3) and (3, 3)?|(3, 3)|(6, 6)|(4, 3)|(0, 0)|0|Midpoint = ((3+3)/2, (3+3)/2) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 8)?|30|29|28|27|2|Area = 1/2 x base x height = 1/2 x 7 x 8 = 28.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 3) and (3, 3)?|(2, 3)|(2, 0)|(3, 3)|(4, 6)|0|Midpoint = ((1+3)/2, (3+3)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (8, 4) and (0, 6) has x-coordinate what?|6|5|4|3|2|x-coordinate of midpoint = (8 + 0)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 3)?|25/2|31/2|29/2|27/2|3|Area = 1/2 x base x height = 1/2 x 9 x 3 = 27/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 0) and (7, 2)?|(5, 1)|(4, 1)|(8, 2)|(6, 2)|1|Midpoint = ((1+7)/2, (0+2)/2) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 6), (2, 1) and (6, 5)?|(12, 12)|(4, 4)|(4, 5)|(5, 4)|1|Centroid = ((4+2+6)/3, (6+1+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 7)?|30|29|28|27|2|Area = 1/2 x base x height = 1/2 x 8 x 7 = 28.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Cartesian plane|Where does the point (0, 3) lie?|On the y-axis|On the x-axis|At the origin|In the first quadrant|0|A point with x-coordinate 0 lies on the y-axis.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (3, 2) and (8, 4)?|(4, 4)|(12, 9)|(4, 3)|(5, 3)|2|Centroid = ((1+3+8)/3, (3+2+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 2)?|7|6|4|5|3|Area = 1/2 x base x height = 1/2 x 5 x 2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (5, 3)?|-1/2|2|1/2|3/4|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (5, 1) and (0, 6)?|(6, 9)|(2, 3)|(3, 3)|(2, 4)|1|Centroid = ((1+5+0)/3, (2+1+6)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 5)?|37/2|33/2|39/2|35/2|3|Area = 1/2 x base x height = 1/2 x 7 x 5 = 35/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 0) and (6, 4)?|6|7|5|4|2|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (9, 4) and (5, 6) has x-coordinate what?|7|9|8|6|0|x-coordinate of midpoint = (9 + 5)/2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (3, 3) and (3, 9)?|(9, 12)|(4, 4)|(3, 5)|(3, 4)|3|Centroid = ((3+3+3)/3, (0+3+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (4, 3)?|3|4|-3|1/3|0|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 3) and (7, 3)?|6|8|5|7|0|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (3, 3) and (0, 5)?|(2, 3)|(3, 3)|(2, 4)|(6, 9)|0|Centroid = ((3+3+0)/3, (1+3+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 7)?|22|20|21|23|2|Area = 1/2 x base x height = 1/2 x 6 x 7 = 21.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 5) and (5, 5)?|4|3|2|5|1|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (1, 2) and (1, 4)?|(2, 2)|(3, 6)|(1, 3)|(1, 2)|3|Centroid = ((1+1+1)/3, (0+2+4)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 0) and (8, 6)?|(5, 3)|(6, 6)|(6, 3)|(10, 6)|0|Midpoint = ((2+8)/2, (0+6)/2) = (5, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (3, 5)?|1/2|-2|5/2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (1, 1) and (5, 6)?|(2, 4)|(6, 9)|(2, 3)|(3, 3)|2|Centroid = ((0+1+5)/3, (2+1+6)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (2, 6)?|3|1/2|-2|2|3|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 4) and (4, 4)?|6|4|5|3|1|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (5, 0) and (1, 4)?|(3, 2)|(6, 6)|(2, 2)|(2, 3)|2|Centroid = ((0+5+1)/3, (2+0+4)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (5, 3)?|3|2|1|0|2|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 6), (0, 4) and (5, 2)?|(3, 4)|(2, 5)|(2, 4)|(6, 12)|2|Centroid = ((1+0+5)/3, (6+4+2)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 8)?|33|34|32|31|2|Area = 1/2 x base x height = 1/2 x 8 x 8 = 32.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (5, 4)?|3/2|2|-3/2|2/3|0|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (5, 0)?|7|6|5|4|2|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 5), (6, 3) and (0, 4)?|(12, 12)|(4, 5)|(4, 4)|(5, 4)|2|Centroid = ((6+6+0)/3, (5+3+4)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (2, 4) and (6, 6) has x-coordinate what?|3|4|6|5|1|x-coordinate of midpoint = (2 + 6)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (3, 4) and (3, 6)?|(3, 5)|(3, 4)|(9, 12)|(4, 4)|1|Centroid = ((3+3+3)/3, (2+4+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 6)?|14|17|15|16|2|Area = 1/2 x base x height = 1/2 x 5 x 6 = 15.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 6) and (6, 3)?|(4, 3)|(9, 9)|(3, 4)|(3, 3)|3|Centroid = ((2+1+6)/3, (0+6+3)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 5)?|43/2|45/2|49/2|47/2|1|Area = 1/2 x base x height = 1/2 x 9 x 5 = 45/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (4, 8)?|4|5|1/4|-4|0|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 5) and (0, 5)?|(0, 0)|(0, 10)|(1, 5)|(0, 5)|3|Midpoint = ((0+0)/2, (5+5)/2) = (0, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (0, 4) and (3, 7)?|(3, 12)|(1, 5)|(2, 4)|(1, 4)|3|Centroid = ((0+0+3)/3, (1+4+7)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 8)?|19|22|20|21|2|Area = 1/2 x base x height = 1/2 x 5 x 8 = 20.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (6, 2)?|1|2|1/2|-1/2|2|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 0) and (8, 4)?|5|4|6|7|0|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 0) and (6, 0)?|(6, 0)|(7, 0)|(0, 0)|(12, 0)|0|Midpoint = ((6+6)/2, (0+0)/2) = (6, 0).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 3) and (3, 3)?|2|3|4|5|1|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (5, 4) and (9, 6) has x-coordinate what?|8|6|7|9|2|x-coordinate of midpoint = (5 + 9)/2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (4, 6) and (2, 2)?|(3, 3)|(4, 3)|(9, 9)|(3, 4)|0|Centroid = ((3+4+2)/3, (1+6+2)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 9)?|9|8|11|10|0|Area = 1/2 x base x height = 1/2 x 2 x 9 = 9.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (5, 6)?|1/2|2|-1/2|1|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (6, 4) and (0, 6) has x-coordinate what?|2|5|3|4|2|x-coordinate of midpoint = (6 + 0)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (4, 1) and (2, 1)?|(3, 3)|(4, 2)|(9, 6)|(3, 2)|3|Centroid = ((3+4+2)/3, (4+1+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (3, 8)?|2|3/5|-5/3|5/3|3|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (2, 3)?|(2, -4)|(2, 5)|(1, 5)|(2, 10)|2|Midpoint = ((0+2)/2, (7+3)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (3, 2)?|1|3/2|-2/3|2/3|3|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (5, 3) and (4, 6)?|(5, 3)|(4, 3)|(4, 4)|(12, 9)|1|Centroid = ((3+5+4)/3, (0+3+6)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (2, 4)?|2|-2|1/2|3|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (0, 4) and (0, 6) has x-coordinate what?|2|1|0|-1|2|x-coordinate of midpoint = (0 + 0)/2 = 0.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (2, 3) and (1, 6)?|(3, 4)|(9, 9)|(4, 3)|(3, 3)|3|Centroid = ((6+2+1)/3, (0+3+6)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 6)?|22|21|20|23|1|Area = 1/2 x base x height = 1/2 x 7 x 6 = 21.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (4, 4)?|2|1/2|1|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 0) and (3, 0)?|2|1|3|0|1|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (2, 4) and (8, 6) has x-coordinate what?|4|6|7|5|3|x-coordinate of midpoint = (2 + 8)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (7, 2)?|1/2|3/4|-1/2|2|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 9)?|20|18|19|17|1|Area = 1/2 x base x height = 1/2 x 4 x 9 = 18.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (3, 5)?|1/4|4|-4|5|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (0, 1) and (9, 5)?|(4, 3)|(12, 6)|(5, 2)|(4, 2)|3|Centroid = ((3+0+9)/3, (0+1+5)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 3) and (11, 3)?|6|5|7|8|0|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (4, 2) and (5, 8)?|(3, 5)|(3, 4)|(9, 12)|(4, 4)|1|Centroid = ((0+4+5)/3, (2+2+8)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 3)?|17/2|13/2|15/2|19/2|2|Area = 1/2 x base x height = 1/2 x 5 x 3 = 15/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (6, 5)?|5/3|-5/3|3/5|2|0|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 3)?|11|12|13|14|1|Area = 1/2 x base x height = 1/2 x 8 x 3 = 12.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (7, 2)?|3/2|1|2/3|-2/3|2|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (0, 4) and (8, 6) has x-coordinate what?|3|4|5|6|1|x-coordinate of midpoint = (0 + 8)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (1, 3) and (9, 2)?|(5, 2)|(4, 3)|(4, 2)|(12, 6)|2|Centroid = ((2+1+9)/3, (1+3+2)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 5) and (5, 5)?|(5, 5)|(8, 10)|(4, 5)|(2, 0)|2|Midpoint = ((3+5)/2, (5+5)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (6, 6)?|5/2|1/2|-2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (6, 8)?|3/2|-5/4|5/4|4/5|2|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 1) and (5, 1)?|0|2|1|3|2|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (3, 4)?|sqrt(8)|sqrt(0)|sqrt(4)|4|0|Distance = sqrt(2 squared + 2 squared) = sqrt(8).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 5) and (5, 7)?|(12, 12)|(6, 6)|(7, 6)|(-2, 2)|1|Midpoint = ((7+5)/2, (5+7)/2) = (6, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (5, 4) and (5, 6) has x-coordinate what?|7|4|5|6|2|x-coordinate of midpoint = (5 + 5)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (3, 3)?|-2/3|2/3|3/2|1|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (9, 4) and (9, 6) has x-coordinate what?|9|8|11|10|0|x-coordinate of midpoint = (9 + 9)/2 = 9.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (3, 7)?|-2|5/2|1/2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (8, 4) and (8, 6) has x-coordinate what?|9|7|10|8|3|x-coordinate of midpoint = (8 + 8)/2 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (3, 6) and (0, 6)?|(3, 4)|(2, 5)|(2, 4)|(6, 12)|2|Centroid = ((3+3+0)/3, (0+6+6)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (3, 4)?|2|3/2|2/3|-3/2|1|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 6), (2, 3) and (2, 3)?|(2, 4)|(2, 5)|(6, 12)|(3, 4)|0|Centroid = ((2+2+2)/3, (6+3+3)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (4, 4) and (4, 6) has x-coordinate what?|6|4|5|3|1|x-coordinate of midpoint = (4 + 4)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (6, 0) and (5, 8)?|(5, 4)|(4, 4)|(12, 12)|(4, 5)|1|Centroid = ((1+6+5)/3, (4+0+8)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 7) and (5, 7)?|(4, 7)|(3, 7)|(4, 0)|(6, 14)|1|Midpoint = ((1+5)/2, (7+7)/2) = (3, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (4, 7)?|-2/3|3/2|1|2/3|3|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (0, 1) and (9, 4)?|(4, 3)|(5, 2)|(4, 2)|(12, 6)|2|Centroid = ((3+0+9)/3, (1+1+4)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (3, 5)?|6|5|-5|1/5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 6), (2, 0) and (6, 6)?|(4, 5)|(4, 4)|(5, 4)|(12, 12)|1|Centroid = ((4+2+6)/3, (6+0+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (1, 3)?|1/2|2|3|-2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 4) and (8, 0)?|(9, 2)|(16, 4)|(8, 2)|(0, -4)|2|Midpoint = ((8+8)/2, (4+0)/2) = (8, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (2, 5)?|sqrt(4)|sqrt(10)|sqrt(8)|4|1|Distance = sqrt(1 squared + 3 squared) = sqrt(10).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 1) and (6, 3)?|(14, 4)|(-2, 2)|(7, 2)|(8, 2)|2|Midpoint = ((8+6)/2, (1+3)/2) = (7, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (5, 4) and (3, 6) has x-coordinate what?|6|3|4|5|2|x-coordinate of midpoint = (5 + 3)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (4, 0) and (0, 3)?|5|7|8|6|3|Area = 1/2 x base x height = 1/2 x 4 x 3 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (5, 3)?|5|sqrt(17)|sqrt(5)|sqrt(15)|1|Distance = sqrt(4 squared + 1 squared) = sqrt(17).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 1) and (5, 1)?|(4, 1)|(8, 2)|(2, 0)|(5, 1)|0|Midpoint = ((3+5)/2, (1+1)/2) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 1), (0, 2) and (3, 6)?|(3, 3)|(4, 3)|(9, 9)|(3, 4)|0|Centroid = ((6+0+3)/3, (1+2+6)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (9, 4) and (7, 6) has x-coordinate what?|9|7|8|10|2|x-coordinate of midpoint = (9 + 7)/2 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 3), (6, 3) and (0, 6)?|(3, 4)|(6, 12)|(2, 4)|(2, 5)|2|Centroid = ((0+6+0)/3, (3+3+6)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (5, 5)?|1/3|3|2/3|-1/3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 8)?|9|7|10|8|3|Area = 1/2 x base x height = 1/2 x 2 x 8 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 3), (6, 6) and (3, 0)?|(9, 9)|(4, 3)|(3, 3)|(3, 4)|2|Centroid = ((0+6+3)/3, (3+6+0)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (3, 2)?|2|3|-2|1/2|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 1) and (7, 1)?|3|1|2|4|2|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (0, 3) and (4, 5)?|(2, 5)|(2, 4)|(3, 4)|(6, 12)|1|Centroid = ((2+0+4)/3, (4+3+5)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 8) and (8, 2)?|(8, 10)|(5, 5)|(8, -6)|(4, 5)|3|Midpoint = ((0+8)/2, (8+2)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (8, 4)?|1/4|1/2|-1/4|4|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 8) and (5, 2)?|(6, 5)|(5, 5)|(10, 10)|(0, -6)|1|Midpoint = ((5+5)/2, (8+2)/2) = (5, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (3, 6)?|-5/2|5/2|2/5|3|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (1, 4) and (9, 6) has x-coordinate what?|6|4|5|7|2|x-coordinate of midpoint = (1 + 9)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 6)?|26|27|28|29|1|Area = 1/2 x base x height = 1/2 x 9 x 6 = 27.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (2, 1) and (8, 1)?|(12, 3)|(5, 1)|(4, 1)|(4, 2)|2|Centroid = ((2+2+8)/3, (1+1+1)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (4, 2)?|2/3|3|-1/3|1/3|3|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (8, 5)?|3/4|1/2|-1/2|2|1|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (4, 4) and (6, 5)?|(4, 4)|(12, 12)|(5, 4)|(4, 5)|0|Centroid = ((2+4+6)/3, (3+4+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (5, 8)?|4/5|-5/4|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (4, 7)?|2|1/2|3|-2|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (1, 4) and (1, 6) has x-coordinate what?|1|2|3|0|0|x-coordinate of midpoint = (1 + 1)/2 = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 3), (0, 0) and (9, 6)?|(4, 4)|(5, 3)|(4, 3)|(12, 9)|2|Centroid = ((3+0+9)/3, (3+0+6)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (5, 8)?|1/5|-5|6|5|3|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (3, 6)?|-3|1/3|4|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 6) and (8, 4)?|(8, 10)|(8, -2)|(4, 5)|(5, 5)|2|Midpoint = ((0+8)/2, (6+4)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (5, 5) and (1, 5)?|(2, 4)|(3, 4)|(6, 12)|(2, 5)|0|Centroid = ((0+5+1)/3, (2+5+5)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (8, 8)?|3/2|-5/4|4/5|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (3, 0) and (4, 7)?|(3, 3)|(4, 3)|(3, 4)|(9, 9)|0|Centroid = ((2+3+4)/3, (2+0+7)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (2, 4)?|4|1/4|-4|5|0|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 3) and (7, 3)?|7|4|5|6|2|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (6, 4) and (8, 6) has x-coordinate what?|6|9|8|7|3|x-coordinate of midpoint = (6 + 8)/2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (7, 5)?|1/2|-1/2|2|3/4|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (0, 6) and (2, 6)?|(2, 4)|(3, 12)|(1, 4)|(1, 5)|2|Centroid = ((1+0+2)/3, (0+6+6)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 1) and (4, 4)?|6|7|5|4|2|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 9)?|28|26|27|29|2|Area = 1/2 x base x height = 1/2 x 6 x 9 = 27.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (6, 7)?|-2|2|1/2|5/2|1|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (5, 1) and (0, 2)?|(3, 2)|(6, 6)|(2, 3)|(2, 2)|3|Centroid = ((1+5+0)/3, (3+1+2)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (5, 6)?|2/3|-1/3|1/3|3|2|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 0) and (1, 6)?|(2, 3)|(-2, 6)|(4, 6)|(3, 3)|0|Midpoint = ((3+1)/2, (0+6)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (7, 2)?|1/3|3|2/3|-1/3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (9, 4) and (3, 6) has x-coordinate what?|5|7|8|6|3|x-coordinate of midpoint = (9 + 3)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (6, 3) and (2, 0)?|(4, 3)|(5, 2)|(4, 2)|(12, 6)|2|Centroid = ((4+6+2)/3, (3+3+0)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (7, 0) and (0, 2)?|8|9|6|7|3|Area = 1/2 x base x height = 1/2 x 7 x 2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (6, 9)?|2|-5/3|5/3|3/5|2|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 0) and (8, 4)?|(2, 4)|(8, 2)|(14, 4)|(7, 2)|3|Midpoint = ((6+8)/2, (0+4)/2) = (7, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (6, 9)?|3|2/5|5/2|-5/2|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 6)?|23|25|26|24|3|Area = 1/2 x base x height = 1/2 x 8 x 6 = 24.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (3, 9)?|5/3|2|3/5|-5/3|0|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 5) and (0, 3)?|(3, 4)|(6, 8)|(-6, -2)|(4, 4)|0|Midpoint = ((6+0)/2, (5+3)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (3, 4) and (5, 8)?|(4, 4)|(12, 12)|(5, 4)|(4, 5)|0|Centroid = ((4+3+5)/3, (0+4+8)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (7, 4) and (1, 6) has x-coordinate what?|3|4|6|5|1|x-coordinate of midpoint = (7 + 1)/2 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (0, 3) and (6, 3)?|(3, 2)|(2, 3)|(2, 2)|(6, 6)|2|Centroid = ((0+0+6)/3, (0+3+3)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (6, 5)?|4/5|3/2|-5/4|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 6), (6, 1) and (3, 5)?|(4, 5)|(4, 4)|(5, 4)|(12, 12)|1|Centroid = ((3+6+3)/3, (6+1+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (3, 3)?|-2|2|1/2|3|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (4, 8)?|-5/3|3/5|5/3|2|2|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 1), (5, 0) and (1, 8)?|(5, 3)|(12, 9)|(4, 4)|(4, 3)|3|Centroid = ((6+5+1)/3, (1+0+8)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (5, 5)?|3|5/2|-5/2|2/5|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 5) and (2, 5)?|(2, 5)|(3, 5)|(4, 10)|(0, 0)|0|Midpoint = ((2+2)/2, (5+5)/2) = (2, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (3, 0) and (0, 8)?|(2, 3)|(3, 3)|(2, 4)|(6, 9)|0|Centroid = ((3+3+0)/3, (1+0+8)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (6, 9)?|4/5|3/2|5/4|-5/4|2|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 2), (1, 4) and (1, 6)?|(2, 5)|(2, 4)|(6, 12)|(3, 4)|1|Centroid = ((4+1+1)/3, (2+4+6)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 6)?|8|6|5|7|1|Area = 1/2 x base x height = 1/2 x 2 x 6 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (5, 4)?|2|-2|5/2|1/2|0|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 4) and (4, 4)?|1|3|0|2|0|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (2, 4) and (0, 8)?|(1, 5)|(2, 4)|(1, 4)|(3, 12)|2|Centroid = ((1+2+0)/3, (0+4+8)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (6, 8)?|-5/2|2/5|5/2|3|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 4) and (6, 4)?|7|8|5|6|3|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 9)?|37|38|35|36|3|Area = 1/2 x base x height = 1/2 x 8 x 9 = 36.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (6, 8)?|3/4|-4/3|5/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 8) and (4, 2)?|(-4, -6)|(7, 5)|(12, 10)|(6, 5)|3|Midpoint = ((8+4)/2, (8+2)/2) = (6, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (0, 0) and (9, 6)?|(3, 3)|(3, 2)|(4, 2)|(9, 6)|1|Centroid = ((0+0+9)/3, (0+0+6)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (7, 7)?|4/3|-4/3|3/4|5/3|0|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (3, 6) and (4, 5)?|(12, 12)|(5, 4)|(4, 5)|(4, 4)|3|Centroid = ((5+3+4)/3, (1+6+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (4, 2) and (5, 6)?|(12, 12)|(4, 5)|(4, 4)|(5, 4)|2|Centroid = ((3+4+5)/3, (4+2+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (8, 1)?|1/4|1/2|-1/4|4|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (3, 4) and (4, 4)?|(4, 4)|(12, 9)|(4, 3)|(5, 3)|2|Centroid = ((5+3+4)/3, (1+4+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (4, 8)?|-5|6|5|1/5|2|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (5, 7)?|4|3|1/3|-3|1|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 4) and (5, 6)?|(4, 5)|(3, 5)|(6, 10)|(4, 2)|1|Midpoint = ((1+5)/2, (4+6)/2) = (3, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 1), (3, 4) and (2, 4)?|(4, 3)|(3, 3)|(3, 4)|(9, 9)|1|Centroid = ((4+3+2)/3, (1+4+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (8, 0) and (0, 5)?|19|22|21|20|3|Area = 1/2 x base x height = 1/2 x 8 x 5 = 20.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 6), (2, 2) and (4, 4)?|(4, 4)|(9, 12)|(3, 4)|(3, 5)|2|Centroid = ((3+2+4)/3, (6+2+4)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (6, 4)?|2|-1/2|3/4|1/2|3|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 1) and (8, 1)?|6|5|7|8|0|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 2), (1, 6) and (4, 4)?|(3, 4)|(9, 12)|(3, 5)|(4, 4)|0|Centroid = ((4+1+4)/3, (2+6+4)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (7, 7)?|4/3|-3/4|1|3/4|3|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (2, 8)?|(-2, 8)|(4, 4)|(6, 8)|(3, 4)|3|Midpoint = ((4+2)/2, (0+8)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (4, 3)?|1|2|1/2|-1/2|2|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (1, 4) and (5, 1)?|(3, 3)|(2, 3)|(6, 9)|(2, 4)|1|Centroid = ((0+1+5)/3, (4+4+1)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (5, 1)?|-1/2|1/2|1|2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (6, 7)?|2|-1/2|3/4|1/2|3|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 1) and (8, 1)?|6|4|7|5|3|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (3, 3) and (9, 9)?|(4, 4)|(12, 12)|(4, 5)|(5, 4)|0|Centroid = ((0+3+9)/3, (0+3+9)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (1, 6)?|3|-2|1/2|2|3|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 4) and (1, 4)?|(8, 8)|(4, 4)|(-6, 0)|(5, 4)|1|Midpoint = ((7+1)/2, (4+4)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (1, 8)?|1/5|5|6|-5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (6, 3)?|-1/2|2|1|1/2|3|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 2) and (7, 2)?|3|6|5|4|3|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 5), (2, 4) and (5, 0)?|(4, 4)|(12, 9)|(5, 3)|(4, 3)|3|Centroid = ((5+2+5)/3, (5+4+0)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (5, 8)?|-5/2|2/5|5/2|3|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 0) and (8, 3)?|4|5|7|6|1|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (0, 5) and (2, 1)?|(3, 6)|(2, 2)|(1, 2)|(1, 3)|2|Centroid = ((1+0+2)/3, (0+5+1)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (5, 2)?|3/2|-2/3|2/3|1|2|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 0), (3, 1) and (4, 5)?|(12, 6)|(4, 2)|(5, 2)|(4, 3)|1|Centroid = ((5+3+4)/3, (0+1+5)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (5, 4)?|5|-4|1/4|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (5, 6)?|2|3/4|-1/2|1/2|3|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 4) and (0, 0)?|(-2, -4)|(1, 2)|(2, 2)|(2, 4)|1|Midpoint = ((2+0)/2, (4+0)/2) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (4, 4)?|1/3|-3|3|4|2|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 6) and (4, 6)?|(6, 6)|(12, 12)|(7, 6)|(-4, 0)|0|Midpoint = ((8+4)/2, (6+6)/2) = (6, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (2, 8)?|1/5|5|-5|6|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 3) and (8, 3)?|5|4|3|2|2|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 8) and (6, 6)?|(5, 7)|(2, -2)|(10, 14)|(6, 7)|0|Midpoint = ((4+6)/2, (8+6)/2) = (5, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 6), (6, 0) and (2, 0)?|(9, 6)|(4, 2)|(3, 3)|(3, 2)|3|Centroid = ((1+6+2)/3, (6+0+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (8, 3)?|1/2|-1/4|1/4|4|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 6) and (7, 2)?|(5, 4)|(6, 4)|(10, 8)|(4, -4)|0|Midpoint = ((3+7)/2, (6+2)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (4, 1) and (4, 2)?|(4, 1)|(5, 1)|(4, 2)|(12, 3)|0|Centroid = ((4+4+4)/3, (0+1+2)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (5, 4)?|4|-1/4|1/4|1/2|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (2, 0) and (2, 7)?|(3, 4)|(6, 12)|(2, 5)|(2, 4)|3|Centroid = ((2+2+2)/3, (5+0+7)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (8, 2)?|-1/2|1/2|2|3/4|1|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 2)?|2|4|1|3|0|Area = 1/2 x base x height = 1/2 x 2 x 2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (4, 7)?|1/2|2|-1/2|3/4|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 2) and (8, 2)?|(5, 2)|(8, 4)|(4, 2)|(8, 0)|2|Midpoint = ((0+8)/2, (2+2)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (6, 3)?|(6, 10)|(6, -4)|(3, 5)|(4, 5)|2|Midpoint = ((0+6)/2, (7+3)/2) = (3, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (2, 5)?|-2|2|1/2|5/2|1|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (7, 3)?|4/3|3/4|1|-3/4|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (6, 4) and (6, 6) has x-coordinate what?|8|5|6|7|2|x-coordinate of midpoint = (6 + 6)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (5, 1)?|1/3|3|2/3|-1/3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 2) and (1, 8)?|(2, 5)|(1, 5)|(2, 10)|(0, 6)|1|Midpoint = ((1+1)/2, (2+8)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (4, 6) and (3, 2)?|(3, 3)|(9, 9)|(4, 3)|(3, 4)|0|Centroid = ((2+4+3)/3, (1+6+2)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (0, 5) and (7, 3)?|(4, 4)|(12, 9)|(5, 3)|(4, 3)|3|Centroid = ((5+0+7)/3, (1+5+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (6, 2)?|1/2|3/4|-1/2|2|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (2, 3)?|1/3|4|3|-3|2|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (8, 4) and (6, 6) has x-coordinate what?|9|6|7|8|2|x-coordinate of midpoint = (8 + 6)/2 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (4, 5)?|-2|2|3|1/2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (0, 2) and (4, 9)?|(4, 4)|(3, 5)|(3, 4)|(9, 12)|2|Centroid = ((5+0+4)/3, (1+2+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 1), (5, 1) and (3, 7)?|(4, 3)|(9, 9)|(3, 3)|(3, 4)|2|Centroid = ((1+5+3)/3, (1+1+7)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (6, 0) and (0, 2)?|6|7|8|5|0|Area = 1/2 x base x height = 1/2 x 6 x 2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (5, 5)?|-2|2|1/2|5/2|1|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (1, 1) and (3, 3)?|(2, 3)|(3, 2)|(6, 6)|(2, 2)|3|Centroid = ((2+1+3)/3, (2+1+3)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (6, 6)?|1/2|2|1|-1/2|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 9)?|83/2|81/2|79/2|85/2|1|Area = 1/2 x base x height = 1/2 x 9 x 9 = 81/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (1, 2)?|1/2|-2|3|2|3|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (7, 4)?|1/2|4|-1/4|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 1), (3, 2) and (0, 9)?|(4, 4)|(9, 12)|(3, 4)|(3, 5)|2|Centroid = ((6+3+0)/3, (1+2+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (8, 7)?|-5/4|5/4|3/2|4/5|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (5, 3) and (6, 5)?|(4, 5)|(12, 12)|(4, 4)|(5, 4)|2|Centroid = ((1+5+6)/3, (4+3+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (8, 3)?|-1/2|1/2|3/4|2|1|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 8) and (2, 4)?|(1, 6)|(2, 6)|(2, -4)|(2, 12)|0|Midpoint = ((0+2)/2, (8+4)/2) = (1, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (1, 3) and (2, 5)?|(4, 4)|(9, 12)|(3, 4)|(3, 5)|2|Centroid = ((6+1+2)/3, (4+3+5)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (4, 6)?|2/3|-2/3|1|3/2|0|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (6, 6)?|3/2|2/3|1|-2/3|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (3, 0) and (1, 1)?|(2, 3)|(2, 2)|(6, 6)|(3, 2)|1|Centroid = ((2+3+1)/3, (5+0+1)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 0) and (2, 8)?|(8, 8)|(4, 4)|(5, 4)|(-4, 8)|1|Midpoint = ((6+2)/2, (0+8)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (6, 1) and (3, 6)?|(9, 9)|(3, 4)|(4, 3)|(3, 3)|3|Centroid = ((0+6+3)/3, (2+1+6)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (4, 4)?|1/2|-2|5/2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (1, 6) and (8, 1)?|(3, 3)|(3, 4)|(9, 9)|(4, 3)|0|Centroid = ((0+1+8)/3, (2+6+1)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (4, 8)?|3|2/5|-5/2|5/2|3|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 1), (2, 2) and (6, 0)?|(5, 1)|(12, 3)|(4, 2)|(4, 1)|3|Centroid = ((4+2+6)/3, (1+2+0)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (0, 4) and (2, 6) has x-coordinate what?|0|2|1|3|2|x-coordinate of midpoint = (0 + 2)/2 = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (0, 6) and (1, 0)?|(3, 6)|(1, 3)|(1, 2)|(2, 2)|2|Centroid = ((2+0+1)/3, (0+6+0)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 3) and (3, 6)?|(3, 3)|(6, 9)|(2, 4)|(2, 3)|3|Centroid = ((2+1+3)/3, (0+3+6)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (2, 2)?|-2|3|2|1/2|2|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 5) and (3, 5)?|(2, 5)|(4, 10)|(3, 5)|(2, 0)|0|Midpoint = ((1+3)/2, (5+5)/2) = (2, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 6), (6, 2) and (4, 1)?|(5, 3)|(4, 3)|(12, 9)|(4, 4)|1|Centroid = ((2+6+4)/3, (6+2+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (1, 5)?|2|1/2|-2|3|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 3) and (3, 1)?|(8, 4)|(4, 2)|(-2, -2)|(5, 2)|1|Midpoint = ((5+3)/2, (3+1)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (3, 1) and (3, 7)?|(2, 4)|(3, 3)|(6, 9)|(2, 3)|3|Centroid = ((0+3+3)/3, (1+1+7)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (4, 8)?|1/2|-2|2|5/2|2|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 2) and (8, 6)?|4|5|6|7|1|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (3, 2) and (3, 8)?|(3, 4)|(6, 12)|(2, 5)|(2, 4)|3|Centroid = ((0+3+3)/3, (2+2+8)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (2, 0) and (0, 7)?|8|7|6|9|1|Area = 1/2 x base x height = 1/2 x 2 x 7 = 7.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (1, 3)?|3|-3|1/3|4|0|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 4) and (4, 4)?|4|2|5|3|3|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (0, 4) and (6, 6) has x-coordinate what?|2|3|5|4|1|x-coordinate of midpoint = (0 + 6)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (1, 4) and (9, 1)?|(12, 9)|(4, 3)|(4, 4)|(5, 3)|1|Centroid = ((2+1+9)/3, (4+4+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 2) and (10, 2)?|6|4|5|7|2|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (9, 4) and (1, 6) has x-coordinate what?|6|5|4|7|1|x-coordinate of midpoint = (9 + 1)/2 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 2), (3, 3) and (2, 7)?|(4, 4)|(9, 12)|(3, 5)|(3, 4)|3|Centroid = ((4+3+2)/3, (2+3+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (1, 0)?|1|2|0|3|0|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (5, 4)?|4/3|5/3|-4/3|3/4|0|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 1) and (0, 1)?|(6, 2)|(3, 1)|(4, 1)|(-6, 0)|1|Midpoint = ((6+0)/2, (1+1)/2) = (3, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (5, 6)?|1|4/3|3/4|-3/4|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 0) and (5, 6)?|(6, 6)|(4, 3)|(4, 6)|(3, 3)|3|Midpoint = ((1+5)/2, (0+6)/2) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 5), (2, 0) and (3, 7)?|(9, 12)|(4, 4)|(3, 5)|(3, 4)|3|Centroid = ((4+2+3)/3, (5+0+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 5) and (6, 8)?|6|4|5|7|2|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (4, 7)?|(4, 14)|(4, 0)|(2, 7)|(3, 7)|2|Midpoint = ((0+4)/2, (7+7)/2) = (2, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (0, 4) and (4, 6) has x-coordinate what?|4|2|1|3|1|x-coordinate of midpoint = (0 + 4)/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 1) and (1, 7)?|(4, 4)|(-4, 6)|(3, 4)|(6, 8)|2|Midpoint = ((5+1)/2, (1+7)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (5, 2) and (4, 4)?|(4, 2)|(3, 3)|(9, 6)|(3, 2)|3|Centroid = ((0+5+4)/3, (0+2+4)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (6, 7)?|3/2|-2/3|2/3|1|2|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 2) and (2, 2)?|1|2|4|3|1|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 1) and (6, 8)?|(4, 3)|(3, 3)|(9, 9)|(3, 4)|1|Centroid = ((2+1+6)/3, (0+1+8)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (4, 7)?|-5/4|5/4|4/5|3/2|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (3, 8)?|-4/3|5/3|3/4|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 4) and (6, 0)?|(4, 2)|(4, -4)|(5, 2)|(8, 4)|0|Midpoint = ((2+6)/2, (4+0)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (5, 1) and (4, 2)?|(3, 1)|(4, 1)|(9, 3)|(3, 2)|0|Centroid = ((0+5+4)/3, (0+1+2)/3) = (3, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (1, 7)?|2|3|1/2|-2|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (8, 6)?|4|7|5|6|2|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (4, 6) and (3, 5)?|(12, 12)|(5, 4)|(4, 4)|(4, 5)|2|Centroid = ((5+4+3)/3, (1+6+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (3, 6)?|1/2|2|-1/2|1|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (3, 5) and (6, 3)?|(5, 3)|(12, 9)|(4, 4)|(4, 3)|3|Centroid = ((3+3+6)/3, (1+5+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (2, 5) and (7, 6)?|(3, 4)|(4, 4)|(9, 12)|(3, 5)|0|Centroid = ((0+2+7)/3, (1+5+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (4, 3)?|4/3|1|3/4|-3/4|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (5, 5)?|6|5|1/5|-5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 5) and (2, 7)?|(-6, 2)|(6, 6)|(10, 12)|(5, 6)|3|Midpoint = ((8+2)/2, (5+7)/2) = (5, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 1) and (3, 1)?|1|2|3|4|1|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (5, 3) and (5, 6)?|(4, 5)|(5, 4)|(4, 4)|(12, 12)|2|Centroid = ((2+5+5)/3, (3+3+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 1) and (4, 5)?|(4, 3)|(8, 6)|(0, 4)|(5, 3)|0|Midpoint = ((4+4)/2, (1+5)/2) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (4, 4) and (7, 6)?|(12, 12)|(5, 4)|(4, 5)|(4, 4)|3|Centroid = ((1+4+7)/3, (2+4+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (5, 7)?|1|3/4|4/3|-3/4|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (4, 3)?|2|1/2|-2|3|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 1) and (8, 1)?|5|2|3|4|2|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (1, 5)?|-4|4|1/4|5|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (0, 1) and (7, 5)?|(3, 4)|(4, 3)|(3, 3)|(9, 9)|2|Centroid = ((2+0+7)/3, (3+1+5)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (1, 8)?|4|1/3|-3|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (5, 1) and (5, 8)?|(4, 5)|(12, 12)|(5, 4)|(4, 4)|3|Centroid = ((2+5+5)/3, (3+1+8)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (4, 9)?|-5|6|5|1/5|2|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (4, 5)?|5|-5|1/5|6|0|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (2, 5) and (1, 0)?|(1, 4)|(2, 3)|(1, 3)|(3, 9)|2|Centroid = ((0+2+1)/3, (4+5+0)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (4, 6)?|1/2|3/4|-1/2|2|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (3, 4) and (9, 6) has x-coordinate what?|5|6|8|7|1|x-coordinate of midpoint = (3 + 9)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (4, 2) and (5, 0)?|(12, 6)|(4, 2)|(4, 3)|(5, 2)|1|Centroid = ((3+4+5)/3, (4+2+0)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (2, 6)?|1/2|2|1|-1/2|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 1) and (8, 4)?|6|5|7|4|1|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 3) and (3, 3)?|(8, 6)|(4, 3)|(-2, 0)|(5, 3)|1|Midpoint = ((5+3)/2, (3+3)/2) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (3, 4) and (7, 0)?|(4, 2)|(4, 3)|(12, 6)|(5, 2)|0|Centroid = ((2+3+7)/3, (2+4+0)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (2, 4)?|2|-2|1/2|5/2|0|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (3, 6)?|1/4|4|-4|5|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 1), (4, 5) and (7, 6)?|(5, 4)|(4, 5)|(4, 4)|(12, 12)|2|Centroid = ((1+4+7)/3, (1+5+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (0, 7)?|(0, 7)|(0, 14)|(1, 7)|(0, 0)|0|Midpoint = ((0+0)/2, (7+7)/2) = (0, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (3, 5) and (1, 2)?|(3, 4)|(2, 5)|(2, 4)|(6, 12)|2|Centroid = ((2+3+1)/3, (5+5+2)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (6, 3)?|-3/2|2|2/3|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 2) and (7, 6)?|(12, 8)|(7, 4)|(6, 4)|(2, 4)|2|Midpoint = ((5+7)/2, (2+6)/2) = (6, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (2, 1) and (5, 1)?|(12, 3)|(5, 1)|(4, 1)|(4, 2)|2|Centroid = ((5+2+5)/3, (1+1+1)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 6), (3, 1) and (1, 2)?|(9, 9)|(4, 3)|(3, 3)|(3, 4)|2|Centroid = ((5+3+1)/3, (6+1+2)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (5, 5)?|-4|5|1/4|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 2), (4, 6) and (2, 1)?|(5, 3)|(4, 4)|(4, 3)|(12, 9)|2|Centroid = ((6+4+2)/3, (2+6+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (5, 3)?|-1/3|3|1/3|2/3|2|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 1) and (5, 1)?|2|4|1|3|0|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (5, 7)?|5/2|1/2|-2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (5, 4) and (7, 6) has x-coordinate what?|5|6|7|8|1|x-coordinate of midpoint = (5 + 7)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (1, 0) and (2, 2)?|(2, 2)|(2, 1)|(6, 3)|(3, 1)|1|Centroid = ((3+1+2)/3, (1+0+2)/3) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (7, 8)?|4/5|-5/4|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 5), (2, 5) and (4, 2)?|(2, 5)|(6, 12)|(3, 4)|(2, 4)|3|Centroid = ((0+2+4)/3, (5+5+2)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 1) and (7, 1)?|6|4|5|3|1|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (2, 3) and (7, 2)?|(12, 9)|(5, 3)|(4, 4)|(4, 3)|3|Centroid = ((3+2+7)/3, (4+3+2)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 4)?|9|10|12|11|1|Area = 1/2 x base x height = 1/2 x 5 x 4 = 10.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (2, 8)?|4|-4|5|1/4|0|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (0, 3) and (8, 6)?|(4, 3)|(3, 4)|(9, 9)|(3, 3)|3|Centroid = ((1+0+8)/3, (0+3+6)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (4, 4)?|2|-2|3|1/2|0|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 1) and (8, 7)?|(7, 4)|(6, 4)|(12, 8)|(4, 6)|1|Midpoint = ((4+8)/2, (1+7)/2) = (6, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 6), (2, 3) and (3, 3)?|(3, 5)|(9, 12)|(3, 4)|(4, 4)|2|Centroid = ((4+2+3)/3, (6+3+3)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (6, 1)?|1|1/2|2|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (7, 7)?|5/4|-5/4|4/5|3/2|0|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (2, 2)?|-1/2|2|1|1/2|3|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (2, 5) and (0, 7)?|(2, 4)|(3, 4)|(6, 12)|(2, 5)|0|Centroid = ((4+2+0)/3, (0+5+7)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (1, 4) and (5, 6) has x-coordinate what?|2|3|4|5|1|x-coordinate of midpoint = (1 + 5)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (3, 6)?|2|-3/2|2/3|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (8, 6)?|1/2|-1/2|3/4|2|0|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (3, 9)?|2/5|-5/2|3|5/2|3|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (1, 2) and (0, 6)?|(2, 4)|(3, 12)|(1, 5)|(1, 4)|3|Centroid = ((2+1+0)/3, (4+2+6)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (4, 7)?|-3/2|3/2|2|2/3|1|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (6, 6)?|2|5/3|-5/3|3/5|1|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 1) and (1, 3)?|(1, 2)|(0, 2)|(2, 2)|(2, 4)|0|Midpoint = ((1+1)/2, (1+3)/2) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (5, 4) and (1, 6) has x-coordinate what?|4|5|3|2|2|x-coordinate of midpoint = (5 + 1)/2 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (5, 7)?|-5/4|5/4|3/2|4/5|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 7) and (8, 5)?|(10, 12)|(5, 6)|(6, 6)|(6, -2)|1|Midpoint = ((2+8)/2, (7+5)/2) = (5, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (5, 9)?|-5/3|2|3/5|5/3|3|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (6, 4)?|3/4|-4/3|4/3|5/3|2|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (1, 1) and (7, 5)?|(4, 4)|(4, 3)|(5, 3)|(12, 9)|1|Centroid = ((4+1+7)/3, (3+1+5)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 2) and (1, 2)?|2|1|3|0|1|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (2, 2) and (9, 4)?|(4, 3)|(5, 3)|(4, 4)|(12, 9)|0|Centroid = ((1+2+9)/3, (3+2+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (0, 3) and (3, 9)?|(2, 4)|(3, 12)|(1, 4)|(1, 5)|2|Centroid = ((0+0+3)/3, (0+3+9)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (8, 6)?|-3/4|3/4|4/3|1|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 3) and (6, 3)?|1|2|0|3|0|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (1, 2) and (5, 4)?|(4, 3)|(12, 6)|(4, 2)|(5, 2)|2|Centroid = ((6+1+5)/3, (0+2+4)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (4, 6)?|-1/3|3|1/3|2/3|2|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 0) and (0, 8)?|(5, 4)|(8, 8)|(-8, 8)|(4, 4)|3|Midpoint = ((8+0)/2, (0+8)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 5), (0, 2) and (3, 2)?|(6, 9)|(2, 3)|(3, 3)|(2, 4)|1|Centroid = ((3+0+3)/3, (5+2+2)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (5, 6)?|-5/2|5/2|2/5|3|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 6) and (2, 8)?|(2, 14)|(2, 2)|(1, 7)|(2, 7)|2|Midpoint = ((0+2)/2, (6+8)/2) = (1, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (4, 6)?|2|3/2|2/3|-3/2|1|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 2) and (2, 6)?|(-4, 4)|(5, 4)|(8, 8)|(4, 4)|3|Midpoint = ((6+2)/2, (2+6)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (1, 6) and (2, 6)?|(1, 4)|(3, 12)|(1, 5)|(2, 4)|0|Centroid = ((0+1+2)/3, (0+6+6)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (1, 5)?|-3|3|4|1/3|1|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 4) and (4, 4)?|(12, 8)|(7, 4)|(6, 4)|(-4, 0)|2|Midpoint = ((8+4)/2, (4+4)/2) = (6, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 3), (0, 3) and (7, 0)?|(12, 6)|(4, 2)|(4, 3)|(5, 2)|1|Centroid = ((5+0+7)/3, (3+3+0)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (8, 5)?|4/3|-3/4|3/4|1|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (8, 4)?|(6, 2)|(7, 2)|(12, 4)|(4, 4)|0|Midpoint = ((4+8)/2, (0+4)/2) = (6, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 1) and (4, 1)?|3|2|1|4|1|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (2, 8)?|3/2|2|2/3|-3/2|0|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (2, 1) and (3, 0)?|(6, 3)|(2, 2)|(3, 1)|(2, 1)|3|Centroid = ((1+2+3)/3, (2+1+0)/3) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (9, 0) and (0, 4)?|18|17|19|20|0|Area = 1/2 x base x height = 1/2 x 9 x 4 = 18.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 4) and (5, 9)?|4/5|-5/4|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 7) and (6, 5)?|(4, 6)|(6, -2)|(6, 12)|(3, 6)|3|Midpoint = ((0+6)/2, (7+5)/2) = (3, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (2, 6) and (3, 4)?|(2, 4)|(3, 4)|(6, 12)|(2, 5)|0|Centroid = ((1+2+3)/3, (2+6+4)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (4, 4)?|-4|4|5|1/4|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (7, 8)?|2|-5/3|3/5|5/3|3|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (6, 6) and (0, 2)?|(2, 4)|(3, 4)|(2, 5)|(6, 12)|0|Centroid = ((0+6+0)/3, (4+6+2)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (2, 7)?|-2|1/2|2|3|2|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (1, 0) and (8, 5)?|(4, 4)|(12, 9)|(5, 3)|(4, 3)|3|Centroid = ((3+1+8)/3, (4+0+5)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (5, 4)?|3/4|1|-3/4|4/3|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 5) and (2, 7)?|(2, 6)|(1, 6)|(2, 12)|(2, 2)|1|Midpoint = ((0+2)/2, (5+7)/2) = (1, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (3, 6)?|4/3|-4/3|3/4|5/3|0|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 0) and (6, 0)?|7|6|5|4|2|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (0, 0) and (3, 9)?|(3, 4)|(9, 9)|(3, 3)|(4, 3)|2|Centroid = ((6+0+3)/3, (0+0+9)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (5, 5)?|3/4|5/3|4/3|-4/3|2|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 0) and (5, 0)?|2|1|0|3|1|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (7, 5)?|3/2|-2/3|1|2/3|3|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 3), (5, 6) and (1, 0)?|(3, 3)|(2, 4)|(6, 9)|(2, 3)|3|Centroid = ((0+5+1)/3, (3+6+0)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (4, 6)?|(4, 3)|(0, 6)|(8, 6)|(5, 3)|0|Midpoint = ((4+4)/2, (0+6)/2) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (6, 4)?|1/3|2/3|3|-1/3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (7, 6)?|-4/3|3/4|4/3|5/3|2|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 0) and (3, 0)?|5|2|4|3|3|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (3, 7)?|-5/2|2/5|3|5/2|3|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 4) and (2, 8)?|(3, 6)|(-2, 4)|(4, 6)|(6, 12)|0|Midpoint = ((4+2)/2, (4+8)/2) = (3, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 3) and (3, 3)?|(2, 2)|(6, 6)|(2, 3)|(3, 2)|0|Centroid = ((2+1+3)/3, (0+3+3)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 4) and (7, 4)?|6|4|3|5|1|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (4, 2)?|1|1/2|2|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 6) and (0, 4)?|(0, 10)|(1, 5)|(0, 5)|(0, -2)|2|Midpoint = ((0+0)/2, (6+4)/2) = (0, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 4) and (3, 2)?|(6, 6)|(3, 2)|(2, 2)|(2, 3)|2|Centroid = ((2+1+3)/3, (0+4+2)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (0, 1) and (8, 4)?|(3, 4)|(3, 3)|(4, 3)|(9, 9)|1|Centroid = ((1+0+8)/3, (4+1+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (4, 6)?|2|1/2|1|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 8) and (7, 8)?|(5, 8)|(4, 0)|(10, 16)|(6, 8)|0|Midpoint = ((3+7)/2, (8+8)/2) = (5, 8).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 3) and (2, 3)?|3|4|1|2|3|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 4) and (4, 4)?|(-2, 0)|(6, 4)|(10, 8)|(5, 4)|3|Midpoint = ((6+4)/2, (4+4)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 4) and (0, 8)?|(1, 4)|(1, 5)|(3, 12)|(2, 4)|0|Centroid = ((2+1+0)/3, (0+4+8)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 3) and (3, 3)?|3|2|1|4|1|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (5, 0) and (6, 7)?|(12, 12)|(4, 5)|(5, 4)|(4, 4)|3|Centroid = ((1+5+6)/3, (5+0+7)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 5), (3, 2) and (3, 5)?|(3, 4)|(6, 12)|(2, 4)|(2, 5)|2|Centroid = ((0+3+3)/3, (5+2+5)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (5, 5)?|2|1/2|1|-1/2|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (5, 3)?|4|-3|3|1/3|2|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 4) and (4, 7)?|6|5|4|7|1|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (5, 2) and (7, 3)?|(5, 3)|(4, 4)|(12, 9)|(4, 3)|3|Centroid = ((0+5+7)/3, (4+2+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 2) and (7, 8)?|(6, 5)|(5, 5)|(4, 6)|(10, 10)|1|Midpoint = ((3+7)/2, (2+8)/2) = (5, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (5, 7)?|3/2|2/3|-3/2|2|0|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (3, 2) and (4, 6)?|(4, 4)|(3, 4)|(9, 12)|(3, 5)|1|Centroid = ((2+3+4)/3, (4+2+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 5) and (2, 5)?|(2, 10)|(2, 5)|(1, 5)|(2, 0)|2|Midpoint = ((0+2)/2, (5+5)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 2) and (3, 0)?|(-2, -2)|(4, 1)|(5, 1)|(8, 2)|1|Midpoint = ((5+3)/2, (2+0)/2) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (4, 3) and (3, 1)?|(3, 3)|(3, 2)|(4, 2)|(9, 6)|1|Centroid = ((2+4+3)/3, (2+3+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (4, 10)?|3/5|5/3|2|-5/3|1|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 5) and (7, 5)?|4|2|5|3|3|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 1) and (7, 5)?|(7, 3)|(14, 6)|(8, 3)|(0, 4)|0|Midpoint = ((7+7)/2, (1+5)/2) = (7, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (2, 6) and (8, 5)?|(4, 5)|(4, 4)|(5, 4)|(12, 12)|1|Centroid = ((2+2+8)/3, (1+6+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (7, 3)?|1/4|4|-1/4|1/2|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (3, 6)?|-5|5|6|1/5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 3) and (4, 3)?|3|4|2|5|0|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (6, 6) and (1, 4)?|(4, 4)|(9, 12)|(3, 4)|(3, 5)|2|Centroid = ((2+6+1)/3, (2+6+4)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (1, 1) and (3, 4)?|(6, 9)|(2, 4)|(3, 3)|(2, 3)|3|Centroid = ((2+1+3)/3, (4+1+4)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (4, 5)?|2|-3/2|2/3|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (5, 6)?|3|4|1/3|-3|0|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 8) and (6, 4)?|(2, -4)|(10, 12)|(5, 6)|(6, 6)|2|Midpoint = ((4+6)/2, (8+4)/2) = (5, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 6) and (3, 8)?|(-4, 2)|(10, 14)|(6, 7)|(5, 7)|3|Midpoint = ((7+3)/2, (6+8)/2) = (5, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (0, 6) and (3, 2)?|(3, 12)|(1, 5)|(1, 4)|(2, 4)|2|Centroid = ((0+0+3)/3, (4+6+2)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (3, 0) and (0, 5)?|15/2|13/2|17/2|19/2|0|Area = 1/2 x base x height = 1/2 x 3 x 5 = 15/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (1, 3) and (1, 1)?|(1, 3)|(2, 3)|(1, 4)|(3, 9)|0|Centroid = ((1+1+1)/3, (5+3+1)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 4) and (1, 6)?|(2, 10)|(2, 5)|(0, 2)|(1, 5)|3|Midpoint = ((1+1)/2, (4+6)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 4), (3, 5) and (2, 3)?|(3, 4)|(9, 12)|(3, 5)|(4, 4)|0|Centroid = ((4+3+2)/3, (4+5+3)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (3, 5) and (5, 4)?|(4, 5)|(4, 4)|(5, 4)|(12, 12)|1|Centroid = ((4+3+5)/3, (3+5+4)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 4) and (8, 0)?|(14, 4)|(8, 2)|(2, -4)|(7, 2)|3|Midpoint = ((6+8)/2, (4+0)/2) = (7, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (3, 0) and (0, 2)?|(9, 6)|(4, 2)|(3, 2)|(3, 3)|2|Centroid = ((6+3+0)/3, (4+0+2)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (4, 9)?|4|5|-4|1/4|0|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (5, 2)?|-1/2|3/4|2|1/2|3|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (2, 6) and (4, 5)?|(2, 5)|(3, 4)|(2, 4)|(6, 12)|2|Centroid = ((0+2+4)/3, (1+6+5)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (6, 7)?|-5/4|4/5|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 4) and (7, 4)?|6|5|4|7|1|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (2, 7)?|6|1/5|-5|5|3|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 0), (6, 0) and (1, 6)?|(5, 2)|(4, 3)|(4, 2)|(12, 6)|2|Centroid = ((5+6+1)/3, (0+0+6)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (4, 4)?|1|-3/4|3/4|4/3|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 4) and (6, 8)?|(8, 12)|(5, 6)|(4, 4)|(4, 6)|3|Midpoint = ((2+6)/2, (4+8)/2) = (4, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (3, 5)?|3/4|-4/3|5/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 5) and (3, 9)?|7|6|4|5|3|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (1, 1) and (4, 5)?|(2, 4)|(6, 9)|(2, 3)|(3, 3)|2|Centroid = ((1+1+4)/3, (3+1+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (4, 6)?|4/5|-5/4|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (3, 0) and (5, 9)?|(12, 9)|(4, 3)|(5, 3)|(4, 4)|1|Centroid = ((4+3+5)/3, (0+0+9)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (2, 9)?|-5/2|5/2|3|2/5|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 5), (3, 3) and (3, 4)?|(4, 5)|(4, 4)|(5, 4)|(12, 12)|1|Centroid = ((6+3+3)/3, (5+3+4)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (4, 5)?|1/3|-3|4|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 0) and (9, 0)?|4|7|6|5|3|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 8) and (6, 0)?|(8, 8)|(4, 4)|(5, 4)|(4, -8)|1|Midpoint = ((2+6)/2, (8+0)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (7, 4) and (9, 6) has x-coordinate what?|10|9|7|8|3|x-coordinate of midpoint = (7 + 9)/2 = 8.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (1, 4) and (3, 3)?|(3, 4)|(2, 5)|(6, 12)|(2, 4)|3|Centroid = ((2+1+3)/3, (5+4+3)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 4) and (5, 6)?|(5, 5)|(2, 2)|(4, 5)|(8, 10)|2|Midpoint = ((3+5)/2, (4+6)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (3, 9)?|1/2|2|-2|5/2|1|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (1, 5) and (1, 7)?|(1, 4)|(2, 4)|(1, 5)|(3, 12)|0|Centroid = ((1+1+1)/3, (0+5+7)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 3) and (7, 3)?|1|3|2|4|2|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 8) and (5, 4)?|(6, 6)|(-2, -4)|(7, 6)|(12, 12)|0|Midpoint = ((7+5)/2, (8+4)/2) = (6, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 5) and (7, 5)?|5|7|6|4|0|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 3), (0, 0) and (0, 0)?|(3, 1)|(2, 2)|(2, 1)|(6, 3)|2|Centroid = ((6+0+0)/3, (3+0+0)/3) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (6, 3)?|-3/4|4/3|1|3/4|3|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (3, 3) and (4, 6)?|(9, 12)|(3, 4)|(4, 4)|(3, 5)|1|Centroid = ((2+3+4)/3, (3+3+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (5, 4)?|1/2|-1/2|2|1|0|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 6) and (7, 6)?|(7, 6)|(14, 12)|(0, 0)|(8, 6)|0|Midpoint = ((7+7)/2, (6+6)/2) = (7, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (7, 5)?|3|1/3|-1/3|2/3|1|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 5), (2, 1) and (7, 0)?|(4, 2)|(3, 2)|(9, 6)|(3, 3)|1|Centroid = ((0+2+7)/3, (5+1+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (4, 4)?|1/3|-1/3|2/3|3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 4) and (8, 7)?|4|6|5|7|2|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (7, 6)?|-1/4|4|1/2|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (5, 4)?|3|-1/3|2/3|1/3|3|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (2, 2) and (1, 4)?|(4, 2)|(3, 3)|(9, 6)|(3, 2)|3|Centroid = ((6+2+1)/3, (0+2+4)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 2) and (6, 2)?|8|5|6|7|2|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (4, 0) and (0, 6)?|(6, 9)|(3, 3)|(2, 4)|(2, 3)|3|Centroid = ((2+4+0)/3, (3+0+6)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (4, 3)?|3/2|2/3|-2/3|1|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (5, 9)?|-5/2|3|5/2|2/5|2|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 6) and (6, 4)?|(4, 5)|(8, 10)|(4, -2)|(5, 5)|0|Midpoint = ((2+6)/2, (6+4)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 4), (6, 4) and (2, 1)?|(5, 3)|(12, 9)|(4, 3)|(4, 4)|2|Centroid = ((4+6+2)/3, (4+4+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (4, 1)?|-1/3|1/3|3|2/3|1|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (1, 0) and (2, 2)?|(2, 2)|(1, 3)|(3, 6)|(1, 2)|3|Centroid = ((0+1+2)/3, (4+0+2)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (4, 7)?|-4/3|5/3|3/4|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (7, 1)?|-1/3|3|2/3|1/3|3|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 8) and (3, 0)?|(-4, -8)|(5, 4)|(6, 4)|(10, 8)|1|Midpoint = ((7+3)/2, (8+0)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (8, 8)?|1|3/4|-3/4|4/3|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (8, 6)?|4/5|-5/4|3/2|5/4|3|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 1) and (4, 5)?|5|7|4|6|0|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (4, 4) and (1, 0)?|(2, 4)|(2, 3)|(6, 9)|(3, 3)|1|Centroid = ((1+4+1)/3, (5+4+0)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 5) and (4, 5)?|5|6|3|4|3|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (7, 6)?|5/3|-5/3|2|3/5|0|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 5) and (8, 3)?|(8, 4)|(14, 8)|(2, -2)|(7, 4)|3|Midpoint = ((6+8)/2, (5+3)/2) = (7, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 1), (4, 5) and (0, 6)?|(9, 12)|(4, 4)|(3, 5)|(3, 4)|3|Centroid = ((5+4+0)/3, (1+5+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (3, 6)?|-2|5/2|2|1/2|2|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (1, 10)?|6|5|-5|1/5|1|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 0) and (8, 0)?|2|4|5|3|3|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 5) and (7, 5)?|6|7|8|5|0|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (3, 10)?|-5|6|1/5|5|3|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (1, 1) and (1, 2)?|(2, 2)|(1, 2)|(3, 6)|(1, 3)|1|Centroid = ((1+1+1)/3, (3+1+2)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (6, 1)?|1/2|-1/4|1/4|4|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Area of a triangle in coordinates|What is the area of the triangle with vertices (0, 0), (5, 0) and (0, 7)?|37/2|39/2|35/2|33/2|2|Area = 1/2 x base x height = 1/2 x 5 x 7 = 35/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 1) and (8, 3)?|(6, 2)|(7, 2)|(12, 4)|(4, 2)|0|Midpoint = ((4+8)/2, (1+3)/2) = (6, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (4, 1) and (7, 6)?|(5, 3)|(12, 9)|(4, 3)|(4, 4)|2|Centroid = ((1+4+7)/3, (2+1+6)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (3, 5)?|1/2|2|3|-2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 1) and (7, 3)?|(7, 2)|(8, 2)|(0, 2)|(14, 4)|0|Midpoint = ((7+7)/2, (1+3)/2) = (7, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (3, 7)?|3/5|5/3|2|-5/3|1|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 6) and (0, 6)?|(8, 12)|(5, 6)|(4, 6)|(-8, 0)|2|Midpoint = ((8+0)/2, (6+6)/2) = (4, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (5, 5) and (1, 4)?|(3, 3)|(3, 4)|(9, 9)|(4, 3)|0|Centroid = ((3+5+1)/3, (0+5+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (7, 3)?|-2/3|2/3|1|3/2|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (0, 4) and (1, 6)?|(1, 5)|(2, 4)|(1, 4)|(3, 12)|2|Centroid = ((2+0+1)/3, (2+4+6)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (1, 4)?|4|1/3|-3|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (8, 6)?|(7, 3)|(6, 3)|(4, 6)|(12, 6)|1|Midpoint = ((4+8)/2, (0+6)/2) = (6, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 2) and (2, 8)?|(4, 5)|(-4, 6)|(5, 5)|(8, 10)|0|Midpoint = ((6+2)/2, (2+8)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (3, 2) and (6, 4)?|(4, 2)|(4, 3)|(12, 6)|(5, 2)|0|Centroid = ((3+3+6)/3, (0+2+4)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (5, 6)?|-3/2|2|2/3|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (3, 8)?|2|-3/2|3/2|2/3|2|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 1), (1, 1) and (7, 4)?|(12, 6)|(4, 3)|(5, 2)|(4, 2)|3|Centroid = ((4+1+7)/3, (1+1+4)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 6), (5, 1) and (3, 5)?|(5, 4)|(12, 12)|(4, 4)|(4, 5)|2|Centroid = ((4+5+3)/3, (6+1+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (1, 2) and (5, 6)?|(12, 12)|(5, 4)|(4, 5)|(4, 4)|3|Centroid = ((6+1+5)/3, (4+2+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (3, 7)?|-4|1/4|4|5|2|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 8) and (6, 2)?|(7, 5)|(12, 10)|(6, 5)|(0, -6)|2|Midpoint = ((6+6)/2, (8+2)/2) = (6, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 0) and (7, 0)?|2|3|5|4|1|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 6), (0, 0) and (6, 6)?|(2, 5)|(3, 4)|(6, 12)|(2, 4)|3|Centroid = ((0+0+6)/3, (6+0+6)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (4, 5)?|1|-2/3|2/3|3/2|2|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 1) and (2, 1)?|2|3|1|0|2|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (6, 5)?|5/3|-4/3|4/3|3/4|2|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (2, 1) and (8, 1)?|(4, 3)|(4, 2)|(12, 6)|(5, 2)|1|Centroid = ((2+2+8)/3, (4+1+1)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (2, 6)?|5|1/4|4|-4|2|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (0, 2) and (7, 9)?|(4, 4)|(3, 5)|(3, 4)|(9, 12)|2|Centroid = ((2+0+7)/3, (1+2+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 0) and (7, 4)?|(4, 4)|(10, 4)|(6, 2)|(5, 2)|3|Midpoint = ((3+7)/2, (0+4)/2) = (5, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (6, 5)?|1|3/2|-2/3|2/3|3|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 2), (2, 4) and (2, 3)?|(3, 4)|(3, 3)|(4, 3)|(9, 9)|1|Centroid = ((5+2+2)/3, (2+4+3)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (2, 1)?|2|1|1/2|-1/2|2|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (4, 0) and (4, 8)?|(3, 4)|(3, 5)|(9, 12)|(4, 4)|0|Centroid = ((1+4+4)/3, (4+0+8)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 3), (4, 0) and (2, 3)?|(4, 3)|(12, 6)|(4, 2)|(5, 2)|2|Centroid = ((6+4+2)/3, (3+0+3)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 4) and (7, 4)?|5|3|4|2|1|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 3) and (6, 1)?|(4, 2)|(6, -2)|(3, 2)|(6, 4)|2|Midpoint = ((0+6)/2, (3+1)/2) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 8) and (5, 8)?|(0, 0)|(5, 8)|(10, 16)|(6, 8)|1|Midpoint = ((5+5)/2, (8+8)/2) = (5, 8).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (7, 5)?|-1/4|4|1/4|1/2|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (6, 0)?|(10, 0)|(2, 0)|(6, 0)|(5, 0)|3|Midpoint = ((4+6)/2, (0+0)/2) = (5, 0).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (3, 3) and (3, 6)?|(5, 3)|(4, 4)|(4, 3)|(12, 9)|2|Centroid = ((6+3+3)/3, (0+3+6)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (5, 3)?|-2|2|1/2|3|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 1) and (6, 7)?|(5, 4)|(6, 4)|(10, 8)|(2, 6)|0|Midpoint = ((4+6)/2, (1+7)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (3, 10)?|3/5|5/3|-5/3|2|1|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 2) and (6, 0)?|(8, 1)|(14, 2)|(-2, -2)|(7, 1)|3|Midpoint = ((8+6)/2, (2+0)/2) = (7, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 7) and (4, 7)?|(12, 14)|(7, 7)|(6, 7)|(-4, 0)|2|Midpoint = ((8+4)/2, (7+7)/2) = (6, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (0, 4) and (5, 2)?|(3, 3)|(2, 4)|(2, 3)|(6, 9)|2|Centroid = ((1+0+5)/3, (3+4+2)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 5), (1, 4) and (2, 3)?|(9, 12)|(3, 5)|(3, 4)|(4, 4)|2|Centroid = ((6+1+2)/3, (5+4+3)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (2, 4) and (2, 6) has x-coordinate what?|3|4|1|2|3|x-coordinate of midpoint = (2 + 2)/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 2) and (3, 6)?|6|7|4|5|3|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (0, 3) and (6, 0)?|(9, 3)|(4, 1)|(3, 1)|(3, 2)|2|Centroid = ((3+0+6)/3, (0+3+0)/3) = (3, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 4) and (5, 4)?|4|6|7|5|3|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (8, 7)?|3/4|-1/2|1/2|2|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 1) and (8, 5)?|6|7|5|4|2|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 5), (6, 3) and (1, 1)?|(9, 9)|(3, 4)|(3, 3)|(4, 3)|2|Centroid = ((2+6+1)/3, (5+3+1)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 1) and (5, 4)?|5|7|6|4|0|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 4) and (7, 8)?|(8, 12)|(5, 6)|(4, 6)|(6, 4)|2|Midpoint = ((1+7)/2, (4+8)/2) = (4, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (2, 4) and (1, 1)?|(1, 4)|(3, 9)|(1, 3)|(2, 3)|2|Centroid = ((0+2+1)/3, (4+4+1)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 3) and (6, 3)?|(10, 6)|(6, 3)|(5, 3)|(2, 0)|2|Midpoint = ((4+6)/2, (3+3)/2) = (5, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (5, 6)?|5|4|1/4|-4|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (5, 5)?|3/2|-3/2|2/3|2|0|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (6, 3) and (1, 2)?|(3, 4)|(3, 3)|(4, 3)|(9, 9)|1|Centroid = ((2+6+1)/3, (4+3+2)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 8) and (5, 0)?|(0, -8)|(5, 4)|(6, 4)|(10, 8)|1|Midpoint = ((5+5)/2, (8+0)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (0, 5) and (4, 5)?|(6, 12)|(2, 5)|(3, 4)|(2, 4)|3|Centroid = ((2+0+4)/3, (2+5+5)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 2) and (7, 2)?|4|1|2|3|2|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 1), (6, 4) and (3, 1)?|(5, 2)|(4, 2)|(12, 6)|(4, 3)|1|Centroid = ((3+6+3)/3, (1+4+1)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (6, 5)?|2/3|-3/2|2|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 1) and (3, 5)?|6|7|4|5|3|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 6), (1, 0) and (2, 3)?|(3, 9)|(1, 4)|(1, 3)|(2, 3)|2|Centroid = ((0+1+2)/3, (6+0+3)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (0, 3) and (2, 0)?|(3, 1)|(2, 2)|(2, 1)|(6, 3)|2|Centroid = ((4+0+2)/3, (0+3+0)/3) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (1, 7)?|-4|5|1/4|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 4) and (7, 2)?|(6, 3)|(7, 3)|(2, -2)|(12, 6)|0|Midpoint = ((5+7)/2, (4+2)/2) = (6, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (4, 8)?|-3/2|2|2/3|3/2|3|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 0), (0, 0) and (7, 9)?|(4, 4)|(4, 3)|(5, 3)|(12, 9)|1|Centroid = ((5+0+7)/3, (0+0+9)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (4, 5)?|2|1/2|5/2|-2|0|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (5, 8)?|-5/3|3/5|5/3|2|2|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (5, 2) and (0, 7)?|(9, 9)|(3, 3)|(4, 3)|(3, 4)|1|Centroid = ((4+5+0)/3, (0+2+7)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 3) and (2, 1)?|(4, 2)|(6, 4)|(-2, -2)|(3, 2)|3|Midpoint = ((4+2)/2, (3+1)/2) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 7) and (1, 7)?|(4, 7)|(-6, 0)|(5, 7)|(8, 14)|0|Midpoint = ((7+1)/2, (7+7)/2) = (4, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 5), (0, 1) and (6, 6)?|(9, 12)|(3, 5)|(3, 4)|(4, 4)|2|Centroid = ((3+0+6)/3, (5+1+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 3), (1, 1) and (4, 8)?|(6, 12)|(3, 4)|(2, 5)|(2, 4)|3|Centroid = ((1+1+4)/3, (3+1+8)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 3) and (1, 5)?|(-6, 2)|(8, 8)|(4, 4)|(5, 4)|2|Midpoint = ((7+1)/2, (3+5)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 0), (2, 3) and (5, 0)?|(5, 1)|(12, 3)|(4, 1)|(4, 2)|2|Centroid = ((5+2+5)/3, (0+3+0)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 0) and (4, 1)?|-1/2|1|2|1/2|3|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 6), (5, 0) and (6, 3)?|(4, 3)|(12, 9)|(5, 3)|(4, 4)|0|Centroid = ((1+5+6)/3, (6+0+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 6), (3, 0) and (4, 6)?|(9, 12)|(3, 5)|(3, 4)|(4, 4)|2|Centroid = ((2+3+4)/3, (6+0+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 3) and (1, 5)?|(6, 8)|(4, 4)|(-4, 2)|(3, 4)|3|Midpoint = ((5+1)/2, (3+5)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (6, 1) and (0, 3)?|(3, 2)|(9, 6)|(4, 2)|(3, 3)|0|Centroid = ((3+6+0)/3, (2+1+3)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (0, 4) and (5, 0)?|(2, 3)|(2, 2)|(3, 2)|(6, 6)|1|Centroid = ((1+0+5)/3, (2+4+0)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (5, 5) and (4, 5)?|(12, 12)|(4, 4)|(5, 4)|(4, 5)|1|Centroid = ((3+5+4)/3, (2+5+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (2, 7)?|5/2|-2|1/2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (1, 1) and (5, 3)?|(2, 2)|(2, 3)|(6, 6)|(3, 2)|0|Centroid = ((0+1+5)/3, (2+1+3)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 1) and (4, 1)?|(2, 1)|(4, 2)|(3, 1)|(4, 0)|0|Midpoint = ((0+4)/2, (1+1)/2) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (0, 5) and (1, 2)?|(1, 3)|(3, 9)|(2, 3)|(1, 4)|0|Centroid = ((2+0+1)/3, (2+5+2)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 0) and (8, 0)?|8|7|6|5|2|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 5) and (3, 1)?|(2, 3)|(3, 3)|(4, 6)|(2, -4)|0|Midpoint = ((1+3)/2, (5+1)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (5, 8)?|1/2|5/2|-2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (6, 6) and (2, 1)?|(3, 4)|(3, 5)|(9, 12)|(4, 4)|0|Centroid = ((1+6+2)/3, (5+6+1)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (1, 2) and (7, 2)?|(3, 4)|(9, 9)|(4, 3)|(3, 3)|3|Centroid = ((1+1+7)/3, (5+2+2)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (6, 7)?|3/4|-4/3|5/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (4, 6) and (0, 1)?|(3, 3)|(6, 9)|(2, 3)|(2, 4)|2|Centroid = ((2+4+0)/3, (2+6+1)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (1, 1) and (9, 4)?|(4, 3)|(4, 4)|(12, 9)|(5, 3)|0|Centroid = ((2+1+9)/3, (4+1+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 8) and (6, 4)?|(12, 12)|(7, 6)|(6, 6)|(0, -4)|2|Midpoint = ((6+6)/2, (8+4)/2) = (6, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 0) and (3, 4)?|(10, 4)|(6, 2)|(5, 2)|(-4, 4)|2|Midpoint = ((7+3)/2, (0+4)/2) = (5, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (5, 3) and (1, 8)?|(2, 5)|(3, 4)|(6, 12)|(2, 4)|3|Centroid = ((0+5+1)/3, (1+3+8)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (7, 6)?|-1/2|2|1/2|3/4|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (3, 2) and (2, 0)?|(6, 6)|(3, 2)|(2, 3)|(2, 2)|3|Centroid = ((1+3+2)/3, (4+2+0)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 4) and (3, 8)?|7|6|4|5|3|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 5) and (0, 5)?|(2, 5)|(2, 10)|(1, 5)|(-2, 0)|2|Midpoint = ((2+0)/2, (5+5)/2) = (1, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (4, 5)?|4|1/4|-1/4|1/2|1|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 8) and (4, 4)?|(5, 6)|(6, 6)|(-2, -4)|(10, 12)|0|Midpoint = ((6+4)/2, (8+4)/2) = (5, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 5) and (5, 6)?|-1/4|4|1/4|1/2|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 1) and (6, 7)?|(3, 4)|(6, 8)|(6, 6)|(4, 4)|0|Midpoint = ((0+6)/2, (1+7)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (3, 0) and (0, 4)?|(3, 2)|(6, 6)|(2, 2)|(2, 3)|2|Centroid = ((3+3+0)/3, (2+0+4)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (4, 0) and (7, 5)?|(12, 9)|(4, 4)|(4, 3)|(5, 3)|2|Centroid = ((1+4+7)/3, (4+0+5)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (6, 7)?|3/4|1|-3/4|4/3|0|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 5) and (4, 5)?|3|1|0|2|1|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 4), (0, 1) and (4, 1)?|(3, 2)|(4, 2)|(9, 6)|(3, 3)|0|Centroid = ((5+0+4)/3, (4+1+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 8) and (0, 8)?|(-8, 0)|(5, 8)|(4, 8)|(8, 16)|2|Midpoint = ((8+0)/2, (8+8)/2) = (4, 8).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (0, 4) and (0, 8)?|(2, 5)|(2, 4)|(6, 12)|(3, 4)|1|Centroid = ((6+0+0)/3, (0+4+8)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 5) and (3, 1)?|(3, 2)|(6, 6)|(2, 3)|(2, 2)|3|Centroid = ((2+1+3)/3, (0+5+1)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (9, 3)?|5|7|4|6|0|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 0) and (5, 4)?|(4, 2)|(6, 4)|(4, 4)|(3, 2)|3|Midpoint = ((1+5)/2, (0+4)/2) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (4, 9)?|5/4|3/2|4/5|-5/4|0|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 6), (0, 3) and (7, 0)?|(4, 3)|(5, 3)|(12, 9)|(4, 4)|0|Centroid = ((5+0+7)/3, (6+3+0)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (3, 8)?|-3|4|3|1/3|2|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 5) and (6, 5)?|7|5|6|8|2|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (2, 1) and (5, 8)?|(3, 4)|(4, 4)|(3, 5)|(9, 12)|0|Centroid = ((2+2+5)/3, (3+1+8)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 5) and (7, 10)?|5/4|4/5|3/2|-5/4|0|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 3) and (8, 7)?|(6, 4)|(5, 5)|(10, 10)|(6, 5)|1|Midpoint = ((2+8)/2, (3+7)/2) = (5, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 3), (2, 4) and (5, 5)?|(5, 4)|(4, 4)|(12, 12)|(4, 5)|1|Centroid = ((5+2+5)/3, (3+4+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (7, 1)?|-1/4|4|1/4|1/2|2|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 0) and (7, 3)?|6|7|4|5|3|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 4) and (6, 6)?|(4, 2)|(5, 5)|(4, 5)|(8, 10)|2|Midpoint = ((2+6)/2, (4+6)/2) = (4, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 4) and (0, 2)?|(-8, -2)|(4, 3)|(8, 6)|(5, 3)|1|Midpoint = ((8+0)/2, (4+2)/2) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (2, 1) and (0, 5)?|(2, 3)|(6, 9)|(2, 4)|(3, 3)|0|Centroid = ((4+2+0)/3, (3+1+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (3, 8)?|2/5|5/2|-5/2|3|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 8) and (7, 4)?|(6, 6)|(10, 12)|(5, 6)|(4, -4)|2|Midpoint = ((3+7)/2, (8+4)/2) = (5, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (6, 5)?|2|-1/2|1|1/2|3|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (5, 5)?|-5/4|5/4|3/2|4/5|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (3, 2) and (7, 5)?|5|6|4|7|0|Distance = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (5, 4) and (0, 5)?|(9, 12)|(3, 4)|(3, 5)|(4, 4)|1|Centroid = ((4+5+0)/3, (3+4+5)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 1), (0, 3) and (9, 2)?|(3, 3)|(4, 2)|(9, 6)|(3, 2)|3|Centroid = ((0+0+9)/3, (1+3+2)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (2, 8)?|1/2|5/2|-2|2|3|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 5) and (5, 5)?|0|3|1|2|2|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 1) and (7, 7)?|(10, 8)|(6, 4)|(5, 4)|(4, 6)|2|Midpoint = ((3+7)/2, (1+7)/2) = (5, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (2, 5)?|3|1/3|4|-3|0|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 0) and (11, 0)?|7|5|8|6|3|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 2) and (0, 2)?|(-8, 0)|(4, 2)|(8, 4)|(5, 2)|1|Midpoint = ((8+0)/2, (2+2)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 0), (1, 5) and (2, 1)?|(4, 2)|(9, 6)|(3, 3)|(3, 2)|3|Centroid = ((6+1+2)/3, (0+5+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (0, 0) and (8, 9)?|(5, 3)|(12, 9)|(4, 4)|(4, 3)|3|Centroid = ((4+0+8)/3, (0+0+9)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 5) and (2, 1)?|(-2, -4)|(4, 3)|(3, 3)|(6, 6)|2|Midpoint = ((4+2)/2, (5+1)/2) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (3, 0) and (2, 5)?|(3, 3)|(6, 9)|(2, 4)|(2, 3)|3|Centroid = ((1+3+2)/3, (4+0+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (5, 3)?|1|-1/2|2|1/2|3|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 3) and (1, 3)?|2|3|0|1|3|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (8, 10)?|3/2|5/4|-5/4|4/5|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (7, 5)?|4/3|3/4|-3/4|1|1|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (0, 4) and (8, 0)?|(3, 2)|(4, 2)|(3, 3)|(9, 6)|0|Centroid = ((1+0+8)/3, (2+4+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (4, 10)?|3/2|4/5|5/4|-5/4|2|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 3), (0, 0) and (1, 3)?|(2, 2)|(6, 6)|(2, 3)|(3, 2)|0|Centroid = ((5+0+1)/3, (3+0+3)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 5), (5, 1) and (0, 0)?|(9, 6)|(3, 3)|(4, 2)|(3, 2)|3|Centroid = ((4+5+0)/3, (5+1+0)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 3), (3, 2) and (6, 1)?|(4, 2)|(9, 6)|(3, 3)|(3, 2)|3|Centroid = ((0+3+6)/3, (3+2+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 2) and (3, 0)?|(6, 1)|(10, 2)|(-4, -2)|(5, 1)|3|Midpoint = ((7+3)/2, (2+0)/2) = (5, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 3), (6, 1) and (0, 5)?|(2, 3)|(3, 3)|(6, 9)|(2, 4)|0|Centroid = ((0+6+0)/3, (3+1+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 2) and (6, 3)?|1/2|1/4|4|-1/4|1|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 0) and (5, 2)?|3|2|1/2|-2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 1) and (3, 6)?|-5/3|2|3/5|5/3|3|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 1) and (7, 1)?|(2, 0)|(6, 1)|(7, 1)|(12, 2)|1|Midpoint = ((5+7)/2, (1+1)/2) = (6, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (4, 4)?|-2/3|2/3|1|3/2|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (7, 3)?|2|4|5|3|3|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 1), (4, 4) and (7, 1)?|(4, 3)|(5, 2)|(4, 2)|(12, 6)|2|Centroid = ((1+4+7)/3, (1+4+1)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 5) and (2, 1)?|(3, 3)|(4, 6)|(2, 3)|(0, -4)|2|Midpoint = ((2+2)/2, (5+1)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 3) and (4, 3)?|1|4|3|2|3|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 2), (4, 2) and (3, 8)?|(3, 4)|(4, 4)|(9, 12)|(3, 5)|0|Centroid = ((2+4+3)/3, (2+2+8)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 3), (1, 3) and (5, 3)?|(4, 3)|(4, 4)|(5, 3)|(12, 9)|0|Centroid = ((6+1+5)/3, (3+3+3)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 3), (5, 1) and (4, 5)?|(12, 9)|(5, 3)|(4, 3)|(4, 4)|2|Centroid = ((3+5+4)/3, (3+1+5)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 0) and (2, 2)?|(6, 1)|(-6, 2)|(5, 1)|(10, 2)|2|Midpoint = ((8+2)/2, (0+2)/2) = (5, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 3) and (0, 5)?|(5, 4)|(8, 8)|(-8, 2)|(4, 4)|3|Midpoint = ((8+0)/2, (3+5)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 1) and (6, 2)?|1/3|2/3|3|-1/3|0|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 0) and (6, 2)?|2/3|-2/3|3/2|1|0|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 5), (1, 2) and (5, 5)?|(3, 4)|(3, 5)|(9, 12)|(4, 4)|0|Centroid = ((3+1+5)/3, (5+2+5)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 0) and (5, 3)?|1|-3/4|3/4|4/3|2|Slope = 3/4 = 3/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 3) and (6, 8)?|5/3|-5/3|2|3/5|0|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 0) and (4, 0)?|(5, 0)|(8, 0)|(0, 0)|(4, 0)|3|Midpoint = ((4+4)/2, (0+0)/2) = (4, 0).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (1, 1) and (2, 1)?|(9, 6)|(4, 2)|(3, 2)|(3, 3)|2|Centroid = ((6+1+2)/3, (4+1+1)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 0) and (5, 4)?|(8, 4)|(4, 2)|(2, 4)|(5, 2)|1|Midpoint = ((3+5)/2, (0+4)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 1) and (7, 1)?|5|8|6|7|2|Distance = sqrt(6 squared + 0 squared) = sqrt(36) = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 3) and (1, 1)?|(-4, -2)|(3, 2)|(6, 4)|(4, 2)|1|Midpoint = ((5+1)/2, (3+1)/2) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (2, 4) and (0, 5)?|(1, 4)|(1, 3)|(3, 9)|(2, 3)|1|Centroid = ((1+2+0)/3, (0+4+5)/3) = (1, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 1) and (8, 2)?|4|-1/4|1/2|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 3) and (0, 3)?|(3, 3)|(-4, 0)|(2, 3)|(4, 6)|2|Midpoint = ((4+0)/2, (3+3)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (3, 2) and (3, 0)?|(2, 2)|(3, 2)|(2, 3)|(6, 6)|0|Centroid = ((0+3+3)/3, (4+2+0)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 0) and (2, 0)?|(10, 0)|(-6, 0)|(5, 0)|(6, 0)|2|Midpoint = ((8+2)/2, (0+0)/2) = (5, 0).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (0, 2) and (3, 3)?|(2, 3)|(6, 9)|(2, 4)|(3, 3)|0|Centroid = ((3+0+3)/3, (4+2+3)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (5, 0) and (3, 0)?|(4, 0)|(5, 0)|(-2, 0)|(8, 0)|0|Midpoint = ((5+3)/2, (0+0)/2) = (4, 0).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (2, 0) and (1, 5)?|(4, 3)|(3, 4)|(3, 3)|(9, 9)|2|Centroid = ((6+2+1)/3, (4+0+5)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 4), (0, 1) and (6, 4)?|(9, 9)|(3, 3)|(4, 3)|(3, 4)|1|Centroid = ((3+0+6)/3, (4+1+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (6, 4)?|-1/4|1/2|4|1/4|3|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 6) and (0, 6)?|(4, 6)|(-6, 0)|(6, 12)|(3, 6)|3|Midpoint = ((6+0)/2, (6+6)/2) = (3, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (5, 2)?|1/4|4|-1/4|1/2|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 4), (6, 4) and (6, 1)?|(4, 4)|(4, 3)|(5, 3)|(12, 9)|1|Centroid = ((0+6+6)/3, (4+4+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 6), (0, 4) and (2, 2)?|(2, 4)|(1, 5)|(1, 4)|(3, 12)|2|Centroid = ((1+0+2)/3, (6+4+2)/3) = (1, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 4) and (3, 5)?|-1/3|2/3|1/3|3|2|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (4, 3) and (4, 9)?|(3, 4)|(3, 5)|(9, 12)|(4, 4)|0|Centroid = ((1+4+4)/3, (0+3+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 0), (5, 3) and (6, 0)?|(5, 1)|(4, 1)|(4, 2)|(12, 3)|1|Centroid = ((1+5+6)/3, (0+3+0)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (6, 4)?|1|2/3|3/2|-2/3|1|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 1) and (4, 4)?|2/3|3/2|2|-3/2|1|Slope = 3/2 = 3/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 4), (2, 1) and (1, 7)?|(3, 4)|(4, 4)|(9, 12)|(3, 5)|0|Centroid = ((6+2+1)/3, (4+1+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 4) and (6, 5)?|2/3|1/3|3|-1/3|1|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 7) and (4, 5)?|(5, 6)|(8, 12)|(0, -2)|(4, 6)|3|Midpoint = ((4+4)/2, (7+5)/2) = (4, 6).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 3), (0, 4) and (9, 2)?|(4, 3)|(5, 3)|(12, 9)|(4, 4)|0|Centroid = ((3+0+9)/3, (3+4+2)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 5) and (7, 3)?|(4, 4)|(6, -2)|(5, 4)|(8, 8)|0|Midpoint = ((1+7)/2, (5+3)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (3, 0) and (6, 7)?|(12, 9)|(4, 4)|(5, 3)|(4, 3)|3|Centroid = ((3+3+6)/3, (2+0+7)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 3) and (6, 3)?|1|4|2|3|2|Distance = sqrt(2 squared + 0 squared) = sqrt(4) = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 2), (4, 1) and (5, 9)?|(3, 4)|(9, 12)|(3, 5)|(4, 4)|0|Centroid = ((0+4+5)/3, (2+1+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (3, 5)?|2/3|3/2|1|-2/3|0|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (0, 2) and (3, 5)?|(2, 4)|(6, 9)|(2, 3)|(3, 3)|2|Centroid = ((3+0+3)/3, (2+2+5)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 1) and (2, 3)?|(4, 2)|(5, 2)|(-4, 2)|(8, 4)|0|Midpoint = ((6+2)/2, (1+3)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (3, 8)?|5|1/4|-4|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 3), (6, 0) and (3, 0)?|(4, 1)|(12, 3)|(4, 2)|(5, 1)|0|Centroid = ((3+6+3)/3, (3+0+0)/3) = (4, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 3), (5, 0) and (3, 3)?|(12, 6)|(5, 2)|(4, 2)|(4, 3)|2|Centroid = ((4+5+3)/3, (3+0+3)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 2) and (5, 5)?|1/3|4|-3|3|3|Slope = 3/1 = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (0, 4) and (5, 4)?|(3, 4)|(2, 5)|(2, 4)|(6, 12)|2|Centroid = ((1+0+5)/3, (4+4+4)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 3) and (6, 4)?|-1/2|1/2|2|1|1|Slope = 1/2 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 3) and (5, 5)?|(6, 8)|(4, 2)|(3, 4)|(4, 4)|2|Midpoint = ((1+5)/2, (3+5)/2) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 4) and (8, 5)?|1/4|-1/4|1/2|4|0|Slope = 1/4 = 1/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (2, 1) and (5, 5)?|(3, 4)|(4, 3)|(9, 9)|(3, 3)|3|Centroid = ((2+2+5)/3, (3+1+5)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (4, 5)?|3/2|5/4|4/5|-5/4|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 6), (2, 6) and (0, 0)?|(6, 12)|(2, 4)|(2, 5)|(3, 4)|1|Centroid = ((4+2+0)/3, (6+6+0)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (3, 9)?|-5|6|5|1/5|2|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 2) and (4, 2)?|(6, 2)|(12, 4)|(-4, 0)|(7, 2)|0|Midpoint = ((8+4)/2, (2+2)/2) = (6, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 0), (1, 3) and (4, 3)?|(9, 6)|(3, 3)|(4, 2)|(3, 2)|3|Centroid = ((4+1+4)/3, (0+3+3)/3) = (3, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 5) and (2, 9)?|-2|5/2|2|1/2|2|Slope = 4/2 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (1, 3) and (5, 6)?|(6, 9)|(2, 3)|(3, 3)|(2, 4)|1|Centroid = ((0+1+5)/3, (0+3+6)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|The midpoint of (8, 4) and (4, 6) has x-coordinate what?|5|6|8|7|1|x-coordinate of midpoint = (8 + 4)/2 = 6.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 0), (2, 0) and (1, 3)?|(2, 2)|(3, 1)|(6, 3)|(2, 1)|3|Centroid = ((3+2+1)/3, (0+0+3)/3) = (2, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 1) and (5, 6)?|3/2|-5/4|5/4|4/5|2|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 1) and (7, 1)?|3|4|2|5|0|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 6) and (8, 8)?|(8, 2)|(8, 14)|(4, 7)|(5, 7)|2|Midpoint = ((0+8)/2, (6+8)/2) = (4, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 4), (3, 0) and (7, 8)?|(12, 12)|(4, 5)|(5, 4)|(4, 4)|3|Centroid = ((2+3+7)/3, (4+0+8)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 5) and (6, 5)?|(-2, 0)|(7, 5)|(8, 5)|(14, 10)|1|Midpoint = ((8+6)/2, (5+5)/2) = (7, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (2, 4) and (3, 3)?|(6, 12)|(3, 4)|(2, 4)|(2, 5)|2|Centroid = ((1+2+3)/3, (5+4+3)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 3) and (5, 1)?|(12, 4)|(6, 2)|(7, 2)|(-2, -2)|1|Midpoint = ((7+5)/2, (3+1)/2) = (6, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 5), (3, 1) and (8, 0)?|(5, 2)|(4, 2)|(4, 3)|(12, 6)|1|Centroid = ((1+3+8)/3, (5+1+0)/3) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (6, 5)?|-1/2|3/4|1/2|2|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (5, 3) and (9, 3)?|6|3|4|5|2|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (2, 6) and (4, 0)?|(6, 6)|(4, 3)|(3, 3)|(2, -6)|2|Midpoint = ((2+4)/2, (6+0)/2) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (1, 1) and (7, 9)?|(3, 4)|(4, 4)|(9, 12)|(3, 5)|0|Centroid = ((1+1+7)/3, (2+1+9)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 2) and (4, 8)?|(-4, 6)|(12, 10)|(7, 5)|(6, 5)|3|Midpoint = ((8+4)/2, (2+8)/2) = (6, 5).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 0), (1, 0) and (0, 9)?|(6, 9)|(2, 4)|(3, 3)|(2, 3)|3|Centroid = ((5+1+0)/3, (0+0+9)/3) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 8) and (7, 8)?|(14, 16)|(7, 8)|(8, 8)|(0, 0)|1|Midpoint = ((7+7)/2, (8+8)/2) = (7, 8).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 5), (4, 3) and (5, 4)?|(4, 4)|(5, 4)|(4, 5)|(12, 12)|0|Centroid = ((3+4+5)/3, (5+3+4)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (6, 10)?|3|5/2|2/5|-5/2|1|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 4), (2, 2) and (9, 6)?|(5, 4)|(4, 4)|(12, 12)|(4, 5)|1|Centroid = ((1+2+9)/3, (4+2+6)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 0) and (2, 5)?|5/2|2/5|-5/2|3|0|Slope = 5/2 = 5/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (3, 2) and (6, 3)?|-1/3|1/3|2/3|3|1|Slope = 1/3 = 1/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 2) and (1, 7)?|1/5|6|-5|5|3|Slope = 5/1 = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 6), (6, 2) and (0, 1)?|(4, 3)|(5, 3)|(12, 9)|(4, 4)|0|Centroid = ((6+6+0)/3, (6+2+1)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (4, 5) and (5, 7)?|3|2|-2|1/2|1|Slope = 2/1 = 2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 4) and (7, 0)?|(8, 4)|(4, 2)|(5, 2)|(6, -4)|1|Midpoint = ((1+7)/2, (4+0)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (0, 3) and (4, 8)?|3/2|5/4|-5/4|4/5|1|Slope = 5/4 = 5/4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (4, 4) and (5, 4)?|3|2|0|1|3|Distance = sqrt(1 squared + 0 squared) = sqrt(1) = 1.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 3) and (2, 7)?|1/4|4|-4|5|1|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 2) and (4, 2)?|3|5|2|4|0|Distance = sqrt(3 squared + 0 squared) = sqrt(9) = 3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 3) and (5, 7)?|5/3|3/4|-4/3|4/3|3|Slope = 4/3 = 4/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 1) and (2, 1)?|(2, 0)|(1, 1)|(2, 2)|(2, 1)|1|Midpoint = ((0+2)/2, (1+1)/2) = (1, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 0), (1, 6) and (3, 6)?|(3, 4)|(2, 4)|(2, 5)|(6, 12)|1|Centroid = ((2+1+3)/3, (0+6+6)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 5), (5, 1) and (1, 6)?|(3, 5)|(4, 4)|(9, 12)|(3, 4)|3|Centroid = ((3+5+1)/3, (5+1+6)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (0, 3) and (4, 3)?|(2, 3)|(4, 6)|(4, 0)|(3, 3)|0|Midpoint = ((0+4)/2, (3+3)/2) = (2, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (5, 4), (1, 1) and (0, 7)?|(2, 4)|(3, 4)|(6, 12)|(2, 5)|0|Centroid = ((5+1+0)/3, (4+1+7)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (4, 3) and (5, 0)?|(9, 3)|(3, 2)|(4, 1)|(3, 1)|3|Centroid = ((0+4+5)/3, (0+3+0)/3) = (3, 1).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (3, 2) and (7, 4)?|(6, 3)|(4, 2)|(10, 6)|(5, 3)|3|Midpoint = ((3+7)/2, (2+4)/2) = (5, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (1, 2) and (5, 4)?|-1/2|3/4|1/2|2|2|Slope = 2/4 = 1/2.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (0, 0), (3, 5) and (0, 1)?|(2, 2)|(3, 6)|(1, 2)|(1, 3)|2|Centroid = ((0+3+0)/3, (0+5+1)/3) = (1, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 4) and (5, 6)?|3/2|1|-2/3|2/3|3|Slope = 2/3 = 2/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (4, 3) and (6, 1)?|(6, 2)|(5, 2)|(10, 4)|(2, -2)|1|Midpoint = ((4+6)/2, (3+1)/2) = (5, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (6, 3) and (5, 4)?|(4, 3)|(12, 9)|(4, 4)|(5, 3)|0|Centroid = ((1+6+5)/3, (2+3+4)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (0, 3) and (4, 3)?|3|6|4|5|2|Distance = sqrt(4 squared + 0 squared) = sqrt(16) = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (1, 3) and (7, 1)?|(4, 2)|(8, 4)|(6, -2)|(5, 2)|0|Midpoint = ((1+7)/2, (3+1)/2) = (4, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (3, 2), (5, 1) and (4, 9)?|(4, 5)|(5, 4)|(12, 12)|(4, 4)|3|Centroid = ((3+5+4)/3, (2+1+9)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 3), (3, 4) and (7, 2)?|(5, 3)|(4, 4)|(4, 3)|(12, 9)|2|Centroid = ((2+3+7)/3, (3+4+2)/3) = (4, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 5), (5, 2) and (1, 5)?|(12, 12)|(4, 5)|(4, 4)|(5, 4)|2|Centroid = ((6+5+1)/3, (5+2+5)/3) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (3, 9)?|5|-4|1/4|4|3|Slope = 4/1 = 4.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (8, 8) and (8, 6)?|(9, 7)|(16, 14)|(0, -2)|(8, 7)|3|Midpoint = ((8+8)/2, (8+6)/2) = (8, 7).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Slope of a line|What is the slope of the line joining (2, 5) and (5, 10)?|5/3|2|-5/3|3/5|0|Slope = 5/3 = 5/3.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (4, 4), (1, 5) and (1, 3)?|(2, 4)|(2, 5)|(3, 4)|(6, 12)|0|Centroid = ((4+1+1)/3, (4+5+3)/3) = (2, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (6, 7) and (2, 1)?|(5, 4)|(8, 8)|(-4, -6)|(4, 4)|3|Midpoint = ((6+2)/2, (7+1)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 2), (0, 3) and (8, 4)?|(4, 3)|(9, 9)|(3, 4)|(3, 3)|3|Centroid = ((1+0+8)/3, (2+3+4)/3) = (3, 3).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (1, 3) and (6, 3)?|6|7|4|5|3|Distance = sqrt(5 squared + 0 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Midpoint formula|What is the midpoint of (7, 5) and (1, 3)?|(-6, -2)|(4, 4)|(8, 8)|(5, 4)|1|Midpoint = ((7+1)/2, (5+3)/2) = (4, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (6, 2), (3, 3) and (0, 7)?|(9, 12)|(3, 4)|(4, 4)|(3, 5)|1|Centroid = ((6+3+0)/3, (2+3+7)/3) = (3, 4).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Distance formula|What is the distance between (2, 2) and (5, 6)?|7|5|6|4|1|Distance = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (1, 1), (2, 1) and (3, 4)?|(6, 6)|(2, 3)|(3, 2)|(2, 2)|3|Centroid = ((1+2+3)/3, (1+1+4)/3) = (2, 2).
+Class 9 Mathematics|Introduction to Coordinate Geometry|Centroid of a triangle|What is the centroid of the triangle with vertices (2, 1), (4, 6) and (6, 2)?|(5, 3)|(4, 3)|(12, 9)|(4, 4)|1|Centroid = ((2+4+6)/3, (1+6+2)/3) = (4, 3).

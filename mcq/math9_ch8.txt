@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (2, 11)?|6|1/6|7|3|0|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 3) and (4, 0)?|3/2|-1/3|-3|3|2|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 4?|5|6|3|4|3|In y = mx + c, c is the y-intercept, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 7?|4|6|7|5|3|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 4x - 4?|0|2|3|1|3|Set y = 0: 4x = 4, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 6?|14|11|12|13|2|y = 1 x 6 + 6 = 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1 and y = 4, what is x?|2|1|3|0|1|3x = 4 - 1 = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 4x + 3?|6|4|3|5|1|Parallel lines have equal gradients, so the gradient is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line perpendicular to y = 5x + 3?|5|-5|1/5|-1/5|3|Perpendicular gradients multiply to -1, so the gradient is -1/5 = -1/5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 4) with gradient 1?|y = 2x + 3|y = 1x + 4|x = 1y + 3|y = 1x + 3|3|y - 4 = 1(x - 1), so y = 1x + 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 2?|(1, 5)|(2, 6)|(1, 6)|(1, 7)|2|When x = 1, y = 4 x 1 + 2 = 6, so (1, 6) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 3?|-1|0|1|2|1|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 2?|2|0|Undefined|1|2|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 67 km/h. How far does it travel in 2 hours?|134|135|136|133|0|Distance = speed x time = 67 x 2 = 134 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 7 pens?|51|50|49|48|2|Cost = 7 x 7 = Rs 49.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|In which quadrant is the point (3, -4)?|Second quadrant|First quadrant|Fourth quadrant|Third quadrant|2|x is positive and y is negative, which is the fourth quadrant.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|What are the coordinates of the origin?|(1, 0)|(0, 1)|(0, 0)|(1, 1)|2|The origin is where the x-axis and y-axis meet, at (0, 0).
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Is the line y = 4x + 2 increasing or decreasing as x increases?|Constant|Undefined|Increasing|Decreasing|2|The gradient 4 is positive, so y increases as x increases.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (4, 3)?|4|1/2|1/4|1/5|2|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 9?|11|10|8|9|3|In y = mx + c, c is the y-intercept, so it is 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 7?|4|6|5|3|0|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 3?|5|4|3|2|2|Set y = 0: 1x = 3, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7, what is y when x = 2?|12|11|13|10|1|y = 2 x 2 + 7 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 20, what is x?|5|6|8|7|1|2x = 20 - 8 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 1?|(4, 10)|(5, 9)|(4, 8)|(4, 9)|3|When x = 4, y = 2 x 4 + 1 = 9, so (4, 9) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 7?|-1|2|0|1|2|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 5?|0|5|1|Undefined|3|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 57 km/h. How far does it travel in 4 hours?|229|230|228|227|2|Distance = speed x time = 57 x 4 = 228 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 3 pens?|26|27|28|29|1|Cost = 9 x 3 = Rs 27.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Is the line y = 2x + 2 increasing or decreasing as x increases?|Constant|Decreasing|Undefined|Increasing|3|The gradient 2 is positive, so y increases as x increases.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (2, 10)?|5|6|5/2|1/5|0|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 8) and (7, 3)?|-4/5|5/4|-5/4|1|2|Gradient = -5/4 = -5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 6?|8|7|5|6|3|In y = mx + c, c is the y-intercept, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 2?|2|3|1|4|0|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 2?|16|15|17|14|1|y = 5 x 2 + 5 = 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 18, what is x?|6|7|8|5|0|2x = 18 - 6 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 1x + 3?|3|1|0|2|1|Parallel lines have equal gradients, so the gradient is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 3) with gradient 2?|x = 2y + 3|y = 2x + 4|y = 2x + 3|y = 3x + 3|2|y - 3 = 2(x - 0), so y = 2x + 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 5?|(5, 21)|(5, 20)|(6, 20)|(5, 19)|1|When x = 5, y = 3 x 5 + 5 = 20, so (5, 20) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 2?|1|-1|2|0|3|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 55 km/h. How far does it travel in 2 hours?|109|110|111|112|1|Distance = speed x time = 55 x 2 = 110 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 5 pens?|15|17|16|14|0|Cost = 3 x 5 = Rs 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 3) and (8, 7)?|1|5/3|4/3|3/4|2|Gradient = change in y / change in x = 4/3 = 4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 5?|6|5|4|7|1|In y = mx + c, c is the y-intercept, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 3?|7|6|8|5|1|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9, what is y when x = 6?|35|33|32|34|1|y = 4 x 6 + 9 = 33.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8 and y = 28, what is x?|4|7|6|5|3|4x = 28 - 8 = 20, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 5x + 3?|7|4|5|6|2|Parallel lines have equal gradients, so the gradient is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line perpendicular to y = 2x + 3?|-1/2|1/2|-2|2|0|Perpendicular gradients multiply to -1, so the gradient is -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 1?|(5, 21)|(6, 21)|(5, 20)|(5, 22)|0|When x = 5, y = 4 x 5 + 1 = 21, so (5, 21) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 4?|2|-1|0|1|2|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 4?|Undefined|1|0|4|0|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 45 km/h. How far does it travel in 3 hours?|136|134|135|137|2|Distance = speed x time = 45 x 3 = 135 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 11 pens?|43|45|46|44|3|Cost = 4 x 11 = Rs 44.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Is the line y = 1x + 2 increasing or decreasing as x increases?|Increasing|Undefined|Decreasing|Constant|0|The gradient 1 is positive, so y increases as x increases.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 0) and (6, 5)?|1|4/5|5/4|3/2|2|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (6, 2)?|-1/4|1/5|-4|1/4|0|Gradient = -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 3?|3|2|5|4|0|In y = mx + c, c is the y-intercept, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6, what is y when x = 3?|12|14|11|13|0|y = 2 x 3 + 6 = 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5 and y = 11, what is x?|4|1|3|2|3|3x = 11 - 5 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 2x + 3?|4|2|3|1|1|Parallel lines have equal gradients, so the gradient is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line perpendicular to y = 4x + 3?|1/4|-1/4|4|-4|1|Perpendicular gradients multiply to -1, so the gradient is -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 1) with gradient 1?|y = 1x - 1|y = 2x + -1|x = 1y + -1|y = 1x - 2|0|y - 1 = 1(x - 2), so y = 1x + -1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 3?|3|1|0|Undefined|3|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 78 km/h. How far does it travel in 5 hours?|389|390|391|392|1|Distance = speed x time = 78 x 5 = 390 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 6 pens?|11|14|13|12|3|Cost = 2 x 6 = Rs 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 2) and (5, 4)?|2/5|2|1/2|3/4|2|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (4, -2)?|-1/2|2/5|-2|1/2|0|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 2?|2|3|1|4|0|In y = mx + c, c is the y-intercept, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 5?|5|4|3|6|1|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 8?|8|10|9|7|0|Set y = 0: 1x = 8, so x = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9, what is y when x = 5?|23|24|25|26|1|y = 3 x 5 + 9 = 24.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6 and y = 26, what is x?|5|4|6|3|1|5x = 26 - 6 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 5?|(6, 28)|(6, 29)|(7, 29)|(6, 30)|1|When x = 6, y = 4 x 6 + 5 = 29, so (6, 29) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 7?|0|1|Undefined|7|2|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 36 km/h. How far does it travel in 6 hours?|217|218|215|216|3|Distance = speed x time = 36 x 6 = 216 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 12 pens?|83|84|85|86|1|Cost = 7 x 12 = Rs 84.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Is the line y = 5x + 2 increasing or decreasing as x increases?|Undefined|Decreasing|Constant|Increasing|3|The gradient 5 is positive, so y increases as x increases.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (2, 6)?|5/2|2|1/2|4/3|1|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 8) and (2, 2)?|3|6|-6|-1/6|2|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 2?|2|3|1|4|0|In y = mx + c, c is the y-intercept, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 6?|7|6|5|4|2|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 2x - 2?|0|2|1|3|2|Set y = 0: 2x = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 9?|14|16|15|17|2|y = 1 x 9 + 6 = 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3 and y = 21, what is x?|8|5|7|6|3|3x = 21 - 3 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line perpendicular to y = 3x + 3?|3|-3|1/3|-1/3|3|Perpendicular gradients multiply to -1, so the gradient is -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 4) with gradient 1?|x = 1y + 2|y = 2x + 2|y = 1x + 3|y = 1x + 2|3|y - 4 = 1(x - 2), so y = 1x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 6?|(1, 7)|(2, 8)|(1, 8)|(1, 9)|2|When x = 1, y = 2 x 1 + 6 = 8, so (1, 8) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 9?|1|Undefined|0|9|1|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 25 km/h. How far does it travel in 3 hours?|75|74|76|77|0|Distance = speed x time = 25 x 3 = 75 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 8 pens?|66|65|64|63|2|Cost = 8 x 8 = Rs 64.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 6) and (5, 5)?|1/2|-1/2|1/3|-2|1|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 2?|3|1|4|2|3|In y = mx + c, c is the y-intercept, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 4?|4|5|7|6|1|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 2?|3|4|2|1|2|Set y = 0: 1x = 2, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2, what is y when x = 5?|16|19|18|17|3|y = 3 x 5 + 2 = 17.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7 and y = 15, what is x?|5|3|6|4|3|2x = 15 - 7 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 5) with gradient 4?|y = 4x - 4|y = 5x + -3|y = 4x - 3|x = 4y + -3|2|y - 5 = 4(x - 2), so y = 4x + -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 2?|(4, 13)|(4, 15)|(5, 14)|(4, 14)|3|When x = 4, y = 3 x 4 + 2 = 14, so (4, 14) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 1?|-1|2|0|1|2|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 8?|0|8|Undefined|1|2|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 44 km/h. How far does it travel in 6 hours?|266|263|264|265|2|Distance = speed x time = 44 x 6 = 264 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 4 pens?|18|17|16|15|2|Cost = 4 x 4 = Rs 16.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (4, 8)?|7/2|2|3|1/3|2|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (7, -5)?|-1/3|3|-3|2|2|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 5?|6|4|5|7|2|In y = mx + c, c is the y-intercept, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 8?|5|8|6|7|2|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6, what is y when x = 9?|41|43|42|44|2|y = 4 x 9 + 6 = 42.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7 and y = 27, what is x?|4|3|5|6|0|5x = 27 - 7 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 3x + 3?|3|5|4|2|0|Parallel lines have equal gradients, so the gradient is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line perpendicular to y = 6x + 3?|-6|6|-1/6|1/6|2|Perpendicular gradients multiply to -1, so the gradient is -1/6 = -1/6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 3) with gradient 1?|y = 1x + 2|y = 2x + 1|x = 1y + 1|y = 1x + 1|3|y - 3 = 1(x - 2), so y = 1x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 6?|(4, 21)|(5, 22)|(4, 23)|(4, 22)|3|When x = 4, y = 4 x 4 + 6 = 22, so (4, 22) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 9?|0|2|1|-1|0|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 26 km/h. How far does it travel in 2 hours?|51|54|53|52|3|Distance = speed x time = 26 x 2 = 52 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 4 pens?|22|20|21|19|1|Cost = 5 x 4 = Rs 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 4?|6|3|4|5|2|In y = mx + c, c is the y-intercept, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 3?|4|3|5|6|0|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8, what is y when x = 9?|26|27|28|25|0|y = 2 x 9 + 8 = 26.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 3 and y = 27, what is x?|6|5|7|8|0|4x = 27 - 3 = 24, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 5) with gradient 2?|y = 3x + 5|y = 2x + 5|x = 2y + 5|y = 2x + 6|1|y - 5 = 2(x - 0), so y = 2x + 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 2?|(6, 31)|(7, 32)|(6, 33)|(6, 32)|3|When x = 6, y = 5 x 6 + 2 = 32, so (6, 32) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 8?|0|-1|2|1|0|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 60 km/h. How far does it travel in 3 hours?|181|180|182|179|1|Distance = speed x time = 60 x 3 = 180 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 12 pens?|26|25|23|24|3|Cost = 2 x 12 = Rs 24.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Is the line y = 3x + 2 increasing or decreasing as x increases?|Increasing|Decreasing|Undefined|Constant|0|The gradient 3 is positive, so y increases as x increases.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (1, 10)?|1/6|6|7|3|1|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 6) and (4, 1)?|-5/3|-3/5|5/4|5/3|0|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6, what is y when x = 4?|21|24|22|23|2|y = 4 x 4 + 6 = 22.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1 and y = 13, what is x?|5|3|6|4|3|3x = 13 - 1 = 12, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 1?|(5, 21)|(4, 21)|(4, 20)|(4, 22)|1|When x = 4, y = 5 x 4 + 1 = 21, so (4, 21) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 38 km/h. How far does it travel in 3 hours?|113|115|116|114|3|Distance = speed x time = 38 x 3 = 114 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 10 pens?|92|90|91|89|1|Cost = 9 x 10 = Rs 90.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 3) and (7, 4)?|1/3|2|1/2|1|2|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 7) and (6, 2)?|-3/5|5/3|-5/3|5/4|2|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 3?|4|5|3|2|2|In y = mx + c, c is the y-intercept, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 2?|3|5|2|4|0|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 3x - 9?|4|2|5|3|3|Set y = 0: 3x = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2, what is y when x = 3?|19|17|18|16|1|y = 5 x 3 + 2 = 17.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5 and y = 8, what is x?|3|0|1|2|2|3x = 8 - 5 = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 5?|0|-1|2|1|0|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 47 km/h. How far does it travel in 2 hours?|95|94|93|96|1|Distance = speed x time = 47 x 2 = 94 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 9 pens?|47|46|45|44|2|Cost = 5 x 9 = Rs 45.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 1) and (2, 6)?|5|6|5/2|1/5|0|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 6) and (9, 3)?|3/5|-3/4|-4/3|3/4|1|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 5?|4|6|5|7|2|In y = mx + c, c is the y-intercept, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7, what is y when x = 5?|17|16|18|19|0|y = 2 x 5 + 7 = 17.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7 and y = 22, what is x?|5|2|4|3|3|5x = 22 - 7 = 15, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the horizontal line y = 6?|-1|1|2|0|3|A horizontal line has no change in y, so its gradient is 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 23 km/h. How far does it travel in 6 hours?|139|137|140|138|3|Distance = speed x time = 23 x 6 = 138 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 12 pens?|61|59|60|62|2|Cost = 5 x 12 = Rs 60.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 3) and (5, 4)?|1/3|2|1|1/2|3|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 7?|1|3|2|0|0|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6, what is y when x = 5?|26|25|27|28|0|y = 4 x 5 + 6 = 26.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 5 and y = 21, what is x?|5|4|6|3|1|4x = 21 - 5 = 16, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 26 km/h. How far does it travel in 4 hours?|106|104|103|105|1|Distance = speed x time = 26 x 4 = 104 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 12 pens?|97|96|98|95|1|Cost = 8 x 12 = Rs 96.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (2, 5)?|3|1|2|1/2|2|Gradient = change in y / change in x = 2/1 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 7) and (4, 5)?|-1/2|1/2|-2|2/5|0|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 9?|8|10|11|9|3|In y = mx + c, c is the y-intercept, so it is 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 8?|3|4|1|2|3|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 2, what is y when x = 8?|10|11|12|9|0|y = 1 x 8 + 2 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8 and y = 20, what is x?|5|3|2|4|1|4x = 20 - 8 = 12, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 3) with gradient 1?|y = 1x + 1|x = 1y + 0|y = 1x + 0|y = 2x + 0|2|y - 3 = 1(x - 3), so y = 1x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 6?|(6, 35)|(6, 36)|(7, 36)|(6, 37)|1|When x = 6, y = 5 x 6 + 6 = 36, so (6, 36) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 58 km/h. How far does it travel in 2 hours?|116|118|117|115|0|Distance = speed x time = 58 x 2 = 116 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 12 pens?|110|107|109|108|3|Cost = 9 x 12 = Rs 108.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 7) and (3, 5)?|-3/2|1/2|2/3|-2/3|3|Gradient = -2/3 = -2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 7?|9|7|8|6|1|In y = mx + c, c is the y-intercept, so it is 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 4?|0|3|1|2|2|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 2x - 4?|3|2|4|1|1|Set y = 0: 2x = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 9, what is y when x = 3?|13|11|14|12|3|y = 1 x 3 + 9 = 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5 and y = 14, what is x?|2|5|3|4|2|3x = 14 - 5 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 69 km/h. How far does it travel in 4 hours?|277|278|275|276|3|Distance = speed x time = 69 x 4 = 276 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 7 pens?|21|23|20|22|0|Cost = 3 x 7 = Rs 21.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (8, 7)?|4/3|3/4|1|3/5|1|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 9) and (2, 6)?|1|-2/3|3/2|-3/2|3|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 2?|4|3|1|2|3|In y = mx + c, c is the y-intercept, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 7?|5|6|7|8|1|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6, what is y when x = 1?|11|10|12|13|0|y = 5 x 1 + 6 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6 and y = 12, what is x?|2|4|3|1|0|3x = 12 - 6 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 2) with gradient 3?|y = 3x - 4|x = 3y + -4|y = 3x - 5|y = 4x + -4|0|y - 2 = 3(x - 2), so y = 3x + -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 47 km/h. How far does it travel in 4 hours?|189|190|188|187|2|Distance = speed x time = 47 x 4 = 188 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 3 pens?|11|12|13|14|1|Cost = 4 x 3 = Rs 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (7, 7)?|2/5|2|1/2|3/4|2|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 8?|5|6|4|7|0|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 9, what is y when x = 2?|10|13|12|11|3|y = 1 x 2 + 9 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 16, what is x?|6|4|3|5|1|2x = 16 - 8 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Parallel and perpendicular lines|What is the gradient of a line parallel to y = 6x + 3?|5|7|8|6|3|Parallel lines have equal gradients, so the gradient is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 62 km/h. How far does it travel in 2 hours?|125|126|124|123|2|Distance = speed x time = 62 x 2 = 124 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 6 pens?|36|38|35|37|0|Cost = 6 x 6 = Rs 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 3) and (4, 5)?|1/2|1|3|2|3|Gradient = change in y / change in x = 2/1 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 7) and (2, 1)?|-1/3|2|-3|3|2|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 1?|0|2|3|1|3|In y = mx + c, c is the y-intercept, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2, what is y when x = 1?|5|6|4|7|0|y = 3 x 1 + 2 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7 and y = 37, what is x?|8|7|5|6|3|5x = 37 - 7 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 2?|(3, 6)|(3, 4)|(3, 5)|(4, 5)|2|When x = 3, y = 1 x 3 + 2 = 5, so (3, 5) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 34 km/h. How far does it travel in 5 hours?|171|169|170|172|2|Distance = speed x time = 34 x 5 = 170 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 3 pens?|8|10|9|11|2|Cost = 3 x 3 = Rs 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (2, 8)?|3|1/3|2|7/2|0|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 8?|7|10|9|8|3|In y = mx + c, c is the y-intercept, so it is 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 2?|2|1|0|3|1|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 3x - 6?|4|2|3|1|1|Set y = 0: 3x = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 1, what is y when x = 6?|6|9|7|8|2|y = 1 x 6 + 1 = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1 and y = 19, what is x?|5|8|6|7|2|3x = 19 - 1 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 3?|(2, 4)|(1, 3)|(1, 5)|(1, 4)|3|When x = 1, y = 1 x 1 + 3 = 4, so (1, 4) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 31 km/h. How far does it travel in 2 hours?|64|62|61|63|1|Distance = speed x time = 31 x 2 = 62 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (1, 5)?|5|6|5/2|1/5|0|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 2?|4|6|5|7|2|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 2x - 6?|4|3|5|2|1|Set y = 0: 2x = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5, what is y when x = 9?|22|24|25|23|3|y = 2 x 9 + 5 = 23.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9 and y = 15, what is x?|4|2|1|3|1|3x = 15 - 9 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 1) with gradient 2?|y = 3x + -3|y = 2x - 3|y = 2x - 4|x = 2y + -3|1|y - 1 = 2(x - 2), so y = 2x + -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 4?|(5, 15)|(5, 14)|(5, 13)|(6, 14)|1|When x = 5, y = 2 x 5 + 4 = 14, so (5, 14) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 56 km/h. How far does it travel in 6 hours?|338|335|337|336|3|Distance = speed x time = 56 x 6 = 336 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 5 pens?|32|30|29|31|1|Cost = 6 x 5 = Rs 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (6, 6)?|2|3/2|2/3|1|1|Gradient = change in y / change in x = 3/2 = 3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (6, 1)?|-4/3|3/4|-3/4|3/5|2|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 1?|3|1|0|2|1|In y = mx + c, c is the y-intercept, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 2?|5|3|4|6|2|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 2x - 8?|3|6|5|4|3|Set y = 0: 2x = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2, what is y when x = 7?|39|36|38|37|3|y = 5 x 7 + 2 = 37.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 9 and y = 17, what is x?|5|3|4|6|2|2x = 17 - 9 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 4) with gradient 2?|y = 2x + 1|x = 2y + 0|y = 3x + 0|y = 2x + 0|3|y - 4 = 2(x - 2), so y = 2x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 63 km/h. How far does it travel in 4 hours?|253|251|252|254|2|Distance = speed x time = 63 x 4 = 252 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 7 pens?|57|58|55|56|3|Cost = 8 x 7 = Rs 56.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (5, 5)?|1|3/2|1/2|2/3|3|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 3) and (1, 0)?|-3|-1/3|3/2|3|0|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 1?|7|4|6|5|3|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 1?|7|9|8|6|0|y = 1 x 1 + 6 = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 9 and y = 19, what is x?|6|5|4|7|1|2x = 19 - 9 = 10, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 4?|(1, 8)|(1, 9)|(2, 9)|(1, 10)|1|When x = 1, y = 5 x 1 + 4 = 9, so (1, 9) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 54 km/h. How far does it travel in 5 hours?|270|269|272|271|0|Distance = speed x time = 54 x 5 = 270 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 9 pens?|18|20|17|19|0|Cost = 2 x 9 = Rs 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 9?|3|4|1|2|3|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3 and y = 15, what is x?|7|6|5|8|1|2x = 15 - 3 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 3) with gradient 4?|y = 4x - 6|x = 4y + -5|y = 5x + -5|y = 4x - 5|3|y - 3 = 4(x - 2), so y = 4x + -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 62 km/h. How far does it travel in 3 hours?|187|186|185|188|1|Distance = speed x time = 62 x 3 = 186 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 10 pens?|21|22|20|19|2|Cost = 2 x 10 = Rs 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 5) and (8, 6)?|3|1/3|2/3|1/4|1|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 2) and (6, -4)?|-2|2|-1/2|3/2|0|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 8?|10|7|8|9|2|In y = mx + c, c is the y-intercept, so it is 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 6?|6|3|5|4|3|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5, what is y when x = 2?|9|10|11|8|0|y = 2 x 2 + 5 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7 and y = 13, what is x?|5|4|2|3|3|2x = 13 - 7 = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 0) with gradient 2?|x = 2y + -4|y = 2x - 4|y = 3x + -4|y = 2x - 5|1|y - 0 = 2(x - 2), so y = 2x + -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 73 km/h. How far does it travel in 2 hours?|146|145|148|147|0|Distance = speed x time = 73 x 2 = 146 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 1) and (6, 6)?|4/5|1|3/2|5/4|3|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 8?|5|3|2|4|1|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 4?|26|24|27|25|3|y = 5 x 4 + 5 = 25.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 4 and y = 19, what is x?|4|3|5|2|1|5x = 19 - 4 = 15, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 41 km/h. How far does it travel in 5 hours?|207|204|206|205|3|Distance = speed x time = 41 x 5 = 205 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 2) and (8, 3)?|2/3|1/3|1/4|3|1|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 1) and (4, -1)?|1/2|2/5|-1/2|-2|2|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 4?|6|4|5|3|1|In y = mx + c, c is the y-intercept, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 2?|5|7|6|8|2|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3, what is y when x = 8?|42|44|43|45|2|y = 5 x 8 + 3 = 43.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 4 and y = 6, what is x?|1|3|0|2|0|2x = 6 - 4 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 6?|(7, 12)|(6, 12)|(6, 11)|(6, 13)|1|When x = 6, y = 1 x 6 + 6 = 12, so (6, 12) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 39 km/h. How far does it travel in 2 hours?|78|80|79|77|0|Distance = speed x time = 39 x 2 = 78 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 8 pens?|58|57|56|55|2|Cost = 7 x 8 = Rs 56.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (8, 1)?|3/5|-3/4|3/4|-4/3|1|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 3?|3|2|4|5|0|In y = mx + c, c is the y-intercept, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 1?|2|1|3|0|1|Set y = 0: 1x = 1, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5, what is y when x = 4?|14|15|12|13|3|y = 2 x 4 + 5 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 3 and y = 7, what is x?|3|2|1|0|2|4x = 7 - 3 = 4, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 0) with gradient 3?|y = 4x + 0|y = 3x + 0|y = 3x + 1|x = 3y + 0|1|y - 0 = 3(x - 0), so y = 3x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 68 km/h. How far does it travel in 3 hours?|205|206|204|203|2|Distance = speed x time = 68 x 3 = 204 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 2) and (8, 6)?|3/4|5/3|1|4/3|3|Gradient = change in y / change in x = 4/3 = 4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (1, -3)?|5|5/2|-1/5|-5|3|Gradient = -5/1 = -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 7?|9|7|6|8|1|In y = mx + c, c is the y-intercept, so it is 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 3?|4|2|5|3|3|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2, what is y when x = 1?|4|5|6|3|0|y = 2 x 1 + 2 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2 and y = 27, what is x?|5|7|4|6|0|5x = 27 - 2 = 25, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 5) with gradient 3?|y = 3x + 6|y = 3x + 5|x = 3y + 5|y = 4x + 5|1|y - 5 = 3(x - 0), so y = 3x + 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 3?|(2, 8)|(2, 6)|(2, 7)|(3, 7)|2|When x = 2, y = 2 x 2 + 3 = 7, so (2, 7) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 21 km/h. How far does it travel in 2 hours?|43|44|41|42|3|Distance = speed x time = 21 x 2 = 42 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 11 pens?|66|68|67|65|0|Cost = 6 x 11 = Rs 66.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 5) and (6, 6)?|2|1|1/2|1/3|2|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 1?|2|3|1|4|0|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 8, what is y when x = 1?|9|11|8|10|0|y = 1 x 1 + 8 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 4 and y = 12, what is x?|3|4|5|6|1|2x = 12 - 4 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 4?|(6, 27)|(7, 28)|(6, 29)|(6, 28)|3|When x = 6, y = 4 x 6 + 4 = 28, so (6, 28) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 58 km/h. How far does it travel in 5 hours?|292|291|289|290|3|Distance = speed x time = 58 x 5 = 290 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 6 pens?|29|32|30|31|2|Cost = 5 x 6 = Rs 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 5) and (8, 9)?|5/3|1|4/3|3/4|2|Gradient = change in y / change in x = 4/3 = 4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (8, 7)?|2/3|1/2|-2/3|-3/2|2|Gradient = -2/3 = -2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 6?|8|6|5|7|1|In y = mx + c, c is the y-intercept, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 5?|4|2|3|1|1|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 8, what is y when x = 2?|9|10|12|11|1|y = 1 x 2 + 8 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2 and y = 4, what is x?|2|1|3|0|1|2x = 4 - 2 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 6?|(6, 25)|(6, 24)|(7, 24)|(6, 23)|1|When x = 6, y = 3 x 6 + 6 = 24, so (6, 24) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 24 km/h. How far does it travel in 3 hours?|72|71|73|74|0|Distance = speed x time = 24 x 3 = 72 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 8 pens?|26|25|23|24|3|Cost = 3 x 8 = Rs 24.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (8, 5)?|4/5|3/2|1|5/4|3|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (5, 1)?|2/5|-2|-1/2|1/2|2|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 7?|6|9|8|7|3|In y = mx + c, c is the y-intercept, so it is 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 5?|7|5|4|6|1|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2, what is y when x = 8?|33|35|34|36|2|y = 4 x 8 + 2 = 34.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1 and y = 26, what is x?|6|4|7|5|3|5x = 26 - 1 = 25, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 48 km/h. How far does it travel in 4 hours?|191|192|193|194|1|Distance = speed x time = 48 x 4 = 192 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 9 pens?|38|36|35|37|1|Cost = 4 x 9 = Rs 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 3) and (9, 5)?|3/4|1/2|2|2/5|1|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (7, -1)?|5/2|-2/5|5/3|-5/2|3|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2, what is y when x = 8?|17|20|19|18|3|y = 2 x 8 + 2 = 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 16, what is x?|5|6|4|7|0|2x = 16 - 6 = 10, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 75 km/h. How far does it travel in 5 hours?|376|377|374|375|3|Distance = speed x time = 75 x 5 = 375 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 12 pens?|35|37|36|38|2|Cost = 3 x 12 = Rs 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (6, 8)?|7/2|3|1/3|2|1|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 9) and (8, 4)?|-4/5|1|5/4|-5/4|3|Gradient = -5/4 = -5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1, what is y when x = 1?|4|6|3|5|0|y = 3 x 1 + 1 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9 and y = 39, what is x?|5|7|8|6|3|5x = 39 - 9 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 2) with gradient 4?|y = 4x - 6|x = 4y + -6|y = 4x - 7|y = 5x + -6|0|y - 2 = 4(x - 2), so y = 4x + -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 4?|(6, 21)|(6, 22)|(6, 23)|(7, 22)|1|When x = 6, y = 3 x 6 + 4 = 22, so (6, 22) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 70 km/h. How far does it travel in 3 hours?|211|209|210|212|2|Distance = speed x time = 70 x 3 = 210 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 7 pens?|63|64|62|65|0|Cost = 9 x 7 = Rs 63.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (9, 5)?|1/4|4|1/5|1/2|0|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (2, 1)?|4|2|-1/4|-4|3|Gradient = -4/1 = -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 5?|4|6|7|5|3|In y = mx + c, c is the y-intercept, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 9?|3|6|5|4|3|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 2?|8|7|9|10|0|y = 1 x 2 + 6 = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 8 and y = 38, what is x?|8|5|7|6|3|5x = 38 - 8 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 2) with gradient 2?|y = 2x - 2|y = 3x + -2|x = 2y + -2|y = 2x - 3|0|y - 2 = 2(x - 2), so y = 2x + -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 50 km/h. How far does it travel in 3 hours?|152|151|150|149|2|Distance = speed x time = 50 x 3 = 150 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 11 pens?|101|100|99|98|2|Cost = 9 x 11 = Rs 99.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (6, 11)?|2|1/2|7/3|3/2|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (8, 1)?|1/4|1/5|-4|-1/4|3|Gradient = -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9 and y = 14, what is x?|0|3|1|2|2|5x = 14 - 9 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 76 km/h. How far does it travel in 5 hours?|382|381|380|379|2|Distance = speed x time = 76 x 5 = 380 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 5) and (7, 10)?|2|5/3|5/4|3/5|1|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 2?|3|4|2|1|2|In y = mx + c, c is the y-intercept, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 5?|7|5|6|4|1|Set y = 0: 1x = 5, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6, what is y when x = 8?|23|24|21|22|3|y = 2 x 8 + 6 = 22.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 5 and y = 13, what is x?|2|4|3|1|0|4x = 13 - 5 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 3?|(3, 18)|(4, 18)|(3, 17)|(3, 19)|0|When x = 3, y = 5 x 3 + 3 = 18, so (3, 18) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 63 km/h. How far does it travel in 5 hours?|317|316|315|314|2|Distance = speed x time = 63 x 5 = 315 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 4) and (3, 10)?|2|3|1/3|7/2|1|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (9, 4)?|-4/5|1|-5/4|5/4|2|Gradient = -5/4 = -5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 6?|3|2|0|1|3|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 9?|11|10|8|9|3|Set y = 0: 1x = 9, so x = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 8, what is y when x = 6?|15|16|14|13|2|y = 1 x 6 + 8 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5 and y = 11, what is x?|5|3|2|4|1|2x = 11 - 5 = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 1?|(6, 16)|(5, 15)|(5, 16)|(5, 17)|2|When x = 5, y = 3 x 5 + 1 = 16, so (5, 16) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 53 km/h. How far does it travel in 3 hours?|160|159|158|161|1|Distance = speed x time = 53 x 3 = 159 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (6, 7)?|1|3/2|1/2|2/3|3|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (4, 5)?|1/3|1/2|-2|-1/2|3|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 1?|0|1|2|3|1|In y = mx + c, c is the y-intercept, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 4, what is y when x = 4?|22|20|21|19|1|y = 4 x 4 + 4 = 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2 and y = 22, what is x?|4|6|3|5|0|5x = 22 - 2 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 64 km/h. How far does it travel in 4 hours?|257|256|258|255|1|Distance = speed x time = 64 x 4 = 256 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (6, 6)?|3/4|1/2|2/5|2|1|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (6, 3)?|-6|-1/6|6|3|0|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 6?|7|8|5|6|3|In y = mx + c, c is the y-intercept, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 6?|5|6|8|7|1|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3, what is y when x = 2?|8|11|10|9|3|y = 3 x 2 + 3 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 7 and y = 16, what is x?|4|2|3|5|2|3x = 16 - 7 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 79 km/h. How far does it travel in 5 hours?|394|396|395|397|2|Distance = speed x time = 79 x 5 = 395 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 4 pens?|9|8|10|7|1|Cost = 2 x 4 = Rs 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (6, 5)?|2/5|3/4|1/2|2|2|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 1) and (6, -5)?|3/2|-3/2|-2/3|6/5|1|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 7?|8|9|6|7|3|In y = mx + c, c is the y-intercept, so it is 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6, what is y when x = 2?|17|15|16|18|2|y = 5 x 2 + 6 = 16.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7 and y = 12, what is x?|1|2|3|0|0|5x = 12 - 7 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 4) with gradient 4?|x = 4y + -4|y = 4x - 5|y = 5x + -4|y = 4x - 4|3|y - 4 = 4(x - 2), so y = 4x + -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 27 km/h. How far does it travel in 4 hours?|109|107|108|110|2|Distance = speed x time = 27 x 4 = 108 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 4 pens?|11|13|14|12|3|Cost = 3 x 4 = Rs 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (6, 10)?|7|1/6|3|6|3|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 3?|2|3|0|1|3|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 3x - 3?|1|0|3|2|0|Set y = 0: 3x = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1, what is y when x = 1?|4|5|3|2|2|y = 2 x 1 + 1 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6 and y = 24, what is x?|7|6|8|5|1|3x = 24 - 6 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 67 km/h. How far does it travel in 5 hours?|335|334|337|336|0|Distance = speed x time = 67 x 5 = 335 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 11 pens?|88|87|89|90|0|Cost = 8 x 11 = Rs 88.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (5, 6)?|1/4|4|1/2|1/5|0|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 2) and (6, -3)?|-5|5|5/2|-1/5|0|Gradient = -5/1 = -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 8?|7|8|9|10|1|In y = mx + c, c is the y-intercept, so it is 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 5?|2|5|3|4|2|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 4 and y = 14, what is x?|1|2|3|4|1|5x = 14 - 4 = 10, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 0) with gradient 4?|x = 4y + -4|y = 5x + -4|y = 4x - 4|y = 4x - 5|2|y - 0 = 4(x - 1), so y = 4x + -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 23 km/h. How far does it travel in 3 hours?|70|69|68|71|1|Distance = speed x time = 23 x 3 = 69 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 10 pens?|69|71|70|72|2|Cost = 7 x 10 = Rs 70.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (3, 5)?|1/4|3|2/3|1/3|3|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 2) and (6, -3)?|5/4|-5/3|-3/5|5/3|1|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 1, what is y when x = 7?|9|7|8|10|2|y = 1 x 7 + 1 = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 7 and y = 22, what is x?|6|4|5|7|2|3x = 22 - 7 = 15, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the vertical line x = 6?|Undefined|6|0|1|0|A vertical line has no change in x, so its gradient is undefined.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 73 km/h. How far does it travel in 3 hours?|218|219|220|221|1|Distance = speed x time = 73 x 3 = 219 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 7 pens?|14|15|13|16|0|Cost = 2 x 7 = Rs 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (3, 5)?|5/3|5/4|2|3/5|0|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 6) and (6, 0)?|-2|2|3/2|-1/2|0|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 9, what is y when x = 7?|18|17|16|15|2|y = 1 x 7 + 9 = 16.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5 and y = 23, what is x?|6|7|8|5|0|3x = 23 - 5 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 0) with gradient 2?|y = 3x + 0|x = 2y + 0|y = 2x + 1|y = 2x + 0|3|y - 0 = 2(x - 0), so y = 2x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 45 km/h. How far does it travel in 5 hours?|224|227|225|226|2|Distance = speed x time = 45 x 5 = 225 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 8 pens?|16|15|17|18|0|Cost = 2 x 8 = Rs 16.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 3) and (9, 4)?|1/2|4|1/4|1/5|2|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 9) and (4, 3)?|-2/3|6/5|-3/2|3/2|2|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8, what is y when x = 2?|13|15|16|14|3|y = 3 x 2 + 8 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3 and y = 15, what is x?|5|3|6|4|3|3x = 15 - 3 = 12, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 0) with gradient 3?|x = 3y + -9|y = 4x + -9|y = 3x - 10|y = 3x - 9|3|y - 0 = 3(x - 3), so y = 3x + -9.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 72 km/h. How far does it travel in 4 hours?|289|290|287|288|3|Distance = speed x time = 72 x 4 = 288 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (3, 9)?|7/2|1/3|2|3|3|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 9?|10|11|9|8|2|In y = mx + c, c is the y-intercept, so it is 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1, what is y when x = 1?|6|5|8|7|0|y = 5 x 1 + 1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5 and y = 7, what is x?|3|2|1|0|2|2x = 7 - 5 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 2) with gradient 1?|y = 1x + 0|y = 2x + 0|y = 1x + 1|x = 1y + 0|0|y - 2 = 1(x - 2), so y = 1x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (6, 4)?|1/2|-2|2/5|-1/2|3|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 1?|2|1|3|0|1|In y = mx + c, c is the y-intercept, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 4?|7|8|6|5|2|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7, what is y when x = 6?|37|38|39|36|0|y = 5 x 6 + 7 = 37.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 7 and y = 32, what is x?|7|5|4|6|1|5x = 32 - 7 = 25, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 3x + 3?|(4, 15)|(4, 14)|(5, 15)|(4, 16)|0|When x = 4, y = 3 x 4 + 3 = 15, so (4, 15) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 53 km/h. How far does it travel in 5 hours?|265|264|267|266|0|Distance = speed x time = 53 x 5 = 265 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 12 pens?|72|73|74|71|0|Cost = 6 x 12 = Rs 72.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (4, 0)?|-3/2|3/2|1|-2/3|0|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 5?|5|7|4|6|0|In y = mx + c, c is the y-intercept, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 8?|2|0|1|3|2|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3, what is y when x = 1?|4|7|5|6|2|y = 2 x 1 + 3 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2 and y = 6, what is x?|2|1|4|3|0|2x = 6 - 2 = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 72 km/h. How far does it travel in 2 hours?|143|144|146|145|1|Distance = speed x time = 72 x 2 = 144 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (5, 8)?|2|5|4|1/4|2|Gradient = change in y / change in x = 4/1 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9, what is y when x = 6?|39|41|40|38|0|y = 5 x 6 + 9 = 39.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9 and y = 21, what is x?|3|4|5|2|0|4x = 21 - 9 = 12, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 5x + 5?|(6, 34)|(6, 35)|(6, 36)|(7, 35)|1|When x = 6, y = 5 x 6 + 5 = 35, so (6, 35) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 55 km/h. How far does it travel in 3 hours?|165|166|167|164|0|Distance = speed x time = 55 x 3 = 165 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 11 pens?|79|77|76|78|1|Cost = 7 x 11 = Rs 77.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (2, 7)?|3|5/2|2/5|5/3|1|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (6, 7)?|1|-2|2|-1/2|1|Gradient = -2/1 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 3?|2|1|4|3|0|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1 and y = 9, what is x?|3|6|4|5|2|2x = 9 - 1 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 5?|(6, 17)|(6, 18)|(7, 17)|(6, 16)|0|When x = 6, y = 2 x 6 + 5 = 17, so (6, 17) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 77 km/h. How far does it travel in 5 hours?|384|385|387|386|1|Distance = speed x time = 77 x 5 = 385 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 5) and (8, 10)?|3/5|2|5/3|5/4|2|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (6, -4)?|-3/4|1|-4/3|4/3|2|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 7?|8|9|6|7|3|Set y = 0: 1x = 7, so x = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7, what is y when x = 5?|26|28|27|29|2|y = 4 x 5 + 7 = 27.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 9 and y = 15, what is x?|3|2|5|4|0|2x = 15 - 9 = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 57 km/h. How far does it travel in 3 hours?|171|173|170|172|0|Distance = speed x time = 57 x 3 = 171 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 5 pens?|35|36|37|34|0|Cost = 7 x 5 = Rs 35.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (3, -1)?|-1/6|6|-6|3|2|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 1x + 6?|5|7|8|6|3|In y = mx + c, c is the y-intercept, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7, what is y when x = 1?|12|10|11|13|2|y = 4 x 1 + 7 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8 and y = 32, what is x?|7|5|8|6|3|4x = 32 - 8 = 24, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 59 km/h. How far does it travel in 2 hours?|120|118|117|119|1|Distance = speed x time = 59 x 2 = 118 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 2) and (7, -4)?|6/5|-3/2|3/2|-2/3|1|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 5, what is y when x = 5?|10|9|12|11|0|y = 1 x 5 + 5 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8 and y = 17, what is x?|5|4|2|3|3|3x = 17 - 8 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 31 km/h. How far does it travel in 4 hours?|126|125|124|123|2|Distance = speed x time = 31 x 4 = 124 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 4 pens?|29|27|28|30|2|Cost = 7 x 4 = Rs 28.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (6, 1)?|-2/3|3/2|1|-3/2|3|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 6?|1|4|3|2|3|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 8?|46|45|44|47|1|y = 5 x 8 + 5 = 45.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9 and y = 24, what is x?|4|7|5|6|2|3x = 24 - 9 = 15, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (5, 9)?|2|7/3|1/2|3/2|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (5, 0)?|-5/3|-3/5|5/4|5/3|0|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 8?|7|8|9|10|1|In y = mx + c, c is the y-intercept, so it is 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6 and y = 15, what is x?|2|4|5|3|3|3x = 15 - 6 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 52 km/h. How far does it travel in 2 hours?|104|106|103|105|0|Distance = speed x time = 52 x 2 = 104 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (3, 3)?|3/2|2|2/3|1|0|Gradient = change in y / change in x = 3/2 = 3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 6) and (2, 3)?|3/2|-3|3|-1/3|1|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 9?|5|3|2|4|1|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9, what is y when x = 7?|43|45|46|44|3|y = 5 x 7 + 9 = 44.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9 and y = 33, what is x?|8|6|7|5|1|4x = 33 - 9 = 24, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 63 km/h. How far does it travel in 3 hours?|190|188|191|189|3|Distance = speed x time = 63 x 3 = 189 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 2) and (7, 5)?|3/5|4/3|3/4|1|2|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 9) and (4, 3)?|-1/6|-6|6|3|1|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 9?|2|0|1|3|2|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 5?|11|12|13|10|0|y = 1 x 5 + 6 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 0) with gradient 1?|y = 1x - 1|y = 2x + -1|x = 1y + -1|y = 1x - 2|0|y - 0 = 1(x - 1), so y = 1x + -1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 49 km/h. How far does it travel in 6 hours?|293|296|294|295|2|Distance = speed x time = 49 x 6 = 294 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 11 pens?|55|57|56|54|0|Cost = 5 x 11 = Rs 55.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (6, -3)?|-5/2|-2/5|5/3|5/2|0|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 1?|8|5|7|6|3|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3, what is y when x = 5?|18|19|20|17|0|y = 3 x 5 + 3 = 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2 and y = 20, what is x?|7|6|5|8|1|3x = 20 - 2 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 4) with gradient 4?|y = 5x + 4|x = 4y + 4|y = 4x + 5|y = 4x + 4|3|y - 4 = 4(x - 0), so y = 4x + 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 59 km/h. How far does it travel in 3 hours?|178|177|176|179|1|Distance = speed x time = 59 x 3 = 177 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 5 pens?|11|9|12|10|3|Cost = 2 x 5 = Rs 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (6, 1)?|3|-1/3|-3|3/2|2|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6, what is y when x = 3?|22|23|21|20|2|y = 5 x 3 + 6 = 21.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2 and y = 14, what is x?|5|3|4|2|1|4x = 14 - 2 = 12, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 4x + 3?|(1, 7)|(2, 7)|(1, 6)|(1, 8)|0|When x = 1, y = 4 x 1 + 3 = 7, so (1, 7) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 29 km/h. How far does it travel in 6 hours?|176|175|173|174|3|Distance = speed x time = 29 x 6 = 174 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 6 pens?|17|20|18|19|2|Cost = 3 x 6 = Rs 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 1) and (5, 6)?|1|3/2|5/4|4/5|2|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 6) and (4, 0)?|6/5|-3/2|3/2|-2/3|1|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9 and y = 21, what is x?|5|3|6|4|3|3x = 21 - 9 = 12, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (5, 4)?|3/2|1/3|3|4|2|Gradient = change in y / change in x = 3/1 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 4, what is y when x = 3?|21|18|20|19|3|y = 5 x 3 + 4 = 19.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7 and y = 9, what is x?|3|0|2|1|3|2x = 9 - 7 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 1) with gradient 1?|y = 2x + 1|x = 1y + 1|y = 1x + 1|y = 1x + 2|2|y - 1 = 1(x - 0), so y = 1x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 5) and (4, 10)?|3/2|5/4|4/5|1|1|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 8) and (4, 3)?|-5/4|5/4|-4/5|1|0|Gradient = -5/4 = -5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2, what is y when x = 3?|13|15|16|14|3|y = 4 x 3 + 2 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2 and y = 18, what is x?|3|6|5|4|3|4x = 18 - 2 = 16, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 4) with gradient 1?|x = 1y + 1|y = 1x + 1|y = 1x + 2|y = 2x + 1|1|y - 4 = 1(x - 3), so y = 1x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 59 km/h. How far does it travel in 5 hours?|296|294|297|295|3|Distance = speed x time = 59 x 5 = 295 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (3, 7)?|2|3/5|5/3|5/4|2|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (2, 3)?|2|-2|1|-1/2|1|Gradient = -2/1 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 7?|7|8|9|6|0|In y = mx + c, c is the y-intercept, so it is 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 5, what is y when x = 8?|12|14|15|13|3|y = 1 x 8 + 5 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 0) with gradient 2?|y = 2x - 6|y = 3x + -6|x = 2y + -6|y = 2x - 7|0|y - 0 = 2(x - 3), so y = 2x + -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 22 km/h. How far does it travel in 2 hours?|45|44|43|46|1|Distance = speed x time = 22 x 2 = 44 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (6, 3)?|1|2/3|3/2|2|2|Gradient = change in y / change in x = 3/2 = 3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 9?|8|10|11|9|3|In y = mx + c, c is the y-intercept, so it is 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 4, what is y when x = 8?|37|36|38|35|1|y = 4 x 8 + 4 = 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 4 and y = 22, what is x?|8|6|5|7|1|3x = 22 - 4 = 18, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 1) with gradient 2?|x = 2y + -1|y = 2x - 2|y = 3x + -1|y = 2x - 1|3|y - 1 = 2(x - 1), so y = 2x + -1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 35 km/h. How far does it travel in 4 hours?|141|140|142|139|1|Distance = speed x time = 35 x 4 = 140 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (5, 8)?|6|1/6|3|7|0|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 1?|2|5|3|4|2|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6, what is y when x = 8?|29|32|30|31|2|y = 3 x 8 + 6 = 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 25 km/h. How far does it travel in 4 hours?|99|102|100|101|2|Distance = speed x time = 25 x 4 = 100 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (4, 11)?|2|3|1/3|7/2|1|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (3, -6)?|-1/2|-2|3/2|2|1|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 4, what is y when x = 4?|13|11|14|12|3|y = 2 x 4 + 4 = 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2 and y = 6, what is x?|3|0|2|1|3|4x = 6 - 2 = 4, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 2) with gradient 4?|y = 5x + -2|y = 4x - 3|y = 4x - 2|x = 4y + -2|2|y - 2 = 4(x - 1), so y = 4x + -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 20 km/h. How far does it travel in 6 hours?|122|119|121|120|3|Distance = speed x time = 20 x 6 = 120 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 5) and (2, 10)?|5/3|5/2|2/5|3|1|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (6, 4)?|-4|1/4|-1/4|1/5|2|Gradient = -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 8, what is y when x = 8?|18|16|15|17|1|y = 1 x 8 + 8 = 16.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2 and y = 12, what is x?|1|3|4|2|3|5x = 12 - 2 = 10, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 4) with gradient 3?|y = 3x + 1|y = 3x + 2|y = 4x + 1|x = 3y + 1|0|y - 4 = 3(x - 1), so y = 3x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 10 pens?|52|50|51|49|1|Cost = 5 x 10 = Rs 50.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 0) and (6, 6)?|7|1/6|3|6|3|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 7) and (5, 1)?|-3|3|2|-1/3|0|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5, what is y when x = 9?|34|33|31|32|3|y = 3 x 9 + 5 = 32.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 47 km/h. How far does it travel in 5 hours?|234|236|237|235|3|Distance = speed x time = 47 x 5 = 235 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 1?|1|0|3|2|0|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7, what is y when x = 8?|24|25|23|22|2|y = 2 x 8 + 7 = 23.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2 and y = 22, what is x?|4|7|6|5|3|4x = 22 - 2 = 20, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 1) with gradient 4?|y = 4x + 1|y = 5x + 1|x = 4y + 1|y = 4x + 2|0|y - 1 = 4(x - 0), so y = 4x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 5?|(1, 5)|(2, 6)|(1, 6)|(1, 7)|2|When x = 1, y = 1 x 1 + 5 = 6, so (1, 6) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 64 km/h. How far does it travel in 2 hours?|127|128|129|130|1|Distance = speed x time = 64 x 2 = 128 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 4 pens?|24|25|26|23|0|Cost = 6 x 4 = Rs 24.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 8) and (4, 3)?|5/2|-2/5|5/3|-5/2|3|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 3?|4|6|7|5|3|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2, what is y when x = 1?|8|7|5|6|3|y = 4 x 1 + 2 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6 and y = 21, what is x?|7|5|4|6|1|3x = 21 - 6 = 15, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 45 km/h. How far does it travel in 2 hours?|90|91|92|89|0|Distance = speed x time = 45 x 2 = 90 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 4) and (4, 5)?|2/3|1/4|3|1/3|3|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 7) and (6, 3)?|-4/3|-3/4|1|4/3|0|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 8, what is y when x = 3?|24|25|22|23|3|y = 5 x 3 + 8 = 23.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9 and y = 17, what is x?|3|4|1|2|3|4x = 17 - 9 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 1) with gradient 3?|y = 4x + -8|y = 3x - 8|y = 3x - 9|x = 3y + -8|1|y - 1 = 3(x - 3), so y = 3x + -8.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 3 pens?|18|17|19|20|0|Cost = 6 x 3 = Rs 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (9, -1)?|1|-5/4|5/4|-4/5|1|Gradient = -5/4 = -5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 5, what is y when x = 4?|11|9|10|8|1|y = 1 x 4 + 5 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1 and y = 11, what is x?|7|4|5|6|2|2x = 11 - 1 = 10, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 29 km/h. How far does it travel in 3 hours?|89|86|87|88|2|Distance = speed x time = 29 x 3 = 87 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 6?|8|7|6|5|2|In y = mx + c, c is the y-intercept, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 1, what is y when x = 3?|6|4|3|5|1|y = 1 x 3 + 1 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 4 and y = 19, what is x?|6|7|4|5|3|3x = 19 - 4 = 15, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 8) and (6, 6)?|2/3|1/2|-2/3|-3/2|2|Gradient = -2/3 = -2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8, what is y when x = 3?|13|15|16|14|3|y = 2 x 3 + 8 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 1 and y = 17, what is x?|5|4|6|3|1|4x = 17 - 1 = 16, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 49 km/h. How far does it travel in 4 hours?|195|198|196|197|2|Distance = speed x time = 49 x 4 = 196 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 2) and (7, 7)?|5/3|2/5|5/2|3|2|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 3, what is y when x = 7?|33|30|32|31|3|y = 4 x 7 + 3 = 31.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8 and y = 14, what is x?|3|2|1|4|1|3x = 14 - 8 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 4) with gradient 2?|y = 2x + 3|y = 3x + 2|x = 2y + 2|y = 2x + 2|3|y - 4 = 2(x - 1), so y = 2x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (4, 7)?|5/2|3|2/5|5/3|0|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 8) and (7, 5)?|-3/2|3/2|1|-2/3|0|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 4, what is y when x = 3?|8|7|9|6|1|y = 1 x 3 + 4 = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 20 km/h. How far does it travel in 4 hours?|81|79|82|80|3|Distance = speed x time = 20 x 4 = 80 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 4 pens?|37|38|35|36|3|Cost = 9 x 4 = Rs 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (9, 2)?|4|1/5|1/4|1/2|2|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 7) and (1, 4)?|3/2|-3|3|-1/3|1|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 1?|0|1|2|3|1|In y = mx + c, c is the y-intercept, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1 and y = 10, what is x?|4|5|2|3|3|3x = 10 - 1 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 38 km/h. How far does it travel in 2 hours?|75|78|77|76|3|Distance = speed x time = 38 x 2 = 76 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (1, 7)?|1/3|4|3|3/2|2|Gradient = change in y / change in x = 3/1 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (8, 8)?|-3|1/4|1/3|-1/3|3|Gradient = -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 10, what is x?|2|4|3|1|0|2x = 10 - 6 = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 0) with gradient 3?|y = 3x - 6|y = 4x + -6|y = 3x - 7|x = 3y + -6|0|y - 0 = 3(x - 2), so y = 3x + -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 8 pens?|33|31|32|34|2|Cost = 4 x 8 = Rs 32.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (3, 7)?|4/3|2|5/2|1/2|1|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (7, 3)?|3|2|-3|-1/3|2|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 4?|6|3|4|5|2|In y = mx + c, c is the y-intercept, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8, what is y when x = 6?|31|34|32|33|2|y = 4 x 6 + 8 = 32.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 8 and y = 13, what is x?|3|1|0|2|1|5x = 13 - 8 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 5) with gradient 2?|y = 2x - 2|y = 3x + -1|y = 2x - 1|x = 2y + -1|2|y - 5 = 2(x - 3), so y = 2x + -1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 44 km/h. How far does it travel in 5 hours?|222|221|219|220|3|Distance = speed x time = 44 x 5 = 220 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 5 pens?|45|44|46|47|0|Cost = 9 x 5 = Rs 45.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (5, 3)?|1/4|2/3|3|1/3|3|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (6, 3)?|1/2|-3/2|2/3|-2/3|3|Gradient = -2/3 = -2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6 and y = 18, what is x?|4|3|6|5|0|3x = 18 - 6 = 12, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 5 pens?|24|26|25|27|2|Cost = 5 x 5 = Rs 25.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (4, 5)?|4/5|1|3/2|5/4|3|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (6, 1)?|-1/4|-4|1/5|1/4|0|Gradient = -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5 and y = 35, what is x?|8|6|7|5|1|5x = 35 - 5 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 52 km/h. How far does it travel in 4 hours?|208|209|207|210|0|Distance = speed x time = 52 x 4 = 208 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 6 pens?|43|44|42|41|2|Cost = 7 x 6 = Rs 42.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (7, 7)?|5/4|2|5/3|3/5|2|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 9?|5|6|7|8|1|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7, what is y when x = 6?|30|31|33|32|1|y = 4 x 6 + 7 = 31.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 75 km/h. How far does it travel in 2 hours?|149|150|152|151|1|Distance = speed x time = 75 x 2 = 150 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 8 pens?|74|73|72|71|2|Cost = 9 x 8 = Rs 72.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (6, 10)?|1/3|7/2|2|3|3|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 6) and (2, 2)?|4|-4|2|-1/4|1|Gradient = -4/1 = -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 5x + 4?|3|4|6|5|1|In y = mx + c, c is the y-intercept, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 9, what is y when x = 5?|18|19|21|20|1|y = 2 x 5 + 9 = 19.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 14, what is x?|4|6|5|3|0|2x = 14 - 6 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 26 km/h. How far does it travel in 6 hours?|157|158|156|155|2|Distance = speed x time = 26 x 6 = 156 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (2, -3)?|-3/2|-2/3|1|3/2|0|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2 and y = 11, what is x?|3|4|5|2|0|3x = 11 - 2 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 44 km/h. How far does it travel in 3 hours?|131|134|132|133|2|Distance = speed x time = 44 x 3 = 132 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 10 pens?|39|42|41|40|3|Cost = 4 x 10 = Rs 40.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 0) and (6, 3)?|4/3|3/5|3/4|1|2|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (4, 1)?|-3/4|3/5|-4/3|3/4|0|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 4?|6|4|5|3|1|Set y = 0: 1x = 4, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 50 km/h. How far does it travel in 4 hours?|199|202|201|200|3|Distance = speed x time = 50 x 4 = 200 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 7 pens?|34|35|36|37|1|Cost = 5 x 7 = Rs 35.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 4) and (7, 6)?|2/5|3/4|1/2|2|2|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 9) and (5, 6)?|-3|3|-1/3|3/2|0|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 6?|36|35|37|34|1|y = 5 x 6 + 5 = 35.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 3 and y = 23, what is x?|4|5|7|6|1|4x = 23 - 3 = 20, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 36 km/h. How far does it travel in 4 hours?|144|145|143|146|0|Distance = speed x time = 36 x 4 = 144 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 5) and (5, 10)?|6|5/2|5|1/5|2|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (7, 1)?|-3/2|1/2|2/3|-2/3|3|Gradient = -2/3 = -2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 5x - 5?|2|1|3|0|1|Set y = 0: 5x = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9, what is y when x = 4?|28|31|29|30|2|y = 5 x 4 + 9 = 29.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9 and y = 29, what is x?|5|6|3|4|3|5x = 29 - 9 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 5) with gradient 2?|y = 3x + 3|x = 2y + 3|y = 2x + 3|y = 2x + 4|2|y - 5 = 2(x - 1), so y = 2x + 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 73 km/h. How far does it travel in 5 hours?|366|364|367|365|3|Distance = speed x time = 73 x 5 = 365 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 4) and (2, 7)?|3|3/2|1/3|4|0|Gradient = change in y / change in x = 3/1 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 9) and (5, 7)?|-1/2|1/2|2/5|-2|0|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 4, what is y when x = 5?|11|8|10|9|3|y = 1 x 5 + 4 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 1 and y = 9, what is x?|3|2|1|4|1|4x = 9 - 1 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 61 km/h. How far does it travel in 5 hours?|307|304|305|306|2|Distance = speed x time = 61 x 5 = 305 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 3) and (1, 9)?|6|3|7|1/6|0|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 9) and (6, 6)?|-1/3|3/2|3|-3|3|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8, what is y when x = 7?|35|38|36|37|2|y = 4 x 7 + 8 = 36.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 2) with gradient 1?|y = 1x + 3|y = 2x + 2|y = 1x + 2|x = 1y + 2|2|y - 2 = 1(x - 0), so y = 1x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 22 km/h. How far does it travel in 5 hours?|112|109|110|111|2|Distance = speed x time = 22 x 5 = 110 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 3) and (3, 9)?|2|3/2|1/2|7/3|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 8) and (5, 3)?|5/2|5/3|-5/2|-2/5|2|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 7?|41|40|39|42|1|y = 5 x 7 + 5 = 40.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 40 km/h. How far does it travel in 2 hours?|82|79|80|81|2|Distance = speed x time = 40 x 2 = 80 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (5, 4)?|2|5/2|1/2|4/3|0|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (9, -2)?|-2/3|6/5|3/2|-3/2|3|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3 and y = 8, what is x?|3|2|1|0|2|5x = 8 - 3 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 1) with gradient 3?|y = 3x + 2|y = 4x + 1|x = 3y + 1|y = 3x + 1|3|y - 1 = 3(x - 0), so y = 3x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 41 km/h. How far does it travel in 4 hours?|165|164|163|166|1|Distance = speed x time = 41 x 4 = 164 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 2) and (2, -4)?|-6|-1/6|6|3|0|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 7?|3|2|1|4|1|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3 and y = 9, what is x?|1|4|2|3|2|3x = 9 - 3 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 5) with gradient 3?|y = 3x - 5|x = 3y + -4|y = 4x + -4|y = 3x - 4|3|y - 5 = 3(x - 3), so y = 3x + -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 31 km/h. How far does it travel in 5 hours?|156|155|154|157|1|Distance = speed x time = 31 x 5 = 155 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 8) and (3, 7)?|1/2|-2|-1/2|1/3|2|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 9, what is y when x = 2?|12|15|14|13|3|y = 2 x 2 + 9 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7 and y = 11, what is x?|1|0|3|2|0|4x = 11 - 7 = 4, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 25 km/h. How far does it travel in 2 hours?|49|50|52|51|1|Distance = speed x time = 25 x 2 = 50 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (8, 7)?|4/5|1|5/4|3/2|2|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 6?|3|2|4|5|0|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5, what is y when x = 4?|18|16|17|19|2|y = 3 x 4 + 5 = 17.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3 and y = 7, what is x?|2|3|4|1|0|2x = 7 - 3 = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 48 km/h. How far does it travel in 3 hours?|144|146|145|143|0|Distance = speed x time = 48 x 3 = 144 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (4, 6)?|2|2/5|3/4|1/2|3|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (5, 2)?|3/4|3/5|-3/4|-4/3|2|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 4?|6|4|3|5|1|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7 and y = 11, what is x?|4|1|2|3|2|2x = 11 - 7 = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 35 km/h. How far does it travel in 2 hours?|71|72|70|69|2|Distance = speed x time = 35 x 2 = 70 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (5, 5)?|5/2|5|1/5|6|1|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 8) and (5, 7)?|1/4|-1/3|1/3|-3|1|Gradient = -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 4, what is y when x = 6?|27|28|29|30|1|y = 4 x 6 + 4 = 28.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 47 km/h. How far does it travel in 6 hours?|283|284|281|282|3|Distance = speed x time = 47 x 6 = 282 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2, what is y when x = 4?|12|10|9|11|1|y = 2 x 4 + 2 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9 and y = 18, what is x?|5|2|4|3|3|3x = 18 - 9 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 9 pens?|56|54|53|55|1|Cost = 6 x 9 = Rs 54.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6, what is y when x = 9?|32|34|35|33|3|y = 3 x 9 + 6 = 33.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 18, what is x?|6|4|7|5|3|2x = 18 - 8 = 10, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 60 km/h. How far does it travel in 5 hours?|301|302|300|299|2|Distance = speed x time = 60 x 5 = 300 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (8, 1)?|1/4|1/2|4|1/5|0|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (8, 0)?|1/4|1/3|-1/3|-3|2|Gradient = -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 6x + 5?|8|6|7|5|1|In y = mx + c, m is the gradient, so it is 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3, what is y when x = 6?|22|20|21|23|2|y = 3 x 6 + 3 = 21.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 8 and y = 28, what is x?|5|4|6|3|1|5x = 28 - 8 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 2) and (6, 8)?|2|1/2|3/2|7/3|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (7, 0)?|-1/2|1/2|-2|1/3|0|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 4?|4|2|3|5|2|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 1x - 6?|5|7|6|8|2|Set y = 0: 1x = 6, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 14, what is x?|4|3|2|5|1|2x = 14 - 8 = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 3) with gradient 2?|y = 3x + 1|y = 2x + 2|y = 2x + 1|x = 2y + 1|2|y - 3 = 2(x - 1), so y = 2x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (1, 6)?|3|2|1/2|1|1|Gradient = change in y / change in x = 2/1 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 4) and (2, 1)?|3/2|-1/3|-3|3|2|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 4) with gradient 1?|y = 1x + 4|x = 1y + 4|y = 2x + 4|y = 1x + 5|0|y - 4 = 1(x - 0), so y = 1x + 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 3) and (5, -2)?|5/2|-2/5|5/3|-5/2|3|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3, what is y when x = 1?|6|7|8|5|0|y = 3 x 1 + 3 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6 and y = 30, what is x?|5|7|8|6|3|4x = 30 - 6 = 24, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 43 km/h. How far does it travel in 2 hours?|86|85|87|88|0|Distance = speed x time = 43 x 2 = 86 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 10 pens?|82|79|80|81|2|Cost = 8 x 10 = Rs 80.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 0) and (6, 5)?|1/5|5/2|6|5|3|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 8) and (4, 2)?|6|3|-1/6|-6|3|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 2x + 3?|4|5|2|3|3|In y = mx + c, c is the y-intercept, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 4x + 8?|6|5|3|4|3|In y = mx + c, m is the gradient, so it is 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9, what is y when x = 2?|14|15|16|17|1|y = 3 x 2 + 9 = 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 37 km/h. How far does it travel in 3 hours?|111|110|113|112|0|Distance = speed x time = 37 x 3 = 111 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 1) and (1, 7)?|3|6|1/6|7|1|Gradient = change in y / change in x = 6/1 = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 6) and (7, 3)?|3/4|-4/3|3/5|-3/4|3|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 2, what is y when x = 6?|15|13|16|14|3|y = 2 x 6 + 2 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1 and y = 6, what is x?|3|1|0|2|1|5x = 6 - 1 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (5, 7)?|2|4|5|1/4|1|Gradient = change in y / change in x = 4/1 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (9, -1)?|-1/2|1/2|-2|2/5|0|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 9, what is y when x = 4?|14|15|12|13|3|y = 1 x 4 + 9 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8, what is y when x = 9?|46|43|44|45|2|y = 4 x 9 + 8 = 44.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 24 km/h. How far does it travel in 4 hours?|95|97|96|98|2|Distance = speed x time = 24 x 4 = 96 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (5, 9)?|5/2|1/2|4/3|2|3|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 8) and (8, 5)?|3/5|-4/3|-3/4|3/4|2|Gradient = -3/4 = -3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3, what is y when x = 6?|14|16|15|17|2|y = 2 x 6 + 3 = 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5 and y = 13, what is x?|3|6|4|5|2|2x = 13 - 5 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 34 km/h. How far does it travel in 2 hours?|67|70|68|69|2|Distance = speed x time = 34 x 2 = 68 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 5 pens?|21|19|22|20|3|Cost = 4 x 5 = Rs 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 1) and (5, 3)?|2/3|1/2|3/2|1|0|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (6, 3)?|1/2|-2|2/5|-1/2|3|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 4x + 3?|5|3|4|2|1|In y = mx + c, c is the y-intercept, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 43 km/h. How far does it travel in 5 hours?|216|214|215|217|2|Distance = speed x time = 43 x 5 = 215 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 1) and (4, 7)?|1/3|2|7/2|3|3|Gradient = change in y / change in x = 6/2 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (4, 2)?|1/3|-1/3|-3|1/4|1|Gradient = -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1, what is y when x = 2?|6|7|4|5|3|y = 2 x 2 + 1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3 and y = 11, what is x?|6|4|3|5|1|2x = 11 - 3 = 8, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 2) with gradient 4?|y = 5x + 2|y = 4x + 3|y = 4x + 2|x = 4y + 2|2|y - 2 = 4(x - 0), so y = 4x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 49 km/h. How far does it travel in 3 hours?|147|149|146|148|0|Distance = speed x time = 49 x 3 = 147 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (5, 3)?|3/4|1|4/3|3/5|0|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 1) and (5, -4)?|5/2|-2/5|-5/2|5/3|2|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 7, what is y when x = 2?|8|9|10|11|1|y = 1 x 2 + 7 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6 and y = 21, what is x?|3|2|4|5|0|5x = 21 - 6 = 15, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 4) with gradient 2?|y = 2x + 5|y = 3x + 4|x = 2y + 4|y = 2x + 4|3|y - 4 = 2(x - 0), so y = 2x + 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 37 km/h. How far does it travel in 4 hours?|149|148|150|147|1|Distance = speed x time = 37 x 4 = 148 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (5, 6)?|1/2|3/2|1|2/3|3|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 7) and (7, 1)?|-2|3/2|2|-1/2|0|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5, what is y when x = 7?|20|19|21|18|1|y = 2 x 7 + 5 = 19.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7 and y = 15, what is x?|2|4|3|1|0|4x = 15 - 7 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 9 pens?|73|71|74|72|3|Cost = 8 x 9 = Rs 72.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (1, -1)?|-3|-1/3|3/2|3|0|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3, what is y when x = 9?|30|31|32|29|0|y = 3 x 9 + 3 = 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 2) with gradient 4?|y = 4x - 11|y = 5x + -10|y = 4x - 10|x = 4y + -10|2|y - 2 = 4(x - 3), so y = 4x + -10.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 35 km/h. How far does it travel in 6 hours?|209|211|212|210|3|Distance = speed x time = 35 x 6 = 210 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (4, 9)?|2|4/3|1/2|5/2|0|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 7) and (3, 3)?|4/3|-2|-1/2|2|1|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9, what is y when x = 8?|43|41|42|40|1|y = 4 x 8 + 9 = 41.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 70 km/h. How far does it travel in 5 hours?|351|350|349|352|1|Distance = speed x time = 70 x 5 = 350 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (9, 3)?|1/2|3/4|2|2/5|0|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (4, -2)?|-1/3|2|-3|3|2|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (6, 3)?|-2|1/2|-1/2|1/3|2|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 6, what is y when x = 7?|15|13|14|12|1|y = 1 x 7 + 6 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5 and y = 10, what is x?|2|1|3|0|1|5x = 10 - 5 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 55 km/h. How far does it travel in 6 hours?|332|329|330|331|2|Distance = speed x time = 55 x 6 = 330 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 5x + 9?|7|5|6|4|1|In y = mx + c, m is the gradient, so it is 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8, what is y when x = 1?|13|10|11|12|2|y = 3 x 1 + 8 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 1 and y = 21, what is x?|6|7|4|5|3|4x = 21 - 1 = 20, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 32 km/h. How far does it travel in 2 hours?|64|63|66|65|0|Distance = speed x time = 32 x 2 = 64 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (4, -2)?|2|1|-2|-1/2|2|Gradient = -2/1 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 1) with gradient 2?|y = 2x + 1|y = 2x + 2|y = 3x + 1|x = 2y + 1|0|y - 1 = 2(x - 0), so y = 2x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 27 km/h. How far does it travel in 3 hours?|80|81|83|82|1|Distance = speed x time = 27 x 3 = 81 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (4, 2)?|2/5|1/2|-1/2|-2|2|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 10, what is x?|0|1|3|2|1|2x = 10 - 8 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (6, 7)?|3/4|1|3/5|4/3|0|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 4) and (1, -2)?|3|-6|6|-1/6|1|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 3, what is y when x = 2?|5|7|4|6|0|y = 1 x 2 + 3 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 1?|(3, 5)|(4, 4)|(3, 3)|(3, 4)|3|When x = 3, y = 1 x 3 + 1 = 4, so (3, 4) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 37 km/h. How far does it travel in 6 hours?|224|223|221|222|3|Distance = speed x time = 37 x 6 = 222 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (7, 5)?|4/5|5/4|1|3/2|1|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3, what is y when x = 8?|19|21|18|20|0|y = 2 x 8 + 3 = 19.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 43 km/h. How far does it travel in 6 hours?|260|257|258|259|2|Distance = speed x time = 43 x 6 = 258 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 7) and (5, 1)?|-6|-1/6|3|6|0|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8, what is y when x = 7?|24|23|21|22|3|y = 2 x 7 + 8 = 22.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1 and y = 11, what is x?|2|4|1|3|0|5x = 11 - 1 = 10, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 38 km/h. How far does it travel in 4 hours?|152|154|153|151|0|Distance = speed x time = 38 x 4 = 152 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 3) and (5, 8)?|5/3|3/5|2|5/4|0|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 8) and (3, 2)?|2|-1/2|3/2|-2|3|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 2x + 4?|1|4|2|3|2|In y = mx + c, m is the gradient, so it is 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8 and y = 11, what is x?|1|3|0|2|0|3x = 11 - 8 = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 1) with gradient 2?|y = 3x + -5|x = 2y + -5|y = 2x - 5|y = 2x - 6|2|y - 1 = 2(x - 3), so y = 2x + -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2, what is y when x = 9?|29|30|28|31|0|y = 3 x 9 + 2 = 29.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 46 km/h. How far does it travel in 2 hours?|92|93|94|91|0|Distance = speed x time = 46 x 2 = 92 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 2) and (6, -2)?|-4|2|4|-1/4|0|Gradient = -4/1 = -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8, what is y when x = 8?|42|41|39|40|3|y = 4 x 8 + 8 = 40.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7 and y = 19, what is x?|5|8|7|6|3|2x = 19 - 7 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 2) and (8, 4)?|1/2|2|2/5|3/4|0|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3 and y = 12, what is x?|3|4|5|2|0|3x = 12 - 3 = 9, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 0) and (3, 2)?|1/2|2/3|3/2|1|1|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 3) and (6, -3)?|-1/2|2|-2|3/2|2|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 65 km/h. How far does it travel in 6 hours?|389|390|391|392|1|Distance = speed x time = 65 x 6 = 390 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 3 pens?|16|15|14|17|1|Cost = 5 x 3 = Rs 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 8, what is x?|0|1|3|2|1|2x = 8 - 6 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 5) with gradient 4?|y = 5x + 5|y = 4x + 5|x = 4y + 5|y = 4x + 6|1|y - 5 = 4(x - 0), so y = 4x + 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (2, 9)?|2|4|1/4|5|1|Gradient = change in y / change in x = 4/1 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (2, -1)?|3/2|1|-2/3|-3/2|3|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 8, what is y when x = 3?|13|11|10|12|1|y = 1 x 3 + 8 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3 and y = 33, what is x?|7|8|6|5|2|5x = 33 - 3 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 5) with gradient 1?|y = 1x + 3|y = 2x + 2|y = 1x + 2|x = 1y + 2|2|y - 5 = 1(x - 3), so y = 1x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 46 km/h. How far does it travel in 5 hours?|229|232|230|231|2|Distance = speed x time = 46 x 5 = 230 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (4, 1)?|5/2|5/3|-2/5|-5/2|3|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 3 and y = 19, what is x?|6|3|4|5|2|4x = 19 - 3 = 16, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 63 km/h. How far does it travel in 2 hours?|127|128|126|125|2|Distance = speed x time = 63 x 2 = 126 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (2, -4)?|-4|2|-1/4|4|0|Gradient = -4/1 = -4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 2) and (4, 8)?|3/2|2|1/2|7/3|1|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 1) and (5, -3)?|-2|4/3|2|-1/2|0|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3, what is y when x = 2?|14|15|12|13|3|y = 5 x 2 + 3 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (5, 6)?|3/4|3/5|1|4/3|0|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (3, 1)?|-3|1/4|-1/3|1/3|2|Gradient = -1/3 = -1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 9, what is y when x = 8?|33|34|35|32|0|y = 3 x 8 + 9 = 33.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 73 km/h. How far does it travel in 6 hours?|437|439|438|440|2|Distance = speed x time = 73 x 6 = 438 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 7) and (4, 2)?|-2/5|-5/2|5/3|5/2|1|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 5) with gradient 2?|y = 2x + 2|y = 3x + 1|x = 2y + 1|y = 2x + 1|3|y - 5 = 2(x - 2), so y = 2x + 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 2x + 2?|(3, 8)|(3, 7)|(3, 9)|(4, 8)|0|When x = 3, y = 2 x 3 + 2 = 8, so (3, 8) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 6 pens?|23|24|25|26|1|Cost = 4 x 6 = Rs 24.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (5, 1)?|1/3|1/2|1|2|1|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 66 km/h. How far does it travel in 4 hours?|264|263|265|266|0|Distance = speed x time = 66 x 4 = 264 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 5) and (7, 9)?|1|5/3|3/4|4/3|3|Gradient = change in y / change in x = 4/3 = 4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 7) and (5, 6)?|-1/4|1/4|1/5|-4|0|Gradient = -1/4 = -1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6, what is y when x = 5?|31|33|30|32|0|y = 5 x 5 + 6 = 31.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 4 and y = 24, what is x?|7|4|6|5|3|4x = 24 - 4 = 20, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (4, 5)?|3/4|4/3|3/5|1|0|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (4, 1)?|4/3|-4/3|-3/4|1|1|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Intercepts|What is the x-intercept of the line y = 4x - 8?|3|2|1|4|1|Set y = 0: 4x = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (8, 6)?|1/2|3/2|1|2/3|3|Gradient = change in y / change in x = 2/3 = 2/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1, what is y when x = 8?|18|16|17|19|2|y = 2 x 8 + 1 = 17.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 29 km/h. How far does it travel in 5 hours?|146|147|144|145|3|Distance = speed x time = 29 x 5 = 145 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 6 pens?|53|56|54|55|2|Cost = 9 x 6 = Rs 54.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (6, 6)?|5/2|5/3|3|2/5|0|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 8) and (4, 7)?|-2|-1/2|1/2|1/3|1|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6, what is y when x = 1?|10|7|9|8|3|y = 2 x 1 + 6 = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 7 and y = 13, what is x?|1|3|4|2|3|3x = 13 - 7 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 48 km/h. How far does it travel in 5 hours?|242|240|241|239|1|Distance = speed x time = 48 x 5 = 240 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 8 pens?|49|47|48|50|2|Cost = 6 x 8 = Rs 48.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (6, 2)?|1|2|1/2|1/3|2|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (5, -2)?|2/5|-2|-1/2|1/2|2|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 6, what is y when x = 4?|19|17|18|20|2|y = 3 x 4 + 6 = 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2 and y = 5, what is x?|2|1|0|3|1|3x = 5 - 2 = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 34 km/h. How far does it travel in 3 hours?|102|103|104|101|0|Distance = speed x time = 34 x 3 = 102 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 7. What is the cost of 9 pens?|62|65|63|64|2|Cost = 7 x 9 = Rs 63.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (8, 6)?|2|1/2|3/4|2/5|1|Gradient = change in y / change in x = 2/4 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 7) and (1, 5)?|-1/2|1|2|-2|3|Gradient = -2/1 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7, what is y when x = 4?|15|14|16|17|0|y = 2 x 4 + 7 = 15.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 1 and y = 13, what is x?|7|5|8|6|3|2x = 13 - 1 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 71 km/h. How far does it travel in 4 hours?|286|284|285|283|1|Distance = speed x time = 71 x 4 = 284 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (6, 5)?|1/3|2|1|1/2|3|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (4, -1)?|6|3|-1/6|-6|3|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6, what is y when x = 4?|16|15|13|14|3|y = 2 x 4 + 6 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (5, 7)?|4|1/3|3/2|3|3|Gradient = change in y / change in x = 3/1 = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 6) and (2, 1)?|-2/5|-5/2|5/2|5/3|1|Gradient = -5/2 = -5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 3?|21|22|20|19|2|y = 5 x 3 + 5 = 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 3 and y = 6, what is x?|1|0|3|2|0|3x = 6 - 3 = 3, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 49 km/h. How far does it travel in 5 hours?|244|246|245|247|2|Distance = speed x time = 49 x 5 = 245 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (8, 6)?|1|3/2|4/5|5/4|3|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the y-intercept of the line y = 3x + 9?|8|10|11|9|3|In y = mx + c, c is the y-intercept, so it is 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9, what is y when x = 7?|39|38|36|37|3|y = 4 x 7 + 9 = 37.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (7, 6)?|2|1/2|7/3|3/2|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (5, 1)?|1|-4/3|-3/4|4/3|1|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 3x + 7?|3|2|5|4|0|In y = mx + c, m is the gradient, so it is 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3 and y = 28, what is x?|7|6|5|4|2|5x = 28 - 3 = 25, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 3) and (8, 9)?|1/2|3/2|7/3|2|3|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (2, -5)?|-1/5|5|5/2|-5|3|Gradient = -5/1 = -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 2) with gradient 2?|y = 3x + 2|y = 2x + 3|y = 2x + 2|x = 2y + 2|2|y - 2 = 2(x - 0), so y = 2x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 0) and (8, 1)?|1/4|2/3|1/3|3|2|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 1) and (5, -1)?|-1/2|-2|2/5|1/2|0|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the gradient of the line y = 1x + 5?|1|3|2|0|0|In y = mx + c, m is the gradient, so it is 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 2, what is y when x = 9?|12|10|11|13|2|y = 1 x 9 + 2 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1 and y = 31, what is x?|8|7|6|5|2|5x = 31 - 1 = 30, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 4) with gradient 4?|y = 4x - 8|x = 4y + -8|y = 5x + -8|y = 4x - 9|0|y - 4 = 4(x - 3), so y = 4x + -8.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 5) and (8, 11)?|3/2|1/2|2|7/3|2|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 8) and (7, 4)?|-1/2|2|4/3|-2|3|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 7, what is y when x = 7?|21|23|20|22|0|y = 2 x 7 + 7 = 21.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 9 and y = 19, what is x?|4|1|2|3|2|5x = 19 - 9 = 10, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 29 km/h. How far does it travel in 2 hours?|60|59|58|57|2|Distance = speed x time = 29 x 2 = 58 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6, what is y when x = 9?|52|50|51|53|2|y = 5 x 9 + 6 = 51.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5 and y = 30, what is x?|5|6|7|4|0|5x = 30 - 5 = 25, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 72 km/h. How far does it travel in 5 hours?|361|359|360|362|2|Distance = speed x time = 72 x 5 = 360 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 7 pens?|44|41|43|42|3|Cost = 6 x 7 = Rs 42.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (6, 7)?|5/4|3/2|1|4/5|0|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 3) and (4, 1)?|2/5|-1/2|1/2|-2|1|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5, what is y when x = 1?|8|9|7|6|2|y = 2 x 1 + 5 = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 3) with gradient 1?|y = 1x + 3|y = 1x + 4|y = 2x + 3|x = 1y + 3|0|y - 3 = 1(x - 0), so y = 1x + 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 25 km/h. How far does it travel in 6 hours?|152|150|151|149|1|Distance = speed x time = 25 x 6 = 150 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 1) and (3, 6)?|3/5|5/3|5/4|2|1|Gradient = change in y / change in x = 5/3 = 5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 3) and (3, -1)?|-2|-1/2|2|4/3|0|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 4, what is y when x = 7?|24|27|26|25|3|y = 3 x 7 + 4 = 25.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 4 and y = 16, what is x?|3|4|5|6|1|3x = 16 - 4 = 12, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 4) with gradient 2?|x = 2y + -2|y = 3x + -2|y = 2x - 2|y = 2x - 3|2|y - 4 = 2(x - 3), so y = 2x + -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 42 km/h. How far does it travel in 6 hours?|254|251|253|252|3|Distance = speed x time = 42 x 6 = 252 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 4) and (2, 6)?|1/2|1|2|3|2|Gradient = change in y / change in x = 2/1 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 1) and (3, -4)?|5/4|-5/3|-3/5|5/3|1|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 7, what is y when x = 3?|12|10|11|9|1|y = 1 x 3 + 7 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 3) with gradient 3?|y = 4x + -6|x = 3y + -6|y = 3x - 7|y = 3x - 6|3|y - 3 = 3(x - 3), so y = 3x + -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 23 km/h. How far does it travel in 4 hours?|94|91|92|93|2|Distance = speed x time = 23 x 4 = 92 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 2) and (4, 3)?|1/3|1/4|3|2/3|0|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 8) and (6, 5)?|3/2|-1/3|3|-3|3|Gradient = -3/1 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 4, what is y when x = 1?|9|8|10|11|0|y = 5 x 1 + 4 = 9.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6 and y = 14, what is x?|2|3|4|1|0|4x = 14 - 6 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 79 km/h. How far does it travel in 4 hours?|316|317|315|318|0|Distance = speed x time = 79 x 4 = 316 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (6, 0)?|-2|-1/2|1/3|1/2|1|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 9) and (8, 7)?|-2|1/2|-1/2|2/5|2|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 5, what is y when x = 9?|49|52|50|51|2|y = 5 x 9 + 5 = 50.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 6 and y = 12, what is x?|5|3|2|4|1|2x = 12 - 6 = 6, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Linear graphs|Which point lies on the line y = 1x + 4?|(4, 7)|(5, 8)|(4, 8)|(4, 9)|2|When x = 4, y = 1 x 4 + 4 = 8, so (4, 8) lies on the line.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 35 km/h. How far does it travel in 5 hours?|177|176|175|174|2|Distance = speed x time = 35 x 5 = 175 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 4 pens?|32|34|33|31|0|Cost = 8 x 4 = Rs 32.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (8, 8)?|1|5/4|3/2|4/5|1|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 0) with gradient 4?|x = 4y + 0|y = 4x + 0|y = 5x + 0|y = 4x + 1|1|y - 0 = 4(x - 0), so y = 4x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 61 km/h. How far does it travel in 2 hours?|123|121|122|124|2|Distance = speed x time = 61 x 2 = 122 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 9. What is the cost of 9 pens?|81|80|82|83|0|Cost = 9 x 9 = Rs 81.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 5) and (1, 10)?|1/5|5/2|5|6|2|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (5, 0)?|3/2|-2|2|-1/2|1|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 3) with gradient 1?|x = 1y + 2|y = 2x + 2|y = 1x + 2|y = 1x + 3|2|y - 3 = 1(x - 1), so y = 1x + 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (5, 1)?|1|-1/2|2|-2|3|Gradient = -2/1 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 9, what is y when x = 3?|23|20|22|21|3|y = 4 x 3 + 9 = 21.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 2 and y = 7, what is x?|2|3|0|1|3|5x = 7 - 2 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 0) and (5, 5)?|4/5|3/2|1|5/4|3|Gradient = change in y / change in x = 5/4 = 5/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 2, what is y when x = 7?|31|30|32|29|1|y = 4 x 7 + 2 = 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 77 km/h. How far does it travel in 3 hours?|231|232|233|230|0|Distance = speed x time = 77 x 3 = 231 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 1) and (3, -3)?|1|-3/4|4/3|-4/3|3|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 7, what is y when x = 7?|27|30|28|29|2|y = 3 x 7 + 7 = 28.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 1 and y = 21, what is x?|5|6|3|4|3|5x = 21 - 1 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 5. What is the cost of 8 pens?|42|39|41|40|3|Cost = 5 x 8 = Rs 40.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (8, 2)?|1/3|2/3|1/4|3|0|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 7) and (7, 6)?|-2|-1/2|1/3|1/2|1|Gradient = -1/2 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3, what is y when x = 4?|11|10|12|13|0|y = 2 x 4 + 3 = 11.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 7 and y = 19, what is x?|2|5|3|4|2|4x = 19 - 7 = 12, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 1) and (3, -2)?|1|-3/2|-2/3|3/2|1|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 2, what is y when x = 2?|5|3|6|4|3|y = 1 x 2 + 2 = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (0, 5) with gradient 1?|y = 2x + 5|y = 1x + 5|x = 1y + 5|y = 1x + 6|1|y - 5 = 1(x - 0), so y = 1x + 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 4) and (6, 9)?|2/5|5/3|5/2|3|2|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 7) and (6, 5)?|-2|-1/2|1/2|2/5|1|Gradient = -2/4 = -1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8, what is y when x = 6?|19|21|22|20|3|y = 2 x 6 + 8 = 20.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 5 and y = 17, what is x?|8|7|6|5|2|2x = 17 - 5 = 12, so x = 6.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 1) and (4, 5)?|1/2|5/2|2|4/3|2|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 2) and (3, -3)?|5/4|-3/5|5/3|-5/3|3|Gradient = -5/3 = -5/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 1x + 4, what is y when x = 8?|13|12|14|11|1|y = 1 x 8 + 4 = 12.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 2) with gradient 1?|y = 1x - 1|x = 1y + -1|y = 1x - 2|y = 2x + -1|0|y - 2 = 1(x - 3), so y = 1x + -1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 53 km/h. How far does it travel in 6 hours?|320|319|318|317|2|Distance = speed x time = 53 x 6 = 318 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 11 pens?|33|35|32|34|0|Cost = 3 x 11 = Rs 33.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 2) and (5, 8)?|3/2|7/3|2|1/2|2|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8, what is y when x = 1?|9|11|12|10|3|y = 2 x 1 + 8 = 10.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2 and y = 8, what is x?|3|2|1|4|1|3x = 8 - 2 = 6, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 1) with gradient 4?|x = 4y + -3|y = 4x - 4|y = 5x + -3|y = 4x - 3|3|y - 1 = 4(x - 1), so y = 4x + -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5, what is y when x = 1?|7|9|8|10|2|y = 3 x 1 + 5 = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 6 and y = 11, what is x?|0|1|2|3|1|5x = 11 - 6 = 5, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 60 km/h. How far does it travel in 6 hours?|359|361|362|360|3|Distance = speed x time = 60 x 6 = 360 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 0) and (5, 1)?|3|2/3|1/3|1/4|2|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 6) and (7, 0)?|-2/3|6/5|3/2|-3/2|3|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 4 and y = 16, what is x?|4|2|3|5|2|4x = 16 - 4 = 12, so x = 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (4, 5)?|2|1/3|1/2|1|2|Gradient = change in y / change in x = 1/2 = 1/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 0) and (6, -6)?|2|-1/2|-2|3/2|2|Gradient = -6/3 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 4, what is y when x = 7?|18|20|17|19|0|y = 2 x 7 + 4 = 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 8 and y = 12, what is x?|1|2|3|4|1|2x = 12 - 8 = 4, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (2, 5) with gradient 1?|y = 1x + 3|y = 1x + 4|y = 2x + 3|x = 1y + 3|0|y - 5 = 1(x - 2), so y = 1x + 3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 5) and (6, 10)?|2/5|3|5/2|5/3|2|Gradient = change in y / change in x = 5/2 = 5/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 1) and (9, -5)?|6/5|-2/3|3/2|-3/2|3|Gradient = -6/4 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3, what is y when x = 7?|38|39|40|37|0|y = 5 x 7 + 3 = 38.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3 and y = 23, what is x?|5|6|4|3|2|5x = 23 - 3 = 20, so x = 4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (1, 3) with gradient 3?|y = 3x + 0|y = 3x + 1|x = 3y + 0|y = 4x + 0|0|y - 3 = 3(x - 1), so y = 3x + 0.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 1) and (4, 6)?|6|1/5|5|5/2|2|Gradient = change in y / change in x = 5/1 = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (7, 0)?|2|-2|4/3|-1/2|1|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2, what is y when x = 4?|14|13|15|16|0|y = 3 x 4 + 2 = 14.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 35 km/h. How far does it travel in 3 hours?|106|107|105|104|2|Distance = speed x time = 35 x 3 = 105 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 4. What is the cost of 7 pens?|29|30|28|27|2|Cost = 4 x 7 = Rs 28.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (5, 2)?|-3/4|1|4/3|-4/3|3|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3, what is y when x = 5?|29|28|30|27|1|y = 5 x 5 + 3 = 28.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 8 and y = 16, what is x?|4|3|2|1|2|4x = 16 - 8 = 8, so x = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 68 km/h. How far does it travel in 2 hours?|137|135|136|138|2|Distance = speed x time = 68 x 2 = 136 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 0) and (7, 1)?|3|1/4|2/3|1/3|3|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 9) and (4, 5)?|4/3|-1/2|2|-2|3|Gradient = -4/2 = -2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 4, what is y when x = 6?|34|33|36|35|0|y = 5 x 6 + 4 = 34.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 6) and (3, 0)?|6|-1/6|-6|3|2|Gradient = -6/1 = -6.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 71 km/h. How far does it travel in 3 hours?|213|212|215|214|0|Distance = speed x time = 71 x 3 = 213 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 2. What is the cost of 11 pens?|23|22|21|24|1|Cost = 2 x 11 = Rs 22.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (3, 5) and (7, 6)?|4|1/5|1/2|1/4|3|Gradient = change in y / change in x = 1/4 = 1/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 1, what is y when x = 2?|6|9|7|8|2|y = 3 x 2 + 1 = 7.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 69 km/h. How far does it travel in 3 hours?|208|207|209|206|1|Distance = speed x time = 69 x 3 = 207 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 6) and (6, 3)?|1|3/2|-2/3|-3/2|3|Gradient = -3/2 = -3/2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2 and y = 17, what is x?|6|7|5|4|2|3x = 17 - 2 = 15, so x = 5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 76 km/h. How far does it travel in 6 hours?|455|458|456|457|2|Distance = speed x time = 76 x 6 = 456 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 6. What is the cost of 10 pens?|59|62|61|60|3|Cost = 6 x 10 = Rs 60.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 3) and (8, 6)?|1|4/3|3/5|3/4|3|Gradient = change in y / change in x = 3/4 = 3/4.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 5x + 3, what is y when x = 3?|17|20|18|19|2|y = 5 x 3 + 3 = 18.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 55 km/h. How far does it travel in 5 hours?|275|276|274|277|0|Distance = speed x time = 55 x 5 = 275 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (5, 4) and (8, 5)?|1/4|1/3|3|2/3|1|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 4x + 6, what is y when x = 6?|30|31|32|29|0|y = 4 x 6 + 6 = 30.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (6, 5)?|4/3|5/2|2|1/2|2|Gradient = change in y / change in x = 4/2 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 8, what is y when x = 6?|28|26|27|25|1|y = 3 x 6 + 8 = 26.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 46 km/h. How far does it travel in 4 hours?|184|185|183|186|0|Distance = speed x time = 46 x 4 = 184 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (0, 3) and (3, 4)?|3|1/3|1/4|2/3|1|Gradient = change in y / change in x = 1/3 = 1/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 2, what is y when x = 2?|10|7|8|9|2|y = 3 x 2 + 2 = 8.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (1, 5) and (3, -1)?|3|-1/3|2|-3|3|Gradient = -6/2 = -3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 5, what is y when x = 7?|28|26|25|27|1|y = 3 x 7 + 5 = 26.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3 and y = 5, what is x?|0|3|1|2|2|2x = 5 - 3 = 2, so x = 1.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 77 km/h. How far does it travel in 6 hours?|464|461|462|463|2|Distance = speed x time = 77 x 6 = 462 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 8. What is the cost of 6 pens?|49|50|47|48|3|Cost = 8 x 6 = Rs 48.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 5) and (5, 11)?|2|3/2|1/2|7/3|0|Gradient = change in y / change in x = 6/3 = 2.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (2, 4) and (5, 0)?|-4/3|-3/4|1|4/3|0|Gradient = -4/3 = -4/3.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 2x + 3, what is y when x = 5?|15|12|13|14|2|y = 2 x 5 + 3 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 36 km/h. How far does it travel in 5 hours?|182|180|179|181|1|Distance = speed x time = 36 x 5 = 180 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|If y = 3x + 7, what is y when x = 2?|15|12|13|14|2|y = 3 x 2 + 7 = 13.
+Class 9 Mathematics|Linear Graphs and Their Application|Equation of a straight line|What is the equation of the line through (3, 4) with gradient 3?|x = 3y + -5|y = 3x - 5|y = 3x - 6|y = 4x + -5|1|y - 4 = 3(x - 3), so y = 3x + -5.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|A car travels at a constant speed of 66 km/h. How far does it travel in 5 hours?|330|329|331|332|0|Distance = speed x time = 66 x 5 = 330 km.
+Class 9 Mathematics|Linear Graphs and Their Application|Applications of linear graphs|One pen costs Rs 3. What is the cost of 9 pens?|26|27|28|29|1|Cost = 3 x 9 = Rs 27.
+Class 9 Mathematics|Linear Graphs and Their Application|Gradient of a line|What is the gradient of the line through (4, 1) and (5, 5)?|1/4|5|2|4|3|Gradient = change in y / change in x = 4/1 = 4.

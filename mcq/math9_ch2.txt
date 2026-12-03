@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Real and Complex Numbers|Sets of numbers|Which set does -3 belong to?|Natural numbers only|Complex numbers only|Integers|Irrational numbers|2|-3 is an integer (natural numbers start at 1, so 0 and negatives are integers but not natural).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(4)?|sqrt(2)|sqrt(8)|sqrt(6)|8|1|sqrt(2) x sqrt(4) = sqrt(2 x 4) = sqrt(8).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(108).|6sqrt(36)|sqrt(3)|18|6sqrt(3)|3|sqrt(108) = sqrt(36 x 3) = 6sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) + sqrt(6)?|sqrt(12)|2sqrt(6)|6|sqrt(6)|1|Like surds add by adding coefficients: 1sqrt(6) + 1sqrt(6) = 2sqrt(6).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(7) in rationalized form?|sqrt(7)/7|sqrt(7)|7/sqrt(7)|1/7|0|Multiply numerator and denominator by sqrt(7): 1/sqrt(7) = sqrt(7)/7.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 2/sqrt(5) in rationalized form?|2sqrt(5)|2sqrt(5)/5|sqrt(5)/2|2/5|1|Multiply by sqrt(5)/sqrt(5): 2/sqrt(5) = 2sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 7i?|6 - 7i|-6 - 7i|6 + 7i|-6 + 7i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 6i) + (-2 + -1i)?|9 + 7i|-14 + -6i|5 + 5i|5 + 7i|2|Add real parts and imaginary parts separately: (5) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(3 + 4i)?|7 + 26i|15 + 8i|7 + 14i|23 + 26i|0|Expand: 15 + 20i + 6i + 8i squared = 7 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 18?|-1|1|-i|i|0|i to the power 4 = 1, so i^18 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 4i, what is the imaginary part?|5|6|4|3|2|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 3i, what is the real part?|10|9|8|11|1|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(8)) squared?|10|7|9|8|3|(sqrt(8)) squared = 8.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is the cube root of 64?|3|5|6|4|3|4 cubed = 64, so the cube root of 64 is 4.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(196)?|13|14|15|16|1|14 squared = 196, so sqrt(196) = 14.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|Which integer lies between sqrt(10) and sqrt(20)?|4|3|5|2|0|sqrt(10) is about 3.16 and sqrt(20) is about 4.47, so 4 lies between them.
+Class 9 Mathematics|Real and Complex Numbers|Rational numbers|Which decimal is terminating?|pi|0.25|0.121121112...|0.333...|1|0.25 = 1/4, a ratio of integers with a terminating decimal.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 8 = 8 + 5?|Distributive property|Closure property|Commutative property of addition|Associative property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by (a + b) + c = a + (b + c)?|Identity property|Distributive property|Associative property of addition|Commutative property|2|Grouping of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by a(b + c) = ab + ac?|Distributive property|Associative property|Inverse property|Commutative property|0|Multiplication distributes over addition.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|What is the additive identity in real numbers?|-1|2|0|1|2|Adding 0 leaves any number unchanged, so 0 is the additive identity.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|What is the multiplicative identity in real numbers?|3|0|1|2|2|Multiplying by 1 leaves any number unchanged, so 1 is the multiplicative identity.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Which surd is in simplest form?|sqrt(12)|sqrt(3)|sqrt(8)|sqrt(18)|1|sqrt(3) has no square factor other than 1; the others simplify.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(75) in simplest form?|5sqrt(5)|5sqrt(3)|15|sqrt(3)|1|sqrt(75) = sqrt(25) x sqrt(3) = 5sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Sets of numbers|Which set does 7 belong to?|Irrational numbers|Natural numbers only|Integers|Complex numbers only|2|7 is an integer (natural numbers start at 1, so 0 and negatives are integers but not natural).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(4)?|sqrt(12)|sqrt(7)|sqrt(1)|12|0|sqrt(3) x sqrt(4) = sqrt(3 x 4) = sqrt(12).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(18).|3sqrt(2)|6|3sqrt(9)|sqrt(2)|0|sqrt(18) = sqrt(9 x 2) = 3sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) + sqrt(3)?|2sqrt(3)|sqrt(3)|3|sqrt(6)|0|Like surds add by adding coefficients: 1sqrt(3) + 1sqrt(3) = 2sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 2/sqrt(2) in rationalized form?|2/2|sqrt(2)/2|2sqrt(2)/2|2sqrt(2)|2|Multiply by sqrt(2)/sqrt(2): 2/sqrt(2) = 2sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 3i?|-5 - 3i|5 + 3i|5 - 3i|-5 + 3i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -2i) + (8 + 6i)?|-10 + -8i|6 + 4i|6 + -8i|-16 + -12i|1|Add real parts and imaginary parts separately: (6) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(2 + 4i)?|26 + 22i|-14 + 22i|-14 + 2i|6 + 20i|1|Expand: 6 + 12i + 10i + 20i squared = -14 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 9?|-i|-1|1|i|3|i to the power 4 = 1, so i^9 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 4i, what is the imaginary part?|5|6|3|4|3|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 1i, what is the real part?|8|9|7|10|0|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(10)) squared?|10|12|9|11|0|(sqrt(10)) squared = 10.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(49)?|8|6|9|7|3|7 squared = 49, so sqrt(49) = 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 5 = 5 + 8?|Distributive property|Associative property|Commutative property of addition|Closure property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(9)?|sqrt(18)|sqrt(7)|18|sqrt(11)|0|sqrt(2) x sqrt(9) = sqrt(2 x 9) = sqrt(18).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(147).|21|7sqrt(3)|7sqrt(49)|sqrt(3)|1|sqrt(147) = sqrt(49 x 3) = 7sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) + sqrt(4)?|sqrt(4)|4|2sqrt(4)|sqrt(8)|2|Like surds add by adding coefficients: 1sqrt(4) + 1sqrt(4) = 2sqrt(4).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(4) in rationalized form?|sqrt(4)|1/4|4/sqrt(4)|sqrt(4)/4|3|Multiply numerator and denominator by sqrt(4): 1/sqrt(4) = sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 6/sqrt(4) in rationalized form?|6sqrt(4)|sqrt(4)/6|6sqrt(4)/4|6/4|2|Multiply by sqrt(4)/sqrt(4): 6/sqrt(4) = 6sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 3i?|1 + 3i|-1 - 3i|1 - 3i|-1 + 3i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 0i) + (8 + 6i)?|-48 + 0i|2 + 6i|2 + -6i|-14 + -6i|1|Add real parts and imaginary parts separately: (2) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(5 + 1i)?|20 + 4i|16 + -16i|24 + 24i|16 + 24i|3|Expand: 20 + 4i + 20i + 4i squared = 16 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 33?|1|-i|-1|i|3|i to the power 4 = 1, so i^33 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 7i, what is the imaginary part?|9|6|8|7|3|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 8i, what is the real part?|10|8|7|9|1|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(3)) squared?|2|4|3|5|2|(sqrt(3)) squared = 3.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is the cube root of 125?|6|4|7|5|3|5 cubed = 125, so the cube root of 125 is 5.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(36)?|8|6|5|7|1|6 squared = 36, so sqrt(36) = 6.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 9 = 9 + 2?|Commutative property of addition|Distributive property|Associative property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(48) in simplest form?|4sqrt(3)|sqrt(3)|12|4sqrt(4)|0|sqrt(48) = sqrt(16) x sqrt(3) = 4sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(7)?|sqrt(9)|14|sqrt(14)|sqrt(5)|2|sqrt(2) x sqrt(7) = sqrt(2 x 7) = sqrt(14).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(12).|sqrt(3)|6|2sqrt(3)|2sqrt(4)|2|sqrt(12) = sqrt(4 x 3) = 2sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) + sqrt(5)?|sqrt(5)|2sqrt(5)|5|sqrt(10)|1|Like surds add by adding coefficients: 1sqrt(5) + 1sqrt(5) = 2sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(2) in rationalized form?|sqrt(2)/2|2/sqrt(2)|sqrt(2)|1/2|0|Multiply numerator and denominator by sqrt(2): 1/sqrt(2) = sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 5/sqrt(4) in rationalized form?|5/4|5sqrt(4)|sqrt(4)/5|5sqrt(4)/4|3|Multiply by sqrt(4)/sqrt(4): 5/sqrt(4) = 5sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 3i?|-4 + 3i|4 - 3i|4 + 3i|-4 - 3i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -1i) + (8 + 4i)?|0 + -4i|-8 + -5i|8 + 3i|8 + -5i|2|Add real parts and imaginary parts separately: (8) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 2i)(2 + 5i)?|18 + 24i|8 + 10i|-2 + 16i|-2 + 24i|3|Expand: 8 + 20i + 4i + 10i squared = -2 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 4?|1|i|-i|-1|0|i to the power 4 = 1, so i^4 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 + 9i, what is the imaginary part?|11|8|9|10|2|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 4i, what is the real part?|5|7|6|4|0|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(12)) squared?|14|11|12|13|2|(sqrt(12)) squared = 12.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is the cube root of 216?|5|8|7|6|3|6 cubed = 216, so the cube root of 216 is 6.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(64)?|8|9|7|10|0|8 squared = 64, so sqrt(64) = 8.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 8 = 8 + 2?|Distributive property|Associative property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 9i) divided by (3 + 2i)?|4 + 1i|3 + 1i|3 - 1i|1 + 3i|1|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(12) in simplest form?|6|sqrt(3)|2sqrt(2)|2sqrt(3)|3|sqrt(12) = sqrt(4) x sqrt(3) = 2sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Sets of numbers|Which set does 5 belong to?|Irrational numbers|Natural numbers only|Integers|Complex numbers only|2|5 is an integer (natural numbers start at 1, so 0 and negatives are integers but not natural).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(5)?|sqrt(0)|sqrt(10)|5|25|2|sqrt(5) x sqrt(5) = sqrt(5 x 5) = sqrt(25).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(98).|7sqrt(49)|7sqrt(2)|sqrt(2)|14|1|sqrt(98) = sqrt(49 x 2) = 7sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 3/sqrt(3) in rationalized form?|3sqrt(3)|3/3|3sqrt(3)/3|sqrt(3)/3|2|Multiply by sqrt(3)/sqrt(3): 3/sqrt(3) = 3sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 3i?|-2 + 3i|2 + 3i|-2 - 3i|2 - 3i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -1i) + (7 + 6i)?|11 + 5i|-3 + -7i|28 + -6i|11 + -7i|0|Add real parts and imaginary parts separately: (11) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(2 + 2i)?|4 + 4i|6 + 2i|4 + 8i|8 + 8i|2|Expand: 6 + 6i + 2i + 2i squared = 4 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 14?|1|-i|i|-1|3|i to the power 4 = 1, so i^14 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 2i, what is the imaginary part?|3|2|4|1|1|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 7i, what is the real part?|3|4|6|5|1|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(6)) squared?|5|7|8|6|3|(sqrt(6)) squared = 6.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is the cube root of 27?|5|4|2|3|3|3 cubed = 27, so the cube root of 27 is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 4 = 4 + 7?|Commutative property of addition|Closure property|Distributive property|Associative property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-10 + 11i) divided by (2 + 3i)?|1 - 4i|2 + 4i|1 + 4i|4 + 1i|2|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(20) in simplest form?|2sqrt(2)|2sqrt(5)|sqrt(5)|10|1|sqrt(20) = sqrt(4) x sqrt(5) = 2sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(5)?|sqrt(3)|sqrt(13)|sqrt(40)|40|2|sqrt(8) x sqrt(5) = sqrt(8 x 5) = sqrt(40).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(72).|6sqrt(2)|6sqrt(36)|12|sqrt(2)|0|sqrt(72) = sqrt(36 x 2) = 6sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(3) in rationalized form?|sqrt(3)/3|3/sqrt(3)|sqrt(3)|1/3|0|Multiply numerator and denominator by sqrt(3): 1/sqrt(3) = sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 4/sqrt(2) in rationalized form?|4sqrt(2)|4sqrt(2)/2|4/2|sqrt(2)/4|1|Multiply by sqrt(2)/sqrt(2): 4/sqrt(2) = 4sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 6i?|6 - 6i|6 + 6i|-6 + 6i|-6 - 6i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 5i) + (-6 + -3i)?|-11 + 8i|1 + 8i|-11 + 2i|30 + -15i|2|Add real parts and imaginary parts separately: (-11) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(1 + 4i)?|-5 + 10i|11 + 14i|-5 + 14i|3 + 8i|2|Expand: 3 + 12i + 2i + 8i squared = -5 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 25?|1|i|-1|-i|1|i to the power 4 = 1, so i^25 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 9i, what is the imaginary part?|8|10|9|11|2|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 5i, what is the real part?|9|8|7|10|1|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(9)) squared?|8|11|9|10|2|(sqrt(9)) squared = 9.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(100)?|10|9|12|11|0|10 squared = 100, so sqrt(100) = 10.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 3 = 3 + 6?|Closure property|Commutative property of addition|Associative property|Distributive property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i) divided by (2 + 1i)?|2 - 1i|1 + 2i|2 + 1i|3 + 1i|2|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Sets of numbers|Which set does 0 belong to?|Irrational numbers|Natural numbers only|Complex numbers only|Integers|3|0 is an integer (natural numbers start at 1, so 0 and negatives are integers but not natural).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(4)?|sqrt(5)|36|sqrt(13)|6|3|sqrt(9) x sqrt(4) = sqrt(9 x 4) = sqrt(36).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(175).|5sqrt(25)|sqrt(7)|35|5sqrt(7)|3|sqrt(175) = sqrt(25 x 7) = 5sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 2/sqrt(3) in rationalized form?|2sqrt(3)/3|2sqrt(3)|2/3|sqrt(3)/2|0|Multiply by sqrt(3)/sqrt(3): 2/sqrt(3) = 2sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 3i?|-3 + 3i|3 - 3i|-3 - 3i|3 + 3i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -2i) + (2 + -3i)?|2 + -5i|-2 + 1i|2 + 1i|0 + 6i|0|Add real parts and imaginary parts separately: (2) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 28?|-i|1|i|-1|1|i to the power 4 = 1, so i^28 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 1i, what is the imaginary part?|2|1|0|3|1|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 5i, what is the real part?|7|8|6|9|0|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(11)) squared?|12|13|10|11|3|(sqrt(11)) squared = 11.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(81)?|10|11|9|8|2|9 squared = 81, so sqrt(81) = 9.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 2 = 2 + 9?|Closure property|Distributive property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 3i) divided by (1 + 1i)?|1 - 2i|1 + 2i|2 + 2i|2 + 1i|1|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(45) in simplest form?|3sqrt(3)|sqrt(5)|3sqrt(5)|15|2|sqrt(45) = sqrt(9) x sqrt(5) = 3sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(7)?|sqrt(28)|sqrt(3)|28|sqrt(11)|0|sqrt(4) x sqrt(7) = sqrt(4 x 7) = sqrt(28).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(80).|20|4sqrt(5)|sqrt(5)|4sqrt(16)|1|sqrt(80) = sqrt(16 x 5) = 4sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(6) in rationalized form?|1/6|6/sqrt(6)|sqrt(6)|sqrt(6)/6|3|Multiply numerator and denominator by sqrt(6): 1/sqrt(6) = sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 3/sqrt(2) in rationalized form?|3sqrt(2)/2|sqrt(2)/3|3sqrt(2)|3/2|0|Multiply by sqrt(2)/sqrt(2): 3/sqrt(2) = 3sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 2i?|9 - 2i|9 + 2i|-9 - 2i|-9 + 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 3i) + (-1 + 7i)?|5 + 10i|7 + -4i|5 + -4i|-6 + 21i|0|Add real parts and imaginary parts separately: (5) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 3i)(1 + 2i)?|-1 + 13i|-1 + 7i|11 + 13i|5 + 6i|0|Expand: 5 + 10i + 3i + 6i squared = -1 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 7?|-i|i|1|-1|0|i to the power 4 = 1, so i^7 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 9i, what is the imaginary part?|9|8|10|11|0|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 8i, what is the real part?|0|2|3|1|3|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(225)?|15|17|16|14|0|15 squared = 225, so sqrt(225) = 15.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 2 = 2 + 2?|Associative property|Commutative property of addition|Closure property|Distributive property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 4i) divided by (1 + 2i)?|2 + 2i|1 - 2i|1 + 2i|2 + 1i|2|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(36) in simplest form?|3sqrt(3)|12|sqrt(4)|3sqrt(4)|3|sqrt(36) = sqrt(9) x sqrt(4) = 3sqrt(4).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(4)?|sqrt(20)|sqrt(9)|20|sqrt(1)|0|sqrt(5) x sqrt(4) = sqrt(5 x 4) = sqrt(20).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 5/sqrt(2) in rationalized form?|5sqrt(2)/2|sqrt(2)/5|5/2|5sqrt(2)|0|Multiply by sqrt(2)/sqrt(2): 5/sqrt(2) = 5sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 5i?|-6 - 5i|-6 + 5i|6 + 5i|6 - 5i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 0i) + (1 + 1i)?|-3 + 0i|-2 + 1i|-2 + -1i|-4 + -1i|1|Add real parts and imaginary parts separately: (-2) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(5 + 1i)?|8 + 16i|2 + -14i|5 + 3i|2 + 16i|3|Expand: 5 + 1i + 15i + 3i squared = 2 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 5?|i|1|-i|-1|0|i to the power 4 = 1, so i^5 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 3i, what is the imaginary part?|5|3|2|4|1|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 9i, what is the real part?|6|4|5|7|2|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(7)) squared?|8|6|7|9|2|(sqrt(7)) squared = 7.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(25)?|5|4|7|6|0|5 squared = 25, so sqrt(25) = 5.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 3 = 3 + 3?|Distributive property|Associative property|Commutative property of addition|Closure property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(6)?|sqrt(9)|sqrt(18)|18|sqrt(3)|1|sqrt(3) x sqrt(6) = sqrt(3 x 6) = sqrt(18).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(75).|sqrt(3)|15|5sqrt(25)|5sqrt(3)|3|sqrt(75) = sqrt(25 x 3) = 5sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 2i?|-2 - 2i|2 + 2i|-2 + 2i|2 - 2i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 2i) + (-1 + -6i)?|0 + -12i|1 + 8i|-1 + 8i|-1 + -4i|3|Add real parts and imaginary parts separately: (-1) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(5 + 4i)?|35 + 37i|15 + 20i|-5 + -13i|-5 + 37i|3|Expand: 15 + 12i + 25i + 20i squared = -5 + 37i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 27?|i|-1|1|-i|3|i to the power 4 = 1, so i^27 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 8i, what is the imaginary part?|8|10|7|9|0|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(9)?|4|2|5|3|3|3 squared = 9, so sqrt(9) = 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 3 = 3 + 9?|Commutative property of addition|Distributive property|Closure property|Associative property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(8)?|sqrt(10)|16|4|sqrt(6)|2|sqrt(2) x sqrt(8) = sqrt(2 x 8) = sqrt(16).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(125).|sqrt(5)|25|5sqrt(5)|5sqrt(25)|2|sqrt(125) = sqrt(25 x 5) = 5sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) + sqrt(2)?|2sqrt(2)|sqrt(4)|2|sqrt(2)|0|Like surds add by adding coefficients: 1sqrt(2) + 1sqrt(2) = 2sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 9i?|5 + 9i|5 - 9i|-5 + 9i|-5 - 9i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 8i) + (-3 + -2i)?|10 + 10i|4 + 10i|4 + 6i|-21 + -16i|2|Add real parts and imaginary parts separately: (4) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(5 + 5i)?|30 + 30i|20 + 30i|20 + 20i|25 + 5i|1|Expand: 25 + 25i + 5i + 5i squared = 20 + 30i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 26?|i|-i|-1|1|2|i to the power 4 = 1, so i^26 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 + 2i, what is the imaginary part?|1|2|4|3|1|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 2i, what is the real part?|5|3|4|2|1|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 6 = 6 + 8?|Commutative property of addition|Closure property|Distributive property|Associative property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(18) in simplest form?|3sqrt(2)|6|3sqrt(3)|sqrt(2)|0|sqrt(18) = sqrt(9) x sqrt(2) = 3sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(7)?|sqrt(56)|sqrt(15)|56|sqrt(1)|0|sqrt(8) x sqrt(7) = sqrt(8 x 7) = sqrt(56).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(45).|3sqrt(5)|15|3sqrt(9)|sqrt(5)|0|sqrt(45) = sqrt(9 x 5) = 3sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 2i) + (-5 + -4i)?|3 + -2i|3 + 6i|13 + 6i|-40 + -8i|0|Add real parts and imaginary parts separately: (3) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(5 + 2i)?|10 + 33i|10 + -17i|20 + 10i|30 + 33i|0|Expand: 20 + 8i + 25i + 10i squared = 10 + 33i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 20?|i|-i|-1|1|3|i to the power 4 = 1, so i^20 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 5i, what is the real part?|10|8|11|9|3|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 7 = 7 + 3?|Commutative property of addition|Associative property|Closure property|Distributive property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 14i) divided by (3 + 2i)?|1 - 4i|2 + 4i|4 + 1i|1 + 4i|3|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(9)?|sqrt(5)|36|6|sqrt(13)|2|sqrt(4) x sqrt(9) = sqrt(4 x 9) = sqrt(36).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(245).|7sqrt(49)|7sqrt(5)|35|sqrt(5)|1|sqrt(245) = sqrt(49 x 5) = 7sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 5/sqrt(6) in rationalized form?|5sqrt(6)/6|5/6|5sqrt(6)|sqrt(6)/5|0|Multiply by sqrt(6)/sqrt(6): 5/sqrt(6) = 5sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 6i?|-1 + 6i|-1 - 6i|1 + 6i|1 - 6i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -3i) + (4 + 8i)?|12 + -11i|32 + -24i|12 + 5i|4 + -11i|2|Add real parts and imaginary parts separately: (12) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(5 + 1i)?|12 + 18i|15 + 3i|18 + 18i|12 + -12i|0|Expand: 15 + 3i + 15i + 3i squared = 12 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 40?|-1|1|-i|i|1|i to the power 4 = 1, so i^40 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 6i, what is the imaginary part?|8|6|7|5|1|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 7i, what is the real part?|6|7|5|8|0|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(4)) squared?|6|4|3|5|1|(sqrt(4)) squared = 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 4 = 4 + 9?|Closure property|Distributive property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 15i) divided by (3 + 1i)?|4 + 4i|3 + 4i|4 + 3i|3 - 4i|1|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(32) in simplest form?|4sqrt(2)|8|4sqrt(4)|sqrt(2)|0|sqrt(32) = sqrt(16) x sqrt(2) = 4sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(3)?|sqrt(5)|sqrt(6)|6|sqrt(1)|1|sqrt(2) x sqrt(3) = sqrt(2 x 3) = sqrt(6).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 1/sqrt(5) in rationalized form?|5/sqrt(5)|sqrt(5)|sqrt(5)/5|1/5|2|Multiply numerator and denominator by sqrt(5): 1/sqrt(5) = sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 6i?|-8 + 6i|-8 - 6i|8 - 6i|8 + 6i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + -4i) + (7 + 3i)?|8 + -7i|-6 + -7i|8 + -1i|7 + -12i|2|Add real parts and imaginary parts separately: (8) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(4 + 3i)?|25 + 24i|7 + 0i|16 + 9i|7 + 24i|3|Expand: 16 + 12i + 12i + 9i squared = 7 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 29?|-1|i|1|-i|1|i to the power 4 = 1, so i^29 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 5i, what is the imaginary part?|4|6|5|7|2|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 5i, what is the real part?|1|3|2|0|0|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 6 = 6 + 9?|Distributive property|Associative property|Commutative property of addition|Closure property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(5)?|sqrt(7)|sqrt(10)|10|sqrt(3)|1|sqrt(2) x sqrt(5) = sqrt(2 x 5) = sqrt(10).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 5/sqrt(5) in rationalized form?|5/5|sqrt(5)/5|5sqrt(5)/5|5sqrt(5)|2|Multiply by sqrt(5)/sqrt(5): 5/sqrt(5) = 5sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 1i?|-3 + 1i|-3 - 1i|3 - 1i|3 + 1i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(4 + 2i)?|8 + 2i|6 + 8i|10 + 8i|6 + 0i|1|Expand: 8 + 4i + 4i + 2i squared = 6 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 7i, what is the imaginary part?|9|6|8|7|3|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 4i, what is the real part?|10|9|8|11|1|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(121)?|13|11|10|12|1|11 squared = 121, so sqrt(121) = 11.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 7i) divided by (1 + 3i)?|1 + 2i|2 - 1i|3 + 1i|2 + 1i|3|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(100) in simplest form?|5sqrt(5)|5sqrt(4)|20|sqrt(4)|1|sqrt(100) = sqrt(25) x sqrt(4) = 5sqrt(4).
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(6)?|sqrt(15)|sqrt(3)|sqrt(54)|54|2|sqrt(9) x sqrt(6) = sqrt(9 x 6) = sqrt(54).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 6/sqrt(5) in rationalized form?|6/5|sqrt(5)/6|6sqrt(5)|6sqrt(5)/5|3|Multiply by sqrt(5)/sqrt(5): 6/sqrt(5) = 6sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 7i?|-9 + 7i|9 + 7i|-9 - 7i|9 - 7i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -4i) + (-6 + -5i)?|8 + 1i|-12 + 20i|-4 + 1i|-4 + -9i|3|Add real parts and imaginary parts separately: (-4) + (-9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(2 + 5i)?|-23 + -5i|2 + 25i|-23 + 15i|27 + 15i|2|Expand: 2 + 5i + 10i + 25i squared = -23 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 38?|-i|i|1|-1|3|i to the power 4 = 1, so i^38 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Modulus of a complex number|What is the modulus of 8 + 6i?|9|12|10|11|2|Modulus = sqrt(8 squared + 6 squared) = sqrt(100) = 10.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 3i, what is the imaginary part?|4|5|2|3|3|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 4i, what is the real part?|7|5|6|8|2|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 5 = 5 + 2?|Commutative property of addition|Distributive property|Closure property|Associative property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 14i) divided by (2 + 2i)?|4 + 3i|4 + 4i|3 - 4i|3 + 4i|3|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(5)?|15|sqrt(2)|sqrt(15)|sqrt(8)|2|sqrt(3) x sqrt(5) = sqrt(3 x 5) = sqrt(15).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(48).|12|sqrt(3)|4sqrt(16)|4sqrt(3)|3|sqrt(48) = sqrt(16 x 3) = 4sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 8i?|2 - 8i|-2 - 8i|-2 + 8i|2 + 8i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 0i) + (3 + -6i)?|-1 + 6i|6 + 0i|5 + 6i|5 + -6i|3|Add real parts and imaginary parts separately: (5) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(4 + 2i)?|12 + 10i|2 + -14i|22 + 26i|2 + 26i|3|Expand: 12 + 6i + 20i + 10i squared = 2 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 19?|1|i|-i|-1|2|i to the power 4 = 1, so i^19 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 1i, what is the imaginary part?|1|3|0|2|0|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 7i, what is the real part?|3|2|1|4|1|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(144)?|14|13|11|12|3|12 squared = 144, so sqrt(144) = 12.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 9 = 9 + 9?|Associative property|Commutative property of addition|Closure property|Distributive property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 15i) divided by (3 + 3i)?|2 - 3i|2 + 3i|3 + 2i|3 + 3i|1|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -4i) + (2 + -1i)?|-6 + -3i|-2 + -5i|-8 + 4i|-2 + -3i|1|Add real parts and imaginary parts separately: (-2) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(2 + 1i)?|6 + 13i|6 + -3i|14 + 13i|10 + 4i|0|Expand: 10 + 5i + 8i + 4i squared = 6 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 15?|-i|-1|1|i|0|i to the power 4 = 1, so i^15 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 3i, what is the real part?|7|6|9|8|0|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 6 = 6 + 7?|Distributive property|Associative property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 18i) divided by (3 + 3i)?|4 + 2i|4 - 2i|5 + 2i|2 + 4i|0|Multiplying numerator and denominator by the conjugate gives 4 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 2/sqrt(4) in rationalized form?|2sqrt(4)/4|sqrt(4)/2|2/4|2sqrt(4)|0|Multiply by sqrt(4)/sqrt(4): 2/sqrt(4) = 2sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 7i) + (-4 + -3i)?|11 + 10i|-28 + -21i|3 + 10i|3 + 4i|3|Add real parts and imaginary parts separately: (3) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(5 + 3i)?|9 + 19i|15 + 6i|21 + 19i|9 + -1i|0|Expand: 15 + 9i + 10i + 6i squared = 9 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 34?|-1|-i|1|i|0|i to the power 4 = 1, so i^34 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 7i, what is the imaginary part?|9|8|6|7|3|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is the cube root of 8?|4|1|2|3|2|2 cubed = 8, so the cube root of 8 is 2.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(2)?|sqrt(6)|sqrt(5)|6|sqrt(1)|0|sqrt(3) x sqrt(2) = sqrt(3 x 2) = sqrt(6).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 2/sqrt(6) in rationalized form?|2sqrt(6)/6|2/6|sqrt(6)/2|2sqrt(6)|0|Multiply by sqrt(6)/sqrt(6): 2/sqrt(6) = 2sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 3i?|-7 + 3i|7 - 3i|7 + 3i|-7 - 3i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i) + (2 + 1i)?|3 + 2i|3 + 0i|2 + 1i|-1 + 0i|0|Add real parts and imaginary parts separately: (3) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i)(3 + 3i)?|-9 + 21i|6 + 15i|21 + 21i|-9 + -9i|0|Expand: 6 + 6i + 15i + 15i squared = -9 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 39?|1|-1|i|-i|3|i to the power 4 = 1, so i^39 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 4i, what is the imaginary part?|5|6|4|3|2|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 1i, what is the real part?|6|8|7|9|2|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 3 = 3 + 7?|Closure property|Distributive property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 10i) divided by (1 + 2i)?|5 + 2i|2 + 4i|4 + 2i|4 - 2i|2|Multiplying numerator and denominator by the conjugate gives 4 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(7)?|sqrt(63)|sqrt(16)|63|sqrt(2)|0|sqrt(9) x sqrt(7) = sqrt(9 x 7) = sqrt(63).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 2i?|8 - 2i|-8 + 2i|8 + 2i|-8 - 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i) + (2 + 3i)?|4 + 7i|4 + 12i|4 + 1i|0 + 1i|0|Add real parts and imaginary parts separately: (4) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(2 + 4i)?|4 + 12i|16 + 14i|-8 + 2i|-8 + 14i|3|Expand: 4 + 8i + 6i + 12i squared = -8 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 21?|i|1|-i|-1|0|i to the power 4 = 1, so i^21 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 5i, what is the imaginary part?|5|7|6|4|0|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 7i, what is the real part?|7|6|8|9|0|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(16)?|5|3|4|6|2|4 squared = 16, so sqrt(16) = 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 2 = 2 + 7?|Closure property|Associative property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(80) in simplest form?|20|sqrt(5)|4sqrt(4)|4sqrt(5)|3|sqrt(80) = sqrt(16) x sqrt(5) = 4sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -2i) + (1 + 7i)?|10 + 5i|8 + -9i|9 + -14i|10 + -9i|0|Add real parts and imaginary parts separately: (10) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(5 + 3i)?|18 + 14i|15 + 3i|12 + 4i|12 + 14i|3|Expand: 15 + 9i + 5i + 3i squared = 12 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 24?|i|-i|1|-1|2|i to the power 4 = 1, so i^24 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 2i, what is the imaginary part?|4|2|1|3|1|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 4i, what is the real part?|5|3|4|2|1|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Real numbers|What is sqrt(169)?|13|12|14|15|0|13 squared = 169, so sqrt(169) = 13.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 7 = 7 + 5?|Associative property|Commutative property of addition|Closure property|Distributive property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(20).|2sqrt(5)|10|2sqrt(4)|sqrt(5)|0|sqrt(20) = sqrt(4 x 5) = 2sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 2i?|1 - 2i|-1 - 2i|1 + 2i|-1 + 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 3i) + (8 + 4i)?|4 + 7i|-32 + 12i|4 + -1i|-12 + -1i|0|Add real parts and imaginary parts separately: (4) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i)(2 + 5i)?|3 + 18i|8 + 5i|3 + 22i|13 + 22i|2|Expand: 8 + 20i + 2i + 5i squared = 3 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Modulus of a complex number|What is the modulus of 3 + 4i?|7|5|6|4|1|Modulus = sqrt(3 squared + 4 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 5i, what is the imaginary part?|6|7|5|4|2|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 3i, what is the real part?|1|2|0|3|0|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 10i) divided by (3 + 1i)?|2 + 3i|1 + 3i|3 + 1i|1 - 3i|1|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(8)?|sqrt(17)|72|sqrt(72)|sqrt(1)|2|sqrt(9) x sqrt(8) = sqrt(9 x 8) = sqrt(72).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 3i?|6 - 3i|-6 - 3i|6 + 3i|-6 + 3i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 9i) + (8 + 8i)?|-8 + 72i|-9 + 1i|7 + 17i|7 + 1i|2|Add real parts and imaginary parts separately: (7) + (17)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(3 + 2i)?|4 + 1i|6 + 2i|4 + 7i|8 + 7i|2|Expand: 6 + 4i + 3i + 2i squared = 4 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 8?|-i|-1|i|1|3|i to the power 4 = 1, so i^8 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 4i, what is the imaginary part?|5|6|4|3|2|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 3 = 3 + 4?|Distributive property|Commutative property of addition|Closure property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-9 + 13i) divided by (1 + 3i)?|4 + 4i|4 + 3i|3 - 4i|3 + 4i|3|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 0i) + (6 + 6i)?|-36 + 0i|-12 + -6i|0 + 6i|0 + -6i|2|Add real parts and imaginary parts separately: (0) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(4 + 4i)?|4 + 4i|4 + 36i|36 + 36i|20 + 16i|1|Expand: 20 + 20i + 16i + 16i squared = 4 + 36i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 12?|1|-1|i|-i|0|i to the power 4 = 1, so i^12 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 5i, what is the imaginary part?|7|5|6|4|1|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 3i, what is the real part?|6|5|7|8|0|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 3 = 3 + 8?|Commutative property of addition|Distributive property|Associative property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(3)?|3|sqrt(0)|9|sqrt(6)|0|sqrt(3) x sqrt(3) = sqrt(3 x 3) = sqrt(9).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 3/sqrt(6) in rationalized form?|3/6|3sqrt(6)/6|3sqrt(6)|sqrt(6)/3|1|Multiply by sqrt(6)/sqrt(6): 3/sqrt(6) = 3sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(5 + 4i)?|5 + -5i|45 + 45i|5 + 45i|25 + 20i|2|Expand: 25 + 20i + 25i + 20i squared = 5 + 45i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 7i, what is the real part?|1|3|2|0|0|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 5 = 5 + 9?|Closure property|Associative property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(8)?|sqrt(1)|sqrt(15)|sqrt(56)|56|2|sqrt(7) x sqrt(8) = sqrt(7 x 8) = sqrt(56).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 6/sqrt(2) in rationalized form?|6sqrt(2)/2|sqrt(2)/6|6sqrt(2)|6/2|0|Multiply by sqrt(2)/sqrt(2): 6/sqrt(2) = 6sqrt(2)/2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 6i?|-3 + 6i|-3 - 6i|3 - 6i|3 + 6i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -6i) + (9 + -2i)?|17 + -8i|-1 + -4i|17 + -4i|72 + 12i|0|Add real parts and imaginary parts separately: (17) + (-8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(2 + 1i)?|8 + 10i|0 + 10i|4 + 4i|0 + -6i|1|Expand: 4 + 2i + 8i + 4i squared = 0 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 9i, what is the real part?|5|8|7|6|3|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 9 = 9 + 7?|Closure property|Associative property|Distributive property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-9 + 15i) divided by (3 + 3i)?|1 - 4i|1 + 4i|4 + 1i|2 + 4i|1|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(8)?|sqrt(13)|sqrt(3)|40|sqrt(40)|3|sqrt(5) x sqrt(8) = sqrt(5 x 8) = sqrt(40).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 4/sqrt(3) in rationalized form?|4sqrt(3)/3|4/3|4sqrt(3)|sqrt(3)/4|0|Multiply by sqrt(3)/sqrt(3): 4/sqrt(3) = 4sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 1i?|8 + 1i|8 - 1i|-8 + 1i|-8 - 1i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 4i) + (8 + -1i)?|-32 + -4i|-12 + 5i|4 + 3i|4 + 5i|2|Add real parts and imaginary parts separately: (4) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(4 + 3i)?|-2 + -5i|10 + 11i|-2 + 11i|4 + 6i|2|Expand: 4 + 3i + 8i + 6i squared = -2 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 6i, what is the imaginary part?|8|6|5|7|1|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(5)) squared?|4|6|7|5|3|(sqrt(5)) squared = 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-10 + 10i) divided by (1 + 3i)?|2 + 4i|4 + 2i|2 - 4i|3 + 4i|0|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(8)?|sqrt(11)|24|sqrt(24)|sqrt(5)|2|sqrt(3) x sqrt(8) = sqrt(3 x 8) = sqrt(24).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(180).|30|sqrt(5)|6sqrt(36)|6sqrt(5)|3|sqrt(180) = sqrt(36 x 5) = 6sqrt(5).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 6/sqrt(6) in rationalized form?|sqrt(6)/6|6sqrt(6)/6|6/6|6sqrt(6)|1|Multiply by sqrt(6)/sqrt(6): 6/sqrt(6) = 6sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 7i?|1 + 7i|-1 + 7i|-1 - 7i|1 - 7i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 1i) + (3 + 8i)?|11 + 9i|5 + -7i|24 + 8i|11 + -7i|0|Add real parts and imaginary parts separately: (11) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(5 + 2i)?|7 + 7i|5 + 2i|3 + 7i|3 + -3i|2|Expand: 5 + 2i + 5i + 2i squared = 3 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 7i, what is the real part?|7|9|8|10|2|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 5i) divided by (1 + 2i)?|2 + 1i|3 + 1i|1 + 2i|2 - 1i|0|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(2)?|sqrt(6)|sqrt(10)|16|4|3|sqrt(8) x sqrt(2) = sqrt(8 x 2) = sqrt(16).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 4i?|-4 + 4i|4 - 4i|-4 - 4i|4 + 4i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -1i) + (-6 + 7i)?|14 + -8i|-48 + -7i|2 + 6i|2 + -8i|2|Add real parts and imaginary parts separately: (2) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(1 + 5i)?|-7 + 13i|13 + 17i|3 + 10i|-7 + 17i|3|Expand: 3 + 15i + 2i + 10i squared = -7 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 9i, what is the imaginary part?|11|9|8|10|1|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 4i, what is the real part?|1|0|3|2|0|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 3 = 3 + 2?|Distributive property|Associative property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (10 + 11i) divided by (3 + 2i)?|1 + 4i|4 - 1i|4 + 1i|5 + 1i|2|Multiplying numerator and denominator by the conjugate gives 4 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(28).|14|2sqrt(7)|sqrt(7)|2sqrt(4)|1|sqrt(28) = sqrt(4 x 7) = 2sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -4i) + (-4 + -3i)?|12 + -1i|4 + -7i|4 + -1i|-32 + 12i|1|Add real parts and imaginary parts separately: (4) + (-7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(3 + 3i)?|-6 + 12i|-6 + -6i|3 + 9i|12 + 12i|0|Expand: 3 + 3i + 9i + 9i squared = -6 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 1i, what is the imaginary part?|1|2|0|3|0|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 3i, what is the real part?|2|3|1|4|0|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 8 = 8 + 8?|Associative property|Distributive property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(9)?|63|sqrt(63)|sqrt(16)|sqrt(2)|1|sqrt(7) x sqrt(9) = sqrt(7 x 9) = sqrt(63).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 5i?|9 - 5i|-9 + 5i|9 + 5i|-9 - 5i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 7i) + (-1 + 7i)?|-3 + 14i|2 + 49i|-1 + 0i|-3 + 0i|0|Add real parts and imaginary parts separately: (-3) + (14)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 3i)(1 + 4i)?|-7 + 17i|-7 + 23i|17 + 23i|5 + 12i|1|Expand: 5 + 20i + 3i + 12i squared = -7 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 7i, what is the imaginary part?|7|8|6|9|0|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 1i, what is the real part?|0|1|3|2|1|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 8 = 8 + 6?|Associative property|Commutative property of addition|Distributive property|Closure property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(8)?|sqrt(16)|8|sqrt(0)|64|1|sqrt(8) x sqrt(8) = sqrt(8 x 8) = sqrt(64).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(252).|6sqrt(36)|6sqrt(7)|42|sqrt(7)|1|sqrt(252) = sqrt(36 x 7) = 6sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 6/sqrt(3) in rationalized form?|sqrt(3)/6|6sqrt(3)|6/3|6sqrt(3)/3|3|Multiply by sqrt(3)/sqrt(3): 6/sqrt(3) = 6sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 8i?|1 - 8i|1 + 8i|-1 + 8i|-1 - 8i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 6i) + (-4 + 4i)?|-9 + 2i|20 + 24i|-9 + 10i|-1 + 2i|2|Add real parts and imaginary parts separately: (-9) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(3 + 5i)?|28 + 20i|3 + 25i|-22 + 20i|-22 + -10i|2|Expand: 3 + 5i + 15i + 25i squared = -22 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 23?|1|-1|i|-i|3|i to the power 4 = 1, so i^23 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 7i, what is the imaginary part?|7|8|9|6|0|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 4i, what is the real part?|4|3|5|6|0|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 5 = 5 + 4?|Closure property|Associative property|Distributive property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 8i) divided by (2 + 3i)?|2 + 1i|2 - 1i|3 + 1i|1 + 2i|0|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 4/sqrt(6) in rationalized form?|4/6|4sqrt(6)|4sqrt(6)/6|sqrt(6)/4|2|Multiply by sqrt(6)/sqrt(6): 4/sqrt(6) = 4sqrt(6)/6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 5i) + (-2 + 3i)?|9 + 2i|-14 + 15i|5 + 8i|5 + 2i|2|Add real parts and imaginary parts separately: (5) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(5 + 4i)?|10 + 4i|6 + 13i|14 + 13i|6 + 3i|1|Expand: 10 + 8i + 5i + 4i squared = 6 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 + 4i, what is the imaginary part?|3|6|5|4|3|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 4i, what is the real part?|8|9|6|7|3|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 4 = 4 + 6?|Closure property|Distributive property|Commutative property of addition|Associative property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 7i) divided by (1 + 2i)?|3 + 3i|3 + 2i|2 - 3i|2 + 3i|3|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(8).|4|2sqrt(2)|2sqrt(4)|sqrt(2)|1|sqrt(8) = sqrt(4 x 2) = 2sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 4/sqrt(4) in rationalized form?|4sqrt(4)/4|4sqrt(4)|4/4|sqrt(4)/4|0|Multiply by sqrt(4)/sqrt(4): 4/sqrt(4) = 4sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + -5i) + (4 + 8i)?|28 + -40i|11 + -13i|3 + -13i|11 + 3i|3|Add real parts and imaginary parts separately: (11) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(3 + 1i)?|3 + 5i|-2 + -14i|-2 + 16i|8 + 16i|2|Expand: 3 + 1i + 15i + 5i squared = -2 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 32?|-i|1|-1|i|1|i to the power 4 = 1, so i^32 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 14i) divided by (3 + 1i)?|2 + 4i|3 + 4i|2 - 4i|4 + 2i|0|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(27).|3sqrt(3)|sqrt(3)|3sqrt(9)|9|0|sqrt(27) = sqrt(9 x 3) = 3sqrt(3).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 5i?|-5 + 5i|5 + 5i|5 - 5i|-5 - 5i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(3 + 3i)?|6 + 6i|0 + 0i|0 + 6i|3 + 3i|2|Expand: 3 + 3i + 3i + 3i squared = 0 + 6i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 1?|i|-i|1|-1|0|i to the power 4 = 1, so i^1 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 3i, what is the imaginary part?|2|4|5|3|3|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 14i) divided by (3 + 2i)?|4 - 2i|2 + 4i|5 + 2i|4 + 2i|3|Multiplying numerator and denominator by the conjugate gives 4 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 2i?|5 - 2i|-5 - 2i|-5 + 2i|5 + 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 0i) + (-2 + 6i)?|7 + -6i|11 + -6i|7 + 6i|-18 + 0i|2|Add real parts and imaginary parts separately: (7) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(2 + 3i)?|7 + 17i|7 + 13i|13 + 17i|10 + 3i|0|Expand: 10 + 15i + 2i + 3i squared = 7 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 3i, what is the imaginary part?|5|4|3|2|2|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 8 = 8 + 9?|Distributive property|Associative property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 7i) divided by (2 + 1i)?|1 - 3i|1 + 3i|2 + 3i|3 + 1i|1|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(50) in simplest form?|5sqrt(5)|10|sqrt(2)|5sqrt(2)|3|sqrt(50) = sqrt(25) x sqrt(2) = 5sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + -6i) + (5 + 5i)?|30 + -30i|11 + -1i|1 + -11i|11 + -11i|1|Add real parts and imaginary parts separately: (11) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(5 + 1i)?|4 + 6i|6 + 6i|4 + -4i|5 + 1i|0|Expand: 5 + 1i + 5i + 1i squared = 4 + 6i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 13?|1|-i|i|-1|2|i to the power 4 = 1, so i^13 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 4i, what is the imaginary part?|6|5|4|3|2|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 4 = 4 + 3?|Associative property|Closure property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 1i) + (-1 + 6i)?|5 + 6i|-6 + -5i|-6 + 7i|-4 + -5i|2|Add real parts and imaginary parts separately: (-6) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(1 + 2i)?|2 + 6i|-4 + 7i|-4 + 1i|8 + 7i|1|Expand: 2 + 4i + 3i + 6i squared = -4 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Modulus of a complex number|What is the modulus of 4 + 3i?|4|5|6|7|1|Modulus = sqrt(4 squared + 3 squared) = sqrt(25) = 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 6i, what is the imaginary part?|6|5|8|7|0|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 2i, what is the real part?|9|6|8|7|3|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 8 = 8 + 3?|Associative property|Distributive property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 7i) divided by (1 + 2i)?|1 + 3i|3 - 1i|3 + 1i|4 + 1i|2|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 4i?|-1 - 4i|1 + 4i|1 - 4i|-1 + 4i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 8i) + (3 + -5i)?|-15 + -40i|-2 + 3i|-8 + 13i|-2 + 13i|1|Add real parts and imaginary parts separately: (-2) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(1 + 5i)?|29 + 25i|-21 + 25i|-21 + 15i|4 + 25i|1|Expand: 4 + 20i + 5i + 25i squared = -21 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 3i, what is the imaginary part?|2|3|4|5|1|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 4 = 4 + 4?|Distributive property|Closure property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(5)?|sqrt(2)|35|sqrt(35)|sqrt(12)|2|sqrt(7) x sqrt(5) = sqrt(7 x 5) = sqrt(35).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(63).|sqrt(7)|3sqrt(7)|21|3sqrt(9)|1|sqrt(63) = sqrt(9 x 7) = 3sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 7i?|-2 + 7i|2 + 7i|-2 - 7i|2 - 7i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i)(4 + 1i)?|3 + 22i|3 + -18i|8 + 5i|13 + 22i|0|Expand: 8 + 2i + 20i + 5i squared = 3 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 8i, what is the imaginary part?|7|9|10|8|3|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 5 = 5 + 3?|Distributive property|Closure property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(16) in simplest form?|sqrt(4)|2sqrt(4)|8|2sqrt(2)|1|sqrt(16) = sqrt(4) x sqrt(4) = 2sqrt(4).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 0i) + (8 + 9i)?|2 + -9i|-14 + -9i|2 + 9i|-48 + 0i|2|Add real parts and imaginary parts separately: (2) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(2 + 1i)?|0 + -3i|0 + 5i|4 + 5i|2 + 2i|1|Expand: 2 + 1i + 4i + 2i squared = 0 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 8i, what is the real part?|5|6|4|7|0|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 17i) divided by (3 + 2i)?|5 + 3i|4 - 3i|4 + 3i|3 + 4i|2|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(4)?|4|16|sqrt(8)|sqrt(0)|0|sqrt(4) x sqrt(4) = sqrt(4 x 4) = sqrt(16).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 5/sqrt(3) in rationalized form?|sqrt(3)/5|5sqrt(3)|5/3|5sqrt(3)/3|3|Multiply by sqrt(3)/sqrt(3): 5/sqrt(3) = 5sqrt(3)/3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 9i?|-2 + 9i|2 - 9i|2 + 9i|-2 - 9i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 7i) + (2 + -3i)?|6 + 10i|10 + 4i|10 + 10i|16 + -21i|1|Add real parts and imaginary parts separately: (10) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(3 + 2i)?|-1 + 8i|3 + 4i|-1 + -4i|7 + 8i|0|Expand: 3 + 2i + 6i + 4i squared = -1 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 6i, what is the real part?|3|2|4|1|1|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 6 = 6 + 4?|Distributive property|Commutative property of addition|Closure property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 12i) divided by (3 + 3i)?|2 + 3i|1 - 3i|3 + 1i|1 + 3i|3|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(9)?|sqrt(45)|sqrt(4)|45|sqrt(14)|0|sqrt(5) x sqrt(9) = sqrt(5 x 9) = sqrt(45).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -6i) + (2 + 3i)?|18 + -18i|7 + -9i|11 + -9i|11 + -3i|3|Add real parts and imaginary parts separately: (11) + (-3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(3 + 2i)?|4 + -4i|20 + 20i|4 + 20i|12 + 8i|2|Expand: 12 + 8i + 12i + 8i squared = 4 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 3i, what is the imaginary part?|4|5|3|2|2|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 6i, what is the real part?|8|7|9|6|1|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 11i) divided by (1 + 2i)?|4 + 3i|5 + 3i|4 - 3i|3 + 4i|0|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(3)?|sqrt(11)|24|sqrt(24)|sqrt(5)|2|sqrt(8) x sqrt(3) = sqrt(8 x 3) = sqrt(24).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(112).|28|4sqrt(16)|4sqrt(7)|sqrt(7)|2|sqrt(112) = sqrt(16 x 7) = 4sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 5i?|7 - 5i|-7 + 5i|-7 - 5i|7 + 5i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(5 + 2i)?|4 + -11i|4 + 19i|16 + 19i|10 + 6i|1|Expand: 10 + 4i + 15i + 6i squared = 4 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 37?|i|-i|-1|1|0|i to the power 4 = 1, so i^37 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 7i, what is the imaginary part?|8|9|6|7|3|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 9i, what is the real part?|2|1|0|3|1|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 12i) divided by (3 + 2i)?|2 + 3i|4 + 2i|3 - 2i|3 + 2i|3|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 1i?|-5 + 1i|-5 - 1i|5 + 1i|5 - 1i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 7i) + (-5 + -5i)?|30 + -35i|-1 + 12i|-11 + 2i|-11 + 12i|2|Add real parts and imaginary parts separately: (-11) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(5 + 1i)?|14 + -2i|16 + 8i|14 + 8i|15 + 1i|2|Expand: 15 + 3i + 5i + 1i squared = 14 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 7i, what is the real part?|10|8|9|11|2|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 8 = 8 + 7?|Closure property|Distributive property|Commutative property of addition|Associative property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 6i) divided by (2 + 2i)?|1 - 2i|2 + 1i|2 + 2i|1 + 2i|3|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(5)?|20|sqrt(9)|sqrt(20)|sqrt(1)|2|sqrt(4) x sqrt(5) = sqrt(4 x 5) = sqrt(20).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 2i?|6 - 2i|-6 - 2i|-6 + 2i|6 + 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 7i) + (8 + 1i)?|8 + 7i|9 + 8i|-7 + 6i|9 + 6i|1|Add real parts and imaginary parts separately: (9) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(3 + 2i)?|12 + 13i|0 + 13i|0 + -5i|6 + 6i|1|Expand: 6 + 4i + 9i + 6i squared = 0 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 1i, what is the imaginary part?|1|0|3|2|0|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 6i, what is the real part?|7|8|9|10|1|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 21i) divided by (3 + 3i)?|4 + 3i|3 + 4i|5 + 3i|4 - 3i|0|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(3)?|15|sqrt(8)|sqrt(2)|sqrt(15)|3|sqrt(5) x sqrt(3) = sqrt(5 x 3) = sqrt(15).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(32).|8|4sqrt(2)|4sqrt(16)|sqrt(2)|1|sqrt(32) = sqrt(16 x 2) = 4sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 3/sqrt(5) in rationalized form?|3sqrt(5)/5|3/5|3sqrt(5)|sqrt(5)/3|0|Multiply by sqrt(5)/sqrt(5): 3/sqrt(5) = 3sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 6i?|-7 - 6i|7 + 6i|7 - 6i|-7 + 6i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + -1i) + (4 + -6i)?|2 + 5i|10 + 5i|10 + -7i|24 + 6i|2|Add real parts and imaginary parts separately: (10) + (-7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(5 + 4i)?|10 + 12i|22 + 23i|-2 + -7i|-2 + 23i|3|Expand: 10 + 8i + 15i + 12i squared = -2 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 2?|1|i|-1|-i|2|i to the power 4 = 1, so i^2 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 2i, what is the real part?|6|5|8|7|0|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is (sqrt(2)) squared?|1|2|3|4|1|(sqrt(2)) squared = 2.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(7)?|sqrt(14)|7|sqrt(0)|49|1|sqrt(7) x sqrt(7) = sqrt(7 x 7) = sqrt(49).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 6i?|4 - 6i|-4 - 6i|4 + 6i|-4 + 6i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -3i) + (2 + 2i)?|6 + -5i|16 + -6i|10 + -5i|10 + -1i|3|Add real parts and imaginary parts separately: (10) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 3i)(3 + 4i)?|3 + 11i|15 + 12i|3 + 29i|27 + 29i|2|Expand: 15 + 20i + 9i + 12i squared = 3 + 29i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 2i, what is the imaginary part?|4|3|2|1|2|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 16i) divided by (2 + 3i)?|4 + 2i|5 + 2i|2 + 4i|4 - 2i|0|Multiplying numerator and denominator by the conjugate gives 4 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 1i?|9 + 1i|9 - 1i|-9 + 1i|-9 - 1i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 1i) + (2 + -2i)?|4 + 3i|8 + 3i|12 + -2i|8 + -1i|3|Add real parts and imaginary parts separately: (8) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(1 + 3i)?|-11 + 17i|4 + 15i|-11 + 7i|19 + 17i|0|Expand: 4 + 12i + 5i + 15i squared = -11 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 2i, what is the real part?|4|2|1|3|1|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 2 = 2 + 6?|Distributive property|Associative property|Commutative property of addition|Closure property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(3)?|sqrt(12)|27|sqrt(6)|sqrt(27)|3|sqrt(9) x sqrt(3) = sqrt(9 x 3) = sqrt(27).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 1i?|-6 - 1i|-6 + 1i|6 - 1i|6 + 1i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i) + (-3 + -1i)?|1 + 0i|-12 + -1i|1 + 2i|7 + 2i|0|Add real parts and imaginary parts separately: (1) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(5 + 2i)?|-1 + 17i|5 + 6i|11 + 17i|-1 + -13i|0|Expand: 5 + 2i + 15i + 6i squared = -1 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 3?|-1|i|-i|1|2|i to the power 4 = 1, so i^3 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 5i, what is the imaginary part?|4|6|5|7|2|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 9i, what is the real part?|6|9|8|7|3|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-11 + 7i) divided by (1 + 3i)?|2 + 4i|4 + 1i|1 + 4i|1 - 4i|2|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -1i) + (1 + 9i)?|9 + 8i|8 + -9i|9 + -10i|7 + -10i|0|Add real parts and imaginary parts separately: (9) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 2i, what is the real part?|7|6|4|5|3|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 16i) divided by (3 + 2i)?|2 + 4i|4 + 2i|3 + 4i|2 - 4i|0|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(2)?|sqrt(8)|sqrt(6)|sqrt(2)|8|0|sqrt(4) x sqrt(2) = sqrt(4 x 2) = sqrt(8).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -2i) + (-1 + -4i)?|7 + -6i|9 + 2i|7 + 2i|-8 + 8i|0|Add real parts and imaginary parts separately: (7) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(4 + 3i)?|23 + 19i|17 + 11i|17 + 19i|20 + 3i|2|Expand: 20 + 15i + 4i + 3i squared = 17 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 17?|-i|1|i|-1|2|i to the power 4 = 1, so i^17 = i^1 = i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(9)?|sqrt(27)|sqrt(12)|27|sqrt(6)|0|sqrt(3) x sqrt(9) = sqrt(3 x 9) = sqrt(27).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 8i?|7 - 8i|-7 - 8i|-7 + 8i|7 + 8i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 9i) + (8 + -6i)?|-48 + -54i|2 + 3i|-14 + 15i|2 + 15i|1|Add real parts and imaginary parts separately: (2) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(3 + 5i)?|-6 + 6i|24 + 24i|-6 + 24i|9 + 15i|2|Expand: 9 + 15i + 9i + 15i squared = -6 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 4 = 4 + 5?|Commutative property of addition|Associative property|Distributive property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 6i) + (-6 + -5i)?|-10 + 1i|24 + -30i|-10 + 11i|2 + 11i|0|Add real parts and imaginary parts separately: (-10) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 2i)(3 + 4i)?|4 + 22i|20 + 22i|4 + 10i|12 + 8i|0|Expand: 12 + 16i + 6i + 8i squared = 4 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 7i, what is the imaginary part?|6|9|8|7|3|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 7 = 7 + 2?|Distributive property|Commutative property of addition|Associative property|Closure property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(343).|7sqrt(49)|sqrt(7)|7sqrt(7)|49|2|sqrt(343) = sqrt(49 x 7) = 7sqrt(7).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 1i?|-2 + 1i|2 - 1i|2 + 1i|-2 - 1i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -4i) + (3 + 9i)?|7 + 5i|1 + -13i|7 + -13i|12 + -36i|0|Add real parts and imaginary parts separately: (7) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(4 + 1i)?|14 + 11i|12 + 2i|10 + -5i|10 + 11i|3|Expand: 12 + 3i + 8i + 2i squared = 10 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 6i, what is the real part?|4|3|5|2|1|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(3) x sqrt(7)?|sqrt(4)|sqrt(21)|21|sqrt(10)|1|sqrt(3) x sqrt(7) = sqrt(3 x 7) = sqrt(21).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 0i) + (-3 + 4i)?|3 + -4i|3 + 4i|-18 + 0i|9 + -4i|1|Add real parts and imaginary parts separately: (3) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(1 + 3i)?|-10 + 2i|-10 + 10i|14 + 10i|2 + 12i|1|Expand: 2 + 6i + 4i + 12i squared = -10 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 7i, what is the real part?|3|2|5|4|0|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 6 = 6 + 5?|Closure property|Commutative property of addition|Distributive property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 6i) divided by (3 + 1i)?|4 + 1i|3 - 1i|1 + 3i|3 + 1i|3|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 6i?|-2 + 6i|2 - 6i|2 + 6i|-2 - 6i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -6i) + (5 + 5i)?|7 + -1i|10 + -30i|-3 + -11i|7 + -11i|0|Add real parts and imaginary parts separately: (7) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(2 + 2i)?|-2 + 6i|6 + 6i|2 + 4i|-2 + -2i|0|Expand: 2 + 2i + 4i + 4i squared = -2 + 6i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 2 = 2 + 4?|Closure property|Associative property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(8)?|sqrt(4)|sqrt(32)|sqrt(12)|32|1|sqrt(4) x sqrt(8) = sqrt(4 x 8) = sqrt(32).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -4i) + (5 + -1i)?|0 + 4i|5 + -3i|-5 + -3i|5 + -5i|3|Add real parts and imaginary parts separately: (5) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(1 + 1i)?|5 + 4i|1 + 9i|9 + 9i|1 + 1i|1|Expand: 5 + 5i + 4i + 4i squared = 1 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 8i?|-3 - 8i|3 - 8i|3 + 8i|-3 + 8i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -6i) + (3 + 7i)?|-6 + -42i|-5 + -13i|1 + 1i|1 + -13i|2|Add real parts and imaginary parts separately: (1) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i)(5 + 3i)?|-5 + -19i|-5 + 31i|10 + 15i|25 + 31i|1|Expand: 10 + 6i + 25i + 15i squared = -5 + 31i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(2)?|sqrt(18)|18|sqrt(11)|sqrt(7)|0|sqrt(9) x sqrt(2) = sqrt(9 x 2) = sqrt(18).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + -6i) + (6 + -3i)?|11 + -9i|-1 + -3i|11 + -3i|30 + 18i|0|Add real parts and imaginary parts separately: (11) + (-9)i.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 30?|-1|1|-i|i|0|i to the power 4 = 1, so i^30 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 4i, what is the imaginary part?|4|6|5|3|0|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 6 = 6 + 2?|Commutative property of addition|Associative property|Distributive property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 3i) + (-1 + -6i)?|-4 + -3i|-2 + 9i|3 + -18i|-4 + 9i|0|Add real parts and imaginary parts separately: (-4) + (-3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(1 + 2i)?|1 + 4i|5 + 4i|-3 + 0i|-3 + 4i|3|Expand: 1 + 2i + 2i + 4i squared = -3 + 4i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 2i, what is the imaginary part?|2|1|4|3|0|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 8 = 8 + 4?|Commutative property of addition|Closure property|Associative property|Distributive property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 8i?|-4 + 8i|4 + 8i|-4 - 8i|4 - 8i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 2i) + (-2 + 4i)?|8 + 8i|-6 + -2i|-6 + 6i|-2 + -2i|2|Add real parts and imaginary parts separately: (-6) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(2 + 5i)?|1 + 17i|1 + 13i|11 + 17i|6 + 5i|0|Expand: 6 + 15i + 2i + 5i squared = 1 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 11?|1|-i|-1|i|1|i to the power 4 = 1, so i^11 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 9i, what is the imaginary part?|10|8|11|9|3|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 4i, what is the real part?|1|2|3|4|1|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 9 = 9 + 8?|Commutative property of addition|Associative property|Distributive property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 13i) divided by (3 + 1i)?|1 + 4i|4 + 1i|1 - 4i|2 + 4i|0|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(6)?|sqrt(12)|36|sqrt(0)|6|3|sqrt(6) x sqrt(6) = sqrt(6 x 6) = sqrt(36).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 9i?|3 - 9i|3 + 9i|-3 + 9i|-3 - 9i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + -5i) + (-5 + -4i)?|1 + -9i|11 + -1i|-30 + 20i|1 + -1i|0|Add real parts and imaginary parts separately: (1) + (-9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(5 + 5i)?|-20 + 30i|30 + 30i|5 + 25i|-20 + -20i|0|Expand: 5 + 5i + 25i + 25i squared = -20 + 30i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 6i, what is the real part?|10|9|8|11|1|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 10i) divided by (2 + 2i)?|1 - 4i|2 + 4i|4 + 1i|1 + 4i|3|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 7i?|-4 + 7i|-4 - 7i|4 + 7i|4 - 7i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 7i) + (-1 + 4i)?|-5 + 28i|6 + 3i|4 + 11i|4 + 3i|2|Add real parts and imaginary parts separately: (4) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(3 + 4i)?|-4 + 4i|-4 + 28i|12 + 16i|28 + 28i|1|Expand: 12 + 16i + 12i + 16i squared = -4 + 28i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 4i, what is the imaginary part?|3|6|5|4|3|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 9i, what is the real part?|5|2|3|4|2|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 11i) divided by (2 + 1i)?|3 - 4i|4 + 4i|3 + 4i|4 + 3i|2|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(2)?|10|sqrt(3)|sqrt(10)|sqrt(7)|2|sqrt(5) x sqrt(2) = sqrt(5 x 2) = sqrt(10).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 7i) + (2 + 5i)?|2 + 12i|-2 + 2i|0 + 35i|2 + 2i|0|Add real parts and imaginary parts separately: (2) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 1i, what is the imaginary part?|0|1|2|3|1|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 9 = 9 + 6?|Closure property|Commutative property of addition|Associative property|Distributive property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 12i) divided by (2 + 2i)?|4 + 2i|2 + 4i|2 - 4i|3 + 4i|1|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(7)?|sqrt(35)|sqrt(2)|sqrt(12)|35|0|sqrt(5) x sqrt(7) = sqrt(5 x 7) = sqrt(35).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 6i) + (1 + -4i)?|-5 + -24i|-4 + 2i|-4 + 10i|-6 + 10i|1|Add real parts and imaginary parts separately: (-4) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(2 + 4i)?|2 + 20i|-18 + 14i|-18 + -6i|22 + 14i|1|Expand: 2 + 4i + 10i + 20i squared = -18 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 5i, what is the real part?|3|5|2|4|0|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(6)?|sqrt(42)|42|sqrt(13)|sqrt(1)|0|sqrt(7) x sqrt(6) = sqrt(7 x 6) = sqrt(42).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i) + (9 + 2i)?|-5 + 2i|36 + 8i|13 + 2i|13 + 6i|3|Add real parts and imaginary parts separately: (13) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(2 + 4i)?|-14 + 12i|-14 + -4i|18 + 12i|2 + 16i|0|Expand: 2 + 4i + 8i + 16i squared = -14 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 4i?|-6 + 4i|-6 - 4i|6 + 4i|6 - 4i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(2 + 3i)?|15 + 15i|6 + 9i|-3 + 3i|-3 + 15i|3|Expand: 6 + 9i + 6i + 9i squared = -3 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Modulus of a complex number|What is the modulus of 6 + 8i?|12|10|11|9|1|Modulus = sqrt(6 squared + 8 squared) = sqrt(100) = 10.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 1i, what is the real part?|6|5|3|4|3|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 9i?|-4 + 9i|-4 - 9i|4 + 9i|4 - 9i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i) + (1 + -6i)?|1 + 8i|3 + 8i|3 + -4i|2 + -12i|2|Add real parts and imaginary parts separately: (3) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(2 + 4i)?|10 + 4i|14 + 22i|6 + 18i|6 + 22i|3|Expand: 10 + 20i + 2i + 4i squared = 6 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 8i, what is the imaginary part?|9|8|10|7|1|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(7)?|sqrt(13)|sqrt(42)|sqrt(1)|42|1|sqrt(6) x sqrt(7) = sqrt(6 x 7) = sqrt(42).
+Class 9 Mathematics|Real and Complex Numbers|Surds|Simplify sqrt(50).|sqrt(2)|5sqrt(25)|10|5sqrt(2)|3|sqrt(50) = sqrt(25 x 2) = 5sqrt(2).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 9i?|7 + 9i|-7 + 9i|7 - 9i|-7 - 9i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 6i) + (4 + 3i)?|12 + 9i|4 + 3i|32 + 18i|12 + 3i|0|Add real parts and imaginary parts separately: (12) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(2 + 2i)?|12 + 12i|0 + 12i|0 + 0i|6 + 6i|1|Expand: 6 + 6i + 6i + 6i squared = 0 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 6?|-1|1|-i|i|0|i to the power 4 = 1, so i^6 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 3/sqrt(4) in rationalized form?|sqrt(4)/3|3sqrt(4)/4|3sqrt(4)|3/4|1|Multiply by sqrt(4)/sqrt(4): 3/sqrt(4) = 3sqrt(4)/4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(1 + 4i)?|7 + 13i|3 + 4i|-1 + 13i|-1 + 11i|2|Expand: 3 + 12i + 1i + 4i squared = -1 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 8i, what is the real part?|9|11|8|10|0|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 5 = 5 + 6?|Associative property|Commutative property of addition|Distributive property|Closure property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i) divided by (1 + 1i)?|2 + 3i|4 + 2i|3 - 2i|3 + 2i|3|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(3 + 1i)?|4 + -12i|4 + 18i|14 + 18i|9 + 5i|1|Expand: 9 + 3i + 15i + 5i squared = 4 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 17i) divided by (2 + 3i)?|4 + 3i|4 + 4i|3 - 4i|3 + 4i|3|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 1i?|-4 + 1i|4 + 1i|4 - 1i|-4 - 1i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i) + (9 + 9i)?|10 + -6i|-8 + -6i|9 + 27i|10 + 12i|3|Add real parts and imaginary parts separately: (10) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(1 + 2i)?|-2 + 2i|-2 + 6i|2 + 4i|6 + 6i|1|Expand: 2 + 4i + 2i + 4i squared = -2 + 6i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 1i, what is the real part?|5|8|6|7|2|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 2 = 2 + 5?|Commutative property of addition|Distributive property|Associative property|Closure property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 7i?|7 - 7i|7 + 7i|-7 + 7i|-7 - 7i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 4i) + (5 + -2i)?|14 + 2i|45 + -8i|14 + 6i|4 + 6i|0|Add real parts and imaginary parts separately: (14) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(3 + 3i)?|3 + 12i|15 + 15i|-9 + -9i|-9 + 15i|3|Expand: 3 + 3i + 12i + 12i squared = -9 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 8i, what is the imaginary part?|7|8|9|10|1|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 - 8i, what is the real part?|7|6|8|9|0|The real part is 7.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-8 + 14i) divided by (2 + 3i)?|4 + 2i|3 + 4i|2 + 4i|2 - 4i|2|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 7i) + (-3 + 7i)?|-1 + 0i|-1 + 14i|-6 + 49i|5 + 0i|1|Add real parts and imaginary parts separately: (-1) + (14)i.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 10?|i|-i|1|-1|3|i to the power 4 = 1, so i^10 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + -3i) + (9 + -1i)?|12 + -2i|12 + -4i|-6 + -2i|27 + 3i|1|Add real parts and imaginary parts separately: (12) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i)(1 + 3i)?|-13 + 11i|-13 + 1i|2 + 15i|17 + 11i|0|Expand: 2 + 6i + 5i + 15i squared = -13 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 8i, what is the real part?|4|3|1|2|3|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 4 = 4 + 8?|Closure property|Distributive property|Commutative property of addition|Associative property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(9)?|9|sqrt(0)|81|sqrt(18)|0|sqrt(9) x sqrt(9) = sqrt(9 x 9) = sqrt(81).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + -1i) + (-3 + 9i)?|-15 + -9i|8 + -10i|2 + 8i|2 + -10i|2|Add real parts and imaginary parts separately: (2) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 35?|-i|-1|1|i|0|i to the power 4 = 1, so i^35 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 9 = 9 + 3?|Closure property|Commutative property of addition|Distributive property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 0i) + (7 + 5i)?|4 + -5i|-21 + 0i|4 + 5i|-10 + -5i|2|Add real parts and imaginary parts separately: (4) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(2 + 1i)?|9 + 7i|10 + 1i|9 + 3i|11 + 7i|0|Expand: 10 + 5i + 2i + 1i squared = 9 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 2i, what is the imaginary part?|4|1|3|2|3|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 7i, what is the real part?|5|4|6|7|0|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 13i) divided by (1 + 3i)?|4 - 1i|5 + 1i|1 + 4i|4 + 1i|3|Multiplying numerator and denominator by the conjugate gives 4 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 8i) + (8 + 1i)?|-11 + 7i|5 + 7i|5 + 9i|-24 + 8i|2|Add real parts and imaginary parts separately: (5) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(5 + 2i)?|13 + 22i|-3 + 22i|5 + 8i|-3 + -18i|1|Expand: 5 + 2i + 20i + 8i squared = -3 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(6)?|12|sqrt(4)|sqrt(12)|sqrt(8)|2|sqrt(2) x sqrt(6) = sqrt(2 x 6) = sqrt(12).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 2i?|-7 - 2i|-7 + 2i|7 + 2i|7 - 2i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(4 + 1i)?|1 + 13i|7 + 13i|4 + 3i|1 + -11i|0|Expand: 4 + 1i + 12i + 3i squared = 1 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 4i?|8 - 4i|-8 + 4i|-8 - 4i|8 + 4i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 6i) + (1 + 9i)?|8 + -3i|9 + 54i|10 + 15i|10 + -3i|2|Add real parts and imaginary parts separately: (10) + (15)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(2 + 5i)?|16 + 19i|6 + 10i|-4 + 19i|-4 + 11i|2|Expand: 6 + 15i + 4i + 10i squared = -4 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 6i) + (2 + -5i)?|3 + 1i|-1 + 11i|2 + -30i|3 + 11i|0|Add real parts and imaginary parts separately: (3) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 + 3i, what is the imaginary part?|5|4|2|3|3|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 9i, what is the real part?|4|5|3|6|0|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(5 + 5i)?|10 + 10i|0 + 0i|0 + 20i|20 + 20i|2|Expand: 10 + 10i + 10i + 10i squared = 0 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 7i?|-3 + 7i|3 - 7i|-3 - 7i|3 + 7i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i) + (4 + 6i)?|8 + 30i|6 + 11i|6 + -1i|-2 + -1i|1|Add real parts and imaginary parts separately: (6) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(2 + 1i)?|15 + 15i|5 + 15i|10 + 5i|5 + -5i|1|Expand: 10 + 5i + 10i + 5i squared = 5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 5i, what is the imaginary part?|5|4|6|7|0|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 3i?|-9 + 3i|9 - 3i|9 + 3i|-9 - 3i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 5i) + (-5 + 2i)?|11 + 3i|1 + 7i|-30 + 10i|1 + 3i|1|Add real parts and imaginary parts separately: (1) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(4 + 2i)?|-6 + -18i|-6 + 22i|14 + 22i|4 + 10i|1|Expand: 4 + 2i + 20i + 10i squared = -6 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 6i, what is the imaginary part?|8|7|5|6|3|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 10i) divided by (1 + 3i)?|4 + 1i|3 - 1i|1 + 3i|3 + 1i|3|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 6i) + (-4 + 1i)?|-2 + 7i|-8 + 6i|6 + 5i|-2 + 5i|0|Add real parts and imaginary parts separately: (-2) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(4 + 4i)?|-16 + 24i|-16 + -16i|4 + 20i|24 + 24i|0|Expand: 4 + 4i + 20i + 20i squared = -16 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 7i, what is the imaginary part?|8|7|9|6|1|The imaginary part is the coefficient of i, which is 7.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 5i, what is the real part?|5|4|6|7|0|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 1i) + (-6 + -1i)?|3 + 2i|-9 + 0i|-9 + 2i|18 + -1i|1|Add real parts and imaginary parts separately: (-9) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(4 + 2i)?|4 + 12i|4 + -4i|12 + 12i|8 + 4i|0|Expand: 8 + 4i + 8i + 4i squared = 4 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-7 + 9i) divided by (2 + 3i)?|1 + 3i|2 + 3i|3 + 1i|1 - 3i|0|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(2)?|sqrt(14)|sqrt(5)|sqrt(9)|14|0|sqrt(7) x sqrt(2) = sqrt(7 x 2) = sqrt(14).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 5i?|2 - 5i|-2 + 5i|2 + 5i|-2 - 5i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -1i) + (-3 + -5i)?|-1 + 4i|-7 + -6i|12 + 5i|-7 + 4i|1|Add real parts and imaginary parts separately: (-7) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(2 + 2i)?|10 + 10i|2 + 10i|6 + 4i|2 + 2i|1|Expand: 6 + 6i + 4i + 4i squared = 2 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 9 + 7 = 7 + 9?|Distributive property|Associative property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(4)?|sqrt(24)|sqrt(2)|sqrt(10)|24|0|sqrt(6) x sqrt(4) = sqrt(6 x 4) = sqrt(24).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 4i?|5 + 4i|-5 + 4i|5 - 4i|-5 - 4i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 2i) + (5 + 6i)?|-25 + 12i|0 + 8i|0 + -4i|-10 + -4i|1|Add real parts and imaginary parts separately: (0) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(4 + 1i)?|19 + 1i|21 + 9i|19 + 9i|20 + 1i|2|Expand: 20 + 5i + 4i + 1i squared = 19 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 9i, what is the imaginary part?|8|10|9|11|2|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 3i, what is the real part?|8|9|7|10|0|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 8i) + (-5 + 7i)?|5 + 56i|4 + 1i|-6 + 1i|-6 + 15i|3|Add real parts and imaginary parts separately: (-6) + (15)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 2i)(5 + 3i)?|26 + 22i|14 + 2i|20 + 6i|14 + 22i|3|Expand: 20 + 12i + 10i + 6i squared = 14 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i) divided by (3 + 1i)?|1 + 2i|2 + 1i|3 + 1i|2 - 1i|1|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(2)?|sqrt(8)|sqrt(4)|sqrt(12)|12|2|sqrt(6) x sqrt(2) = sqrt(6 x 2) = sqrt(12).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 1i?|-7 - 1i|7 + 1i|7 - 1i|-7 + 1i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 0i) + (-3 + 5i)?|-6 + -5i|-6 + 5i|9 + 0i|0 + -5i|1|Add real parts and imaginary parts separately: (-6) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(5 + 5i)?|-10 + 30i|10 + 20i|30 + 30i|-10 + -10i|0|Expand: 10 + 10i + 20i + 20i squared = -10 + 30i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 5i?|-1 - 5i|1 + 5i|-1 + 5i|1 - 5i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 9i) + (7 + -3i)?|-7 + 12i|7 + 12i|0 + -27i|7 + 6i|3|Add real parts and imaginary parts separately: (7) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 3i, what is the real part?|3|5|4|6|2|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 10i) divided by (2 + 1i)?|3 + 4i|4 - 3i|5 + 3i|4 + 3i|3|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(5) x sqrt(6)?|sqrt(30)|sqrt(11)|sqrt(1)|30|0|sqrt(5) x sqrt(6) = sqrt(5 x 6) = sqrt(30).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 7i) + (-5 + -4i)?|12 + 11i|-35 + -28i|2 + 11i|2 + 3i|3|Add real parts and imaginary parts separately: (2) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 8i) divided by (2 + 1i)?|2 - 3i|2 + 3i|3 + 2i|3 + 3i|1|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 8i?|6 + 8i|6 - 8i|-6 - 8i|-6 + 8i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 4i) + (9 + 8i)?|18 + -4i|81 + 32i|18 + 12i|0 + -4i|2|Add real parts and imaginary parts separately: (18) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(3 + 4i)?|13 + 15i|5 + 15i|5 + 9i|9 + 4i|1|Expand: 9 + 12i + 3i + 4i squared = 5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 36?|1|-1|-i|i|0|i to the power 4 = 1, so i^36 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 9 = 9 + 4?|Associative property|Distributive property|Closure property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Rationalizing the denominator|What is 4/sqrt(5) in rationalized form?|sqrt(5)/4|4sqrt(5)|4/5|4sqrt(5)/5|3|Multiply by sqrt(5)/sqrt(5): 4/sqrt(5) = 4sqrt(5)/5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 5i?|4 - 5i|-4 + 5i|4 + 5i|-4 - 5i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 3i) + (-5 + 5i)?|15 + 15i|2 + -2i|-8 + 8i|-8 + -2i|2|Add real parts and imaginary parts separately: (-8) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(5 + 5i)?|5 + 25i|15 + 10i|5 + 5i|25 + 25i|0|Expand: 15 + 15i + 10i + 10i squared = 5 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 7i) divided by (2 + 1i)?|3 - 2i|2 + 3i|3 + 2i|4 + 2i|2|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(9)?|sqrt(17)|72|sqrt(72)|sqrt(1)|2|sqrt(8) x sqrt(9) = sqrt(8 x 9) = sqrt(72).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 8i?|-5 + 8i|5 + 8i|5 - 8i|-5 - 8i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -2i) + (-6 + -2i)?|4 + 0i|-8 + -4i|12 + 4i|-8 + 0i|1|Add real parts and imaginary parts separately: (-8) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(3 + 5i)?|10 + 28i|15 + 5i|10 + 22i|20 + 28i|0|Expand: 15 + 25i + 3i + 5i squared = 10 + 28i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 9i, what is the imaginary part?|11|9|10|8|1|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 1i, what is the real part?|4|6|7|5|3|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 6i?|9 - 6i|-9 - 6i|9 + 6i|-9 + 6i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 6i) + (5 + 3i)?|12 + 9i|2 + 3i|35 + 18i|12 + 3i|0|Add real parts and imaginary parts separately: (12) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(4 + 3i)?|13 + 15i|-5 + -9i|-5 + 15i|4 + 9i|2|Expand: 4 + 3i + 12i + 9i squared = -5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 7 + 4i?|7 + 4i|7 - 4i|-7 - 4i|-7 + 4i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 1i) + (6 + -5i)?|1 + 6i|42 + -5i|13 + -4i|13 + 6i|2|Add real parts and imaginary parts separately: (13) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(5 + 5i)?|5 + 5i|10 + 10i|0 + 0i|0 + 10i|3|Expand: 5 + 5i + 5i + 5i squared = 0 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 2 = 2 + 8?|Associative property|Closure property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -4i) + (-1 + 2i)?|1 + -6i|-1 + -6i|0 + -8i|-1 + -2i|3|Add real parts and imaginary parts separately: (-1) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(5 + 4i)?|2 + 18i|18 + 18i|2 + -2i|10 + 8i|0|Expand: 10 + 8i + 10i + 8i squared = 2 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 3i, what is the real part?|7|5|4|6|1|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 7 = 7 + 7?|Commutative property of addition|Associative property|Closure property|Distributive property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(6)?|sqrt(24)|24|sqrt(10)|sqrt(2)|0|sqrt(4) x sqrt(6) = sqrt(4 x 6) = sqrt(24).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 0i) + (-4 + -4i)?|-9 + -4i|-1 + 4i|-9 + 4i|20 + 0i|0|Add real parts and imaginary parts separately: (-9) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(1 + 2i)?|-5 + 15i|5 + 10i|15 + 15i|-5 + 5i|0|Expand: 5 + 10i + 5i + 10i squared = -5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 31?|-1|-i|1|i|1|i to the power 4 = 1, so i^31 = i^3 = -i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 1 - 2i, what is the real part?|3|2|0|1|3|The real part is 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 1i?|1 + 1i|-1 + 1i|-1 - 1i|1 - 1i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 8i) + (-1 + -3i)?|5 + 11i|-4 + -24i|3 + 5i|3 + 11i|2|Add real parts and imaginary parts separately: (3) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(3 + 2i)?|13 + 7i|13 + 13i|15 + 2i|17 + 13i|1|Expand: 15 + 10i + 3i + 2i squared = 13 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 16?|-1|1|i|-i|1|i to the power 4 = 1, so i^16 = i^0 = 1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 8i, what is the imaginary part?|10|7|8|9|2|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 8i) + (-4 + 5i)?|2 + 3i|-6 + 3i|-6 + 13i|8 + 40i|2|Add real parts and imaginary parts separately: (-6) + (13)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i)(3 + 2i)?|12 + 2i|10 + 5i|14 + 11i|10 + 11i|3|Expand: 12 + 8i + 3i + 2i squared = 10 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 - 6i, what is the real part?|5|6|7|4|0|The real part is 5.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 2 + 4 = 4 + 2?|Associative property|Closure property|Distributive property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 13i) divided by (3 + 2i)?|3 + 2i|2 - 3i|2 + 3i|3 + 3i|2|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 4 + 2i?|4 + 2i|-4 - 2i|-4 + 2i|4 - 2i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 0i) + (5 + 2i)?|-8 + -2i|-15 + 0i|2 + -2i|2 + 2i|3|Add real parts and imaginary parts separately: (2) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(1 + 5i)?|2 + 5i|7 + 11i|-3 + 9i|-3 + 11i|3|Expand: 2 + 10i + 1i + 5i squared = -3 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 3i) + (1 + 4i)?|-3 + 12i|-2 + -1i|-2 + 7i|-4 + -1i|2|Add real parts and imaginary parts separately: (-2) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(1 + 3i)?|9 + 11i|-3 + 11i|-3 + 7i|3 + 6i|1|Expand: 3 + 9i + 2i + 6i squared = -3 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 6i, what is the real part?|8|6|7|5|1|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(4)?|sqrt(4)|sqrt(12)|32|sqrt(32)|3|sqrt(8) x sqrt(4) = sqrt(8 x 4) = sqrt(32).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(5 + 1i)?|1 + -19i|5 + 4i|9 + 21i|1 + 21i|3|Expand: 5 + 1i + 20i + 4i squared = 1 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 9i) divided by (1 + 2i)?|1 + 4i|4 - 1i|4 + 1i|5 + 1i|2|Multiplying numerator and denominator by the conjugate gives 4 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(2) x sqrt(2)?|sqrt(4)|2|4|sqrt(0)|1|sqrt(2) x sqrt(2) = sqrt(2 x 2) = sqrt(4).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 8i) + (3 + 4i)?|12 + 32i|7 + 4i|1 + 4i|7 + 12i|3|Add real parts and imaginary parts separately: (7) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(1 + 3i)?|-7 + 19i|-7 + 11i|17 + 19i|5 + 12i|0|Expand: 5 + 15i + 4i + 12i squared = -7 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(3)?|sqrt(4)|sqrt(21)|sqrt(10)|21|1|sqrt(7) x sqrt(3) = sqrt(7 x 3) = sqrt(21).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 8i?|9 + 8i|-9 - 8i|-9 + 8i|9 - 8i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 6i) + (3 + -1i)?|12 + 5i|6 + 7i|12 + 7i|27 + -6i|0|Add real parts and imaginary parts separately: (12) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(5 + 1i)?|15 + 2i|17 + 13i|13 + -7i|13 + 13i|3|Expand: 15 + 3i + 10i + 2i squared = 13 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 1i, what is the imaginary part?|2|1|0|3|1|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 4 + 7 = 7 + 4?|Associative property|Closure property|Commutative property of addition|Distributive property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -4i) + (5 + -6i)?|-5 + 2i|5 + -10i|0 + 24i|5 + 2i|1|Add real parts and imaginary parts separately: (5) + (-10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(3 + 4i)?|12 + 12i|0 + 7i|0 + 25i|24 + 25i|2|Expand: 12 + 16i + 9i + 12i squared = 0 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 6i) + (6 + -5i)?|3 + 1i|-18 + -30i|3 + 11i|-9 + 11i|0|Add real parts and imaginary parts separately: (3) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(4 + 5i)?|31 + 32i|1 + 32i|16 + 15i|1 + 8i|1|Expand: 16 + 20i + 12i + 15i squared = 1 + 32i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -5i) + (7 + -1i)?|2 + -4i|16 + -6i|63 + 5i|16 + -4i|1|Add real parts and imaginary parts separately: (16) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i)(4 + 2i)?|18 + 12i|14 + 12i|16 + 2i|14 + 4i|1|Expand: 16 + 8i + 4i + 2i squared = 14 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + 1i) + (-1 + -5i)?|7 + 6i|9 + 6i|-8 + -5i|7 + -4i|3|Add real parts and imaginary parts separately: (7) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 3i, what is the real part?|2|4|5|3|3|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 7 + 5 = 5 + 7?|Distributive property|Commutative property of addition|Closure property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 1 + 9i?|-1 - 9i|-1 + 9i|1 + 9i|1 - 9i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + -5i) + (6 + 9i)?|-18 + -45i|3 + -14i|-9 + -14i|3 + 4i|3|Add real parts and imaginary parts separately: (3) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(1 + 1i)?|0 + 8i|0 + 0i|4 + 4i|8 + 8i|0|Expand: 4 + 4i + 4i + 4i squared = 0 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 + 6i, what is the imaginary part?|6|8|7|5|0|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(3 + 3i)?|-3 + 27i|12 + 15i|27 + 27i|-3 + -3i|0|Expand: 12 + 12i + 15i + 15i squared = -3 + 27i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 2i, what is the real part?|8|11|9|10|2|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(5)?|sqrt(11)|30|sqrt(1)|sqrt(30)|3|sqrt(6) x sqrt(5) = sqrt(6 x 5) = sqrt(30).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 9i?|8 + 9i|-8 - 9i|8 - 9i|-8 + 9i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 8i) + (1 + -5i)?|2 + 13i|0 + 13i|2 + 3i|1 + -40i|2|Add real parts and imaginary parts separately: (2) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(4 + 4i)?|-4 + 12i|4 + 8i|-4 + -4i|12 + 12i|0|Expand: 4 + 4i + 8i + 8i squared = -4 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -2i) + (7 + 5i)?|-9 + -7i|5 + 3i|-14 + -10i|5 + -7i|1|Add real parts and imaginary parts separately: (5) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(5 + 3i)?|-2 + 26i|10 + 12i|22 + 26i|-2 + -14i|0|Expand: 10 + 6i + 20i + 12i squared = -2 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 1i, what is the real part?|5|4|2|3|3|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 8i) divided by (3 + 2i)?|1 - 2i|1 + 2i|2 + 2i|2 + 1i|1|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -6i) + (-3 + -1i)?|1 + -5i|6 + 6i|-5 + -5i|-5 + -7i|3|Add real parts and imaginary parts separately: (-5) + (-7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 3i)(1 + 1i)?|5 + 3i|2 + 8i|8 + 8i|2 + 2i|1|Expand: 5 + 5i + 3i + 3i squared = 2 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 4i) divided by (1 + 1i)?|2 + 3i|1 + 3i|3 + 1i|1 - 3i|1|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + -3i) + (9 + 4i)?|6 + 1i|6 + -7i|-27 + -12i|-12 + -7i|0|Add real parts and imaginary parts separately: (6) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(3 + 2i)?|5 + -5i|25 + 25i|15 + 10i|5 + 25i|3|Expand: 15 + 10i + 15i + 10i squared = 5 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 6i, what is the real part?|4|3|5|6|0|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 0i) + (-3 + -4i)?|2 + 4i|-15 + 0i|2 + -4i|8 + 4i|2|Add real parts and imaginary parts separately: (2) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(8)?|sqrt(14)|sqrt(48)|48|sqrt(2)|1|sqrt(6) x sqrt(8) = sqrt(6 x 8) = sqrt(48).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + -4i) + (4 + -1i)?|-3 + -3i|4 + 4i|5 + -3i|5 + -5i|3|Add real parts and imaginary parts separately: (5) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 7i?|-5 - 7i|-5 + 7i|5 + 7i|5 - 7i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 7i) + (8 + 1i)?|-8 + 6i|8 + 6i|8 + 8i|0 + 7i|2|Add real parts and imaginary parts separately: (8) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(2 + 5i)?|23 + 26i|-7 + 26i|-7 + 14i|8 + 15i|1|Expand: 8 + 20i + 6i + 15i squared = -7 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 5 + 2i, what is the imaginary part?|3|2|4|1|1|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 6i) + (3 + -4i)?|-9 + -24i|0 + 10i|-6 + 10i|0 + 2i|3|Add real parts and imaginary parts separately: (0) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(5 + 2i)?|14 + 23i|26 + 23i|20 + 6i|14 + -7i|0|Expand: 20 + 8i + 15i + 6i squared = 14 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 2i) + (3 + 5i)?|-6 + -3i|-9 + 10i|0 + 7i|0 + -3i|2|Add real parts and imaginary parts separately: (0) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(3 + 3i)?|0 + 24i|0 + 0i|24 + 24i|12 + 12i|0|Expand: 12 + 12i + 12i + 12i squared = 0 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 18i) divided by (2 + 3i)?|5 + 3i|3 + 4i|4 - 3i|4 + 3i|3|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 7i) + (6 + 5i)?|4 + 12i|4 + 2i|-12 + 35i|-8 + 2i|0|Add real parts and imaginary parts separately: (4) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(1 + 3i)?|20 + 20i|-10 + 10i|-10 + 20i|5 + 15i|2|Expand: 5 + 15i + 5i + 15i squared = -10 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 5i, what is the imaginary part?|4|5|7|6|1|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 6 = 6 + 3?|Distributive property|Commutative property of addition|Closure property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 7i?|8 - 7i|8 + 7i|-8 - 7i|-8 + 7i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + -6i) + (9 + 1i)?|16 + -5i|-2 + -7i|63 + -6i|16 + -7i|0|Add real parts and imaginary parts separately: (16) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 7 = 7 + 6?|Closure property|Distributive property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-7 + 9i) divided by (1 + 3i)?|3 + 3i|2 + 3i|3 + 2i|2 - 3i|1|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 6 + 9i?|-6 + 9i|6 + 9i|-6 - 9i|6 - 9i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 0i) + (9 + 5i)?|54 + 0i|15 + -5i|15 + 5i|-3 + -5i|2|Add real parts and imaginary parts separately: (15) + (5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(2 + 3i)?|-6 + 1i|18 + 17i|6 + 12i|-6 + 17i|3|Expand: 6 + 9i + 8i + 12i squared = -6 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 9i, what is the imaginary part?|10|8|9|11|2|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 5i) + (-5 + 6i)?|-10 + 11i|0 + -1i|25 + 30i|-10 + -1i|0|Add real parts and imaginary parts separately: (-10) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(2 + 4i)?|30 + 30i|10 + 20i|-10 + 30i|-10 + 10i|2|Expand: 10 + 20i + 10i + 20i squared = -10 + 30i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-7 + 6i) divided by (1 + 2i)?|2 + 4i|1 + 4i|1 - 4i|4 + 1i|1|Multiplying numerator and denominator by the conjugate gives 1 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 7i) + (-4 + -6i)?|4 + -42i|3 + 13i|-5 + 1i|-5 + 13i|2|Add real parts and imaginary parts separately: (-5) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(2 + 4i)?|20 + 22i|-4 + 10i|8 + 12i|-4 + 22i|3|Expand: 8 + 16i + 6i + 12i squared = -4 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 - 5i, what is the real part?|4|1|2|3|2|The real part is 2.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -3i) + (8 + -2i)?|12 + -5i|12 + -1i|32 + 6i|-4 + -1i|0|Add real parts and imaginary parts separately: (12) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(2 + 4i)?|-2 + 8i|14 + 16i|6 + 8i|-2 + 16i|3|Expand: 6 + 12i + 4i + 8i squared = -2 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 1i, what is the imaginary part?|1|0|3|2|0|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 2i) + (-5 + 4i)?|-10 + 6i|0 + -2i|25 + 8i|-10 + -2i|0|Add real parts and imaginary parts separately: (-10) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(1 + 4i)?|-10 + 5i|-10 + 11i|2 + 12i|14 + 11i|1|Expand: 2 + 8i + 3i + 12i squared = -10 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 2i, what is the imaginary part?|4|3|2|1|2|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 8i, what is the real part?|4|6|3|5|0|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 11i) divided by (3 + 2i)?|2 + 3i|1 + 3i|3 + 1i|1 - 3i|1|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 3i) + (8 + 3i)?|15 + 6i|-1 + 0i|15 + 0i|56 + 9i|0|Add real parts and imaginary parts separately: (15) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(4 + 3i)?|4 + 15i|-11 + 23i|19 + 23i|-11 + -17i|1|Expand: 4 + 3i + 20i + 15i squared = -11 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 - 9i, what is the real part?|10|8|9|11|2|The real part is 9.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 7i) + (-1 + -3i)?|-5 + 10i|4 + -21i|-5 + 4i|-3 + 10i|2|Add real parts and imaginary parts separately: (-5) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(3 + 1i)?|8 + 8i|4 + 8i|6 + 2i|4 + -4i|1|Expand: 6 + 2i + 6i + 2i squared = 4 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + -4i) + (-6 + 4i)?|-42 + -16i|1 + -8i|13 + -8i|1 + 0i|3|Add real parts and imaginary parts separately: (1) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(1 + 2i)?|-5 + -1i|1 + 6i|-5 + 5i|7 + 5i|2|Expand: 1 + 2i + 3i + 6i squared = -5 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 1i, what is the imaginary part?|2|3|1|0|2|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(9)?|sqrt(54)|54|sqrt(15)|sqrt(3)|0|sqrt(6) x sqrt(9) = sqrt(6 x 9) = sqrt(54).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -3i) + (-2 + 1i)?|-16 + -3i|6 + -4i|10 + -4i|6 + -2i|3|Add real parts and imaginary parts separately: (6) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(3 + 1i)?|2 + -10i|10 + 14i|2 + 14i|6 + 4i|2|Expand: 6 + 2i + 12i + 4i squared = 2 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 6i) divided by (1 + 1i)?|4 + 2i|4 - 2i|2 + 4i|5 + 2i|0|Multiplying numerator and denominator by the conjugate gives 4 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + -6i) + (2 + 4i)?|3 + -2i|2 + -24i|3 + -10i|-1 + -10i|0|Add real parts and imaginary parts separately: (3) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(1 + 3i)?|2 + 9i|-7 + 3i|11 + 9i|-7 + 9i|3|Expand: 2 + 6i + 3i + 9i squared = -7 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 6i) + (-6 + 7i)?|3 + -1i|-9 + 13i|-9 + -1i|18 + 42i|1|Add real parts and imaginary parts separately: (-9) + (13)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(4 + 4i)?|-4 + 28i|28 + 28i|12 + 16i|-4 + -4i|0|Expand: 12 + 12i + 16i + 16i squared = -4 + 28i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(9) x sqrt(5)?|45|sqrt(4)|sqrt(45)|sqrt(14)|2|sqrt(9) x sqrt(5) = sqrt(9 x 5) = sqrt(45).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + -3i) + (2 + 7i)?|1 + -10i|-3 + -10i|-2 + -21i|1 + 4i|3|Add real parts and imaginary parts separately: (1) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(5 + 2i)?|17 + 11i|13 + 1i|15 + 2i|13 + 11i|3|Expand: 15 + 6i + 5i + 2i squared = 13 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Powers of i|What is i to the power 22?|-1|1|i|-i|0|i to the power 4 = 1, so i^22 = i^2 = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 8i) divided by (1 + 2i)?|3 + 4i|2 - 4i|4 + 2i|2 + 4i|3|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 5i) + (1 + -5i)?|8 + 10i|9 + -25i|10 + 10i|10 + 0i|3|Add real parts and imaginary parts separately: (10) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(1 + 3i)?|2 + 14i|8 + 16i|5 + 3i|2 + 16i|3|Expand: 5 + 15i + 1i + 3i squared = 2 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 5i, what is the imaginary part?|6|5|4|7|1|The imaginary part is the coefficient of i, which is 5.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 7i) + (7 + 2i)?|4 + 9i|4 + 5i|-10 + 5i|-21 + 14i|0|Add real parts and imaginary parts separately: (4) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(4 + 3i)?|8 + -1i|8 + 31i|32 + 31i|20 + 12i|1|Expand: 20 + 15i + 16i + 12i squared = 8 + 31i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 7i) + (-2 + 1i)?|9 + 6i|5 + 8i|5 + 6i|-14 + 7i|1|Add real parts and imaginary parts separately: (5) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 + 6i, what is the imaginary part?|7|5|8|6|3|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 6i) + (6 + 4i)?|0 + 24i|6 + 2i|-6 + 2i|6 + 10i|3|Add real parts and imaginary parts separately: (6) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(4 + 5i)?|-1 + 9i|4 + 5i|-1 + 1i|9 + 9i|0|Expand: 4 + 5i + 4i + 5i squared = -1 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 1i) + (2 + 9i)?|-4 + 10i|-8 + -8i|-12 + 9i|-4 + -8i|0|Add real parts and imaginary parts separately: (-4) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(3 + 3i)?|-6 + -6i|18 + 18i|-6 + 18i|6 + 12i|2|Expand: 6 + 6i + 12i + 12i squared = -6 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 9i, what is the real part?|10|9|7|8|3|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + -2i) + (-5 + -2i)?|-10 + 0i|25 + 4i|0 + 0i|-10 + -4i|3|Add real parts and imaginary parts separately: (-10) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(2 + 2i)?|2 + 6i|6 + 6i|2 + 2i|4 + 2i|0|Expand: 4 + 4i + 2i + 2i squared = 2 + 6i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 6i, what is the imaginary part?|8|6|5|7|1|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 11i) divided by (2 + 3i)?|3 + 1i|3 - 1i|4 + 1i|1 + 3i|0|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -6i) + (-5 + 6i)?|1 + -12i|20 + -36i|-9 + 0i|-9 + -12i|2|Add real parts and imaginary parts separately: (-9) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(4 + 5i)?|13 + 14i|3 + 14i|8 + 5i|3 + 6i|1|Expand: 8 + 10i + 4i + 5i squared = 3 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 + 1i, what is the imaginary part?|1|2|0|3|0|The imaginary part is the coefficient of i, which is 1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 9i) + (1 + 9i)?|1 + 0i|2 + 81i|3 + 0i|3 + 18i|3|Add real parts and imaginary parts separately: (3) + (18)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(4 + 5i)?|7 + 19i|7 + 11i|17 + 19i|12 + 5i|0|Expand: 12 + 15i + 4i + 5i squared = 7 + 19i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(8) x sqrt(6)?|sqrt(48)|sqrt(14)|48|sqrt(2)|0|sqrt(8) x sqrt(6) = sqrt(8 x 6) = sqrt(48).
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 2i?|3 - 2i|-3 + 2i|-3 - 2i|3 + 2i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -5i) + (-1 + 4i)?|1 + -9i|1 + -1i|3 + -9i|-2 + -20i|1|Add real parts and imaginary parts separately: (1) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(1 + 1i)?|1 + 1i|7 + 7i|4 + 3i|1 + 7i|3|Expand: 4 + 4i + 3i + 3i squared = 1 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 9i) divided by (3 + 1i)?|3 - 2i|3 + 2i|4 + 2i|2 + 3i|1|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + -4i) + (3 + 4i)?|9 + -8i|3 + -8i|9 + 0i|18 + -16i|2|Add real parts and imaginary parts separately: (9) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(2 + 4i)?|4 + 16i|20 + 16i|-12 + 16i|-12 + 0i|2|Expand: 4 + 8i + 8i + 16i squared = -12 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 5i, what is the real part?|6|8|7|5|0|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 2i) + (-4 + 7i)?|1 + -5i|-7 + -5i|-7 + 9i|12 + 14i|2|Add real parts and imaginary parts separately: (-7) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(5 + 1i)?|11 + 23i|15 + 4i|19 + 23i|11 + -17i|0|Expand: 15 + 3i + 20i + 4i squared = 11 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 + 2i, what is the imaginary part?|1|4|2|3|2|The imaginary part is the coefficient of i, which is 2.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i) + (-3 + 8i)?|-1 + 11i|-6 + 24i|-1 + -5i|5 + -5i|0|Add real parts and imaginary parts separately: (-1) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(2 + 4i)?|2 + 10i|10 + 14i|2 + 14i|6 + 4i|2|Expand: 6 + 12i + 2i + 4i squared = 2 + 14i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(7) x sqrt(4)?|sqrt(28)|sqrt(11)|28|sqrt(3)|0|sqrt(7) x sqrt(4) = sqrt(7 x 4) = sqrt(28).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + -1i) + (3 + -3i)?|-8 + 2i|-2 + -4i|-2 + 2i|-15 + 3i|1|Add real parts and imaginary parts separately: (-2) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(4 + 3i)?|20 + 22i|-4 + 22i|8 + 12i|-4 + -10i|1|Expand: 8 + 6i + 16i + 12i squared = -4 + 22i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 3i)(1 + 3i)?|-4 + 12i|5 + 9i|-4 + 18i|14 + 18i|2|Expand: 5 + 15i + 3i + 9i squared = -4 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 8 + 7 = 7 + 8?|Commutative property of addition|Associative property|Closure property|Distributive property|0|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (11 + 7i) divided by (3 + 1i)?|5 + 1i|1 + 4i|4 - 1i|4 + 1i|3|Multiplying numerator and denominator by the conjugate gives 4 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -6i) + (-5 + -1i)?|-9 + -7i|-9 + -5i|1 + -5i|20 + 6i|0|Add real parts and imaginary parts separately: (-9) + (-7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(4 + 3i)?|1 + 32i|31 + 32i|16 + 15i|1 + -8i|0|Expand: 16 + 12i + 20i + 15i squared = 1 + 32i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + 8i) divided by (1 + 2i)?|2 + 3i|3 - 2i|3 + 2i|4 + 2i|2|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 0i) + (3 + 9i)?|27 + 0i|12 + -9i|12 + 9i|6 + -9i|2|Add real parts and imaginary parts separately: (12) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 9i, what is the imaginary part?|8|11|10|9|3|The imaginary part is the coefficient of i, which is 9.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 7i) divided by (2 + 3i)?|2 + 2i|1 + 2i|1 - 2i|2 + 1i|1|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 15i) divided by (1 + 3i)?|4 + 3i|4 - 3i|3 + 4i|5 + 3i|0|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(6) x sqrt(3)?|sqrt(9)|sqrt(3)|18|sqrt(18)|3|sqrt(6) x sqrt(3) = sqrt(6 x 3) = sqrt(18).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(4 + 1i)?|12 + -12i|20 + 20i|12 + 20i|16 + 4i|2|Expand: 16 + 4i + 16i + 4i squared = 12 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 5i) + (8 + 2i)?|8 + 3i|8 + 7i|0 + 10i|-8 + 3i|1|Add real parts and imaginary parts separately: (8) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(1 + 3i)?|-5 + 15i|-5 + 9i|13 + 15i|4 + 9i|0|Expand: 4 + 12i + 3i + 9i squared = -5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 8 - 2i, what is the real part?|7|8|10|9|1|The real part is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + -3i) + (6 + -3i)?|6 + 9i|7 + -6i|7 + 0i|-5 + 0i|1|Add real parts and imaginary parts separately: (7) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(3 + 2i)?|12 + 6i|18 + 17i|6 + -1i|6 + 17i|3|Expand: 12 + 8i + 9i + 6i squared = 6 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -5i) + (6 + -5i)?|2 + -10i|2 + 0i|-10 + 0i|-24 + 25i|0|Add real parts and imaginary parts separately: (2) + (-10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(3 + 3i)?|3 + 9i|3 + 3i|9 + 9i|6 + 3i|0|Expand: 6 + 6i + 3i + 3i squared = 3 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 4 - 5i, what is the real part?|3|5|4|6|2|The real part is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 11i) divided by (1 + 3i)?|3 + 2i|2 + 3i|4 + 2i|3 - 2i|0|Multiplying numerator and denominator by the conjugate gives 3 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 5i) + (-1 + 2i)?|-7 + 10i|8 + 3i|6 + 7i|6 + 3i|2|Add real parts and imaginary parts separately: (6) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(4 + 2i)?|20 + 4i|16 + 18i|16 + 2i|24 + 18i|1|Expand: 20 + 10i + 8i + 4i squared = 16 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + -3i) + (-6 + -2i)?|-9 + -5i|3 + -1i|18 + 6i|-9 + -1i|0|Add real parts and imaginary parts separately: (-9) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(2 + 1i)?|8 + 9i|8 + 1i|12 + 9i|10 + 2i|0|Expand: 10 + 5i + 4i + 2i squared = 8 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 4i, what is the imaginary part?|3|5|4|6|2|The imaginary part is the coefficient of i, which is 4.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 0i) + (5 + -6i)?|-30 + 0i|-11 + 6i|-1 + 6i|-1 + -6i|3|Add real parts and imaginary parts separately: (-1) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 2i)(3 + 2i)?|6 + 4i|2 + 10i|10 + 10i|2 + -2i|1|Expand: 6 + 4i + 6i + 4i squared = 2 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -4i) + (3 + -2i)?|5 + -2i|5 + -6i|-1 + -2i|6 + 8i|1|Add real parts and imaginary parts separately: (5) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(4 + 1i)?|12 + 18i|4 + 18i|4 + -14i|8 + 4i|1|Expand: 8 + 2i + 16i + 4i squared = 4 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 9i) + (4 + 9i)?|2 + 18i|2 + 0i|-8 + 81i|-6 + 0i|0|Add real parts and imaginary parts separately: (2) + (18)i.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 3 + 2 = 2 + 3?|Associative property|Distributive property|Commutative property of addition|Closure property|2|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(5 + 3i)?|6 + 24i|15 + 9i|6 + -6i|24 + 24i|0|Expand: 15 + 9i + 15i + 9i squared = 6 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 7i) divided by (1 + 1i)?|5 + 3i|4 - 3i|4 + 3i|3 + 4i|2|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 4i) + (-4 + -6i)?|-28 + -24i|3 + -2i|3 + 10i|11 + 10i|1|Add real parts and imaginary parts separately: (3) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -1i) + (-5 + 8i)?|-3 + -9i|-3 + 7i|-10 + -8i|7 + -9i|1|Add real parts and imaginary parts separately: (-3) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(3 + 1i)?|7 + 13i|-1 + -11i|3 + 4i|-1 + 13i|3|Expand: 3 + 1i + 12i + 4i squared = -1 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 0i) + (3 + 9i)?|15 + 0i|2 + -9i|8 + 9i|8 + -9i|2|Add real parts and imaginary parts separately: (8) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(4 + 3i)?|0 + -7i|24 + 25i|12 + 12i|0 + 25i|3|Expand: 12 + 9i + 16i + 12i squared = 0 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 5 + 6i?|-5 - 6i|5 + 6i|-5 + 6i|5 - 6i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 3i) + (-6 + -6i)?|13 + 9i|1 + -3i|-42 + -18i|1 + 9i|1|Add real parts and imaginary parts separately: (1) + (-3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(5 + 2i)?|23 + 26i|15 + 8i|7 + 26i|7 + -14i|2|Expand: 15 + 6i + 20i + 8i squared = 7 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 6i) + (3 + 4i)?|-1 + 10i|-12 + 24i|-1 + 2i|-7 + 2i|0|Add real parts and imaginary parts separately: (-1) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(5 + 3i)?|10 + 3i|7 + 11i|13 + 11i|7 + 1i|1|Expand: 10 + 6i + 5i + 3i squared = 7 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 6i) + (2 + 5i)?|7 + 1i|11 + 1i|18 + 30i|11 + 11i|3|Add real parts and imaginary parts separately: (11) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(1 + 5i)?|-15 + 21i|25 + 29i|-15 + 29i|5 + 20i|2|Expand: 5 + 25i + 4i + 20i squared = -15 + 29i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 8i) + (7 + 8i)?|16 + 0i|2 + 0i|63 + 64i|16 + 16i|3|Add real parts and imaginary parts separately: (16) + (16)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 3i) + (9 + -2i)?|18 + 1i|0 + 5i|81 + -6i|18 + 5i|0|Add real parts and imaginary parts separately: (18) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -1i) + (4 + -4i)?|36 + 4i|13 + -5i|5 + 3i|13 + 3i|1|Add real parts and imaginary parts separately: (13) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(5 + 1i)?|9 + -3i|10 + 1i|11 + 7i|9 + 7i|3|Expand: 10 + 2i + 5i + 1i squared = 9 + 7i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 9 + 4i?|-9 + 4i|9 - 4i|9 + 4i|-9 - 4i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(1 + 3i)?|1 + 15i|-14 + 8i|16 + 8i|-14 + -2i|1|Expand: 1 + 3i + 5i + 15i squared = -14 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 5i) + (5 + -5i)?|-11 + 10i|-1 + 10i|-30 + -25i|-1 + 0i|3|Add real parts and imaginary parts separately: (-1) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 5i)(3 + 4i)?|-8 + 31i|32 + 31i|-8 + 1i|12 + 20i|0|Expand: 12 + 16i + 15i + 20i squared = -8 + 31i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i) + (1 + 9i)?|2 + -7i|2 + 11i|0 + -7i|1 + 18i|1|Add real parts and imaginary parts separately: (2) + (11)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 4i)(4 + 5i)?|8 + 20i|-12 + -6i|28 + 26i|-12 + 26i|3|Expand: 8 + 10i + 16i + 20i squared = -12 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 14i) divided by (2 + 3i)?|4 + 1i|4 - 1i|1 + 4i|5 + 1i|0|Multiplying numerator and denominator by the conjugate gives 4 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(2 + 4i)?|-6 + 12i|10 + 16i|26 + 28i|-6 + 28i|3|Expand: 10 + 20i + 8i + 16i squared = -6 + 28i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(4 + 2i)?|28 + 26i|12 + -6i|20 + 8i|12 + 26i|3|Expand: 20 + 10i + 16i + 8i squared = 12 + 26i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-1 + -6i) + (1 + 2i)?|0 + -8i|-1 + -12i|-2 + -8i|0 + -4i|3|Add real parts and imaginary parts separately: (0) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(1 + 4i)?|-2 + 7i|-2 + 9i|2 + 4i|6 + 9i|1|Expand: 2 + 8i + 1i + 4i squared = -2 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 11i) divided by (3 + 1i)?|2 + 3i|3 + 2i|3 + 3i|2 - 3i|0|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 7i) + (4 + -3i)?|13 + 4i|5 + 10i|13 + 10i|36 + -21i|0|Add real parts and imaginary parts separately: (13) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(4 + 3i)?|12 + 15i|-3 + 29i|-3 + -11i|27 + 29i|1|Expand: 12 + 9i + 20i + 15i squared = -3 + 29i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(5 + 3i)?|-4 + -12i|5 + 9i|14 + 18i|-4 + 18i|3|Expand: 5 + 3i + 15i + 9i squared = -4 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 5i) divided by (1 + 3i)?|2 + 2i|1 - 2i|1 + 2i|2 + 1i|2|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + -3i) + (9 + -2i)?|4 + -5i|-45 + 6i|-14 + -1i|4 + -1i|0|Add real parts and imaginary parts separately: (4) + (-5)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 8i) + (3 + -1i)?|27 + -8i|6 + 9i|12 + 7i|12 + 9i|2|Add real parts and imaginary parts separately: (12) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 8i) + (-4 + -4i)?|2 + 4i|-24 + -32i|10 + 12i|2 + 12i|0|Add real parts and imaginary parts separately: (2) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 4i)(2 + 3i)?|8 + 12i|20 + 20i|-4 + 4i|-4 + 20i|3|Expand: 8 + 12i + 8i + 12i squared = -4 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 9i) divided by (3 + 3i)?|2 + 1i|2 - 1i|3 + 1i|1 + 2i|0|Multiplying numerator and denominator by the conjugate gives 2 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 6i) + (8 + 8i)?|8 + 14i|8 + -2i|-8 + -2i|0 + 48i|0|Add real parts and imaginary parts separately: (8) + (14)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(3 + 1i)?|9 + 13i|15 + 13i|12 + 3i|9 + -5i|0|Expand: 12 + 4i + 9i + 3i squared = 9 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 10i) divided by (2 + 1i)?|3 + 4i|2 - 4i|4 + 2i|2 + 4i|3|Multiplying numerator and denominator by the conjugate gives 2 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i) + (5 + 5i)?|7 + 6i|7 + -4i|-3 + -4i|10 + 5i|0|Add real parts and imaginary parts separately: (7) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(4 + 3i)?|3 + 21i|21 + 21i|12 + 9i|3 + -3i|0|Expand: 12 + 9i + 12i + 9i squared = 3 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + -6i) + (3 + -4i)?|10 + -10i|4 + -2i|10 + -2i|21 + 24i|0|Add real parts and imaginary parts separately: (10) + (-10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 2i)(1 + 3i)?|1 + 6i|7 + 5i|-5 + 1i|-5 + 5i|3|Expand: 1 + 3i + 2i + 6i squared = -5 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i)(2 + 2i)?|6 + 10i|6 + 6i|10 + 10i|8 + 2i|0|Expand: 8 + 8i + 2i + 2i squared = 6 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 3i?|-8 + 3i|8 + 3i|-8 - 3i|8 - 3i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(1 + 4i)?|5 + 4i|9 + 21i|1 + 19i|1 + 21i|3|Expand: 5 + 20i + 1i + 4i squared = 1 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 9i) + (-1 + 7i)?|-1 + 2i|-3 + 16i|2 + 63i|-3 + 2i|1|Add real parts and imaginary parts separately: (-3) + (16)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(1 + 4i)?|5 + 5i|-3 + 3i|1 + 4i|-3 + 5i|3|Expand: 1 + 4i + 1i + 4i squared = -3 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + 2i) + (8 + -5i)?|2 + -3i|2 + 7i|-48 + -10i|-14 + 7i|0|Add real parts and imaginary parts separately: (2) + (-3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(3 + 2i)?|11 + 16i|11 + 4i|19 + 16i|15 + 4i|0|Expand: 15 + 10i + 6i + 4i squared = 11 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 2 + 3i, what is the imaginary part?|3|2|5|4|0|The imaginary part is the coefficient of i, which is 3.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (8 + -1i) + (-3 + 2i)?|5 + 1i|11 + -3i|-24 + -2i|5 + -3i|0|Add real parts and imaginary parts separately: (5) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 18i) divided by (3 + 2i)?|3 + 4i|3 - 4i|4 + 4i|4 + 3i|0|Multiplying numerator and denominator by the conjugate gives 3 + 4i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -2i) + (-5 + -4i)?|0 + 8i|5 + 2i|-5 + 2i|-5 + -6i|3|Add real parts and imaginary parts separately: (-5) + (-6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(3 + 5i)?|-3 + 29i|27 + 29i|-3 + 11i|12 + 15i|0|Expand: 12 + 20i + 9i + 15i squared = -3 + 29i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i) + (2 + 5i)?|3 + -3i|7 + -3i|7 + 7i|10 + 10i|2|Add real parts and imaginary parts separately: (7) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(3 + 4i)?|1 + 18i|1 + 6i|17 + 18i|9 + 8i|0|Expand: 9 + 12i + 6i + 8i squared = 1 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 2i) + (-4 + 8i)?|-7 + 10i|12 + 16i|1 + -6i|-7 + -6i|0|Add real parts and imaginary parts separately: (-7) + (10)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -5i) + (8 + 3i)?|17 + -8i|17 + -2i|72 + -15i|1 + -8i|1|Add real parts and imaginary parts separately: (17) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(1 + 5i)?|-2 + 14i|8 + 16i|-2 + 16i|3 + 5i|2|Expand: 3 + 15i + 1i + 5i squared = -2 + 16i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 0i) + (-4 + 8i)?|13 + -8i|5 + 8i|5 + -8i|-36 + 0i|1|Add real parts and imaginary parts separately: (5) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i)(2 + 5i)?|29 + 20i|-21 + 0i|-21 + 20i|4 + 25i|2|Expand: 4 + 10i + 10i + 25i squared = -21 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 9 + 8i, what is the imaginary part?|9|7|10|8|3|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i) divided by (2 + 1i)?|1 + 3i|3 + 1i|4 + 1i|3 - 1i|1|Multiplying numerator and denominator by the conjugate gives 3 + 1i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + -6i) + (5 + 6i)?|-8 + -12i|2 + 0i|-15 + -36i|2 + -12i|1|Add real parts and imaginary parts separately: (2) + (0)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 1i)(5 + 2i)?|27 + 15i|25 + 2i|23 + 15i|23 + 5i|2|Expand: 25 + 10i + 5i + 2i squared = 23 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 6 + 6 = 6 + 6?|Distributive property|Closure property|Associative property|Commutative property of addition|3|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 1i) + (6 + 7i)?|1 + -6i|-30 + 7i|-11 + -6i|1 + 8i|3|Add real parts and imaginary parts separately: (1) + (8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(2 + 5i)?|6 + 15i|-9 + 21i|-9 + 9i|21 + 21i|1|Expand: 6 + 15i + 6i + 15i squared = -9 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 3 = 3 + 5?|Associative property|Commutative property of addition|Distributive property|Closure property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 13i) divided by (3 + 1i)?|4 + 3i|5 + 3i|4 - 3i|3 + 4i|0|Multiplying numerator and denominator by the conjugate gives 4 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + -5i) + (-2 + 1i)?|7 + -6i|-18 + -5i|7 + -4i|11 + -6i|2|Add real parts and imaginary parts separately: (7) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 1i)(3 + 2i)?|9 + 2i|7 + 9i|7 + 3i|11 + 9i|1|Expand: 9 + 6i + 3i + 2i squared = 7 + 9i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 1i)(2 + 2i)?|0 + 4i|2 + 2i|0 + 0i|4 + 4i|0|Expand: 2 + 2i + 2i + 2i squared = 0 + 4i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 9i) + (-5 + 3i)?|-2 + 12i|-15 + 27i|8 + 6i|-2 + 6i|0|Add real parts and imaginary parts separately: (-2) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 4i) + (-6 + -1i)?|0 + 3i|12 + 5i|0 + 5i|-36 + -4i|0|Add real parts and imaginary parts separately: (0) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 1i)(4 + 4i)?|20 + 20i|12 + 20i|16 + 4i|12 + 12i|1|Expand: 16 + 16i + 4i + 4i squared = 12 + 20i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + -1i) + (-1 + -1i)?|2 + 1i|-1 + 0i|-3 + -2i|-3 + 0i|2|Add real parts and imaginary parts separately: (-3) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(3 + 1i)?|13 + 15i|5 + 15i|5 + -9i|9 + 4i|1|Expand: 9 + 3i + 12i + 4i squared = 5 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -6i) + (1 + -5i)?|5 + -11i|3 + -1i|4 + 30i|5 + -1i|0|Add real parts and imaginary parts separately: (5) + (-11)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 4i?|-3 + 4i|3 - 4i|-3 - 4i|3 + 4i|1|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 7i) + (-1 + 8i)?|5 + 15i|7 + -1i|-6 + 56i|5 + -1i|0|Add real parts and imaginary parts separately: (5) + (15)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(1 + 2i)?|-2 + 11i|-2 + 5i|10 + 11i|4 + 6i|0|Expand: 4 + 8i + 3i + 6i squared = -2 + 11i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 0i) + (6 + -2i)?|-5 + 2i|6 + 0i|7 + 2i|7 + -2i|3|Add real parts and imaginary parts separately: (7) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 5i)(1 + 1i)?|0 + 0i|10 + 10i|0 + 10i|5 + 5i|2|Expand: 5 + 5i + 5i + 5i squared = 0 + 10i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 5i) divided by (1 + 2i)?|1 + 3i|3 + 1i|1 - 3i|2 + 3i|0|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (6 + 1i) + (7 + -5i)?|13 + 6i|-1 + 6i|42 + -5i|13 + -4i|3|Add real parts and imaginary parts separately: (13) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(5 + 4i)?|9 + 0i|41 + 40i|25 + 16i|9 + 40i|3|Expand: 25 + 20i + 20i + 16i squared = 9 + 40i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-3 + 0i) + (2 + -3i)?|-6 + 0i|-1 + 3i|-1 + -3i|-5 + 3i|2|Add real parts and imaginary parts separately: (-1) + (-3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + -2i) + (-1 + -5i)?|-7 + -7i|6 + 10i|-7 + 3i|-5 + 3i|0|Add real parts and imaginary parts separately: (-7) + (-7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(1 + 2i)?|1 + 8i|9 + 12i|5 + 4i|1 + 12i|3|Expand: 5 + 10i + 2i + 4i squared = 1 + 12i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -1i) + (3 + 8i)?|7 + 7i|1 + -9i|12 + -8i|7 + -9i|0|Add real parts and imaginary parts separately: (7) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Properties of real numbers|Which property is shown by 5 + 9 = 9 + 5?|Closure property|Commutative property of addition|Distributive property|Associative property|1|Changing the order of the addends does not change the sum.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 7i) + (-4 + -6i)?|9 + 13i|1 + 13i|-20 + -42i|1 + 1i|3|Add real parts and imaginary parts separately: (1) + (1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 4i)(4 + 5i)?|20 + 20i|40 + 41i|0 + 41i|0 + 9i|2|Expand: 20 + 25i + 16i + 20i squared = 0 + 41i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 6i) + (7 + -2i)?|35 + -12i|12 + 4i|12 + 8i|-2 + 8i|1|Add real parts and imaginary parts separately: (12) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(1 + 5i)?|-11 + 17i|-11 + 23i|4 + 15i|19 + 23i|1|Expand: 4 + 20i + 3i + 15i squared = -11 + 23i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 3i) + (-5 + 9i)?|4 + -6i|14 + -6i|-45 + 27i|4 + 12i|3|Add real parts and imaginary parts separately: (4) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + 2i)(2 + 4i)?|2 + 16i|10 + 8i|18 + 24i|2 + 24i|3|Expand: 10 + 20i + 4i + 8i squared = 2 + 24i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + -5i) + (4 + 4i)?|8 + -9i|8 + -1i|0 + -9i|16 + -20i|1|Add real parts and imaginary parts separately: (8) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 3i)(5 + 3i)?|11 + 27i|11 + -3i|20 + 9i|29 + 27i|0|Expand: 20 + 12i + 15i + 9i squared = 11 + 27i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + -6i) + (-5 + 8i)?|8 + -14i|-2 + -14i|-15 + -48i|-2 + 2i|3|Add real parts and imaginary parts separately: (-2) + (2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(5 + 1i)?|15 + 5i|10 + -22i|10 + 28i|20 + 28i|2|Expand: 15 + 3i + 25i + 5i squared = 10 + 28i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 5i) + (2 + 2i)?|4 + 10i|4 + 7i|0 + 3i|4 + 3i|1|Add real parts and imaginary parts separately: (4) + (7)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 5i)(1 + 4i)?|3 + 20i|23 + 17i|-17 + 7i|-17 + 17i|3|Expand: 3 + 12i + 5i + 20i squared = -17 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + -6i) + (5 + -2i)?|0 + 12i|5 + -8i|5 + -4i|-5 + -4i|1|Add real parts and imaginary parts separately: (5) + (-8)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-8 + 6i) divided by (1 + 3i)?|3 + 1i|2 + 3i|1 + 3i|1 - 3i|2|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 9i) + (7 + 4i)?|0 + 5i|14 + 13i|14 + 5i|49 + 36i|1|Add real parts and imaginary parts separately: (14) + (13)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(4 + 5i)?|4 + 25i|-21 + -15i|29 + 25i|-21 + 25i|3|Expand: 4 + 5i + 20i + 25i squared = -21 + 25i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 + 8i, what is the imaginary part?|8|7|10|9|0|The imaginary part is the coefficient of i, which is 8.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + 8i) divided by (2 + 2i)?|3 + 1i|1 - 3i|1 + 3i|2 + 3i|2|Multiplying numerator and denominator by the conjugate gives 1 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 4i) + (-3 + 8i)?|10 + -4i|4 + -4i|-21 + 32i|4 + 12i|3|Add real parts and imaginary parts separately: (4) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (4 + 0i) + (1 + -1i)?|5 + -1i|5 + 1i|4 + 0i|3 + 1i|0|Add real parts and imaginary parts separately: (5) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 5i)(3 + 2i)?|-7 + -13i|13 + 17i|3 + 10i|-7 + 17i|3|Expand: 3 + 2i + 15i + 10i squared = -7 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (9 + 7i) + (-6 + 2i)?|3 + 5i|3 + 9i|-54 + 14i|15 + 5i|1|Add real parts and imaginary parts separately: (3) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 6 - 8i, what is the real part?|5|6|7|8|1|The real part is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-2 + 10i) divided by (2 + 2i)?|2 - 3i|2 + 3i|3 + 3i|3 + 2i|1|Multiplying numerator and denominator by the conjugate gives 2 + 3i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 8i) + (-3 + -2i)?|-2 + 10i|-8 + 6i|-8 + 10i|15 + -16i|1|Add real parts and imaginary parts separately: (-8) + (6)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + -4i) + (2 + 2i)?|-3 + -2i|-3 + -6i|-7 + -6i|-10 + -8i|0|Add real parts and imaginary parts separately: (-3) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 3 + 5i?|3 + 5i|-3 + 5i|3 - 5i|-3 - 5i|2|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-4 + -2i) + (5 + -2i)?|-9 + 0i|-20 + 4i|1 + 0i|1 + -4i|3|Add real parts and imaginary parts separately: (1) + (-4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 2i)(4 + 3i)?|18 + 17i|12 + 6i|6 + 1i|6 + 17i|3|Expand: 12 + 9i + 8i + 6i squared = 6 + 17i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 3 - 8i, what is the real part?|3|2|4|5|0|The real part is 3.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 8 + 8i?|8 - 8i|-8 + 8i|8 + 8i|-8 - 8i|0|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 4i)(3 + 2i)?|9 + 8i|17 + 18i|1 + -6i|1 + 18i|3|Expand: 9 + 6i + 12i + 8i squared = 1 + 18i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-6 + -3i) + (-2 + -6i)?|-4 + 3i|-8 + -9i|12 + 18i|-8 + 3i|1|Add real parts and imaginary parts separately: (-8) + (-9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (0 + 5i) divided by (2 + 1i)?|2 + 1i|1 + 2i|1 - 2i|2 + 2i|1|Multiplying numerator and denominator by the conjugate gives 1 + 2i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 1i)(1 + 2i)?|0 + 5i|2 + 2i|0 + 3i|4 + 5i|0|Expand: 2 + 4i + 1i + 2i squared = 0 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Surds|What is sqrt(4) x sqrt(3)?|sqrt(7)|12|sqrt(1)|sqrt(12)|3|sqrt(4) x sqrt(3) = sqrt(4 x 3) = sqrt(12).
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i)(5 + 2i)?|9 + 21i|15 + 6i|21 + 21i|9 + -9i|0|Expand: 15 + 6i + 15i + 6i squared = 9 + 21i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (7 + 4i) + (4 + -5i)?|11 + -1i|3 + 9i|28 + -20i|11 + 9i|0|Add real parts and imaginary parts separately: (11) + (-1)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + -6i) + (-1 + 9i)?|-2 + -54i|3 + -15i|1 + -15i|1 + 3i|3|Add real parts and imaginary parts separately: (1) + (3)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 7i) + (-1 + 2i)?|0 + 9i|0 + 5i|-1 + 14i|2 + 5i|0|Add real parts and imaginary parts separately: (0) + (9)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 4i)(1 + 1i)?|1 + 4i|5 + 5i|-3 + 5i|-3 + -3i|2|Expand: 1 + 1i + 4i + 4i squared = -3 + 5i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|What is the conjugate of 2 + 4i?|-2 - 4i|2 + 4i|-2 + 4i|2 - 4i|3|The conjugate changes the sign of the imaginary part only.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (3 + 3i) + (-4 + -5i)?|7 + 8i|-1 + -2i|-1 + 8i|-12 + -15i|1|Add real parts and imaginary parts separately: (-1) + (-2)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(1 + 5i)?|17 + 13i|-13 + 13i|-13 + 7i|2 + 15i|1|Expand: 2 + 10i + 3i + 15i squared = -13 + 13i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + -4i) + (-4 + 8i)?|20 + -32i|-9 + 4i|-1 + -12i|-9 + -12i|1|Add real parts and imaginary parts separately: (-9) + (4)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (2 + 3i)(3 + 3i)?|-3 + 15i|-3 + -3i|6 + 9i|15 + 15i|0|Expand: 6 + 6i + 9i + 9i squared = -3 + 15i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Complex numbers|In the complex number 7 + 6i, what is the imaginary part?|8|6|7|5|1|The imaginary part is the coefficient of i, which is 6.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (-5 + 8i) + (1 + 4i)?|-5 + 32i|-4 + 12i|-4 + 4i|-6 + 4i|1|Add real parts and imaginary parts separately: (-4) + (12)i.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (1 + 3i)(2 + 2i)?|-4 + -4i|-4 + 8i|2 + 6i|8 + 8i|1|Expand: 2 + 2i + 6i + 6i squared = -4 + 8i, since i squared = -1.
+Class 9 Mathematics|Real and Complex Numbers|Operations on complex numbers|What is (5 + -1i) + (-4 + 5i)?|1 + -6i|1 + 4i|9 + -6i|-20 + -5i|1|Add real parts and imaginary parts separately: (1) + (4)i.

@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 2) and (x + 5)(x + 6)?|(x + 5)(x + 2)|x + 2|x + 5|x + 6|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 2) and (x + 3)?|(x + 2)(x + 3)|x + 3|x + 2|x + 5|0|The two factors are different, so their LCM is their product (x + 2)(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 6?|18|17|20|19|0|LCM(9, 6) = 18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 28?|15|14|16|13|1|HCF(14, 28) = 14.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 16)/(x - 4).|x + 4|x - 16|x - 4|x + 16|0|(x squared - 16)/(x - 4) = (x - 4)(x + 4)/(x - 4) = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 10x + 21).|1/(x + 3)|1/(x - 3)|1/(x + 7)|x + 3|0|The denominator factors as (x + 7)(x + 3), so cancelling (x + 7) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/(x + 3) + 1/(x - 3) in simplest form?|2x/(x^2 + 9)|2x/(x^2 - 9)|1/(x^2 - 9)|2/(x^2 - 9)|1|Common denominator is x squared - 9; the sum is (x - 3 + x + 3)/(x squared - 9) = 2x/(x squared - 9).
+Class 9 Mathematics|Algebraic Manipulation|Subtraction of rational expressions|What is 1/x - 1/(x + 2)?|1/x|1/(x(x + 2))|2/x|2/(x(x + 2))|3|1/x - 1/(x + 2) = (x + 2 - x)/(x(x + 2)) = 2/(x(x + 2)).
+Class 9 Mathematics|Algebraic Manipulation|Multiplication of rational expressions|What is (x + 2)/(x) times x/(x - 2)?|(x + 2)/(x - 2)|x/(x - 2)|(x - 2)/(x + 2)|(x + 2)/x|0|Cancel x: (x + 2)/(x - 2).
+Class 9 Mathematics|Algebraic Manipulation|Division of rational expressions|What is (x + 5)/(x) divided by (x + 5)/(x - 5)?|(x - 5)/x|(x + 5)/x|(x - 5)/(x + 5)|x/(x - 5)|0|Divide by multiplying by the reciprocal: (x + 5)/x times (x - 5)/(x + 5) = (x - 5)/x.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 9) squared?|(x + 9) squared|x + 9|x - 9|2x + 9|1|The square root of (x + 9) squared is x + 9 (for x + 9 positive).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 8x + 16?|x squared + 4|x + 4|2x + 4|x - 4|1|x squared + 8x + 16 = (x + 4) squared, so its square root is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 20)/4.|4x + 5|x + 5|x - 5|x + 20|1|(4x + 20)/4 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 3x squared and 4x cubed?|1x|1x^3|1x^2|12x^2|2|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 8/x + 8/x?|16/x|8/2x|16/x^2|8/x|0|Same denominator: 8/x + 8/x = 16/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 5) undefined?|5|4|6|7|0|The expression is undefined when the denominator is zero, that is x - 5 = 0, so x = 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 144)/(x + 12).|x + 144|x - 144|x - 12|x + 12|2|(x squared - 144)/(x + 12) = (x - 12)(x + 12)/(x + 12) = x - 12.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/3?|1/21|-4/21|1/5|10/21|3|1/7 + 1/3 = 3/21 + 7/21 = 10/21.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 10)?|(x + 9)(x + 10)|x + 9|x + 10|(x + 9) squared|1|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 5) undefined?|-6|-4|-3|-5|3|The denominator is zero when x + 5 = 0, so x = -5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x cubed - 8)/(x - 2).|x + 2|x^2 - 2x + 4|x^2 + 2x + 4|x^2 + 2x - 4|2|x cubed - 2 cubed = (x - 2)(x squared + 2x + 4), so cancelling (x - 2) leaves x squared + 2x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 2) and (x + 6)?|(x + 2)(x + 6)|x + 2|x + 8|x + 6|0|The two factors are different, so their LCM is their product (x + 2)(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 7?|23|22|21|20|2|LCM(3, 7) = 21.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 23?|3|0|1|2|2|HCF(22, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 36)/(x - 6).|x + 36|x - 36|x - 6|x + 6|3|(x squared - 36)/(x - 6) = (x - 6)(x + 6)/(x - 6) = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 14x + 45).|1/(x + 9)|1/(x + 5)|1/(x - 5)|x + 5|1|The denominator factors as (x + 9)(x + 5), so cancelling (x + 9) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/(x + 2) + 1/(x - 2) in simplest form?|2/(x^2 - 4)|1/(x^2 - 4)|2x/(x^2 - 4)|2x/(x^2 + 4)|2|Common denominator is x squared - 4; the sum is (x - 2 + x + 2)/(x squared - 4) = 2x/(x squared - 4).
+Class 9 Mathematics|Algebraic Manipulation|Subtraction of rational expressions|What is 1/x - 1/(x + 6)?|6/(x(x + 6))|1/(x(x + 6))|1/x|6/x|0|1/x - 1/(x + 6) = (x + 6 - x)/(x(x + 6)) = 6/(x(x + 6)).
+Class 9 Mathematics|Algebraic Manipulation|Division of rational expressions|What is (x + 2)/(x) divided by (x + 2)/(x - 2)?|(x - 2)/x|(x - 2)/(x + 2)|x/(x - 2)|(x + 2)/x|0|Divide by multiplying by the reciprocal: (x + 2)/x times (x - 2)/(x + 2) = (x - 2)/x.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 8) squared?|2x + 8|(x + 8) squared|x - 8|x + 8|3|The square root of (x + 8) squared is x + 8 (for x + 8 positive).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 10x + 25?|x squared + 5|x - 5|x + 5|2x + 5|2|x squared + 10x + 25 = (x + 5) squared, so its square root is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 56)/7.|x - 8|7x + 8|x + 56|x + 8|3|(7x + 56)/7 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 5x squared and 2x cubed?|1x|1x^3|1x^2|10x^2|2|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 3/x + 3/x?|3/x|6/x|3/2x|6/x^2|1|Same denominator: 3/x + 3/x = 6/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 7) undefined?|8|7|6|9|1|The expression is undefined when the denominator is zero, that is x - 7 = 0, so x = 7.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/9?|1/6|4/9|2/9|1/27|1|1/3 + 1/9 = 9/27 + 3/27 = 4/9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 9)?|(x + 4) squared|x + 9|(x + 4)(x + 9)|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 11) undefined?|-9|-11|-10|-12|1|The denominator is zero when x + 11 = 0, so x = -11.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 2) and (x + 4)?|x + 2|x + 4|(x + 2)(x + 4)|x + 6|2|The two factors are different, so their LCM is their product (x + 2)(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 6?|43|44|42|41|2|LCM(7, 6) = 42.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 8?|0|3|2|1|3|HCF(29, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 49)/(x - 7).|x + 49|x - 7|x + 7|x - 49|2|(x squared - 49)/(x - 7) = (x - 7)(x + 7)/(x - 7) = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 11x + 30).|1/(x - 5)|1/(x + 5)|x + 5|1/(x + 6)|1|The denominator factors as (x + 6)(x + 5), so cancelling (x + 6) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Subtraction of rational expressions|What is 1/x - 1/(x + 5)?|1/(x(x + 5))|5/x|1/x|5/(x(x + 5))|3|1/x - 1/(x + 5) = (x + 5 - x)/(x(x + 5)) = 5/(x(x + 5)).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 3) squared?|x - 3|x + 3|(x + 3) squared|2x + 3|1|The square root of (x + 3) squared is x + 3 (for x + 3 positive).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 14x + 49?|2x + 7|x + 7|x - 7|x squared + 7|1|x squared + 14x + 49 = (x + 7) squared, so its square root is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 27)/3.|3x + 9|x + 9|x + 27|x - 9|1|(3x + 27)/3 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 5x squared and 3x cubed?|1x^2|15x^2|1x|1x^3|0|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4x squared and 6x cubed?|12x^3|12x^2|24x^2|2x^3|0|LCM of the coefficients is 12 and the highest power of x is x cubed, so the LCM is 12x cubed.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 2/x + 2/x?|2/x|4/x^2|2/2x|4/x|3|Same denominator: 2/x + 2/x = 4/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 9) undefined?|11|9|8|10|1|The expression is undefined when the denominator is zero, that is x - 9 = 0, so x = 9.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/8?|11/24|5/24|1/24|2/11|0|1/3 + 1/8 = 8/24 + 3/24 = 11/24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 3)?|(x + 5) squared|x + 5|(x + 5)(x + 3)|x + 3|1|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x cubed - 27)/(x - 3).|x^2 + 3x - 9|x + 3|x^2 - 3x + 9|x^2 + 3x + 9|3|x cubed - 3 cubed = (x - 3)(x squared + 3x + 9), so cancelling (x - 3) leaves x squared + 3x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 5) and (x + 6)?|x + 5|x + 11|(x + 5)(x + 6)|x + 6|2|The two factors are different, so their LCM is their product (x + 5)(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 3?|6|8|5|7|0|LCM(2, 3) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 8?|2|3|0|1|3|HCF(27, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 7x + 12).|x + 3|1/(x + 3)|1/(x - 3)|1/(x + 4)|1|The denominator factors as (x + 4)(x + 3), so cancelling (x + 4) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Multiplication of rational expressions|What is (x + 3)/(x) times x/(x - 3)?|(x + 3)/(x - 3)|x/(x - 3)|(x + 3)/x|(x - 3)/(x + 3)|0|Cancel x: (x + 3)/(x - 3).
+Class 9 Mathematics|Algebraic Manipulation|Division of rational expressions|What is (x + 6)/(x) divided by (x + 6)/(x - 6)?|x/(x - 6)|(x - 6)/x|(x - 6)/(x + 6)|(x + 6)/x|1|Divide by multiplying by the reciprocal: (x + 6)/x times (x - 6)/(x + 6) = (x - 6)/x.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 12x + 36?|x squared + 6|x - 6|2x + 6|x + 6|3|x squared + 12x + 36 = (x + 6) squared, so its square root is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 15)/3.|x + 5|3x + 5|x + 15|x - 5|0|(3x + 15)/3 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6x squared and 5x cubed?|1x^3|1x^2|1x|30x^2|1|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 7/x + 7/x?|14/x|14/x^2|7/x|7/2x|0|Same denominator: 7/x + 7/x = 14/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 9)/(x + 3).|x - 9|x - 3|x + 9|x + 3|1|(x squared - 9)/(x + 3) = (x - 3)(x + 3)/(x + 3) = x - 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/5?|2/7|3/10|1/10|7/10|3|1/2 + 1/5 = 5/10 + 2/10 = 7/10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 9)?|x + 3|(x + 3)(x + 9)|x + 9|(x + 3) squared|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 13) undefined?|-11|-13|-14|-12|1|The denominator is zero when x + 13 = 0, so x = -13.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 8?|58|56|57|55|1|LCM(7, 8) = 56.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 7?|7|8|9|6|0|HCF(28, 7) = 7.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 25)/(x - 5).|x + 25|x - 5|x - 25|x + 5|3|(x squared - 25)/(x - 5) = (x - 5)(x + 5)/(x - 5) = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 13x + 40).|x + 8|1/(x - 8)|1/(x + 8)|1/(x + 5)|2|The denominator factors as (x + 5)(x + 8), so cancelling (x + 5) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 4) squared?|x - 4|(x + 4) squared|x + 4|2x + 4|2|The square root of (x + 4) squared is x + 4 (for x + 4 positive).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6x squared and 4x cubed?|2x^3|2x^2|24x^2|2x|1|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/9?|1/18|5/18|1/54|2/15|1|1/6 + 1/9 = 9/54 + 6/54 = 5/18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 4)?|(x + 6)(x + 4)|x + 6|(x + 6) squared|x + 4|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 8) undefined?|-9|-6|-7|-8|3|The denominator is zero when x + 8 = 0, so x = -8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 2) and (x + 5)(x + 3)?|(x + 5)(x + 2)|x + 5|x + 3|x + 2|1|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 9?|20|18|19|17|1|LCM(2, 9) = 18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 13?|1|3|2|0|0|HCF(8, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 9x + 14).|1/(x + 2)|1/(x - 7)|x + 7|1/(x + 7)|3|The denominator factors as (x + 2)(x + 7), so cancelling (x + 2) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|Subtraction of rational expressions|What is 1/x - 1/(x + 3)?|1/(x(x + 3))|3/(x(x + 3))|3/x|1/x|1|1/x - 1/(x + 3) = (x + 3 - x)/(x(x + 3)) = 3/(x(x + 3)).
+Class 9 Mathematics|Algebraic Manipulation|Multiplication of rational expressions|What is (x + 6)/(x) times x/(x - 6)?|x/(x - 6)|(x + 6)/x|(x - 6)/(x + 6)|(x + 6)/(x - 6)|3|Cancel x: (x + 6)/(x - 6).
+Class 9 Mathematics|Algebraic Manipulation|Division of rational expressions|What is (x + 3)/(x) divided by (x + 3)/(x - 3)?|(x - 3)/x|(x - 3)/(x + 3)|(x + 3)/x|x/(x - 3)|0|Divide by multiplying by the reciprocal: (x + 3)/x times (x - 3)/(x + 3) = (x - 3)/x.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 7) squared?|x + 7|(x + 7) squared|x - 7|2x + 7|0|The square root of (x + 7) squared is x + 7 (for x + 7 positive).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 25)/5.|x - 5|x + 5|5x + 5|x + 25|1|(5x + 25)/5 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2x squared and 6x cubed?|12x^2|2x^3|6x^2|6x^3|3|LCM of the coefficients is 6 and the highest power of x is x cubed, so the LCM is 6x cubed.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 5/x + 5/x?|10/x^2|10/x|5/x|5/2x|1|Same denominator: 5/x + 5/x = 10/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 2) undefined?|2|4|3|1|0|The expression is undefined when the denominator is zero, that is x - 2 = 0, so x = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/3?|1/12|2/7|-1/12|7/12|3|1/4 + 1/3 = 3/12 + 4/12 = 7/12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 10)?|(x + 11)(x + 10)|x + 10|x + 11|(x + 11) squared|2|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x cubed - 125)/(x - 5).|x^2 + 5x + 25|x^2 + 5x - 25|x + 5|x^2 - 5x + 25|0|x cubed - 5 cubed = (x - 5)(x squared + 5x + 25), so cancelling (x - 5) leaves x squared + 5x + 25.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 2) and (x + 3)(x + 4)?|x + 3|x + 4|x + 2|(x + 3)(x + 2)|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 5?|47|45|46|44|1|LCM(9, 5) = 45.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 7?|3|2|0|1|3|HCF(18, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 11x + 24).|1/(x - 3)|1/(x + 3)|x + 3|1/(x + 8)|1|The denominator factors as (x + 8)(x + 3), so cancelling (x + 8) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/(x + 6) + 1/(x - 6) in simplest form?|2x/(x^2 + 36)|2/(x^2 - 36)|2x/(x^2 - 36)|1/(x^2 - 36)|2|Common denominator is x squared - 36; the sum is (x - 6 + x + 6)/(x squared - 36) = 2x/(x squared - 36).
+Class 9 Mathematics|Algebraic Manipulation|Division of rational expressions|What is (x + 4)/(x) divided by (x + 4)/(x - 4)?|(x + 4)/x|(x - 4)/x|(x - 4)/(x + 4)|x/(x - 4)|1|Divide by multiplying by the reciprocal: (x + 4)/x times (x - 4)/(x + 4) = (x - 4)/x.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 6x + 9?|x - 3|x + 3|x squared + 3|2x + 3|1|x squared + 6x + 9 = (x + 3) squared, so its square root is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 24)/8.|x + 24|x - 3|8x + 3|x + 3|3|(8x + 24)/8 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 5x squared and 4x cubed?|1x^3|20x^2|1x|1x^2|3|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 4/x + 4/x?|8/x|4/2x|4/x|8/x^2|0|Same denominator: 4/x + 4/x = 8/x.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 4) undefined?|6|4|3|5|1|The expression is undefined when the denominator is zero, that is x - 4 = 0, so x = 4.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/3?|1/27|-2/9|4/9|1/6|2|1/9 + 1/3 = 3/27 + 9/27 = 4/9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 7)?|(x + 10) squared|(x + 10)(x + 7)|x + 7|x + 10|3|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 6) and (x + 5)(x + 4)?|x + 6|x + 4|x + 5|(x + 5)(x + 6)|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 3) and (x + 2)?|x + 3|(x + 3)(x + 2)|x + 5|x + 2|1|The two factors are different, so their LCM is their product (x + 3)(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 7?|28|27|30|29|0|LCM(4, 7) = 28.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 9?|2|0|3|1|3|HCF(22, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 10x + 21).|1/(x + 3)|1/(x - 7)|x + 7|1/(x + 7)|3|The denominator factors as (x + 3)(x + 7), so cancelling (x + 3) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|Multiplication of rational expressions|What is (x + 4)/(x) times x/(x - 4)?|(x - 4)/(x + 4)|(x + 4)/x|(x + 4)/(x - 4)|x/(x - 4)|2|Cancel x: (x + 4)/(x - 4).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 5) squared?|x + 5|2x + 5|x - 5|(x + 5) squared|0|The square root of (x + 5) squared is x + 5 (for x + 5 positive).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 40)/8.|8x + 5|x - 5|x + 5|x + 40|2|(8x + 40)/8 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6x squared and 6x cubed?|6x^2|36x^2|6x^3|6x|0|HCF of the coefficients is 6 and the lowest power of x is x squared, so the HCF is 6x squared.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 6) undefined?|7|6|8|5|1|The expression is undefined when the denominator is zero, that is x - 6 = 0, so x = 6.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/5?|11/30|2/11|-1/30|1/30|0|1/6 + 1/5 = 5/30 + 6/30 = 11/30.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 7)?|x + 11|x + 7|(x + 11)(x + 7)|(x + 11) squared|0|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 7) undefined?|-6|-7|-5|-8|1|The denominator is zero when x + 7 = 0, so x = -7.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 3?|9|10|8|11|0|LCM(9, 3) = 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 15?|0|1|2|3|1|HCF(19, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 12x + 35).|1/(x + 5)|x + 5|1/(x + 7)|1/(x - 5)|0|The denominator factors as (x + 7)(x + 5), so cancelling (x + 7) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 2) squared?|(x + 2) squared|x + 2|x - 2|2x + 2|1|The square root of (x + 2) squared is x + 2 (for x + 2 positive).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 4x squared and 5x cubed?|20x^2|1x|1x^3|1x^2|3|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 3) undefined?|5|4|3|2|2|The expression is undefined when the denominator is zero, that is x - 3 = 0, so x = 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/2?|9/14|2/9|1/14|-5/14|0|1/7 + 1/2 = 2/14 + 7/14 = 9/14.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 12)?|(x + 3) squared|x + 3|(x + 3)(x + 12)|x + 12|1|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 2) undefined?|-3|-1|-2|0|2|The denominator is zero when x + 2 = 0, so x = -2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 5) and (x + 6)(x + 4)?|x + 5|x + 4|(x + 6)(x + 5)|x + 6|3|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 3) and (x + 6)?|x + 6|(x + 3)(x + 6)|x + 3|x + 9|1|The two factors are different, so their LCM is their product (x + 3)(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 5?|22|19|21|20|3|LCM(4, 5) = 20.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 27?|8|10|9|11|2|HCF(9, 27) = 9.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 11x + 28).|x + 4|1/(x + 7)|1/(x - 4)|1/(x + 4)|3|The denominator factors as (x + 7)(x + 4), so cancelling (x + 7) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/(x + 5) + 1/(x - 5) in simplest form?|2x/(x^2 + 25)|2/(x^2 - 25)|1/(x^2 - 25)|2x/(x^2 - 25)|3|Common denominator is x squared - 25; the sum is (x - 5 + x + 5)/(x squared - 25) = 2x/(x squared - 25).
+Class 9 Mathematics|Algebraic Manipulation|Subtraction of rational expressions|What is 1/x - 1/(x + 4)?|4/(x(x + 4))|1/x|4/x|1/(x(x + 4))|0|1/x - 1/(x + 4) = (x + 4 - x)/(x(x + 4)) = 4/(x(x + 4)).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 32)/8.|x + 32|x - 4|8x + 4|x + 4|3|(8x + 32)/8 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6x squared and 3x cubed?|3x^2|3x|3x^3|18x^2|0|HCF of the coefficients is 3 and the lowest power of x is x squared, so the HCF is 3x squared.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6x squared and 4x cubed?|24x^2|2x^3|12x^3|12x^2|2|LCM of the coefficients is 12 and the highest power of x is x cubed, so the LCM is 12x cubed.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 81)/(x + 9).|x + 9|x - 81|x + 81|x - 9|3|(x squared - 81)/(x + 9) = (x - 9)(x + 9)/(x + 9) = x - 9.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/6?|1/36|1/3|1/6|0|1|1/6 + 1/6 = 6/36 + 6/36 = 1/3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 3)?|x + 6|(x + 6) squared|x + 3|(x + 6)(x + 3)|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 4) undefined?|-2|-5|-3|-4|3|The denominator is zero when x + 4 = 0, so x = -4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x cubed - 64)/(x - 4).|x^2 + 4x - 16|x^2 + 4x + 16|x + 4|x^2 - 4x + 16|1|x cubed - 4 cubed = (x - 4)(x squared + 4x + 16), so cancelling (x - 4) leaves x squared + 4x + 16.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 4) and (x + 2)?|x + 6|(x + 4)(x + 2)|x + 4|x + 2|1|The two factors are different, so their LCM is their product (x + 4)(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 3?|21|22|20|23|0|LCM(7, 3) = 21.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 19?|0|1|2|3|1|HCF(11, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 64)/(x - 8).|x + 64|x - 64|x - 8|x + 8|3|(x squared - 64)/(x - 8) = (x - 8)(x + 8)/(x - 8) = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 6x + 8).|1/(x - 2)|1/(x + 2)|x + 2|1/(x + 4)|1|The denominator factors as (x + 4)(x + 2), so cancelling (x + 4) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 16)/4.|x - 4|4x + 4|x + 16|x + 4|3|(4x + 16)/4 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/6?|1/5|1/24|1/12|5/12|3|1/4 + 1/6 = 6/24 + 4/24 = 5/12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 3)?|x + 9|(x + 9) squared|x + 3|(x + 9)(x + 3)|0|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 5) and (x + 4)?|(x + 5)(x + 4)|x + 9|x + 5|x + 4|0|The two factors are different, so their LCM is their product (x + 5)(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 3?|4|3|2|5|1|LCM(3, 3) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 6?|1|3|0|2|0|HCF(19, 6) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 4)/(x - 2).|x - 4|x + 4|x - 2|x + 2|3|(x squared - 4)/(x - 2) = (x - 2)(x + 2)/(x - 2) = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 14x + 45).|1/(x + 5)|1/(x - 9)|x + 9|1/(x + 9)|3|The denominator factors as (x + 5)(x + 9), so cancelling (x + 5) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 18x + 81?|x - 9|x + 9|x squared + 9|2x + 9|1|x squared + 18x + 81 = (x + 9) squared, so its square root is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 14)/7.|7x + 2|x + 14|x + 2|x - 2|2|(7x + 14)/7 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 5x squared and 6x cubed?|1x^3|1x^2|1x|30x^2|1|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 6/x + 6/x?|12/x^2|12/x|6/2x|6/x|1|Same denominator: 6/x + 6/x = 12/x.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/3?|2/9|1/2|-1/6|1/18|1|1/6 + 1/3 = 3/18 + 6/18 = 1/2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 4) and (x + 2)(x + 3)?|x + 3|(x + 2)(x + 4)|x + 2|x + 4|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 2?|11|9|10|12|2|LCM(5, 2) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 16?|0|2|1|3|2|HCF(15, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 8x + 12).|1/(x - 2)|1/(x + 2)|1/(x + 6)|x + 2|1|The denominator factors as (x + 6)(x + 2), so cancelling (x + 6) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|Multiplication of rational expressions|What is (x + 5)/(x) times x/(x - 5)?|(x + 5)/x|(x + 5)/(x - 5)|x/(x - 5)|(x - 5)/(x + 5)|1|Cancel x: (x + 5)/(x - 5).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of (x + 6) squared?|(x + 6) squared|2x + 6|x + 6|x - 6|2|The square root of (x + 6) squared is x + 6 (for x + 6 positive).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 14)/2.|2x + 7|x + 14|x - 7|x + 7|3|(2x + 14)/2 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 9/x + 9/x?|18/x^2|9/2x|9/x|18/x|3|Same denominator: 9/x + 9/x = 18/x.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/5?|13/40|2/13|-3/40|1/40|0|1/8 + 1/5 = 5/40 + 8/40 = 13/40.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 15) undefined?|-15|-13|-16|-14|0|The denominator is zero when x + 15 = 0, so x = -15.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 8?|42|41|39|40|3|LCM(5, 8) = 40.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 23?|0|1|2|3|1|HCF(6, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 14x + 48).|x + 8|1/(x - 8)|1/(x + 8)|1/(x + 6)|2|The denominator factors as (x + 6)(x + 8), so cancelling (x + 6) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 12)/6.|x + 2|x + 12|x - 2|6x + 2|0|(6x + 12)/6 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/7?|2/11|1/28|3/28|11/28|3|1/4 + 1/7 = 7/28 + 4/28 = 11/28.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 11)?|(x + 9)(x + 11)|(x + 9) squared|x + 9|x + 11|2|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 12) undefined?|-13|-12|-10|-11|1|The denominator is zero when x + 12 = 0, so x = -12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 6) and (x + 3)(x + 5)?|x + 5|x + 6|(x + 3)(x + 6)|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 3?|24|23|26|25|0|LCM(8, 3) = 24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 13?|0|3|1|2|2|HCF(14, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 36)/6.|x + 36|x - 6|x + 6|6x + 6|2|(6x + 36)/6 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 4x squared and 4x cubed?|4x^2|16x^2|4x|4x^3|0|HCF of the coefficients is 4 and the lowest power of x is x squared, so the HCF is 4x squared.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4x squared and 2x cubed?|8x^2|2x^3|4x^3|4x^2|2|LCM of the coefficients is 4 and the highest power of x is x cubed, so the LCM is 4x cubed.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 3)?|(x + 10)(x + 3)|x + 10|x + 3|(x + 10) squared|1|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 6) and (x + 5)(x + 2)?|(x + 5)(x + 6)|x + 5|x + 6|x + 2|1|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 3?|7|6|8|5|1|LCM(6, 3) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 19?|1|3|0|2|0|HCF(22, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 45)/9.|x - 5|9x + 5|x + 45|x + 5|3|(9x + 45)/9 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 2x squared and 6x cubed?|2x^2|2x^3|12x^2|2x|0|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 121)/(x + 11).|x - 121|x - 11|x + 121|x + 11|1|(x squared - 121)/(x + 11) = (x - 11)(x + 11)/(x + 11) = x - 11.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/6?|1/42|13/42|2/13|-1/42|1|1/7 + 1/6 = 6/42 + 7/42 = 13/42.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 6)?|x + 3|x + 6|(x + 3) squared|(x + 3)(x + 6)|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 5?|6|5|4|7|1|LCM(5, 5) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 6?|2|1|4|3|0|HCF(16, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 15)/5.|x + 3|5x + 3|x + 15|x - 3|0|(5x + 15)/5 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is (x + 1)/(x - 8) undefined?|8|7|10|9|0|The expression is undefined when the denominator is zero, that is x - 8 = 0, so x = 8.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/4?|1/24|5/12|-1/12|1/5|1|1/6 + 1/4 = 4/24 + 6/24 = 5/12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 3) and (x + 2)(x + 4)?|x + 3|(x + 2)(x + 3)|x + 2|x + 4|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 4) and (x + 6)?|x + 6|(x + 4)(x + 6)|x + 4|x + 10|1|The two factors are different, so their LCM is their product (x + 4)(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 4?|20|22|19|21|0|LCM(5, 4) = 20.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 26?|1|4|2|3|2|HCF(24, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 6)/3.|3x + 2|x - 2|x + 6|x + 2|3|(3x + 6)/3 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/4?|2/9|1/20|9/20|-1/20|2|1/5 + 1/4 = 4/20 + 5/20 = 9/20.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 9)?|(x + 2)(x + 9)|x + 9|(x + 2) squared|x + 2|3|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 19?|1|2|3|0|0|HCF(18, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 4x + 4?|2x + 2|x squared + 2|x + 2|x - 2|2|x squared + 4x + 4 = (x + 2) squared, so its square root is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 72)/9.|x - 8|9x + 8|x + 72|x + 8|3|(9x + 72)/9 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 5x squared and 5x cubed?|5x^2|5x|5x^3|25x^2|0|HCF of the coefficients is 5 and the lowest power of x is x squared, so the HCF is 5x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/2?|1|1/2|1/4|0|0|1/2 + 1/2 = 2/4 + 2/4 = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 11)?|x + 11|(x + 3) squared|x + 3|(x + 3)(x + 11)|2|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 9) undefined?|-7|-9|-10|-8|1|The denominator is zero when x + 9 = 0, so x = -9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 6) and (x + 2)?|x + 2|(x + 6)(x + 2)|x + 8|x + 6|1|The two factors are different, so their LCM is their product (x + 6)(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 14?|4|2|3|1|1|HCF(12, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 72)/8.|x + 72|x + 9|x - 9|8x + 9|1|(8x + 72)/8 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2x squared and 4x cubed?|4x^3|8x^2|4x^2|2x^3|0|LCM of the coefficients is 4 and the highest power of x is x cubed, so the LCM is 4x cubed.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 11)?|x + 5|(x + 5)(x + 11)|(x + 5) squared|x + 11|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 4) and (x + 3)(x + 2)?|x + 3|(x + 3)(x + 4)|x + 4|x + 2|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 4) and (x + 3)?|x + 4|x + 3|(x + 4)(x + 3)|x + 7|2|The two factors are different, so their LCM is their product (x + 4)(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 20?|4|5|6|3|0|HCF(16, 20) = 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 9x + 20).|1/(x + 5)|1/(x + 4)|1/(x - 5)|x + 5|0|The denominator factors as (x + 4)(x + 5), so cancelling (x + 4) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/(x + 4) + 1/(x - 4) in simplest form?|2/(x^2 - 16)|2x/(x^2 - 16)|2x/(x^2 + 16)|1/(x^2 - 16)|1|Common denominator is x squared - 16; the sum is (x - 4 + x + 4)/(x squared - 16) = 2x/(x squared - 16).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 49)/7.|7x + 7|x + 7|x + 49|x - 7|1|(7x + 49)/7 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 8)?|(x + 11) squared|(x + 11)(x + 8)|x + 8|x + 11|3|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 3) undefined?|-2|-4|-1|-3|3|The denominator is zero when x + 3 = 0, so x = -3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 4) and (x + 5)?|x + 9|(x + 4)(x + 5)|x + 5|x + 4|1|The two factors are different, so their LCM is their product (x + 4)(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 24?|3|4|2|5|0|HCF(27, 24) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 24)/6.|x - 4|x + 4|x + 24|6x + 4|1|(6x + 24)/6 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 4x squared and 3x cubed?|1x|1x^3|12x^2|1x^2|3|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 9)?|(x + 6)(x + 9)|(x + 6) squared|x + 9|x + 6|3|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 27?|3|0|1|2|2|HCF(28, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 9x + 18).|1/(x + 6)|x + 3|1/(x + 3)|1/(x - 3)|2|The denominator factors as (x + 6)(x + 3), so cancelling (x + 6) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 32)/4.|x + 8|x - 8|4x + 8|x + 32|0|(4x + 32)/4 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 3x squared and 6x cubed?|3x^2|3x^3|3x|18x^2|0|HCF of the coefficients is 3 and the lowest power of x is x squared, so the HCF is 3x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/9?|1/36|5/36|2/13|13/36|3|1/4 + 1/9 = 9/36 + 4/36 = 13/36.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 12)?|(x + 8) squared|x + 12|x + 8|(x + 8)(x + 12)|2|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 3) and (x + 5)(x + 2)?|x + 5|x + 3|x + 2|(x + 5)(x + 3)|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 3) and (x + 5)?|x + 5|(x + 3)(x + 5)|x + 8|x + 3|1|The two factors are different, so their LCM is their product (x + 3)(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 6?|23|26|25|24|3|LCM(8, 6) = 24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 25?|0|3|2|1|3|HCF(29, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 10)/2.|x + 5|x + 10|2x + 5|x - 5|0|(2x + 10)/2 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/4?|1/28|11/28|2/11|-3/28|1|1/7 + 1/4 = 4/28 + 7/28 = 11/28.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 2)?|x + 2|x + 6|(x + 6)(x + 2)|(x + 6) squared|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 4) and (x + 5)(x + 2)?|x + 5|x + 2|(x + 5)(x + 4)|x + 4|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 2) and (x + 5)?|x + 7|x + 2|x + 5|(x + 2)(x + 5)|3|The two factors are different, so their LCM is their product (x + 2)(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 17?|2|0|3|1|3|HCF(7, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 3)?|x + 2|(x + 2) squared|(x + 2)(x + 3)|x + 3|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 6) and (x + 4)(x + 5)?|x + 4|(x + 4)(x + 6)|x + 5|x + 6|0|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 5) and (x + 2)?|x + 2|x + 5|x + 7|(x + 5)(x + 2)|3|The two factors are different, so their LCM is their product (x + 5)(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 8?|8|7|9|10|0|LCM(4, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 28?|3|2|1|0|2|HCF(9, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 2x squared and 2x cubed?|2x^3|4x^2|2x^2|2x|2|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 4)?|x + 4|(x + 2)(x + 4)|x + 2|(x + 2) squared|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 6) and (x + 3)(x + 2)?|(x + 3)(x + 6)|x + 3|x + 2|x + 6|1|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 21?|9|7|6|8|1|HCF(7, 21) = 7.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 16)/2.|2x + 8|x - 8|x + 16|x + 8|3|(2x + 16)/2 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 9)?|(x + 5)(x + 9)|(x + 5) squared|x + 5|x + 9|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 14) undefined?|-14|-15|-12|-13|0|The denominator is zero when x + 14 = 0, so x = -14.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 12?|3|2|0|1|3|HCF(11, 12) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 7x + 10).|1/(x + 2)|1/(x + 5)|1/(x - 2)|x + 2|0|The denominator factors as (x + 5)(x + 2), so cancelling (x + 5) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|Square root of algebraic expressions|What is the square root of x squared + 16x + 64?|x - 8|2x + 8|x + 8|x squared + 8|2|x squared + 16x + 64 = (x + 8) squared, so its square root is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 10)?|x + 10|x + 12|(x + 12)(x + 10)|(x + 12) squared|1|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 7?|15|14|13|16|1|LCM(2, 7) = 14.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 30)/5.|x - 6|x + 30|5x + 6|x + 6|3|(5x + 30)/5 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6x squared and 2x cubed?|12x^2|2x|2x^3|2x^2|3|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/7?|0|1/49|2/7|1/7|2|1/7 + 1/7 = 7/49 + 7/49 = 2/7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 10)?|(x + 4)(x + 10)|x + 10|(x + 4) squared|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 6?|7|8|6|5|2|LCM(6, 6) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 8?|0|3|2|1|3|HCF(9, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 17x + 72).|x + 9|1/(x - 9)|1/(x + 8)|1/(x + 9)|3|The denominator factors as (x + 8)(x + 9), so cancelling (x + 8) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 4x squared and 6x cubed?|2x|2x^3|24x^2|2x^2|3|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/8?|1/72|2/17|-1/72|17/72|3|1/9 + 1/8 = 8/72 + 9/72 = 17/72.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 2)?|(x + 3) squared|x + 2|(x + 3)(x + 2)|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 9?|20|17|19|18|3|LCM(6, 9) = 18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 14?|2|3|4|1|0|HCF(30, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 35)/7.|x + 35|x - 5|7x + 5|x + 5|3|(7x + 35)/7 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/6?|1/12|1/3|2/3|1/4|2|1/2 + 1/6 = 6/12 + 2/12 = 2/3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 9?|37|35|38|36|3|LCM(4, 9) = 36.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 18?|4|2|3|1|1|HCF(14, 18) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 15x + 54).|x + 9|1/(x + 6)|1/(x + 9)|1/(x - 9)|2|The denominator factors as (x + 6)(x + 9), so cancelling (x + 6) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 64)/8.|x + 64|x + 8|x - 8|8x + 8|1|(8x + 64)/8 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 3x squared and 5x cubed?|1x^3|1x|15x^2|1x^2|3|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 4)?|x + 4|x + 11|(x + 11)(x + 4)|(x + 11) squared|1|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 5) and (x + 6)(x + 3)?|x + 6|(x + 6)(x + 5)|x + 5|x + 3|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 18?|2|1|3|4|0|HCF(28, 18) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 11x + 30).|1/(x + 5)|1/(x - 6)|1/(x + 6)|x + 6|2|The denominator factors as (x + 5)(x + 6), so cancelling (x + 5) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x squared - 100)/(x + 10).|x - 100|x + 10|x - 10|x + 100|2|(x squared - 100)/(x + 10) = (x - 10)(x + 10)/(x + 10) = x - 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 7)?|(x + 9) squared|(x + 9)(x + 7)|x + 9|x + 7|2|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 22?|2|4|1|3|0|HCF(6, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 15x + 56).|1/(x - 7)|x + 7|1/(x + 8)|1/(x + 7)|3|The denominator factors as (x + 8)(x + 7), so cancelling (x + 8) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 24)/3.|x + 24|x + 8|x - 8|3x + 8|1|(3x + 24)/3 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 5) and (x + 4)(x + 6)?|(x + 4)(x + 5)|x + 5|x + 6|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 10?|2|1|4|3|0|HCF(22, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 8x + 15).|1/(x + 3)|1/(x - 5)|1/(x + 5)|x + 5|2|The denominator factors as (x + 3)(x + 5), so cancelling (x + 3) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 63)/9.|9x + 7|x + 7|x + 63|x - 7|1|(9x + 63)/9 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6x squared and 2x cubed?|6x^2|6x^3|2x^3|12x^2|1|LCM of the coefficients is 6 and the highest power of x is x cubed, so the LCM is 6x cubed.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/7?|12/35|1/35|2/35|1/6|0|1/5 + 1/7 = 7/35 + 5/35 = 12/35.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 8)?|(x + 12)(x + 8)|(x + 12) squared|x + 8|x + 12|3|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 11?|11|12|13|10|0|HCF(22, 11) = 11.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 13x + 40).|1/(x + 5)|x + 5|1/(x + 8)|1/(x - 5)|0|The denominator factors as (x + 8)(x + 5), so cancelling (x + 8) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 5)?|x + 5|(x + 3) squared|(x + 3)(x + 5)|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 4?|37|36|35|38|1|LCM(9, 4) = 36.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 19?|2|1|3|0|1|HCF(9, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 10x + 16).|1/(x + 2)|1/(x - 8)|x + 8|1/(x + 8)|3|The denominator factors as (x + 2)(x + 8), so cancelling (x + 2) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 36)/9.|x - 4|x + 36|9x + 4|x + 4|3|(9x + 36)/9 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 2x squared and 5x cubed?|10x^2|1x^2|1x^3|1x|1|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 12)?|x + 4|(x + 4) squared|(x + 4)(x + 12)|x + 12|0|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 16?|8|9|10|7|0|HCF(24, 16) = 8.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 7x + 10).|1/(x + 2)|x + 5|1/(x - 5)|1/(x + 5)|3|The denominator factors as (x + 2)(x + 5), so cancelling (x + 2) leaves 1/(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/2?|1/8|3/4|1/3|-1/4|1|1/4 + 1/2 = 2/8 + 4/8 = 3/4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 6) undefined?|-5|-4|-7|-6|3|The denominator is zero when x + 6 = 0, so x = -6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 4?|6|5|3|4|3|LCM(4, 4) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 13?|2|1|3|0|1|HCF(17, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 6)?|x + 9|(x + 9) squared|(x + 9)(x + 6)|x + 6|0|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 6?|13|11|14|12|3|LCM(4, 6) = 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 27?|2|1|0|3|1|HCF(26, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 28)/7.|x - 4|x + 4|x + 28|7x + 4|1|(7x + 28)/7 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/3?|1/9|1/3|0|2/3|3|1/3 + 1/3 = 3/9 + 3/9 = 2/3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 6)?|(x + 2)(x + 6)|x + 2|(x + 2) squared|x + 6|1|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 5?|16|14|17|15|3|LCM(3, 5) = 15.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 16?|18|16|17|15|1|HCF(16, 16) = 16.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 6x + 8).|1/(x + 4)|1/(x + 2)|x + 4|1/(x - 4)|0|The denominator factors as (x + 2)(x + 4), so cancelling (x + 2) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 30)/6.|6x + 5|x + 30|x + 5|x - 5|2|(6x + 30)/6 = x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/7?|15/56|-1/56|1/56|2/15|0|1/8 + 1/7 = 7/56 + 8/56 = 15/56.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 8)?|(x + 5) squared|(x + 5)(x + 8)|x + 5|x + 8|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 8?|23|24|25|26|1|LCM(6, 8) = 24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 12?|3|1|4|2|3|HCF(10, 12) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 27)/9.|x - 3|x + 3|x + 27|9x + 3|1|(9x + 27)/9 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/8?|13/40|2/13|3/40|1/40|0|1/5 + 1/8 = 8/40 + 5/40 = 13/40.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 2)?|x + 2|x + 11|(x + 11) squared|(x + 11)(x + 2)|1|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 11?|3|2|0|1|3|HCF(9, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 2)?|(x + 12)(x + 2)|x + 12|(x + 12) squared|x + 2|1|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 6) and (x + 4)?|x + 4|(x + 6)(x + 4)|x + 10|x + 6|1|The two factors are different, so their LCM is their product (x + 6)(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 3?|14|12|13|11|1|LCM(4, 3) = 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 18?|3|4|2|5|0|HCF(21, 18) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 81)/9.|x + 9|x + 81|9x + 9|x - 9|0|(9x + 81)/9 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 3x squared and 2x cubed?|1x|1x^3|6x^2|1x^2|3|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 11)?|(x + 10)(x + 11)|x + 10|(x + 10) squared|x + 11|1|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 3) and (x + 2)(x + 5)?|x + 2|(x + 2)(x + 3)|x + 5|x + 3|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 8?|24|23|26|25|0|LCM(3, 8) = 24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 24?|1|4|3|2|3|HCF(22, 24) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/3?|1/24|11/24|2/11|-5/24|1|1/8 + 1/3 = 3/24 + 8/24 = 11/24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 3) and (x + 5)(x + 6)?|x + 5|x + 6|x + 3|(x + 5)(x + 3)|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 10?|2|0|1|3|2|HCF(13, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 2x squared and 4x cubed?|2x^2|8x^2|2x|2x^3|0|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 15?|3|0|1|2|2|HCF(14, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 4)/2.|x + 2|2x + 2|x - 2|x + 4|0|(2x + 4)/2 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 3)?|(x + 11) squared|(x + 11)(x + 3)|x + 3|x + 11|3|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 9?|73|72|74|71|1|LCM(8, 9) = 72.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 27?|1|3|0|2|0|HCF(13, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 12x + 35).|1/(x - 7)|x + 7|1/(x + 7)|1/(x + 5)|2|The denominator factors as (x + 5)(x + 7), so cancelling (x + 5) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 18)/2.|x + 9|x + 18|2x + 9|x - 9|0|(2x + 18)/2 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/9?|1/63|1/8|2/63|16/63|3|1/7 + 1/9 = 9/63 + 7/63 = 16/63.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 7)?|(x + 12) squared|x + 12|x + 7|(x + 12)(x + 7)|1|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 21?|0|3|1|2|2|HCF(29, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 13x + 42).|1/(x + 6)|1/(x + 7)|x + 6|1/(x - 6)|0|The denominator factors as (x + 7)(x + 6), so cancelling (x + 7) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 12)/2.|x + 6|x + 12|2x + 6|x - 6|0|(2x + 12)/2 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 4?|14|12|13|11|1|LCM(6, 4) = 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 13?|1|2|3|0|0|HCF(18, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 10)?|(x + 7)(x + 10)|x + 7|x + 10|(x + 7) squared|1|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 2) and (x + 3)(x + 6)?|x + 3|x + 6|x + 2|(x + 3)(x + 2)|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 6?|5|4|2|3|3|HCF(15, 6) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 10x + 16).|1/(x - 2)|1/(x + 2)|1/(x + 8)|x + 2|1|The denominator factors as (x + 8)(x + 2), so cancelling (x + 8) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 9)?|(x + 12) squared|(x + 12)(x + 9)|x + 9|x + 12|3|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 8?|71|73|74|72|3|LCM(9, 8) = 72.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 26?|2|0|3|1|3|HCF(21, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/8?|1/24|1/48|1/7|7/24|3|1/6 + 1/8 = 8/48 + 6/48 = 7/24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 22?|3|4|2|1|2|HCF(10, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 45)/5.|x - 9|x + 45|x + 9|5x + 9|2|(5x + 45)/5 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 5?|10|12|11|9|0|LCM(2, 5) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 16?|3|1|4|2|3|HCF(26, 16) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 10)/5.|x + 2|x + 10|5x + 2|x - 2|0|(5x + 10)/5 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 4)?|x + 4|(x + 5) squared|x + 5|(x + 5)(x + 4)|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 8?|9|7|10|8|3|LCM(2, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 27?|4|2|5|3|3|HCF(21, 27) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 17x + 72).|1/(x - 8)|x + 8|1/(x + 9)|1/(x + 8)|3|The denominator factors as (x + 9)(x + 8), so cancelling (x + 9) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 12)/4.|4x + 3|x - 3|x + 3|x + 12|2|(4x + 12)/4 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/2?|-3/8|5/8|1/5|1/16|1|1/8 + 1/2 = 2/16 + 8/16 = 5/8.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 6) and (x + 3)?|x + 6|x + 3|x + 9|(x + 6)(x + 3)|3|The two factors are different, so their LCM is their product (x + 6)(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 7?|65|62|63|64|2|LCM(9, 7) = 63.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 22?|3|4|1|2|3|HCF(18, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 18)/6.|x + 3|x - 3|6x + 3|x + 18|0|(6x + 18)/6 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/2?|2/5|1/6|5/6|-1/6|2|1/3 + 1/2 = 2/6 + 3/6 = 5/6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 2)?|x + 2|(x + 7)(x + 2)|x + 7|(x + 7) squared|2|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 19?|2|1|3|0|1|HCF(12, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/7?|5/14|9/14|1/14|2/9|1|1/2 + 1/7 = 7/14 + 2/14 = 9/14.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 12)?|(x + 7)(x + 12)|x + 12|(x + 7) squared|x + 7|3|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 5) and (x + 2)(x + 3)?|x + 3|x + 5|x + 2|(x + 2)(x + 5)|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 30?|6|8|7|5|0|HCF(24, 30) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 3)?|(x + 8)(x + 3)|x + 3|(x + 8) squared|x + 8|3|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 23?|0|3|1|2|2|HCF(12, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 13x + 36).|1/(x + 9)|x + 4|1/(x + 4)|1/(x - 4)|2|The denominator factors as (x + 9)(x + 4), so cancelling (x + 9) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/3?|1/4|1/15|-2/15|8/15|3|1/5 + 1/3 = 3/15 + 5/15 = 8/15.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 11x + 18).|1/(x + 9)|1/(x - 9)|x + 9|1/(x + 2)|0|The denominator factors as (x + 2)(x + 9), so cancelling (x + 2) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 18)/9.|9x + 2|x + 2|x - 2|x + 18|1|(9x + 18)/9 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 2)?|x + 2|(x + 4)(x + 2)|x + 4|(x + 4) squared|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 13?|1|0|3|2|0|HCF(24, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 5)?|x + 5|(x + 2) squared|x + 2|(x + 2)(x + 5)|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 14?|0|1|3|2|1|HCF(17, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 5)?|(x + 6) squared|x + 6|x + 5|(x + 6)(x + 5)|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 3) and (x + 2)(x + 6)?|x + 2|(x + 2)(x + 3)|x + 6|x + 3|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 8?|1|3|4|2|3|HCF(10, 8) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 8)/2.|x + 8|x - 4|x + 4|2x + 4|2|(2x + 8)/2 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 10)?|(x + 8) squared|x + 10|x + 8|(x + 8)(x + 10)|2|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 5) and (x + 3)(x + 6)?|(x + 3)(x + 5)|x + 6|x + 3|x + 5|2|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 2?|8|6|5|7|1|LCM(3, 2) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 26?|1|2|0|3|0|HCF(23, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 5?|34|35|37|36|1|LCM(7, 5) = 35.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 28?|1|3|2|0|0|HCF(29, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 8x + 12).|1/(x + 6)|1/(x - 6)|x + 6|1/(x + 2)|0|The denominator factors as (x + 2)(x + 6), so cancelling (x + 2) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 5)?|(x + 4) squared|x + 4|x + 5|(x + 4)(x + 5)|1|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 6) and (x + 2)(x + 4)?|x + 2|x + 6|x + 4|(x + 2)(x + 6)|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 10x + 24).|1/(x + 4)|x + 6|1/(x - 6)|1/(x + 6)|3|The denominator factors as (x + 4)(x + 6), so cancelling (x + 4) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (9x + 54)/9.|x + 6|9x + 6|x + 54|x - 6|0|(9x + 54)/9 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 6) and (x + 5)?|(x + 6)(x + 5)|x + 11|x + 5|x + 6|0|The two factors are different, so their LCM is their product (x + 6)(x + 5).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 24?|7|9|8|10|2|HCF(8, 24) = 8.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 16x + 63).|1/(x + 7)|x + 7|1/(x - 7)|1/(x + 9)|0|The denominator factors as (x + 9)(x + 7), so cancelling (x + 9) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 11)?|(x + 4) squared|(x + 4)(x + 11)|x + 11|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 3) and (x + 4)?|x + 7|x + 4|x + 3|(x + 3)(x + 4)|3|The two factors are different, so their LCM is their product (x + 3)(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 24?|2|0|3|1|3|HCF(7, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 7x + 12).|x + 4|1/(x + 3)|1/(x + 4)|1/(x - 4)|2|The denominator factors as (x + 3)(x + 4), so cancelling (x + 3) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 48)/8.|x - 6|x + 6|8x + 6|x + 48|1|(8x + 48)/8 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/6 + 1/2?|2/3|1/12|1/4|-1/3|0|1/6 + 1/2 = 2/12 + 6/12 = 2/3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 11?|2|3|1|0|2|HCF(19, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 12)?|x + 10|(x + 10) squared|x + 12|(x + 10)(x + 12)|0|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 4) and (x + 5)(x + 6)?|x + 5|(x + 5)(x + 4)|x + 6|x + 4|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 12x + 27).|1/(x - 9)|1/(x + 9)|1/(x + 3)|x + 9|1|The denominator factors as (x + 3)(x + 9), so cancelling (x + 3) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 4x squared and 2x cubed?|2x|2x^3|8x^2|2x^2|3|HCF of the coefficients is 2 and the lowest power of x is x squared, so the HCF is 2x squared.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of (x + 5) and (x + 3)?|(x + 5)(x + 3)|x + 8|x + 5|x + 3|0|The two factors are different, so their LCM is their product (x + 5)(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 23?|2|1|0|3|1|HCF(16, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 12x + 27).|x + 3|1/(x - 3)|1/(x + 3)|1/(x + 9)|2|The denominator factors as (x + 9)(x + 3), so cancelling (x + 9) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 6) and (x + 5)(x + 3)?|x + 5|x + 6|(x + 5)(x + 6)|x + 3|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 18?|2|0|1|3|2|HCF(11, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 8)/4.|x + 2|x - 2|x + 8|4x + 2|0|(4x + 8)/4 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 9?|2|1|3|0|1|HCF(7, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 14x + 48).|1/(x - 6)|x + 6|1/(x + 8)|1/(x + 6)|3|The denominator factors as (x + 8)(x + 6), so cancelling (x + 8) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 5) and (x + 2)(x + 6)?|x + 2|(x + 2)(x + 5)|x + 6|x + 5|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 27?|4|3|2|5|1|HCF(24, 27) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 13x + 42).|1/(x - 7)|x + 7|1/(x + 6)|1/(x + 7)|3|The denominator factors as (x + 6)(x + 7), so cancelling (x + 6) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/6?|2/15|-1/18|5/18|1/54|2|1/9 + 1/6 = 6/54 + 9/54 = 5/18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 9)?|(x + 11)(x + 9)|x + 9|x + 11|(x + 11) squared|2|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 30?|15|17|16|14|0|HCF(15, 30) = 15.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 3x squared and 3x cubed?|9x^2|3x^3|3x|3x^2|3|HCF of the coefficients is 3 and the lowest power of x is x squared, so the HCF is 3x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 5) and (x + 2)(x + 4)?|x + 2|x + 5|(x + 2)(x + 5)|x + 4|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 11?|1|3|2|0|0|HCF(7, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 9)/3.|x + 9|x + 3|3x + 3|x - 3|1|(3x + 9)/3 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 15?|3|2|0|1|3|HCF(28, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 14?|3|4|2|1|2|HCF(16, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 63)/7.|x + 63|7x + 9|x - 9|x + 9|3|(7x + 63)/7 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 4)?|x + 10|(x + 10) squared|(x + 10)(x + 4)|x + 4|0|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 6) and (x + 4)(x + 2)?|x + 4|x + 6|x + 2|(x + 4)(x + 6)|0|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 9x + 20).|1/(x + 5)|x + 4|1/(x + 4)|1/(x - 4)|2|The denominator factors as (x + 5)(x + 4), so cancelling (x + 5) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 5)?|(x + 12)(x + 5)|x + 12|x + 5|(x + 12) squared|1|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 3) and (x + 4)(x + 6)?|x + 4|x + 3|(x + 4)(x + 3)|x + 6|0|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 7?|35|37|36|34|0|LCM(5, 7) = 35.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 15?|2|3|4|5|1|HCF(24, 15) = 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3x squared and 6x cubed?|6x^3|3x^3|6x^2|18x^2|0|LCM of the coefficients is 6 and the highest power of x is x cubed, so the LCM is 6x cubed.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 6)?|(x + 12)(x + 6)|(x + 12) squared|x + 6|x + 12|3|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 20?|0|2|3|1|3|HCF(17, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 9x + 18).|x + 6|1/(x + 6)|1/(x + 3)|1/(x - 6)|1|The denominator factors as (x + 3)(x + 6), so cancelling (x + 3) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 11)?|(x + 8) squared|x + 11|(x + 8)(x + 11)|x + 8|3|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 6) and (x + 3)(x + 4)?|x + 3|(x + 3)(x + 6)|x + 4|x + 6|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 7)?|(x + 6)(x + 7)|x + 7|x + 6|(x + 6) squared|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 4) and (x + 6)(x + 5)?|x + 5|(x + 6)(x + 4)|x + 6|x + 4|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 10?|3|1|2|0|1|HCF(19, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 14?|3|0|1|2|2|HCF(25, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 5)?|x + 5|x + 10|(x + 10)(x + 5)|(x + 10) squared|1|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 20?|1|3|2|0|0|HCF(19, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 8)?|(x + 2) squared|x + 2|x + 8|(x + 2)(x + 8)|1|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 8?|7|9|10|8|3|LCM(8, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 6?|5|7|8|6|3|HCF(6, 6) = 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 35)/5.|x - 7|x + 35|5x + 7|x + 7|3|(5x + 35)/5 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 2)?|(x + 9) squared|x + 2|(x + 9)(x + 2)|x + 9|3|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 4?|28|27|29|30|0|LCM(7, 4) = 28.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 20?|4|5|6|3|0|HCF(12, 20) = 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 12x + 32).|1/(x + 8)|x + 8|1/(x - 8)|1/(x + 4)|0|The denominator factors as (x + 4)(x + 8), so cancelling (x + 4) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6x squared and 3x cubed?|18x^2|6x^3|3x^3|6x^2|1|LCM of the coefficients is 6 and the highest power of x is x cubed, so the LCM is 6x cubed.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/8?|1/5|3/8|1/16|5/8|3|1/2 + 1/8 = 8/16 + 2/16 = 5/8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 3)?|(x + 12)(x + 3)|x + 3|x + 12|(x + 12) squared|2|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 3) and (x + 6)(x + 4)?|(x + 6)(x + 3)|x + 3|x + 6|x + 4|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 3?|17|15|14|16|1|LCM(5, 3) = 15.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 26?|26|28|25|27|0|HCF(26, 26) = 26.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/6?|1/48|7/24|1/7|-1/24|1|1/8 + 1/6 = 6/48 + 8/48 = 7/24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 26?|0|1|2|3|1|HCF(19, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/5?|2/15|1/4|1/15|8/15|3|1/3 + 1/5 = 5/15 + 3/15 = 8/15.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 4)?|(x + 8)(x + 4)|x + 4|(x + 8) squared|x + 8|3|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 2) and (x + 6)(x + 3)?|(x + 6)(x + 2)|x + 6|x + 3|x + 2|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 12?|4|3|5|6|0|HCF(8, 12) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 7)?|(x + 5) squared|(x + 5)(x + 7)|x + 7|x + 5|3|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 26?|0|2|3|1|3|HCF(7, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 15x + 54).|1/(x + 9)|1/(x - 6)|x + 6|1/(x + 6)|3|The denominator factors as (x + 9)(x + 6), so cancelling (x + 9) leaves 1/(x + 6).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 2) and (x + 6)(x + 4)?|(x + 6)(x + 2)|x + 2|x + 4|x + 6|3|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 28?|4|5|3|6|0|HCF(24, 28) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 10?|3|4|2|1|2|HCF(8, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 2x squared and 3x cubed?|1x^2|1x^3|1x|6x^2|0|HCF of the coefficients is 1 and the lowest power of x is x squared, so the HCF is 1x squared.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 7)?|(x + 8) squared|(x + 8)(x + 7)|x + 8|x + 7|2|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 4) and (x + 3)(x + 5)?|x + 4|x + 5|(x + 3)(x + 4)|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 6?|8|5|7|6|3|LCM(2, 6) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 23?|3|1|2|0|1|HCF(29, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 7?|55|56|57|58|1|LCM(8, 7) = 56.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 10?|11|10|12|9|1|HCF(20, 10) = 10.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 5)/(x squared + 8x + 15).|1/(x + 5)|1/(x - 3)|1/(x + 3)|x + 3|2|The denominator factors as (x + 5)(x + 3), so cancelling (x + 5) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/4?|1/32|3/8|-1/8|1/6|1|1/8 + 1/4 = 4/32 + 8/32 = 3/8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 11)?|x + 6|x + 11|(x + 6) squared|(x + 6)(x + 11)|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 2?|15|14|13|16|1|LCM(7, 2) = 14.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 16?|1|3|4|2|3|HCF(22, 16) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 48)/6.|6x + 8|x + 8|x + 48|x - 8|1|(6x + 48)/6 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 4 and 2?|3|6|5|4|3|LCM(4, 2) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 25?|0|2|1|3|2|HCF(16, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 11x + 28).|1/(x + 7)|1/(x + 4)|1/(x - 7)|x + 7|0|The denominator factors as (x + 4)(x + 7), so cancelling (x + 4) leaves 1/(x + 7).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 21?|3|4|2|5|0|HCF(6, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 21)/7.|x - 3|x + 3|7x + 3|x + 21|1|(7x + 21)/7 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 6)?|(x + 7)(x + 6)|x + 7|(x + 7) squared|x + 6|1|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 24?|5|3|4|2|1|HCF(15, 24) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 24?|11|13|12|14|2|HCF(12, 24) = 12.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 2)/(x squared + 5x + 6).|1/(x + 3)|x + 3|1/(x + 2)|1/(x - 3)|0|The denominator factors as (x + 2)(x + 3), so cancelling (x + 2) leaves 1/(x + 3).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 24)/4.|x - 6|4x + 6|x + 24|x + 6|3|(4x + 24)/4 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/8 + 1/8?|1/8|1/4|0|1/64|1|1/8 + 1/8 = 8/64 + 8/64 = 1/4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 4) and (x + 2)(x + 6)?|x + 4|x + 6|x + 2|(x + 2)(x + 4)|2|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 5?|42|40|39|41|1|LCM(8, 5) = 40.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 28?|0|1|3|2|1|HCF(25, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 4)/(x squared + 13x + 36).|1/(x + 4)|1/(x + 9)|1/(x - 9)|x + 9|1|The denominator factors as (x + 4)(x + 9), so cancelling (x + 4) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (7x + 42)/7.|7x + 6|x + 42|x - 6|x + 6|3|(7x + 42)/7 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 2?|7|8|5|6|3|LCM(6, 2) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 12?|2|1|3|0|1|HCF(23, 12) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 15x + 56).|1/(x - 8)|1/(x + 8)|1/(x + 7)|x + 8|1|The denominator factors as (x + 7)(x + 8), so cancelling (x + 7) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 20?|2|3|1|0|2|HCF(11, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 4?|14|13|11|12|3|LCM(3, 4) = 12.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 21)/3.|x + 21|x + 7|3x + 7|x - 7|1|(3x + 21)/3 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 2) and (x + 4)(x + 5)?|x + 2|(x + 4)(x + 2)|x + 4|x + 5|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 9x + 14).|x + 2|1/(x + 2)|1/(x - 2)|1/(x + 7)|1|The denominator factors as (x + 7)(x + 2), so cancelling (x + 7) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 9?|44|45|46|47|1|LCM(5, 9) = 45.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 17?|3|0|1|2|2|HCF(29, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/8?|1/6|1/32|1/8|3/8|3|1/4 + 1/8 = 8/32 + 4/32 = 3/8.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 6?|6|8|7|5|0|LCM(3, 6) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 25?|7|6|4|5|3|HCF(30, 25) = 5.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 20)/5.|x - 4|5x + 4|x + 4|x + 20|2|(5x + 20)/5 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 16?|2|3|1|0|2|HCF(25, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 56)/8.|x + 56|x - 7|x + 7|8x + 7|2|(8x + 56)/8 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 5 and 6?|29|31|30|32|2|LCM(5, 6) = 30.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 10?|3|0|1|2|2|HCF(27, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/2?|-7/18|2/11|1/18|11/18|3|1/9 + 1/2 = 2/18 + 9/18 = 11/18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 14?|2|1|4|3|0|HCF(24, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 9)/(x squared + 11x + 18).|1/(x + 2)|1/(x + 9)|1/(x - 2)|x + 2|0|The denominator factors as (x + 9)(x + 2), so cancelling (x + 9) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/7 + 1/5?|1/6|12/35|-2/35|1/35|1|1/7 + 1/5 = 5/35 + 7/35 = 12/35.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 20?|1|4|3|2|3|HCF(18, 20) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (8x + 16)/8.|8x + 2|x + 16|x - 2|x + 2|3|(8x + 16)/8 = x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 22?|2|0|1|3|2|HCF(7, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 19?|0|2|3|1|3|HCF(15, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 11?|3|1|2|0|1|HCF(14, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 24?|5|2|3|4|2|HCF(9, 24) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 3) and (x + 6)(x + 2)?|x + 2|(x + 6)(x + 3)|x + 6|x + 3|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 9?|9|10|8|11|0|LCM(9, 9) = 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 9?|2|0|3|1|3|HCF(26, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 11?|0|3|2|1|3|HCF(28, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 4) and (x + 3)(x + 6)?|x + 3|x + 6|(x + 3)(x + 4)|x + 4|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/7?|1/5|1/21|4/21|10/21|3|1/3 + 1/7 = 7/21 + 3/21 = 10/21.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 9?|2|5|4|3|3|HCF(15, 9) = 3.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 28)/4.|4x + 7|x - 7|x + 28|x + 7|3|(4x + 28)/4 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 2?|3|2|1|4|1|LCM(2, 2) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 9)?|x + 7|(x + 7)(x + 9)|(x + 7) squared|x + 9|0|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 19?|0|1|2|3|1|HCF(29, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/9?|1/18|7/18|2/11|11/18|3|1/2 + 1/9 = 9/18 + 2/18 = 11/18.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|For which value of x is 1/(x + 10) undefined?|-8|-10|-9|-11|1|The denominator is zero when x + 10 = 0, so x = -10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 2) and (x + 4)(x + 3)?|(x + 4)(x + 2)|x + 3|x + 2|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 2 and 4?|6|5|4|3|2|LCM(2, 4) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 28?|4|2|3|1|1|HCF(22, 28) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 2)?|x + 10|(x + 10) squared|x + 2|(x + 10)(x + 2)|0|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 27?|3|2|0|1|3|HCF(10, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 5) and (x + 3)(x + 4)?|x + 4|x + 3|(x + 3)(x + 5)|x + 5|1|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 6?|1|4|2|3|2|HCF(14, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/5?|1/25|0|1/5|2/5|3|1/5 + 1/5 = 5/25 + 5/25 = 2/5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 8)?|x + 8|(x + 4) squared|x + 4|(x + 4)(x + 8)|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 3) and (x + 4)(x + 2)?|x + 2|x + 3|x + 4|(x + 4)(x + 3)|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 2?|9|7|8|10|2|LCM(8, 2) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 11?|1|2|3|0|0|HCF(16, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 21?|3|1|0|2|1|HCF(10, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 8?|4|3|1|2|3|HCF(26, 8) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/9?|4/45|1/45|14/45|1/7|2|1/5 + 1/9 = 9/45 + 5/45 = 14/45.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 7)?|(x + 4)(x + 7)|x + 4|(x + 4) squared|x + 7|1|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 25?|1|3|0|2|0|HCF(11, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/7?|1/63|16/63|1/8|-2/63|1|1/9 + 1/7 = 7/63 + 9/63 = 16/63.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 29?|30|28|29|31|2|HCF(29, 29) = 29.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 4)?|x + 9|(x + 9) squared|(x + 9)(x + 4)|x + 4|0|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 5) and (x + 4)(x + 3)?|x + 5|(x + 4)(x + 5)|x + 4|x + 3|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 9 and 2?|20|18|19|17|1|LCM(9, 2) = 18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 14?|0|1|2|3|1|HCF(19, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 12)?|x + 6|(x + 6) squared|x + 12|(x + 6)(x + 12)|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 4) and (x + 2)(x + 5)?|(x + 2)(x + 4)|x + 5|x + 4|x + 2|3|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 11x + 24).|x + 8|1/(x + 8)|1/(x - 8)|1/(x + 3)|1|The denominator factors as (x + 3)(x + 8), so cancelling (x + 3) leaves 1/(x + 8).
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/9?|0|1/9|2/9|1/81|2|1/9 + 1/9 = 9/81 + 9/81 = 2/9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 11)?|x + 12|(x + 12) squared|(x + 12)(x + 11)|x + 11|0|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 3) and (x + 6)(x + 5)?|x + 5|(x + 6)(x + 3)|x + 6|x + 3|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 19?|2|3|1|0|2|HCF(20, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 3)/(x squared + 5x + 6).|1/(x + 3)|1/(x + 2)|x + 2|1/(x - 2)|1|The denominator factors as (x + 3)(x + 2), so cancelling (x + 3) leaves 1/(x + 2).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 13?|2|3|1|0|2|HCF(27, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 11)?|(x + 2) squared|(x + 2)(x + 11)|x + 11|x + 2|3|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 8?|3|0|2|1|3|HCF(11, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 22?|3|0|1|2|2|HCF(25, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 6)/(x squared + 10x + 24).|1/(x + 6)|1/(x - 4)|x + 4|1/(x + 4)|3|The denominator factors as (x + 6)(x + 4), so cancelling (x + 6) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 12)/3.|x - 4|x + 4|x + 12|3x + 4|1|(3x + 12)/3 = x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 9?|2|0|3|1|3|HCF(23, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 4) and (x + 6)(x + 3)?|x + 6|x + 4|(x + 6)(x + 4)|x + 3|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 26?|3|0|1|2|2|HCF(25, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/2 + 1/4?|1/4|3/4|1/8|1/3|1|1/2 + 1/4 = 4/8 + 2/8 = 3/4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 8 and 4?|7|9|10|8|3|LCM(8, 4) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 11?|3|2|0|1|3|HCF(10, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 29?|3|1|2|0|1|HCF(7, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (4x + 36)/4.|x + 36|x - 9|4x + 9|x + 9|3|(4x + 36)/4 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 2) and (x + 4)(x + 6)?|x + 2|x + 6|(x + 4)(x + 2)|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 7?|44|42|43|41|1|LCM(6, 7) = 42.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 11?|0|3|1|2|2|HCF(18, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 12) squared and (x + 12)(x + 4)?|(x + 12) squared|(x + 12)(x + 4)|x + 12|x + 4|2|The common factor is x + 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 2) and (x + 6)(x + 5)?|x + 2|x + 5|(x + 6)(x + 2)|x + 6|3|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 16?|1|2|0|3|0|HCF(11, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 9)?|x + 8|(x + 8) squared|(x + 8)(x + 9)|x + 9|0|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 21?|0|2|3|1|3|HCF(16, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 22?|2|4|1|3|0|HCF(12, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 3 and 9?|10|8|11|9|3|LCM(3, 9) = 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 22?|21|24|23|22|3|HCF(22, 22) = 22.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 29?|2|0|1|3|2|HCF(26, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 12?|3|2|4|5|0|HCF(21, 12) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 6) and (x + 2)(x + 5)?|x + 6|x + 5|(x + 2)(x + 6)|x + 2|3|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 9?|63|62|64|65|0|LCM(7, 9) = 63.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 13?|13|12|15|14|0|HCF(26, 13) = 13.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 7?|0|3|2|1|3|HCF(20, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 12)?|x + 12|x + 9|(x + 9)(x + 12)|(x + 9) squared|1|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 5)?|x + 5|x + 11|(x + 11)(x + 5)|(x + 11) squared|1|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 28?|6|3|4|5|2|HCF(8, 28) = 4.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 7)/(x squared + 16x + 63).|1/(x + 9)|1/(x - 9)|x + 9|1/(x + 7)|0|The denominator factors as (x + 7)(x + 9), so cancelling (x + 7) leaves 1/(x + 9).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 12?|3|4|1|2|3|HCF(26, 12) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 27?|28|29|26|27|3|HCF(27, 27) = 27.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 42)/6.|x + 42|6x + 7|x - 7|x + 7|3|(6x + 42)/6 = x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 6?|0|3|1|2|2|HCF(29, 6) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 14?|4|2|3|1|1|HCF(8, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/4?|1/36|-5/36|2/13|13/36|3|1/9 + 1/4 = 4/36 + 9/36 = 13/36.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 15?|14|15|16|17|1|HCF(15, 15) = 15.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 27?|4|5|2|3|3|HCF(12, 27) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 17?|3|1|0|2|1|HCF(28, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/5 + 1/2?|2/7|7/10|-3/10|1/10|1|1/5 + 1/2 = 2/10 + 5/10 = 7/10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 30?|2|3|1|0|2|HCF(11, 30) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/9 + 1/5?|1/45|1/7|-4/45|14/45|3|1/9 + 1/5 = 5/45 + 9/45 = 14/45.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 7)?|x + 2|(x + 2) squared|x + 7|(x + 2)(x + 7)|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 18?|3|0|1|2|2|HCF(17, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 25?|27|26|24|25|3|HCF(25, 25) = 25.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 12)?|x + 12|(x + 5) squared|(x + 5)(x + 12)|x + 5|3|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 18?|2|1|3|0|1|HCF(7, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 10)?|x + 10|(x + 5) squared|x + 5|(x + 5)(x + 10)|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 6)?|x + 11|x + 6|(x + 11)(x + 6)|(x + 11) squared|0|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 11?|1|3|2|0|0|HCF(8, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 18?|5|6|7|8|1|HCF(30, 18) = 6.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (3x + 18)/3.|3x + 6|x + 18|x - 6|x + 6|3|(3x + 18)/3 = x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 29?|3|1|2|0|1|HCF(18, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 6)?|(x + 4) squared|x + 6|x + 4|(x + 4)(x + 6)|2|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 25?|3|0|2|1|3|HCF(12, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 10)?|x + 3|x + 10|(x + 3)(x + 10)|(x + 3) squared|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 25?|3|0|2|1|3|HCF(6, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 22?|3|2|0|1|3|HCF(29, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 10?|1|4|3|2|3|HCF(16, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 6?|4|1|3|2|3|HCF(28, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 10?|4|1|2|3|2|HCF(26, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 8)?|x + 8|(x + 7) squared|(x + 7)(x + 8)|x + 7|3|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 4) and (x + 6)(x + 2)?|x + 2|(x + 6)(x + 4)|x + 6|x + 4|2|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 20?|7|4|6|5|3|HCF(25, 20) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 26?|3|1|0|2|1|HCF(27, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 12?|3|2|4|1|1|HCF(22, 12) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 8)?|x + 8|(x + 10)(x + 8)|(x + 10) squared|x + 10|3|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 12?|5|4|3|6|1|HCF(16, 12) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 12)?|x + 2|x + 12|(x + 2)(x + 12)|(x + 2) squared|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 5) and (x + 4)(x + 2)?|x + 4|(x + 4)(x + 5)|x + 5|x + 2|0|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 22?|2|0|3|1|3|HCF(27, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 20?|4|3|2|1|2|HCF(6, 20) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (x + 8)/(x squared + 12x + 32).|1/(x + 4)|x + 4|1/(x + 8)|1/(x - 4)|0|The denominator factors as (x + 8)(x + 4), so cancelling (x + 8) leaves 1/(x + 4).
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 30?|1|2|4|3|1|HCF(16, 30) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 23?|23|22|25|24|0|HCF(23, 23) = 23.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 17?|1|2|0|3|0|HCF(22, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 8)?|x + 6|(x + 6)(x + 8)|(x + 6) squared|x + 8|0|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 21?|4|2|5|3|3|HCF(30, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 5)?|(x + 9)(x + 5)|(x + 9) squared|x + 5|x + 9|3|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 17?|0|3|1|2|2|HCF(16, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 9?|1|0|3|2|0|HCF(25, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 24?|4|1|3|2|3|HCF(26, 24) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4) squared and (x + 4)(x + 3)?|(x + 4)(x + 3)|x + 3|(x + 4) squared|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 28?|1|2|3|4|1|HCF(30, 28) = 2.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 7 and 7?|7|8|9|6|0|LCM(7, 7) = 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 22?|1|3|2|4|2|HCF(30, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 27?|2|3|0|1|3|HCF(17, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 12?|2|4|3|5|2|HCF(9, 12) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 19?|1|0|3|2|0|HCF(13, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 17?|3|0|2|1|3|HCF(8, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 6?|0|3|1|2|2|HCF(23, 6) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 6)?|x + 6|(x + 5) squared|(x + 5)(x + 6)|x + 5|3|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 6?|3|2|4|5|0|HCF(9, 6) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 3) and (x + 4)(x + 5)?|x + 3|x + 5|(x + 4)(x + 3)|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 20?|2|3|4|1|0|HCF(22, 20) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 29?|1|2|3|0|0|HCF(11, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 7?|0|1|3|2|1|HCF(10, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 28?|5|3|4|6|2|HCF(12, 28) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 2) and (x + 3)(x + 5)?|x + 2|(x + 3)(x + 2)|x + 5|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 29?|1|3|0|2|0|HCF(19, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 7)?|x + 3|x + 7|(x + 3) squared|(x + 3)(x + 7)|0|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 27?|0|2|3|1|3|HCF(8, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 30?|29|32|30|31|2|HCF(30, 30) = 30.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 14?|15|13|14|16|2|HCF(14, 14) = 14.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 7?|2|3|1|0|2|HCF(9, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 28?|3|2|4|1|1|HCF(26, 28) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (2x + 6)/2.|x + 6|x + 3|2x + 3|x - 3|1|(2x + 6)/2 = x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 11) squared and (x + 11)(x + 12)?|(x + 11) squared|(x + 11)(x + 12)|x + 12|x + 11|3|The common factor is x + 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 23?|0|2|3|1|3|HCF(18, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2) squared and (x + 2)(x + 10)?|x + 2|(x + 2)(x + 10)|(x + 2) squared|x + 10|0|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 7?|2|3|0|1|3|HCF(19, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 25?|2|3|0|1|3|HCF(26, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 8?|4|1|3|2|3|HCF(18, 8) = 2.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/3 + 1/6?|1/2|1/6|1/18|2/9|0|1/3 + 1/6 = 6/18 + 3/18 = 1/2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 15?|2|1|3|0|1|HCF(26, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 8?|2|1|3|4|0|HCF(30, 8) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 26?|2|4|3|1|0|HCF(8, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 8?|9|7|10|8|3|HCF(24, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 27?|1|3|2|0|0|HCF(20, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 29?|3|0|1|2|2|HCF(9, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 21?|0|2|1|3|2|HCF(20, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 22?|11|12|10|13|0|HCF(11, 22) = 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 9?|3|2|0|1|3|HCF(29, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 18?|4|1|2|3|2|HCF(20, 18) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 17?|1|0|2|3|0|HCF(20, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 22?|3|1|0|2|1|HCF(21, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 27?|2|3|1|0|2|HCF(16, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 5)?|x + 5|x + 8|(x + 8) squared|(x + 8)(x + 5)|1|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 6)?|(x + 10) squared|(x + 10)(x + 6)|x + 10|x + 6|2|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 28?|0|2|3|1|3|HCF(15, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 10) squared and (x + 10)(x + 9)?|(x + 10) squared|x + 10|(x + 10)(x + 9)|x + 9|1|The common factor is x + 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 2)(x + 6) and (x + 2)(x + 3)?|(x + 2)(x + 6)|x + 3|x + 6|x + 2|3|The common factor is x + 2.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (6x + 54)/6.|x - 9|x + 54|x + 9|6x + 9|2|(6x + 54)/6 = x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 26?|1|2|3|4|1|HCF(14, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 5)?|(x + 7) squared|x + 5|(x + 7)(x + 5)|x + 7|3|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 23?|3|0|2|1|3|HCF(20, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 2)?|x + 2|(x + 8)(x + 2)|x + 8|(x + 8) squared|2|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 14?|0|3|1|2|2|HCF(15, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 3)?|(x + 7) squared|x + 3|x + 7|(x + 7)(x + 3)|2|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 27?|1|3|2|0|0|HCF(14, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 12?|3|6|5|4|3|HCF(20, 12) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 15?|3|2|0|1|3|HCF(29, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Simplification of rational expressions|Simplify (5x + 40)/5.|x - 8|x + 8|x + 40|5x + 8|1|(5x + 40)/5 = x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 22?|0|3|1|2|2|HCF(13, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 4) and (x + 5)(x + 3)?|(x + 5)(x + 4)|x + 4|x + 5|x + 3|2|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 25?|1|0|2|3|0|HCF(8, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 6?|2|1|3|4|0|HCF(10, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 11?|2|1|3|0|1|HCF(15, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 16?|6|3|4|5|2|HCF(28, 16) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 15?|3|4|2|5|0|HCF(12, 15) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 2) and (x + 5)(x + 4)?|x + 4|x + 5|(x + 5)(x + 2)|x + 2|1|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 17?|3|0|1|2|2|HCF(14, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 17?|3|1|0|2|1|HCF(12, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 29?|0|1|3|2|1|HCF(8, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 8)?|x + 8|(x + 3) squared|x + 3|(x + 3)(x + 8)|2|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 28?|1|2|0|3|0|HCF(13, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 24?|2|1|0|3|1|HCF(23, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 24?|0|3|1|2|2|HCF(11, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 13?|1|2|3|0|0|HCF(28, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5) squared and (x + 5)(x + 2)?|x + 5|(x + 5) squared|(x + 5)(x + 2)|x + 2|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 15?|3|2|4|5|0|HCF(21, 15) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 28?|4|3|5|6|0|HCF(20, 28) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 8) squared and (x + 8)(x + 6)?|(x + 8) squared|(x + 8)(x + 6)|x + 8|x + 6|2|The common factor is x + 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 30?|11|12|10|9|2|HCF(10, 30) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 23?|2|0|3|1|3|HCF(13, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3) squared and (x + 3)(x + 4)?|(x + 3) squared|(x + 3)(x + 4)|x + 3|x + 4|2|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 4)(x + 6) and (x + 4)(x + 3)?|x + 3|(x + 4)(x + 6)|x + 6|x + 4|3|The common factor is x + 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 25?|2|0|3|1|3|HCF(23, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 21?|3|2|5|4|0|HCF(24, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|LCM of polynomials|What is the LCM of 6 and 5?|32|31|30|29|2|LCM(6, 5) = 30.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 26?|2|3|0|1|3|HCF(17, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|Addition of rational expressions|What is 1/4 + 1/4?|1/16|1/2|1/4|0|1|1/4 + 1/4 = 4/16 + 4/16 = 1/2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 14?|4|2|3|1|1|HCF(18, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 11)?|x + 7|(x + 7)(x + 11)|(x + 7) squared|x + 11|0|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 7?|1|3|0|2|0|HCF(15, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 19?|2|1|0|3|1|HCF(8, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 29?|3|1|2|0|1|HCF(14, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 29?|2|1|3|0|1|HCF(24, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 22?|3|1|2|4|2|HCF(8, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 27?|5|4|3|2|2|HCF(30, 27) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 14?|1|2|3|4|1|HCF(26, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 9?|3|0|1|2|2|HCF(16, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 26?|1|0|2|3|0|HCF(11, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 15?|4|5|7|6|1|HCF(20, 15) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 23?|1|0|3|2|0|HCF(10, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 18?|6|5|7|8|0|HCF(6, 18) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 7?|2|0|3|1|3|HCF(12, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 18?|4|2|1|3|1|HCF(26, 18) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 10?|0|2|1|3|2|HCF(9, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 14?|2|0|3|1|3|HCF(11, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 9?|1|2|0|3|0|HCF(10, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 24?|8|5|7|6|3|HCF(30, 24) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 19?|3|2|0|1|3|HCF(25, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 26?|2|1|3|4|0|HCF(28, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 9?|2|3|1|0|2|HCF(11, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 26?|3|1|4|2|3|HCF(20, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 13?|0|1|2|3|1|HCF(16, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 29?|0|2|1|3|2|HCF(23, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 15?|4|2|3|5|2|HCF(9, 15) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 9?|1|3|0|2|0|HCF(8, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 8?|6|5|4|3|2|HCF(20, 8) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 24?|2|3|0|1|3|HCF(17, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 5)(x + 3) and (x + 5)(x + 4)?|x + 5|(x + 5)(x + 3)|x + 4|x + 3|0|The common factor is x + 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 28?|3|2|0|1|3|HCF(11, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 6?|0|3|1|2|2|HCF(11, 6) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 11?|0|2|3|1|3|HCF(17, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 8?|4|3|1|2|3|HCF(14, 8) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 25?|1|3|0|2|0|HCF(9, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 20?|6|5|4|7|1|HCF(15, 20) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 8?|8|10|9|7|0|HCF(8, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 7?|2|1|3|0|1|HCF(22, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 21?|5|4|2|3|3|HCF(12, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6) squared and (x + 6)(x + 10)?|x + 10|x + 6|(x + 6)(x + 10)|(x + 6) squared|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 14?|0|1|2|3|1|HCF(27, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 8?|0|1|2|3|1|HCF(21, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 30?|4|3|2|5|1|HCF(27, 30) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 7?|0|3|1|2|2|HCF(26, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 21?|3|5|2|4|0|HCF(27, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 23?|3|1|0|2|1|HCF(15, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 20?|3|1|2|0|1|HCF(23, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 15?|0|1|2|3|1|HCF(16, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 27?|2|4|3|5|2|HCF(6, 27) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 7?|1|2|3|0|0|HCF(24, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 9?|3|4|5|2|0|HCF(12, 9) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 29?|1|2|0|3|0|HCF(12, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 8?|2|1|3|0|1|HCF(25, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 27?|3|1|2|0|1|HCF(22, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 7?|0|2|3|1|3|HCF(13, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 24?|4|3|2|5|1|HCF(21, 24) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 30?|3|1|0|2|1|HCF(23, 30) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 6)(x + 5) and (x + 6)(x + 2)?|x + 5|x + 6|(x + 6)(x + 5)|x + 2|1|The common factor is x + 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 21?|22|20|23|21|3|HCF(21, 21) = 21.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 23?|0|1|2|3|1|HCF(14, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 18?|3|0|1|2|2|HCF(25, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 18?|3|2|0|1|3|HCF(13, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 20?|12|10|11|9|1|HCF(30, 20) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 11?|3|1|0|2|1|HCF(30, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 21?|3|0|2|1|3|HCF(26, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 12?|8|5|6|7|2|HCF(30, 12) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 7) squared and (x + 7)(x + 4)?|x + 4|(x + 7) squared|(x + 7)(x + 4)|x + 7|3|The common factor is x + 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 21?|3|2|0|1|3|HCF(13, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 17?|0|3|1|2|2|HCF(24, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 24?|9|7|10|8|3|HCF(16, 24) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 29?|0|2|3|1|3|HCF(30, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 9) squared and (x + 9)(x + 8)?|x + 8|(x + 9)(x + 8)|x + 9|(x + 9) squared|2|The common factor is x + 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 12?|2|1|0|3|1|HCF(19, 12) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 20?|0|1|3|2|1|HCF(7, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 22?|2|3|1|4|0|HCF(28, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 18?|3|1|2|4|2|HCF(16, 18) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 19?|3|0|2|1|3|HCF(6, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 28?|30|27|28|29|2|HCF(28, 28) = 28.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 6?|2|3|1|0|2|HCF(13, 6) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of (x + 3)(x + 5) and (x + 3)(x + 2)?|(x + 3)(x + 5)|x + 5|x + 2|x + 3|3|The common factor is x + 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 16?|3|4|6|5|1|HCF(20, 16) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 7?|2|1|3|0|1|HCF(23, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 30?|1|2|3|4|1|HCF(28, 30) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 6?|3|1|4|2|3|HCF(26, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 24?|26|24|23|25|1|HCF(24, 24) = 24.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 29?|2|3|1|0|2|HCF(20, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 14?|1|3|2|4|2|HCF(6, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 27?|3|0|1|2|2|HCF(23, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 16?|1|2|3|0|0|HCF(19, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 26?|3|4|1|2|3|HCF(12, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 29?|2|1|0|3|1|HCF(10, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 9?|1|2|3|0|0|HCF(13, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 23?|3|0|1|2|2|HCF(26, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 15?|6|4|7|5|3|HCF(10, 15) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 19?|0|2|1|3|2|HCF(21, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 16?|3|2|1|0|2|HCF(27, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 28?|3|0|1|2|2|HCF(27, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 17?|2|0|1|3|2|HCF(21, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 10?|0|3|2|1|3|HCF(29, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 28?|3|4|2|1|2|HCF(18, 28) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 22?|3|1|2|4|2|HCF(26, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 6?|3|4|2|1|2|HCF(22, 6) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 16?|0|2|3|1|3|HCF(17, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 15?|0|2|3|1|3|HCF(17, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 29?|2|0|3|1|3|HCF(17, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 29?|3|2|0|1|3|HCF(27, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 8?|1|2|3|0|0|HCF(23, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 21?|2|1|3|0|1|HCF(8, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 10?|0|3|1|2|2|HCF(21, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 26?|2|3|1|0|2|HCF(15, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 15?|0|2|3|1|3|HCF(23, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 9?|5|4|3|2|2|HCF(21, 9) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 26?|2|1|3|4|0|HCF(16, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 12?|2|1|0|3|1|HCF(13, 12) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 28?|0|3|1|2|2|HCF(19, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 25?|5|4|7|6|0|HCF(20, 25) = 5.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 17?|1|2|3|0|0|HCF(6, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 16?|4|3|1|2|3|HCF(10, 16) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 20?|4|6|5|3|0|HCF(24, 20) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 14?|1|2|3|0|0|HCF(9, 14) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 6?|3|4|5|2|0|HCF(27, 6) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 12?|13|14|12|11|2|HCF(24, 12) = 12.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 22?|1|0|3|2|0|HCF(17, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 22?|3|1|0|2|1|HCF(19, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 22?|3|1|2|4|2|HCF(16, 22) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 8?|3|1|2|0|1|HCF(13, 8) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 11?|3|0|1|2|2|HCF(29, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 10?|2|3|4|1|0|HCF(6, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 30?|4|1|2|3|2|HCF(8, 30) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 23?|0|2|1|3|2|HCF(9, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 18?|20|18|19|17|1|HCF(18, 18) = 18.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 26?|15|12|13|14|2|HCF(13, 26) = 13.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 10?|1|4|2|3|2|HCF(12, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 22?|3|1|0|2|1|HCF(9, 22) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 10?|1|4|2|3|2|HCF(18, 10) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 19?|2|3|1|0|2|HCF(10, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 16?|2|1|0|3|1|HCF(13, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 9?|10|8|9|11|2|HCF(27, 9) = 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 30?|2|4|1|3|0|HCF(14, 30) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 7?|0|1|3|2|1|HCF(17, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 9?|5|4|2|3|3|HCF(30, 9) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 10?|11|9|10|12|2|HCF(30, 10) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 17?|19|18|17|16|2|HCF(17, 17) = 17.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 10?|2|0|3|1|3|HCF(7, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 11?|13|12|10|11|3|HCF(11, 11) = 11.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 18?|3|0|2|1|3|HCF(29, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 10?|0|3|1|2|2|HCF(23, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 20?|2|1|0|3|1|HCF(9, 20) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 16?|2|3|1|4|0|HCF(30, 16) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 8?|9|7|8|10|2|HCF(16, 8) = 8.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 26?|2|3|1|4|0|HCF(18, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 25?|0|3|2|1|3|HCF(28, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 26?|2|1|3|4|0|HCF(6, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 13?|3|2|0|1|3|HCF(21, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 19?|1|2|3|0|0|HCF(7, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 20?|3|4|2|1|2|HCF(14, 20) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 13?|3|0|1|2|2|HCF(30, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 6?|8|5|6|7|2|HCF(30, 6) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 29?|3|0|2|1|3|HCF(25, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 15?|1|0|3|2|0|HCF(22, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 7?|2|1|0|3|1|HCF(30, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 10?|3|1|0|2|1|HCF(11, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 25?|3|2|1|0|2|HCF(14, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 15?|0|3|2|1|3|HCF(11, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 24 and 11?|2|3|0|1|3|HCF(24, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 19?|1|0|3|2|0|HCF(23, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 30 and 26?|4|2|3|1|1|HCF(30, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 21?|3|2|5|4|0|HCF(15, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 11?|1|0|2|3|0|HCF(13, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 21?|2|3|1|0|2|HCF(17, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 7?|8|6|9|7|3|HCF(7, 7) = 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 29?|2|3|0|1|3|HCF(22, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 24?|3|1|4|2|3|HCF(10, 24) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 25?|3|0|1|2|2|HCF(21, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 16?|3|5|4|6|2|HCF(12, 16) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 25 and 24?|3|2|1|0|2|HCF(25, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 20?|3|6|4|5|2|HCF(8, 20) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 19?|2|3|1|0|2|HCF(17, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 9?|0|2|3|1|3|HCF(20, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 10 and 10?|10|12|11|9|0|HCF(10, 10) = 10.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 27?|1|2|3|0|0|HCF(7, 27) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 15?|0|2|1|3|2|HCF(13, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 24?|6|8|7|5|0|HCF(6, 24) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 26?|3|2|0|1|3|HCF(29, 26) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 20?|6|4|3|5|1|HCF(28, 20) = 4.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 13?|0|3|2|1|3|HCF(29, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 11?|0|2|3|1|3|HCF(27, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 6 and 11?|1|0|3|2|0|HCF(6, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 9?|11|8|9|10|2|HCF(9, 9) = 9.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 19?|2|3|1|0|2|HCF(26, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 20 and 14?|4|2|3|1|1|HCF(20, 14) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 9?|0|1|2|3|1|HCF(19, 9) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 16?|2|0|3|1|3|HCF(9, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 25?|1|0|3|2|0|HCF(7, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 23?|2|3|0|1|3|HCF(19, 23) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 17?|0|3|1|2|2|HCF(23, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 13 and 25?|2|3|1|0|2|HCF(13, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 7 and 13?|0|2|1|3|2|HCF(7, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 27 and 17?|0|1|3|2|1|HCF(27, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 12?|7|5|6|8|2|HCF(18, 12) = 6.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 18?|3|0|1|2|2|HCF(19, 18) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 18?|4|2|3|5|2|HCF(15, 18) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 21 and 28?|6|8|9|7|3|HCF(21, 28) = 7.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 25?|2|0|3|1|3|HCF(19, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 17?|2|1|3|0|1|HCF(15, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 25?|0|2|3|1|3|HCF(22, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 26?|1|4|2|3|2|HCF(22, 26) = 2.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 22 and 21?|2|0|3|1|3|HCF(22, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 30?|1|0|3|2|0|HCF(17, 30) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 14 and 19?|0|3|1|2|2|HCF(14, 19) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 28?|0|3|1|2|2|HCF(23, 28) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 23 and 16?|0|2|1|3|2|HCF(23, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 16 and 29?|3|2|1|0|2|HCF(16, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 12 and 13?|3|1|0|2|1|HCF(12, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 19 and 17?|2|0|3|1|3|HCF(19, 17) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 17 and 10?|0|3|2|1|3|HCF(17, 10) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 25?|0|3|1|2|2|HCF(18, 25) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 9 and 21?|3|2|4|5|0|HCF(9, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 18 and 21?|5|4|3|2|2|HCF(18, 21) = 3.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 15?|1|0|2|3|0|HCF(8, 15) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 8 and 7?|0|1|3|2|1|HCF(8, 7) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 24?|3|2|1|0|2|HCF(29, 24) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 26 and 11?|1|0|2|3|0|HCF(26, 11) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 29?|3|0|1|2|2|HCF(15, 29) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 29 and 16?|3|2|0|1|3|HCF(29, 16) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 15 and 13?|2|1|0|3|1|HCF(15, 13) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 11 and 21?|0|1|2|3|1|HCF(11, 21) = 1.
+Class 9 Mathematics|Algebraic Manipulation|HCF of polynomials|What is the HCF of 28 and 12?|3|4|5|6|1|HCF(28, 12) = 4.

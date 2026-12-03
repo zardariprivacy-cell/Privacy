@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:6.|30:6|5:6|1:5|5:1|3|Divide both terms by 6: 30/6 = 5, so the ratio is 5:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:16.|2:16|4:2|8:4|2:4|3|Divide both terms by 4 to get 2:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:3 as a fraction?|7/10|10/3|3/7|7/3|3|The ratio a:b equals a/b = 7/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 6 and 7.|14|15|16|13|0|Fourth proportional x satisfies 3:6 = 7:x, so x = 6 x 7 / 3 = 14.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 5 and 80.|21|20|19|22|1|Mean proportional = sqrt(5 x 80) = sqrt(400) = 20.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 4, 10 and 8 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|5/4 = 10/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Componendo and dividendo|If a/b = c/d, then (a + b)/b equals what?|c/d|(c - d)/d|(c + d)/d|(a - b)/b|2|By componendo, (a + b)/b = (c + d)/d.
+Class 9 Mathematics|Ratio and Proportion|Continued proportion|Three numbers a, b, c are in continued proportion if what holds?|a/c = b/c|a + b = c|a/b = b/c|a/b = c/b|2|In continued proportion the middle term is the mean proportional: a/b = b/c.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 27 years old, how old is the elder?|18|20|19|17|0|Elder's age = 2 x 9 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:7. If the first scored 33 marks, what did the second score?|78|79|76|77|3|Second student's marks = 7 x 11 = 77.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:2?|6:2|8:2|2:6|6:8|2|The inverse ratio swaps the terms: 2:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 3:4?|9:16|3:4|9:12|27:64|3|The triplicate ratio cubes both terms: 3 cubed : 4 cubed = 27:64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 16:16?|4:4|8:8|16:16|4:16|0|The sub-duplicate ratio takes square roots: sqrt(16) : sqrt(16) = 4:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 14:2.|14:2|1:7|7:2|7:1|3|Divide both terms by 2: 14/2 = 7, so the ratio is 7:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:15.|8:15|40:3|3:8|8:3|3|Divide both terms by 5 to get 8:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:5 as a fraction?|5/8|8/5|13/5|8/13|1|The ratio a:b equals a/b = 8/5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 8 and 3.|5|8|7|6|3|Fourth proportional x satisfies 4:8 = 3:x, so x = 8 x 3 / 4 = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 3 and 48.|12|11|13|14|0|Mean proportional = sqrt(3 x 48) = sqrt(144) = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 2 and 2.|3|4|1|2|3|Mean proportional = sqrt(2 x 2) = sqrt(4) = 2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 2, 20 and 10 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|4/2 = 20/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:3 = x:4, what is x?|8|7|10|9|0|x = 6 x 4 / 3 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:2. If the younger is 14 years old, how old is the elder?|42|41|44|43|0|Elder's age = 6 x 7 = 42 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:2. If the first scored 30 marks, what did the second score?|14|13|11|12|3|Second student's marks = 2 x 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:6?|5:6|6:5|5:11|11:6|1|The inverse ratio swaps the terms: 6:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 6:5?|6:5|12:10|30:30|36:25|3|The duplicate ratio squares both terms: 6 squared : 5 squared = 36:25.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 25:4?|5:2|10:4|5:4|25:4|0|The sub-duplicate ratio takes square roots: sqrt(25) : sqrt(4) = 5:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:5.|1:2|2:5|2:1|10:5|2|Divide both terms by 5: 10/5 = 2, so the ratio is 2:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:45.|9:8|40:9|8:9|8:45|2|Divide both terms by 5 to get 8:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:3 as a fraction?|3/2|2/5|2/3|5/3|2|The ratio a:b equals a/b = 2/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 2 and 4.|7|10|9|8|3|Third proportional x satisfies 2:4 = 4:x, so x = 4 squared / 2 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 4 and 64.|17|15|16|18|2|Mean proportional = sqrt(4 x 64) = sqrt(256) = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 60 in the ratio 3:1. What is the first share?|45|46|44|47|0|First share = 3/(4) x 60 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 5, 10 and 10 in proportion?|Only if k = 1|No|Cannot tell|Yes|3|5/5 = 10/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 12 years old, how old is the elder?|30|29|32|31|0|Elder's age = 5 x 6 = 30 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:9. If the first scored 72 marks, what did the second score?|72|74|73|71|0|Second student's marks = 9 x 8 = 72.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:2?|9:2|11:2|2:9|9:11|2|The inverse ratio swaps the terms: 2:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 3:5?|15:15|9:25|6:10|3:5|1|The duplicate ratio squares both terms: 3 squared : 5 squared = 9:25.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 3:2?|3:2|9:4|9:6|27:8|3|The triplicate ratio cubes both terms: 3 cubed : 2 cubed = 27:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 16:25?|4:25|16:25|8:10|4:5|3|The sub-duplicate ratio takes square roots: sqrt(16) : sqrt(25) = 4:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 35:5.|7:1|35:5|1:7|7:5|0|Divide both terms by 5: 35/5 = 7, so the ratio is 7:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:40.|8:3|15:8|3:40|3:8|3|Divide both terms by 5 to get 3:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:4 as a fraction?|7/4|7/11|11/4|4/7|0|The ratio a:b equals a/b = 7/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 2 and 5.|6|5|4|7|1|Fourth proportional x satisfies 2:2 = 5:x, so x = 2 x 5 / 2 = 5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 2 and 18.|6|5|7|8|0|Mean proportional = sqrt(2 x 18) = sqrt(36) = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 5 and 5.|5|4|7|6|0|Mean proportional = sqrt(5 x 5) = sqrt(25) = 5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 5, 12 and 15 in proportion?|Cannot tell|No|Yes|Only if k = 1|2|4/5 = 12/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 24 years old, how old is the elder?|23|26|25|24|3|Elder's age = 6 x 4 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:3. If the first scored 135 marks, what did the second score?|46|44|47|45|3|Second student's marks = 3 x 15 = 45.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:5?|9:5|4:5|4:9|5:4|3|The inverse ratio swaps the terms: 5:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 2:3?|6:6|2:3|4:9|4:6|2|The duplicate ratio squares both terms: 2 squared : 3 squared = 4:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 4:3?|4:3|16:9|64:27|12:9|2|The triplicate ratio cubes both terms: 4 cubed : 3 cubed = 64:27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 25:9?|5:9|10:6|25:9|5:3|3|The sub-duplicate ratio takes square roots: sqrt(25) : sqrt(9) = 5:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 28:4.|28:4|7:1|7:4|1:7|1|Divide both terms by 4: 28/4 = 7, so the ratio is 7:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:24.|6:8|6:24|18:8|8:6|0|Divide both terms by 3 to get 6:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:8 as a fraction?|2/10|10/8|8/2|2/8|3|The ratio a:b equals a/b = 2/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 4 and 9.|7|8|6|5|2|Fourth proportional x satisfies 6:4 = 9:x, so x = 4 x 9 / 6 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 30 in the ratio 3:2. What is the first share?|20|17|19|18|3|First share = 3/(5) x 30 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 56 in the ratio 1:1. What is the second share?|30|28|29|27|1|Second share = 1/(2) x 56 = 28.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 3, 8 and 12 in proportion?|Only if k = 1|No|Cannot tell|Yes|3|2/3 = 8/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:5 = x:5, what is x?|2|1|3|4|0|x = 2 x 5 / 5 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:5. If the younger is 15 years old, how old is the elder?|17|14|15|16|2|Elder's age = 5 x 3 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:3. If the first scored 24 marks, what did the second score?|24|26|23|25|0|Second student's marks = 3 x 8 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:8?|3:11|11:8|8:3|3:8|2|The inverse ratio swaps the terms: 8:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 16:36?|4:36|8:12|16:36|4:6|3|The sub-duplicate ratio takes square roots: sqrt(16) : sqrt(36) = 4:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 72:6.|12:6|1:12|12:1|72:6|2|Divide both terms by 6: 72/6 = 12, so the ratio is 12:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:8.|5:4|5:8|4:5|10:4|0|Divide both terms by 2 to get 5:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:8 as a fraction?|7/8|8/7|15/8|7/15|0|The ratio a:b equals a/b = 7/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 3 and 6.|14|12|13|11|1|Third proportional x satisfies 3:6 = 6:x, so x = 6 squared / 3 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 6 and 54.|17|20|19|18|3|Mean proportional = sqrt(6 x 54) = sqrt(324) = 18.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 6, 25 and 30 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|5/6 = 25/30, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:3 = x:9, what is x?|24|26|25|23|0|x = 8 x 9 / 3 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:4. If the younger is 16 years old, how old is the elder?|15|16|18|17|1|Elder's age = 4 x 4 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 42 marks, what did the second score?|20|21|22|23|1|Second student's marks = 3 x 7 = 21.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:7?|9:16|16:7|7:9|9:7|2|The inverse ratio swaps the terms: 7:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 4:3?|8:6|12:12|4:3|16:9|3|The duplicate ratio squares both terms: 4 squared : 3 squared = 16:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:4.|2:1|8:4|2:4|1:2|0|Divide both terms by 4: 8/4 = 2, so the ratio is 2:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:18.|9:5|5:18|5:9|10:9|2|Divide both terms by 2 to get 5:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:3 as a fraction?|6/3|3/6|9/3|6/9|0|The ratio a:b equals a/b = 6/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 2 and 6.|4|2|3|5|2|Fourth proportional x satisfies 4:2 = 6:x, so x = 2 x 6 / 4 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 2 and 50.|11|12|9|10|3|Mean proportional = sqrt(2 x 50) = sqrt(100) = 10.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 4, 30 and 20 in proportion?|Yes|Only if k = 1|No|Cannot tell|0|6/4 = 30/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:9 = x:9, what is x?|6|7|8|9|1|x = 7 x 9 / 9 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:6. If the younger is 24 years old, how old is the elder?|22|19|20|21|2|Elder's age = 5 x 4 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:5. If the first scored 21 marks, what did the second score?|37|34|35|36|2|Second student's marks = 5 x 7 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:3?|10:3|3:7|7:3|7:10|1|The inverse ratio swaps the terms: 3:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 5:3?|15:15|5:3|10:6|25:9|3|The duplicate ratio squares both terms: 5 squared : 3 squared = 25:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 25:25?|5:5|5:25|25:25|10:10|0|The sub-duplicate ratio takes square roots: sqrt(25) : sqrt(25) = 5:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:4.|3:4|12:4|1:3|3:1|3|Divide both terms by 4: 12/4 = 3, so the ratio is 3:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 28:24.|28:6|7:6|7:24|6:7|1|Divide both terms by 4 to get 7:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:5 as a fraction?|5/9|14/5|9/5|9/14|2|The ratio a:b equals a/b = 9/5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 3 and 8.|8|7|10|9|0|Fourth proportional x satisfies 3:3 = 8:x, so x = 3 x 8 / 3 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 5 and 20.|9|12|11|10|3|Mean proportional = sqrt(5 x 20) = sqrt(100) = 10.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 6, 18 and 18 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|6/6 = 18/18, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 12 years old, how old is the elder?|13|14|11|12|3|Elder's age = 2 x 6 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:6. If the first scored 78 marks, what did the second score?|79|77|80|78|3|Second student's marks = 6 x 13 = 78.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:4.|16:4|4:4|1:4|4:1|3|Divide both terms by 4: 16/4 = 4, so the ratio is 4:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:32.|16:8|4:32|4:8|8:4|2|Divide both terms by 4 to get 4:8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 3 and 2.|2|5|4|3|3|Fourth proportional x satisfies 2:3 = 2:x, so x = 3 x 2 / 2 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 9 and 36.|17|20|19|18|3|Mean proportional = sqrt(9 x 36) = sqrt(324) = 18.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 4, 20 and 16 in proportion?|No|Cannot tell|Only if k = 1|Yes|3|5/4 = 20/16, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:8 = x:2, what is x?|1|2|3|4|1|x = 8 x 2 / 8 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 54 years old, how old is the elder?|36|37|38|35|0|Elder's age = 4 x 9 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:8. If the first scored 48 marks, what did the second score?|66|64|63|65|1|Second student's marks = 8 x 8 = 64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:2?|5:2|3:5|2:3|3:2|2|The inverse ratio swaps the terms: 2:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 6:2?|12:4|36:4|12:12|6:2|1|The duplicate ratio squares both terms: 6 squared : 2 squared = 36:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 36:4?|6:2|6:4|36:4|12:4|0|The sub-duplicate ratio takes square roots: sqrt(36) : sqrt(4) = 6:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 22:2.|11:1|1:11|11:2|22:2|0|Divide both terms by 2: 22/2 = 11, so the ratio is 11:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:10.|2:4|20:2|4:2|4:10|2|Divide both terms by 5 to get 4:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:4 as a fraction?|6/10|10/4|4/6|6/4|3|The ratio a:b equals a/b = 6/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 8, 4 and 2.|0|1|2|3|1|Fourth proportional x satisfies 8:4 = 2:x, so x = 4 x 2 / 8 = 1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 8 and 4.|1|4|2|3|2|Third proportional x satisfies 8:4 = 4:x, so x = 4 squared / 8 = 2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 6 and 150.|29|30|32|31|1|Mean proportional = sqrt(6 x 150) = sqrt(900) = 30.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 5, 20 and 20 in proportion?|Yes|Only if k = 1|No|Cannot tell|0|5/5 = 20/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 18 years old, how old is the elder?|19|17|18|20|2|Elder's age = 6 x 3 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:4. If the first scored 36 marks, what did the second score?|23|25|26|24|3|Second student's marks = 4 x 6 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:9?|8:17|8:9|9:8|17:9|2|The inverse ratio swaps the terms: 9:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 5:6?|10:12|25:36|5:6|30:30|1|The duplicate ratio squares both terms: 5 squared : 6 squared = 25:36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 27:3.|9:3|1:9|27:3|9:1|3|Divide both terms by 3: 27/3 = 9, so the ratio is 9:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:18.|7:18|6:7|7:6|21:6|2|Divide both terms by 3 to get 7:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:3 as a fraction?|9/3|9/12|12/3|3/9|0|The ratio a:b equals a/b = 9/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 6 and 6.|9|8|10|11|0|Fourth proportional x satisfies 4:6 = 6:x, so x = 6 x 6 / 4 = 9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 8 and 32.|17|18|15|16|3|Mean proportional = sqrt(8 x 32) = sqrt(256) = 16.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 6, 9 and 18 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|3/6 = 9/18, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 24 years old, how old is the elder?|26|25|24|23|2|Elder's age = 3 x 8 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:3. If the first scored 15 marks, what did the second score?|14|15|16|17|1|Second student's marks = 3 x 5 = 15.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 3:4?|6:8|3:4|12:12|9:16|3|The duplicate ratio squares both terms: 3 squared : 4 squared = 9:16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 9:16?|3:4|3:16|6:8|9:16|0|The sub-duplicate ratio takes square roots: sqrt(9) : sqrt(16) = 3:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:2.|6:2|6:1|1:6|12:2|1|Divide both terms by 2: 12/2 = 6, so the ratio is 6:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:12.|5:12|5:4|15:4|4:5|1|Divide both terms by 3 to get 5:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:6 as a fraction?|9/6|15/6|9/15|6/9|0|The ratio a:b equals a/b = 9/6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 5, 3 and 5.|5|4|2|3|3|Fourth proportional x satisfies 5:3 = 5:x, so x = 3 x 5 / 5 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 8 and 200.|40|39|41|42|0|Mean proportional = sqrt(8 x 200) = sqrt(1600) = 40.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 6, 8 and 12 in proportion?|Only if k = 1|Cannot tell|No|Yes|3|4/6 = 8/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:5. If the younger is 15 years old, how old is the elder?|8|7|6|5|2|Elder's age = 2 x 3 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:9. If the first scored 56 marks, what did the second score?|65|62|63|64|2|Second student's marks = 9 x 7 = 63.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 4:6?|16:36|8:12|4:6|24:24|0|The duplicate ratio squares both terms: 4 squared : 6 squared = 16:36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 4:2?|16:4|64:8|4:2|12:6|1|The triplicate ratio cubes both terms: 4 cubed : 2 cubed = 64:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 42:6.|7:1|1:7|7:6|42:6|0|Divide both terms by 6: 42/6 = 7, so the ratio is 7:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:7 as a fraction?|7/3|3/7|3/10|10/7|1|The ratio a:b equals a/b = 3/7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 2.|8|7|9|10|0|Fourth proportional x satisfies 2:8 = 2:x, so x = 8 x 2 / 2 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 6 and 6.|7|6|5|8|1|Mean proportional = sqrt(6 x 6) = sqrt(36) = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 3, 18 and 9 in proportion?|Cannot tell|Yes|No|Only if k = 1|1|6/3 = 18/9, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:8 = x:8, what is x?|4|5|2|3|3|x = 3 x 8 / 8 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 8 years old, how old is the elder?|9|7|8|10|2|Elder's age = 2 x 4 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:5. If the first scored 98 marks, what did the second score?|69|72|71|70|3|Second student's marks = 5 x 14 = 70.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:4?|7:4|3:4|3:7|4:3|3|The inverse ratio swaps the terms: 4:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 2:4?|2:4|8:8|4:16|4:8|2|The duplicate ratio squares both terms: 2 squared : 4 squared = 4:16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 2:2?|4:4|8:8|6:6|2:2|1|The triplicate ratio cubes both terms: 2 cubed : 2 cubed = 8:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 9:3.|3:1|9:3|3:3|1:3|0|Divide both terms by 3: 9/3 = 3, so the ratio is 3:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:25.|5:4|4:5|4:25|20:5|1|Divide both terms by 5 to get 4:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 5 and 125.|26|24|27|25|3|Mean proportional = sqrt(5 x 125) = sqrt(625) = 25.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 3 and 3.|4|2|3|5|2|Mean proportional = sqrt(3 x 3) = sqrt(9) = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 4, 9 and 12 in proportion?|Yes|Only if k = 1|Cannot tell|No|0|3/4 = 9/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:4. If the younger is 8 years old, how old is the elder?|7|10|8|9|2|Elder's age = 4 x 2 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:6. If the first scored 72 marks, what did the second score?|47|49|48|50|2|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:4?|9:13|4:9|13:4|9:4|1|The inverse ratio swaps the terms: 4:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 36:16?|6:16|6:4|36:16|12:8|1|The sub-duplicate ratio takes square roots: sqrt(36) : sqrt(16) = 6:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 50:5.|1:10|10:5|50:5|10:1|3|Divide both terms by 5: 50/5 = 10, so the ratio is 10:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:25.|10:5|2:5|2:25|5:2|1|Divide both terms by 5 to get 2:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:7 as a fraction?|2/9|7/2|2/7|9/7|2|The ratio a:b equals a/b = 2/7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 80 in the ratio 5:3. What is the first share?|49|50|51|52|1|First share = 5/(8) x 80 = 50.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 2, 6 and 4 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|3/2 = 6/4, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:4 = x:8, what is x?|16|17|18|15|0|x = 8 x 8 / 4 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 9 years old, how old is the elder?|17|14|15|16|2|Elder's age = 5 x 3 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:4. If the first scored 33 marks, what did the second score?|46|45|43|44|3|Second student's marks = 4 x 11 = 44.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:6?|10:6|4:6|6:4|4:10|2|The inverse ratio swaps the terms: 6:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 3:2?|3:2|6:4|9:4|6:6|2|The duplicate ratio squares both terms: 3 squared : 2 squared = 9:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 35:15.|7:3|35:3|7:15|3:7|0|Divide both terms by 5 to get 7:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:4 as a fraction?|8/12|12/4|4/8|8/4|3|The ratio a:b equals a/b = 8/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 8 and 8.|10|9|7|8|3|Third proportional x satisfies 8:8 = 8:x, so x = 8 squared / 8 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 5, 4 and 10 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|2/5 = 4/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 40 years old, how old is the elder?|47|48|49|50|1|Elder's age = 6 x 8 = 48 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 54 marks, what did the second score?|28|27|26|29|1|Second student's marks = 3 x 9 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 4:2?|4:2|16:4|8:8|8:4|1|The duplicate ratio squares both terms: 4 squared : 2 squared = 16:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 25:36?|25:36|10:12|5:6|5:36|2|The sub-duplicate ratio takes square roots: sqrt(25) : sqrt(36) = 5:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 36:3.|1:12|12:1|12:3|36:3|1|Divide both terms by 3: 36/3 = 12, so the ratio is 12:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:32.|8:8|8:2|2:32|2:8|3|Divide both terms by 4 to get 2:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:4 as a fraction?|3/4|3/7|4/3|7/4|0|The ratio a:b equals a/b = 3/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 3 and 3.|3|5|4|2|0|Third proportional x satisfies 3:3 = 3:x, so x = 3 squared / 3 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 9 and 225.|47|45|46|44|1|Mean proportional = sqrt(9 x 225) = sqrt(2025) = 45.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 80 in the ratio 3:2. What is the second share?|31|33|32|34|2|Second share = 2/(5) x 80 = 32.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 3, 20 and 12 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|5/3 = 20/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:2 = x:8, what is x?|20|19|21|22|0|x = 5 x 8 / 2 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:2. If the younger is 8 years old, how old is the elder?|25|23|26|24|3|Elder's age = 6 x 4 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:3. If the first scored 81 marks, what did the second score?|29|28|27|26|2|Second student's marks = 3 x 9 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:4?|6:4|6:10|10:4|4:6|3|The inverse ratio swaps the terms: 4:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 5:4?|5:4|25:16|20:20|10:8|1|The duplicate ratio squares both terms: 5 squared : 4 squared = 25:16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 4:4?|4:4|12:12|16:16|64:64|3|The triplicate ratio cubes both terms: 4 cubed : 4 cubed = 64:64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 36:25?|6:25|6:5|36:25|12:10|1|The sub-duplicate ratio takes square roots: sqrt(36) : sqrt(25) = 6:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:4.|6:4|24:4|1:6|6:1|3|Divide both terms by 4: 24/4 = 6, so the ratio is 6:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 7 and 175.|35|37|34|36|0|Mean proportional = sqrt(7 x 175) = sqrt(1225) = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 60 in the ratio 1:3. What is the second share?|46|47|44|45|3|Second share = 3/(4) x 60 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 2, 9 and 6 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|3/2 = 9/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:4 = x:2, what is x?|4|1|2|3|2|x = 4 x 2 / 4 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:3. If the first scored 54 marks, what did the second score?|19|20|18|17|2|Second student's marks = 3 x 6 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:5?|9:14|5:9|14:5|9:5|1|The inverse ratio swaps the terms: 5:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 4:9?|2:3|4:6|2:9|4:9|0|The sub-duplicate ratio takes square roots: sqrt(4) : sqrt(9) = 2:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 36:6.|6:1|6:6|1:6|36:6|0|Divide both terms by 6: 36/6 = 6, so the ratio is 6:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:15.|8:5|5:8|8:15|24:5|0|Divide both terms by 3 to get 8:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:3 as a fraction?|5/3|3/5|8/3|5/8|0|The ratio a:b equals a/b = 5/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 3 and 75.|14|16|15|17|2|Mean proportional = sqrt(3 x 75) = sqrt(225) = 15.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 4, 18 and 12 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|6/4 = 18/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 15 years old, how old is the elder?|9|8|11|10|0|Elder's age = 3 x 3 = 9 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:2. If the first scored 90 marks, what did the second score?|21|20|19|22|1|Second student's marks = 2 x 10 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:5?|13:5|8:13|8:5|5:8|3|The inverse ratio swaps the terms: 5:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 2:3?|2:3|6:9|8:27|4:9|2|The triplicate ratio cubes both terms: 2 cubed : 3 cubed = 8:27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:15.|25:3|5:15|5:3|3:5|2|Divide both terms by 5 to get 5:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:5 as a fraction?|5/2|2/5|7/5|2/7|1|The ratio a:b equals a/b = 2/5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 5 and 6.|4|7|5|6|2|Fourth proportional x satisfies 6:5 = 6:x, so x = 5 x 6 / 6 = 5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 2 and 8.|31|34|33|32|3|Third proportional x satisfies 2:8 = 8:x, so x = 8 squared / 2 = 32.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:6. If the first scored 27 marks, what did the second score?|54|55|56|53|0|Second student's marks = 6 x 9 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 9:36?|6:12|9:36|3:36|3:6|3|The sub-duplicate ratio takes square roots: sqrt(9) : sqrt(36) = 3:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:20.|4:3|15:4|3:20|3:4|3|Divide both terms by 5 to get 3:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:8 as a fraction?|5/13|8/5|5/8|13/8|2|The ratio a:b equals a/b = 5/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 2 and 8.|4|6|3|5|0|Mean proportional = sqrt(2 x 8) = sqrt(16) = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 4, 12 and 16 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|3/4 = 12/16, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:2 = x:5, what is x?|4|5|7|6|1|x = 2 x 5 / 2 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 21 years old, how old is the elder?|41|44|42|43|2|Elder's age = 6 x 7 = 42 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:8. If the first scored 30 marks, what did the second score?|122|119|121|120|3|Second student's marks = 8 x 15 = 120.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:2?|4:2|4:6|2:4|6:2|2|The inverse ratio swaps the terms: 2:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 6:4?|36:16|6:4|12:8|24:24|0|The duplicate ratio squares both terms: 6 squared : 4 squared = 36:16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 4:36?|2:36|4:12|4:36|2:6|3|The sub-duplicate ratio takes square roots: sqrt(4) : sqrt(36) = 2:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:9 as a fraction?|11/9|2/9|2/11|9/2|1|The ratio a:b equals a/b = 2/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 3, 4 and 6 in proportion?|Yes|Only if k = 1|Cannot tell|No|0|2/3 = 4/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 35 years old, how old is the elder?|22|23|20|21|3|Elder's age = 3 x 7 = 21 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:2. If the first scored 21 marks, what did the second score?|16|15|13|14|3|Second student's marks = 2 x 7 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 33:3.|1:11|11:3|33:3|11:1|3|Divide both terms by 3: 33/3 = 11, so the ratio is 11:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:21.|8:21|24:7|8:7|7:8|2|Divide both terms by 3 to get 8:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:9 as a fraction?|5/9|9/5|5/14|14/9|0|The ratio a:b equals a/b = 5/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 4 and 36.|12|11|14|13|0|Mean proportional = sqrt(4 x 36) = sqrt(144) = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 3, 15 and 15 in proportion?|Cannot tell|Only if k = 1|Yes|No|2|3/3 = 15/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 27 years old, how old is the elder?|53|55|56|54|3|Elder's age = 6 x 9 = 54 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:5. If the first scored 20 marks, what did the second score?|49|52|50|51|2|Second student's marks = 5 x 10 = 50.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:9?|6:15|15:9|6:9|9:6|3|The inverse ratio swaps the terms: 9:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 6:3?|6:3|36:9|12:6|18:18|1|The duplicate ratio squares both terms: 6 squared : 3 squared = 36:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 16:4?|4:4|4:2|8:4|16:4|1|The sub-duplicate ratio takes square roots: sqrt(16) : sqrt(4) = 4:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:6.|4:1|24:6|4:6|1:4|0|Divide both terms by 6: 24/6 = 4, so the ratio is 4:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:14.|7:8|8:14|8:7|16:7|2|Divide both terms by 2 to get 8:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:8 as a fraction?|12/8|4/8|8/4|4/12|1|The ratio a:b equals a/b = 4/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 7 and 3.|3|4|5|2|0|Fourth proportional x satisfies 7:7 = 3:x, so x = 7 x 3 / 7 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 6 and 6.|8|5|7|6|3|Third proportional x satisfies 6:6 = 6:x, so x = 6 squared / 6 = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 3, 16 and 12 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|4/3 = 16/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:2 = x:2, what is x?|3|4|1|2|3|x = 2 x 2 / 2 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 30 years old, how old is the elder?|19|17|20|18|3|Elder's age = 3 x 6 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:4. If the first scored 49 marks, what did the second score?|29|30|27|28|3|Second student's marks = 4 x 7 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:6?|8:6|2:6|2:8|6:2|3|The inverse ratio swaps the terms: 6:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:4.|1:5|20:4|5:4|5:1|3|Divide both terms by 4: 20/4 = 5, so the ratio is 5:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:9 as a fraction?|17/9|8/9|9/8|8/17|1|The ratio a:b equals a/b = 8/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 6, 30 and 30 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|6/6 = 30/30, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:7 = x:9, what is x?|11|10|9|8|2|x = 7 x 9 / 7 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 40 years old, how old is the elder?|25|23|24|26|2|Elder's age = 3 x 8 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:6. If the first scored 49 marks, what did the second score?|43|44|42|41|2|Second student's marks = 6 x 7 = 42.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:8?|5:13|5:8|13:8|8:5|3|The inverse ratio swaps the terms: 8:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:5.|3:1|1:3|3:5|15:5|0|Divide both terms by 5: 15/5 = 3, so the ratio is 3:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:25.|30:5|5:6|6:25|6:5|3|Divide both terms by 5 to get 6:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:6 as a fraction?|6/7|13/6|7/13|7/6|3|The ratio a:b equals a/b = 7/6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:5. If the younger is 20 years old, how old is the elder?|10|9|7|8|3|Elder's age = 2 x 4 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:7. If the first scored 55 marks, what did the second score?|79|78|77|76|2|Second student's marks = 7 x 11 = 77.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:4?|5:4|4:5|5:9|9:4|1|The inverse ratio swaps the terms: 4:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:3.|18:3|6:1|6:3|1:6|1|Divide both terms by 3: 18/3 = 6, so the ratio is 6:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:30.|5:6|25:6|6:5|5:30|0|Divide both terms by 5 to get 5:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:6. If the younger is 54 years old, how old is the elder?|29|26|27|28|2|Elder's age = 3 x 9 = 27 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:4. If the first scored 60 marks, what did the second score?|48|50|47|49|0|Second student's marks = 4 x 12 = 48.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 3 and 27.|10|9|8|11|1|Mean proportional = sqrt(3 x 27) = sqrt(81) = 9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 3, 10 and 6 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|5/3 = 10/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:2 = x:9, what is x?|38|37|35|36|3|x = 8 x 9 / 2 = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 6 years old, how old is the elder?|13|11|12|14|2|Elder's age = 6 x 2 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:3?|5:3|2:5|2:3|3:2|3|The inverse ratio swaps the terms: 3:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the triplicate ratio of 2:4?|2:4|6:12|8:64|4:16|2|The triplicate ratio cubes both terms: 2 cubed : 4 cubed = 8:64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 14:6.|7:3|14:3|7:6|3:7|0|Divide both terms by 2 to get 7:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:5 as a fraction?|11/5|5/6|6/11|6/5|3|The ratio a:b equals a/b = 6/5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 88 in the ratio 5:3. What is the first share?|55|57|56|54|0|First share = 5/(8) x 88 = 55.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 81 in the ratio 4:5. What is the second share?|45|47|44|46|0|Second share = 5/(9) x 81 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 2, 4 and 4 in proportion?|Only if k = 1|Yes|Cannot tell|No|1|2/2 = 4/4, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:5. If the younger is 30 years old, how old is the elder?|31|30|32|29|1|Elder's age = 5 x 6 = 30 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:5. If the first scored 20 marks, what did the second score?|26|27|25|24|2|Second student's marks = 5 x 5 = 25.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:7?|11:7|7:4|4:7|4:11|1|The inverse ratio swaps the terms: 7:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:21.|2:21|2:7|7:2|6:7|1|Divide both terms by 3 to get 2:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 3 and 3.|2|3|4|5|1|Fourth proportional x satisfies 3:3 = 3:x, so x = 3 x 3 / 3 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 2, 15 and 6 in proportion?|Yes|Only if k = 1|Cannot tell|No|0|5/2 = 15/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:3 = x:7, what is x?|9|7|6|8|1|x = 3 x 7 / 3 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 6 years old, how old is the elder?|11|10|9|12|1|Elder's age = 5 x 2 = 10 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:2. If the first scored 36 marks, what did the second score?|25|26|23|24|3|Second student's marks = 2 x 12 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:8?|8:6|14:8|6:14|6:8|0|The inverse ratio swaps the terms: 8:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 25:16?|25:16|5:16|10:8|5:4|3|The sub-duplicate ratio takes square roots: sqrt(25) : sqrt(16) = 5:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:12.|8:12|24:4|4:8|8:4|3|Divide both terms by 3 to get 8:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 5, 6 and 5.|7|5|6|8|2|Fourth proportional x satisfies 5:6 = 5:x, so x = 6 x 5 / 5 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 81 in the ratio 5:4. What is the second share?|38|37|35|36|3|Second share = 4/(9) x 81 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:2 = x:6, what is x?|29|27|28|26|1|x = 9 x 6 / 2 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:4. If the younger is 20 years old, how old is the elder?|21|20|22|19|1|Elder's age = 4 x 5 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:2. If the first scored 66 marks, what did the second score?|21|22|23|24|1|Second student's marks = 2 x 11 = 22.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 16:9?|16:9|4:3|8:6|4:9|1|The sub-duplicate ratio takes square roots: sqrt(16) : sqrt(9) = 4:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 4, 15 and 20 in proportion?|Yes|No|Only if k = 1|Cannot tell|0|3/4 = 15/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 4 years old, how old is the elder?|4|6|3|5|0|Elder's age = 2 x 2 = 4 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:2. If the first scored 24 marks, what did the second score?|24|25|26|23|0|Second student's marks = 2 x 12 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:9?|7:9|9:7|16:9|7:16|1|The inverse ratio swaps the terms: 9:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:3.|10:1|1:10|10:3|30:3|0|Divide both terms by 3: 30/3 = 10, so the ratio is 10:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:2 as a fraction?|2/9|9/11|11/2|9/2|3|The ratio a:b equals a/b = 9/2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 3 and 4.|3|2|1|4|1|Fourth proportional x satisfies 6:3 = 4:x, so x = 3 x 4 / 6 = 2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 7 and 63.|20|21|22|23|1|Mean proportional = sqrt(7 x 63) = sqrt(441) = 21.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 66 in the ratio 2:1. What is the first share?|44|43|46|45|0|First share = 2/(3) x 66 = 44.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 6, 20 and 30 in proportion?|Cannot tell|Only if k = 1|Yes|No|2|4/6 = 20/30, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 18 years old, how old is the elder?|17|20|18|19|2|Elder's age = 3 x 6 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 45 marks, what did the second score?|73|72|74|71|1|Second student's marks = 8 x 9 = 72.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 60:5.|12:5|1:12|12:1|60:5|2|Divide both terms by 5: 60/5 = 12, so the ratio is 12:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:2 as a fraction?|4/6|2/4|6/2|4/2|3|The ratio a:b equals a/b = 4/2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 6 and 24.|13|12|14|11|1|Mean proportional = sqrt(6 x 24) = sqrt(144) = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 2, 16 and 8 in proportion?|Only if k = 1|Yes|No|Cannot tell|1|4/2 = 16/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:6 = x:9, what is x?|9|8|10|11|0|x = 6 x 9 / 6 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 27 years old, how old is the elder?|26|29|27|28|2|Elder's age = 3 x 9 = 27 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:3. If the first scored 16 marks, what did the second score?|25|26|24|23|2|Second student's marks = 3 x 8 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 3:6?|6:12|18:18|9:36|3:6|2|The duplicate ratio squares both terms: 3 squared : 6 squared = 9:36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 4:2.|4:2|1:2|2:2|2:1|3|Divide both terms by 2: 4/2 = 2, so the ratio is 2:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 32:20.|32:5|5:8|8:20|8:5|3|Divide both terms by 4 to get 8:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 2, 10 and 4 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|5/2 = 10/4, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 18 years old, how old is the elder?|11|12|13|14|1|Elder's age = 4 x 3 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:2. If the first scored 99 marks, what did the second score?|21|24|22|23|2|Second student's marks = 2 x 11 = 22.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:3?|3:4|4:3|4:7|7:3|0|The inverse ratio swaps the terms: 3:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:2.|4:2|1:4|4:1|8:2|2|Divide both terms by 2: 8/2 = 4, so the ratio is 4:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:8.|2:5|5:2|5:8|20:2|1|Divide both terms by 4 to get 5:2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 8 and 5.|10|11|12|9|0|Fourth proportional x satisfies 4:8 = 5:x, so x = 8 x 5 / 4 = 10.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 6 and 96.|24|23|25|26|0|Mean proportional = sqrt(6 x 96) = sqrt(576) = 24.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 5, 24 and 20 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|6/5 = 24/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:6 = x:2, what is x?|3|1|4|2|3|x = 6 x 2 / 6 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:7. If the first scored 54 marks, what did the second score?|43|41|42|44|2|Second student's marks = 7 x 6 = 42.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:4?|7:4|7:11|11:4|4:7|3|The inverse ratio swaps the terms: 4:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 2:6?|4:36|2:6|4:12|12:12|0|The duplicate ratio squares both terms: 2 squared : 6 squared = 4:36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 36:9?|12:6|6:9|36:9|6:3|3|The sub-duplicate ratio takes square roots: sqrt(36) : sqrt(9) = 6:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:2.|10:1|20:2|10:2|1:10|0|Divide both terms by 2: 20/2 = 10, so the ratio is 10:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:18.|6:8|8:18|24:6|8:6|3|Divide both terms by 3 to get 8:6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 4 and 3.|3|6|5|4|3|Fourth proportional x satisfies 3:4 = 3:x, so x = 4 x 3 / 3 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 80 in the ratio 4:1. What is the second share?|16|18|15|17|0|Second share = 1/(5) x 80 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 54 years old, how old is the elder?|54|56|55|53|0|Elder's age = 6 x 9 = 54 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:3. If the first scored 40 marks, what did the second score?|29|31|32|30|3|Second student's marks = 3 x 10 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:9?|4:13|9:4|4:9|13:9|1|The inverse ratio swaps the terms: 9:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 9:4?|6:4|3:2|3:4|9:4|1|The sub-duplicate ratio takes square roots: sqrt(9) : sqrt(4) = 3:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:3.|24:3|8:3|1:8|8:1|3|Divide both terms by 3: 24/3 = 8, so the ratio is 8:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:10.|2:6|6:10|30:2|6:2|3|Divide both terms by 5 to get 6:2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 3 and 9.|28|26|29|27|3|Third proportional x satisfies 3:9 = 9:x, so x = 9 squared / 3 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 88 in the ratio 2:2. What is the first share?|44|43|46|45|0|First share = 2/(4) x 88 = 44.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:3 = x:6, what is x?|10|12|9|11|0|x = 5 x 6 / 3 = 10.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:3. If the younger is 12 years old, how old is the elder?|15|16|17|18|1|Elder's age = 4 x 4 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:8. If the first scored 105 marks, what did the second score?|121|120|122|119|1|Second student's marks = 8 x 15 = 120.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:8?|9:8|8:9|17:8|9:17|1|The inverse ratio swaps the terms: 8:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:6.|3:6|1:3|18:6|3:1|3|Divide both terms by 6: 18/6 = 3, so the ratio is 3:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 9 and 8.|17|20|19|18|3|Fourth proportional x satisfies 4:9 = 8:x, so x = 9 x 8 / 4 = 18.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 2 and 32.|10|9|8|7|2|Mean proportional = sqrt(2 x 32) = sqrt(64) = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 4, 25 and 20 in proportion?|Only if k = 1|Yes|No|Cannot tell|1|5/4 = 25/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 18 years old, how old is the elder?|26|29|27|28|2|Elder's age = 3 x 9 = 27 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:8. If the first scored 44 marks, what did the second score?|90|87|89|88|3|Second student's marks = 8 x 11 = 88.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:3?|11:3|3:8|8:3|8:11|1|The inverse ratio swaps the terms: 3:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 9:24.|3:8|3:24|8:3|9:8|0|Divide both terms by 3 to get 3:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:2 as a fraction?|9/2|2/7|7/9|7/2|3|The ratio a:b equals a/b = 7/2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 2, 8 and 4 in proportion?|No|Only if k = 1|Cannot tell|Yes|3|4/2 = 8/4, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:4 = x:6, what is x?|4|3|5|2|1|x = 2 x 6 / 4 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 21 years old, how old is the elder?|36|37|34|35|3|Elder's age = 5 x 7 = 35 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 84 marks, what did the second score?|41|42|43|44|1|Second student's marks = 3 x 14 = 42.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:6 as a fraction?|8/6|6/8|8/14|14/6|0|The ratio a:b equals a/b = 8/6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 9 and 81.|29|28|26|27|3|Mean proportional = sqrt(9 x 81) = sqrt(729) = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 54 in the ratio 1:5. What is the second share?|47|46|44|45|3|Second share = 5/(6) x 54 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:6 = x:6, what is x?|6|5|7|8|0|x = 6 x 6 / 6 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:8. If the first scored 45 marks, what did the second score?|42|41|39|40|3|Second student's marks = 8 x 5 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 36:4.|1:9|9:1|36:4|9:4|1|Divide both terms by 4: 36/4 = 9, so the ratio is 9:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 2, 12 and 8 in proportion?|Yes|No|Only if k = 1|Cannot tell|0|3/2 = 12/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:5. If the younger is 25 years old, how old is the elder?|12|10|9|11|1|Elder's age = 2 x 5 = 10 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:4. If the first scored 66 marks, what did the second score?|46|44|45|43|1|Second student's marks = 4 x 11 = 44.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 4:16?|4:8|2:16|4:16|2:4|3|The sub-duplicate ratio takes square roots: sqrt(4) : sqrt(16) = 2:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 8 and 9.|13|14|12|11|2|Fourth proportional x satisfies 6:8 = 9:x, so x = 8 x 9 / 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 8 and 72.|26|25|24|23|2|Mean proportional = sqrt(8 x 72) = sqrt(576) = 24.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 3, 8 and 6 in proportion?|Only if k = 1|Cannot tell|No|Yes|3|4/3 = 8/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 16 years old, how old is the elder?|16|17|15|18|0|Elder's age = 2 x 8 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:7. If the first scored 48 marks, what did the second score?|56|57|58|55|0|Second student's marks = 7 x 8 = 56.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:6 as a fraction?|2/6|8/6|6/2|2/8|0|The ratio a:b equals a/b = 2/6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 2 and 6.|18|19|17|20|0|Third proportional x satisfies 2:6 = 6:x, so x = 6 squared / 2 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 50 in the ratio 4:1. What is the first share?|40|42|39|41|0|First share = 4/(5) x 50 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 75 in the ratio 1:2. What is the second share?|51|52|49|50|3|Second share = 2/(3) x 75 = 50.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 6, 4 and 12 in proportion?|No|Only if k = 1|Cannot tell|Yes|3|2/6 = 4/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:9 = x:4, what is x?|4|6|3|5|0|x = 9 x 4 / 9 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:5. If the younger is 20 years old, how old is the elder?|18|15|16|17|2|Elder's age = 4 x 4 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 66 marks, what did the second score?|33|35|32|34|0|Second student's marks = 3 x 11 = 33.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 6 and 5.|17|15|14|16|1|Fourth proportional x satisfies 2:6 = 5:x, so x = 6 x 5 / 2 = 15.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 5 and 5.|4|6|7|5|3|Third proportional x satisfies 5:5 = 5:x, so x = 5 squared / 5 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 14 years old, how old is the elder?|30|28|29|27|1|Elder's age = 4 x 7 = 28 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:8. If the first scored 24 marks, what did the second score?|49|48|50|47|1|Second student's marks = 8 x 6 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:24.|2:8|6:8|8:2|2:24|0|Divide both terms by 3 to get 2:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:7 as a fraction?|16/7|7/9|9/7|9/16|2|The ratio a:b equals a/b = 9/7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 4 and 6.|4|6|5|3|0|Fourth proportional x satisfies 6:4 = 6:x, so x = 4 x 6 / 6 = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 2, 24 and 8 in proportion?|Cannot tell|Yes|No|Only if k = 1|1|6/2 = 24/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 9 years old, how old is the elder?|19|20|17|18|3|Elder's age = 6 x 3 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:9?|2:11|9:2|11:9|2:9|1|The inverse ratio swaps the terms: 9:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:45.|2:9|10:9|9:2|2:45|0|Divide both terms by 5 to get 2:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:2 as a fraction?|6/2|6/8|8/2|2/6|0|The ratio a:b equals a/b = 6/2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 48 in the ratio 1:1. What is the first share?|25|26|23|24|3|First share = 1/(2) x 48 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:6. If the younger is 18 years old, how old is the elder?|7|6|5|8|1|Elder's age = 2 x 3 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:2. If the first scored 105 marks, what did the second score?|31|30|32|29|1|Second student's marks = 2 x 15 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 66:6.|1:11|11:6|66:6|11:1|3|Divide both terms by 6: 66/6 = 11, so the ratio is 11:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:10.|8:10|8:5|16:5|5:8|1|Divide both terms by 2 to get 8:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 9.|35|38|36|37|2|Fourth proportional x satisfies 2:8 = 9:x, so x = 8 x 9 / 2 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 4 and 6.|10|8|11|9|3|Third proportional x satisfies 4:6 = 6:x, so x = 6 squared / 4 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 84 in the ratio 3:3. What is the first share?|44|42|41|43|1|First share = 3/(6) x 84 = 42.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:5 = x:2, what is x?|2|4|3|1|0|x = 5 x 2 / 5 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:6. If the younger is 30 years old, how old is the elder?|16|17|14|15|3|Elder's age = 3 x 5 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:7. If the first scored 25 marks, what did the second score?|36|34|35|37|2|Second student's marks = 7 x 5 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:5 as a fraction?|5/4|4/5|4/9|9/5|1|The ratio a:b equals a/b = 4/5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 8 and 128.|34|31|33|32|3|Mean proportional = sqrt(8 x 128) = sqrt(1024) = 32.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 30 in the ratio 5:5. What is the first share?|15|16|17|14|0|First share = 5/(10) x 30 = 15.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 36 in the ratio 1:2. What is the second share?|23|26|24|25|2|Second share = 2/(3) x 36 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 18 years old, how old is the elder?|45|44|47|46|0|Elder's age = 5 x 9 = 45 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:3. If the first scored 56 marks, what did the second score?|26|24|23|25|1|Second student's marks = 3 x 8 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 28:16.|4:7|28:4|7:16|7:4|3|Divide both terms by 4 to get 7:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:5 as a fraction?|5/3|8/5|3/8|3/5|3|The ratio a:b equals a/b = 3/5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 91 in the ratio 5:2. What is the first share?|64|67|65|66|2|First share = 5/(7) x 91 = 65.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 3, 20 and 15 in proportion?|Yes|Only if k = 1|No|Cannot tell|0|4/3 = 20/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 8 years old, how old is the elder?|12|11|13|14|0|Elder's age = 3 x 4 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 45:5.|9:5|45:5|9:1|1:9|2|Divide both terms by 5: 45/5 = 9, so the ratio is 9:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:6. If the first scored 36 marks, what did the second score?|55|56|53|54|3|Second student's marks = 6 x 9 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:5?|2:5|2:7|5:2|7:5|2|The inverse ratio swaps the terms: 5:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:5.|20:5|4:5|1:4|4:1|3|Divide both terms by 5: 20/5 = 4, so the ratio is 4:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:6.|16:3|8:6|3:8|8:3|3|Divide both terms by 2 to get 8:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:4 as a fraction?|4/5|5/9|9/4|5/4|3|The ratio a:b equals a/b = 5/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 4.|17|18|16|15|2|Fourth proportional x satisfies 2:8 = 4:x, so x = 8 x 4 / 2 = 16.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 9 and 9.|9|8|11|10|0|Third proportional x satisfies 9:9 = 9:x, so x = 9 squared / 9 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 6 years old, how old is the elder?|4|5|3|6|0|Elder's age = 2 x 2 = 4 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:2. If the first scored 52 marks, what did the second score?|28|25|27|26|3|Second student's marks = 2 x 13 = 26.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:2?|5:2|5:7|2:5|7:2|2|The inverse ratio swaps the terms: 2:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:2.|3:2|3:1|6:2|1:3|1|Divide both terms by 2: 6/2 = 3, so the ratio is 3:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:10.|5:6|12:5|6:5|6:10|2|Divide both terms by 2 to get 6:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 6 and 3.|3|4|2|5|0|Fourth proportional x satisfies 6:6 = 3:x, so x = 6 x 3 / 6 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 4 and 2.|3|0|2|1|3|Third proportional x satisfies 4:2 = 2:x, so x = 2 squared / 4 = 1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 24 in the ratio 5:3. What is the first share?|16|17|14|15|3|First share = 5/(8) x 24 = 15.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 4, 12 and 8 in proportion?|Cannot tell|No|Only if k = 1|Yes|3|6/4 = 12/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 36 years old, how old is the elder?|26|24|25|23|1|Elder's age = 4 x 6 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:6. If the first scored 105 marks, what did the second score?|91|89|92|90|3|Second student's marks = 6 x 15 = 90.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:5.|40:5|8:1|8:5|1:8|1|Divide both terms by 5: 40/5 = 8, so the ratio is 8:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:8.|2:3|12:2|3:8|3:2|3|Divide both terms by 4 to get 3:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:7 as a fraction?|12/7|5/7|5/12|7/5|1|The ratio a:b equals a/b = 5/7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 5 and 45.|16|14|17|15|3|Mean proportional = sqrt(5 x 45) = sqrt(225) = 15.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 2, 18 and 6 in proportion?|Yes|Only if k = 1|No|Cannot tell|0|6/2 = 18/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:3 = x:3, what is x?|1|4|3|2|3|x = 2 x 3 / 3 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 6 years old, how old is the elder?|6|5|7|8|0|Elder's age = 3 x 2 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 25 marks, what did the second score?|41|42|39|40|3|Second student's marks = 8 x 5 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:7?|5:7|12:7|7:5|5:12|2|The inverse ratio swaps the terms: 7:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:4.|10:1|10:4|40:4|1:10|0|Divide both terms by 4: 40/4 = 10, so the ratio is 10:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:9.|2:3|3:2|6:3|2:9|0|Divide both terms by 3 to get 2:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 9 and 6.|3|4|5|6|1|Third proportional x satisfies 9:6 = 6:x, so x = 6 squared / 9 = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:3 = x:6, what is x?|6|8|7|5|0|x = 3 x 6 / 3 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:4. If the younger is 32 years old, how old is the elder?|16|18|15|17|0|Elder's age = 2 x 8 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:2. If the first scored 28 marks, what did the second score?|28|27|30|29|0|Second student's marks = 2 x 14 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:7?|3:10|3:7|7:3|10:7|2|The inverse ratio swaps the terms: 7:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 48:6.|48:6|8:1|1:8|8:6|1|Divide both terms by 6: 48/6 = 8, so the ratio is 8:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 4 and 8.|15|18|17|16|3|Third proportional x satisfies 4:8 = 8:x, so x = 8 squared / 4 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 40 in the ratio 4:4. What is the second share?|19|22|21|20|3|Second share = 4/(8) x 40 = 20.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 6, 15 and 30 in proportion?|No|Cannot tell|Only if k = 1|Yes|3|3/6 = 15/30, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 12 years old, how old is the elder?|11|14|13|12|3|Elder's age = 6 x 2 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 9:9?|9:9|3:3|3:9|6:6|1|The sub-duplicate ratio takes square roots: sqrt(9) : sqrt(9) = 3:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:16.|12:8|6:16|6:8|8:6|2|Divide both terms by 2 to get 6:8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 8, 8 and 8.|7|10|8|9|2|Fourth proportional x satisfies 8:8 = 8:x, so x = 8 x 8 / 8 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 5, 20 and 25 in proportion?|Only if k = 1|Yes|Cannot tell|No|1|4/5 = 20/25, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:4 = x:3, what is x?|7|6|5|8|1|x = 8 x 3 / 4 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 42 years old, how old is the elder?|27|30|28|29|2|Elder's age = 4 x 7 = 28 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 50 marks, what did the second score?|80|81|79|82|0|Second student's marks = 8 x 10 = 80.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:6.|12:6|2:6|1:2|2:1|3|Divide both terms by 6: 12/6 = 2, so the ratio is 2:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:3. If the first scored 30 marks, what did the second score?|44|47|46|45|3|Second student's marks = 3 x 15 = 45.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:3?|12:3|9:3|3:9|9:12|2|The inverse ratio swaps the terms: 3:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 6 and 6.|14|13|11|12|3|Fourth proportional x satisfies 3:6 = 6:x, so x = 6 x 6 / 3 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 3 and 12.|7|8|6|5|2|Mean proportional = sqrt(3 x 12) = sqrt(36) = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 4 and 4.|5|4|6|3|1|Mean proportional = sqrt(4 x 4) = sqrt(16) = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 4, 20 and 20 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|4/4 = 20/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:5 = x:5, what is x?|6|9|8|7|3|x = 7 x 5 / 5 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:4. If the younger is 32 years old, how old is the elder?|32|33|34|31|0|Elder's age = 4 x 8 = 32 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:2. If the first scored 63 marks, what did the second score?|15|16|13|14|3|Second student's marks = 2 x 7 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:7?|7:8|15:7|8:7|8:15|0|The inverse ratio swaps the terms: 7:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 4:16.|8:2|2:16|2:8|4:8|2|Divide both terms by 2 to get 2:8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 4, 8 and 8 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|4/4 = 8/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 14 years old, how old is the elder?|15|14|16|13|1|Elder's age = 2 x 7 = 14 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:4. If the first scored 10 marks, what did the second score?|19|20|21|22|1|Second student's marks = 4 x 5 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:9?|3:9|3:12|12:9|9:3|3|The inverse ratio swaps the terms: 9:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 55:5.|11:1|11:5|55:5|1:11|0|Divide both terms by 5: 55/5 = 11, so the ratio is 11:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:45.|6:45|9:6|6:9|30:9|2|Divide both terms by 5 to get 6:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:3 as a fraction?|4/3|4/7|3/4|7/3|0|The ratio a:b equals a/b = 4/3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 16 years old, how old is the elder?|26|25|24|23|2|Elder's age = 3 x 8 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:9. If the first scored 12 marks, what did the second score?|56|55|54|53|2|Second student's marks = 9 x 6 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:2?|8:2|8:10|2:8|10:2|2|The inverse ratio swaps the terms: 2:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:8 as a fraction?|3/11|11/8|8/3|3/8|3|The ratio a:b equals a/b = 3/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 7 and 112.|30|29|27|28|3|Mean proportional = sqrt(7 x 112) = sqrt(784) = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 72 in the ratio 1:1. What is the second share?|38|35|36|37|2|Second share = 1/(2) x 72 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 3, 12 and 9 in proportion?|Yes|Only if k = 1|Cannot tell|No|0|4/3 = 12/9, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:3 = x:3, what is x?|9|8|6|7|3|x = 7 x 3 / 3 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 12 years old, how old is the elder?|12|13|11|14|0|Elder's age = 3 x 4 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:3.|2:1|1:2|2:3|6:3|0|Divide both terms by 3: 6/3 = 2, so the ratio is 2:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 32 in the ratio 3:1. What is the second share?|7|9|10|8|3|Second share = 1/(4) x 32 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 6, 16 and 24 in proportion?|No|Cannot tell|Yes|Only if k = 1|2|4/6 = 16/24, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:6 = x:9, what is x?|12|14|11|13|0|x = 8 x 9 / 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 12 years old, how old is the elder?|24|26|25|23|0|Elder's age = 4 x 6 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:4. If the first scored 55 marks, what did the second score?|43|45|46|44|3|Second student's marks = 4 x 11 = 44.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:27.|18:9|6:9|9:6|6:27|1|Divide both terms by 3 to get 6:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 24 in the ratio 1:5. What is the second share?|22|21|19|20|3|Second share = 5/(6) x 24 = 20.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 3, 25 and 15 in proportion?|Cannot tell|Only if k = 1|No|Yes|3|5/3 = 25/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:8. If the first scored 88 marks, what did the second score?|89|90|87|88|3|Second student's marks = 8 x 11 = 88.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 5:2?|25:4|10:10|5:2|10:4|0|The duplicate ratio squares both terms: 5 squared : 2 squared = 25:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:35.|15:7|7:3|3:35|3:7|3|Divide both terms by 5 to get 3:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:4 as a fraction?|9/13|9/4|13/4|4/9|1|The ratio a:b equals a/b = 9/4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 7 and 3.|7|6|9|8|0|Fourth proportional x satisfies 3:7 = 3:x, so x = 7 x 3 / 3 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:6. If the younger is 36 years old, how old is the elder?|14|13|11|12|3|Elder's age = 2 x 6 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:6. If the first scored 75 marks, what did the second score?|89|90|92|91|1|Second student's marks = 6 x 15 = 90.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:5.|5:1|1:5|25:5|5:5|0|Divide both terms by 5: 25/5 = 5, so the ratio is 5:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 36:28.|7:9|9:7|9:28|36:7|1|Divide both terms by 4 to get 9:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 75 in the ratio 1:2. What is the first share?|27|25|24|26|1|First share = 1/(3) x 75 = 25.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 5, 8 and 10 in proportion?|No|Only if k = 1|Cannot tell|Yes|3|4/5 = 8/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:8 = x:4, what is x?|3|5|4|2|0|x = 6 x 4 / 8 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:9. If the first scored 45 marks, what did the second score?|134|136|135|137|2|Second student's marks = 9 x 15 = 135.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:5.|1:6|6:5|6:1|30:5|2|Divide both terms by 5: 30/5 = 6, so the ratio is 6:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 8 and 3.|6|3|4|5|2|Fourth proportional x satisfies 6:8 = 3:x, so x = 8 x 3 / 6 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:2. If the younger is 18 years old, how old is the elder?|53|56|54|55|2|Elder's age = 6 x 9 = 54 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:9. If the first scored 88 marks, what did the second score?|99|98|100|101|0|Second student's marks = 9 x 11 = 99.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 32:8.|8:2|8:8|2:8|32:2|0|Divide both terms by 4 to get 8:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 40 in the ratio 5:3. What is the first share?|26|25|24|27|1|First share = 5/(8) x 40 = 25.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 2, 15 and 10 in proportion?|Cannot tell|Yes|No|Only if k = 1|1|3/2 = 15/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:4 = x:4, what is x?|10|9|7|8|3|x = 8 x 4 / 4 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:4. If the first scored 72 marks, what did the second score?|33|32|34|31|1|Second student's marks = 4 x 8 = 32.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 4:8?|12:8|8:4|4:8|4:12|1|The inverse ratio swaps the terms: 8:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 48:4.|12:4|12:1|1:12|48:4|1|Divide both terms by 4: 48/4 = 12, so the ratio is 12:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 72 in the ratio 2:1. What is the first share?|50|49|48|47|2|First share = 2/(3) x 72 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:4. If the first scored 30 marks, what did the second score?|41|40|42|39|1|Second student's marks = 4 x 10 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:9?|14:9|5:14|9:5|5:9|2|The inverse ratio swaps the terms: 9:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:8 as a fraction?|6/8|6/14|14/8|8/6|0|The ratio a:b equals a/b = 6/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 6, 10 and 12 in proportion?|Cannot tell|No|Only if k = 1|Yes|3|5/6 = 10/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:2 = x:2, what is x?|3|6|5|4|3|x = 4 x 2 / 2 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 16 years old, how old is the elder?|40|41|39|42|0|Elder's age = 5 x 8 = 40 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:8. If the first scored 48 marks, what did the second score?|47|48|50|49|1|Second student's marks = 8 x 6 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 9:25?|3:5|9:25|6:10|3:25|0|The sub-duplicate ratio takes square roots: sqrt(9) : sqrt(25) = 3:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:2 as a fraction?|8/10|2/8|8/2|10/2|2|The ratio a:b equals a/b = 8/2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 28 in the ratio 2:2. What is the first share?|14|13|16|15|0|First share = 2/(4) x 28 = 14.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 3, 6 and 9 in proportion?|Cannot tell|Only if k = 1|Yes|No|2|2/3 = 6/9, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:3. If the younger is 21 years old, how old is the elder?|29|27|28|30|2|Elder's age = 4 x 7 = 28 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 4:12.|2:6|4:6|6:2|2:12|0|Divide both terms by 2 to get 2:6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 3 and 6.|11|8|9|10|2|Fourth proportional x satisfies 2:3 = 6:x, so x = 3 x 6 / 2 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 32 years old, how old is the elder?|41|40|39|42|1|Elder's age = 5 x 8 = 40 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:2. If the first scored 72 marks, what did the second score?|23|26|24|25|2|Second student's marks = 2 x 12 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:6 as a fraction?|6/3|3/6|3/9|9/6|1|The ratio a:b equals a/b = 3/6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:5 = x:8, what is x?|7|9|10|8|3|x = 5 x 8 / 5 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:2. If the first scored 20 marks, what did the second score?|22|21|19|20|3|Second student's marks = 2 x 10 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:4?|8:4|8:12|4:8|12:4|2|The inverse ratio swaps the terms: 4:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 4:25?|2:5|4:25|2:25|4:10|0|The sub-duplicate ratio takes square roots: sqrt(4) : sqrt(25) = 2:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 32:4.|32:4|1:8|8:1|8:4|2|Divide both terms by 4: 32/4 = 8, so the ratio is 8:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:21.|15:7|5:21|7:5|5:7|3|Divide both terms by 3 to get 5:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 5:6 as a fraction?|5/11|11/6|5/6|6/5|2|The ratio a:b equals a/b = 5/6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 4 and 4.|6|4|5|3|1|Fourth proportional x satisfies 4:4 = 4:x, so x = 4 x 4 / 4 = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:9 = x:9, what is x?|7|6|5|8|1|x = 6 x 9 / 9 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 8 years old, how old is the elder?|22|20|19|21|1|Elder's age = 5 x 4 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 30 marks, what did the second score?|49|48|50|47|1|Second student's marks = 8 x 6 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 9:6?|6:9|9:6|9:15|15:6|0|The inverse ratio swaps the terms: 6:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the sub-duplicate ratio of 36:36?|12:12|6:36|36:36|6:6|3|The sub-duplicate ratio takes square roots: sqrt(36) : sqrt(36) = 6:6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 7 and 6.|13|16|15|14|3|Fourth proportional x satisfies 3:7 = 6:x, so x = 7 x 6 / 3 = 14.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 4 and 4.|5|6|4|3|2|Third proportional x satisfies 4:4 = 4:x, so x = 4 squared / 4 = 4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 5, 16 and 20 in proportion?|Yes|No|Cannot tell|Only if k = 1|0|4/5 = 16/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 6 years old, how old is the elder?|11|9|10|8|1|Elder's age = 3 x 3 = 9 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:9.|24:3|8:9|8:3|3:8|2|Divide both terms by 3 to get 8:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 9 and 5.|16|17|14|15|3|Fourth proportional x satisfies 3:9 = 5:x, so x = 9 x 5 / 3 = 15.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:8 = x:2, what is x?|1|2|0|3|0|x = 4 x 2 / 8 = 1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 48 years old, how old is the elder?|48|49|47|50|0|Elder's age = 6 x 8 = 48 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:7. If the first scored 63 marks, what did the second score?|49|51|50|48|0|Second student's marks = 7 x 7 = 49.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 4, 12 and 12 in proportion?|Cannot tell|No|Yes|Only if k = 1|2|4/4 = 12/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:8 = x:8, what is x?|8|7|6|9|1|x = 7 x 8 / 8 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 48 years old, how old is the elder?|31|34|32|33|2|Elder's age = 4 x 8 = 32 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:2.|5:2|10:2|1:5|5:1|3|Divide both terms by 2: 10/2 = 5, so the ratio is 5:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:36.|5:36|9:5|5:9|20:9|2|Divide both terms by 4 to get 5:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 24 in the ratio 4:4. What is the first share?|11|14|12|13|2|First share = 4/(8) x 24 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 15 years old, how old is the elder?|18|19|20|17|0|Elder's age = 6 x 3 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:5. If the first scored 81 marks, what did the second score?|44|47|46|45|3|Second student's marks = 5 x 9 = 45.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 35:20.|7:4|4:7|35:4|7:20|0|Divide both terms by 5 to get 7:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:8 = x:8, what is x?|7|6|8|5|1|x = 6 x 8 / 8 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 24 years old, how old is the elder?|17|18|16|15|2|Elder's age = 2 x 8 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:5. If the first scored 48 marks, what did the second score?|41|42|40|39|2|Second student's marks = 5 x 8 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:9 as a fraction?|6/15|9/6|6/9|15/9|2|The ratio a:b equals a/b = 6/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 4 and 4.|10|7|8|9|2|Fourth proportional x satisfies 2:4 = 4:x, so x = 4 x 4 / 2 = 8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 6, 12 and 12 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|6/6 = 12/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:3 = x:3, what is x?|8|9|10|11|1|x = 9 x 3 / 3 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:4. If the younger is 28 years old, how old is the elder?|44|41|42|43|2|Elder's age = 6 x 7 = 42 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:7. If the first scored 28 marks, what did the second score?|50|49|48|51|1|Second student's marks = 7 x 7 = 49.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 45:15.|9:15|9:3|45:3|3:9|1|Divide both terms by 5 to get 9:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 5 and 8.|20|22|21|19|0|Fourth proportional x satisfies 2:5 = 8:x, so x = 5 x 8 / 2 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 55 in the ratio 2:3. What is the second share?|32|33|35|34|1|Second share = 3/(5) x 55 = 33.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:4 = x:7, what is x?|15|14|13|16|1|x = 8 x 7 / 4 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 8 years old, how old is the elder?|18|17|15|16|3|Elder's age = 4 x 4 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:2. If the first scored 98 marks, what did the second score?|29|28|27|30|1|Second student's marks = 2 x 14 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:28.|5:7|5:28|7:5|20:7|0|Divide both terms by 4 to get 5:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 4, 6 and 8 in proportion?|Yes|Only if k = 1|No|Cannot tell|0|3/4 = 6/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:2 = x:8, what is x?|15|17|16|18|2|x = 4 x 8 / 2 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 24 years old, how old is the elder?|48|47|50|49|0|Elder's age = 6 x 8 = 48 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:9. If the first scored 80 marks, what did the second score?|92|90|91|89|1|Second student's marks = 9 x 10 = 90.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 2:5?|4:25|2:5|10:10|4:10|0|The duplicate ratio squares both terms: 2 squared : 5 squared = 4:25.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:9.|6:9|6:3|18:3|3:6|1|Divide both terms by 3 to get 6:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 4, 8 and 16 in proportion?|Only if k = 1|Yes|No|Cannot tell|1|2/4 = 8/16, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 14 years old, how old is the elder?|23|20|21|22|2|Elder's age = 3 x 7 = 21 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:4.|2:3|3:2|3:4|6:2|1|Divide both terms by 2 to get 3:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:9. If the first scored 72 marks, what did the second score?|110|109|108|107|2|Second student's marks = 9 x 12 = 108.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the duplicate ratio of 4:5?|16:25|20:20|8:10|4:5|0|The duplicate ratio squares both terms: 4 squared : 5 squared = 16:25.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:2.|24:2|12:1|1:12|12:2|1|Divide both terms by 2: 24/2 = 12, so the ratio is 12:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 7 and 7.|7|8|6|9|0|Third proportional x satisfies 7:7 = 7:x, so x = 7 squared / 7 = 7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 7 and 28.|16|13|14|15|2|Mean proportional = sqrt(7 x 28) = sqrt(196) = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:9. If the first scored 42 marks, what did the second score?|64|63|62|65|1|Second student's marks = 9 x 7 = 63.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:35.|10:7|7:2|2:7|2:35|2|Divide both terms by 5 to get 2:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 2, 20 and 8 in proportion?|Only if k = 1|Cannot tell|No|Yes|3|5/2 = 20/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:4. If the younger is 24 years old, how old is the elder?|14|11|13|12|3|Elder's age = 2 x 6 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:6. If the first scored 39 marks, what did the second score?|80|77|78|79|2|Second student's marks = 6 x 13 = 78.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:8?|15:8|8:7|7:15|7:8|1|The inverse ratio swaps the terms: 8:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 4:18.|2:9|9:2|2:18|4:9|0|Divide both terms by 2 to get 2:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 5, 12 and 10 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|6/5 = 12/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:5. If the younger is 15 years old, how old is the elder?|13|14|12|11|2|Elder's age = 4 x 3 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 45:25.|9:5|9:25|45:5|5:9|0|Divide both terms by 5 to get 9:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 35 in the ratio 2:3. What is the second share?|23|22|21|20|2|Second share = 3/(5) x 35 = 21.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:7 = x:7, what is x?|5|6|7|4|0|x = 5 x 7 / 7 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 12 years old, how old is the elder?|7|8|9|10|1|Elder's age = 2 x 4 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:9. If the first scored 39 marks, what did the second score?|118|116|117|119|2|Second student's marks = 9 x 13 = 117.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:4?|2:6|6:4|4:2|2:4|2|The inverse ratio swaps the terms: 4:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:18.|6:4|4:18|12:6|4:6|3|Divide both terms by 3 to get 4:6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 4 and 7.|4|6|5|3|0|Fourth proportional x satisfies 7:4 = 7:x, so x = 4 x 7 / 7 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:5. If the younger is 35 years old, how old is the elder?|30|28|27|29|1|Elder's age = 4 x 7 = 28 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:4. If the first scored 60 marks, what did the second score?|60|62|59|61|0|Second student's marks = 4 x 15 = 60.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:8 = x:4, what is x?|4|3|6|5|0|x = 8 x 4 / 8 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:6. If the first scored 25 marks, what did the second score?|30|31|29|32|0|Second student's marks = 6 x 5 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:25.|15:5|5:3|3:25|3:5|3|Divide both terms by 5 to get 3:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 5, 12 and 20 in proportion?|Cannot tell|Only if k = 1|Yes|No|2|3/5 = 12/20, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 9 years old, how old is the elder?|7|6|5|8|1|Elder's age = 2 x 3 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:4. If the first scored 36 marks, what did the second score?|48|47|50|49|0|Second student's marks = 4 x 12 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:8.|16:4|8:4|4:8|8:8|1|Divide both terms by 2 to get 8:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:7 as a fraction?|7/4|11/7|4/7|4/11|2|The ratio a:b equals a/b = 4/7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 7 and 6.|6|5|8|7|0|Fourth proportional x satisfies 7:7 = 6:x, so x = 7 x 6 / 7 = 6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 9 and 144.|37|35|38|36|3|Mean proportional = sqrt(9 x 144) = sqrt(1296) = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 35 in the ratio 3:2. What is the second share?|16|13|15|14|3|Second share = 2/(5) x 35 = 14.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 5, 30 and 25 in proportion?|Cannot tell|Yes|Only if k = 1|No|1|6/5 = 30/25, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:7 = x:4, what is x?|6|5|3|4|3|x = 7 x 4 / 7 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:3. If the younger is 6 years old, how old is the elder?|10|7|8|9|2|Elder's age = 4 x 2 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:5. If the first scored 84 marks, what did the second score?|70|72|69|71|0|Second student's marks = 5 x 14 = 70.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 12 years old, how old is the elder?|19|21|22|20|3|Elder's age = 5 x 4 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:8. If the first scored 42 marks, what did the second score?|50|47|48|49|2|Second student's marks = 8 x 6 = 48.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 4 and 100.|20|22|19|21|0|Mean proportional = sqrt(4 x 100) = sqrt(400) = 20.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 2, 25 and 10 in proportion?|No|Yes|Cannot tell|Only if k = 1|1|5/2 = 25/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 9 and 8.|13|11|14|12|3|Fourth proportional x satisfies 6:9 = 8:x, so x = 9 x 8 / 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 2 and 2.|3|1|4|2|3|Third proportional x satisfies 2:2 = 2:x, so x = 2 squared / 2 = 2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 2, 8 and 8 in proportion?|No|Only if k = 1|Yes|Cannot tell|2|2/2 = 8/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:4. If the first scored 81 marks, what did the second score?|38|36|37|35|1|Second student's marks = 4 x 9 = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:15.|5:6|6:15|6:5|18:5|2|Divide both terms by 3 to get 6:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 6 and 5.|12|11|10|9|2|Fourth proportional x satisfies 3:6 = 5:x, so x = 6 x 5 / 3 = 10.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 48 in the ratio 4:4. What is the second share?|24|25|26|23|0|Second share = 4/(8) x 48 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 20 years old, how old is the elder?|26|23|24|25|2|Elder's age = 6 x 4 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:5. If the first scored 40 marks, what did the second score?|50|49|51|52|0|Second student's marks = 5 x 10 = 50.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:6?|9:6|3:9|3:6|6:3|3|The inverse ratio swaps the terms: 6:3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:27.|7:9|7:27|21:9|9:7|0|Divide both terms by 3 to get 7:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 4, 16 and 16 in proportion?|Yes|No|Cannot tell|Only if k = 1|0|4/4 = 16/16, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 20 years old, how old is the elder?|24|25|27|26|1|Elder's age = 5 x 5 = 25 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:6. If the first scored 64 marks, what did the second score?|47|48|49|50|1|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:9. If the first scored 27 marks, what did the second score?|81|80|83|82|0|Second student's marks = 9 x 9 = 81.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:6?|6:7|7:13|13:6|7:6|0|The inverse ratio swaps the terms: 6:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:28.|3:28|12:7|7:3|3:7|3|Divide both terms by 4 to get 3:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 42 in the ratio 3:3. What is the second share?|21|23|20|22|0|Second share = 3/(6) x 42 = 21.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 3, 6 and 6 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|3/3 = 6/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:6. If the younger is 48 years old, how old is the elder?|18|16|17|15|1|Elder's age = 2 x 8 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:7. If the first scored 105 marks, what did the second score?|105|107|104|106|0|Second student's marks = 7 x 15 = 105.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 5:3?|3:5|5:8|8:3|5:3|0|The inverse ratio swaps the terms: 3:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:40.|8:4|4:8|4:40|20:8|1|Divide both terms by 5 to get 4:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 10 years old, how old is the elder?|25|26|24|27|0|Elder's age = 5 x 5 = 25 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:9. If the first scored 66 marks, what did the second score?|98|99|100|101|1|Second student's marks = 9 x 11 = 99.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:2.|8:2|16:2|8:1|1:8|2|Divide both terms by 2: 16/2 = 8, so the ratio is 8:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 7 and 9.|11|8|10|9|3|Fourth proportional x satisfies 7:7 = 9:x, so x = 7 x 9 / 7 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 33 in the ratio 2:1. What is the first share?|23|22|24|21|1|First share = 2/(3) x 33 = 22.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:7. If the first scored 26 marks, what did the second score?|91|92|93|90|0|Second student's marks = 7 x 13 = 91.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:18.|16:9|9:8|8:9|8:18|2|Divide both terms by 2 to get 8:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 3 and 4.|6|5|4|3|2|Fourth proportional x satisfies 3:3 = 4:x, so x = 3 x 4 / 3 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 8 years old, how old is the elder?|9|10|11|12|1|Elder's age = 5 x 2 = 10 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:7. If the first scored 12 marks, what did the second score?|41|43|42|44|2|Second student's marks = 7 x 6 = 42.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 4 and 5.|11|10|9|12|1|Fourth proportional x satisfies 2:4 = 5:x, so x = 4 x 5 / 2 = 10.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 27 in the ratio 1:2. What is the first share?|10|9|11|8|1|First share = 1/(3) x 27 = 9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 2, 10 and 10 in proportion?|Cannot tell|No|Only if k = 1|Yes|3|2/2 = 10/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:5 = x:7, what is x?|8|7|6|9|1|x = 5 x 7 / 5 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 45 years old, how old is the elder?|27|28|26|29|0|Elder's age = 3 x 9 = 27 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:8. If the first scored 20 marks, what did the second score?|80|79|82|81|0|Second student's marks = 8 x 10 = 80.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 3 and 8.|12|13|14|11|0|Fourth proportional x satisfies 2:3 = 8:x, so x = 3 x 8 / 2 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:2 = x:9, what is x?|28|26|27|29|2|x = 6 x 9 / 2 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:10.|4:5|8:5|5:4|4:10|0|Divide both terms by 2 to get 4:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 7 and 4.|13|15|16|14|3|Fourth proportional x satisfies 2:7 = 4:x, so x = 7 x 4 / 2 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 72 in the ratio 3:1. What is the first share?|56|55|54|53|2|First share = 3/(4) x 72 = 54.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 4, 15 and 12 in proportion?|Cannot tell|No|Only if k = 1|Yes|3|5/4 = 15/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 60:6.|10:6|60:6|10:1|1:10|2|Divide both terms by 6: 60/6 = 10, so the ratio is 10:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 3, 10 and 15 in proportion?|Yes|Only if k = 1|Cannot tell|No|0|2/3 = 10/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:6. If the first scored 45 marks, what did the second score?|30|32|29|31|0|Second student's marks = 6 x 5 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:7?|13:7|6:13|6:7|7:6|3|The inverse ratio swaps the terms: 7:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 54:6.|1:9|54:6|9:6|9:1|3|Divide both terms by 6: 54/6 = 9, so the ratio is 9:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:8.|4:9|9:8|9:4|18:4|2|Divide both terms by 2 to get 9:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the mean proportional between 4 and 16.|10|9|8|7|2|Mean proportional = sqrt(4 x 16) = sqrt(64) = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:35.|7:8|8:35|40:7|8:7|3|Divide both terms by 5 to get 8:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 63 in the ratio 2:5. What is the second share?|46|45|44|47|1|Second share = 5/(7) x 63 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:6 = x:6, what is x?|2|3|4|5|1|x = 3 x 6 / 6 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:3. If the younger is 9 years old, how old is the elder?|11|12|14|13|1|Elder's age = 4 x 3 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:6. If the first scored 98 marks, what did the second score?|83|86|85|84|3|Second student's marks = 6 x 14 = 84.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 44:4.|11:1|44:4|11:4|1:11|0|Divide both terms by 4: 44/4 = 11, so the ratio is 11:1.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the third proportional to 9 and 3.|0|3|2|1|3|Third proportional x satisfies 9:3 = 3:x, so x = 3 squared / 9 = 1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 70 in the ratio 2:5. What is the second share?|51|49|52|50|3|Second share = 5/(7) x 70 = 50.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:4. If the younger is 24 years old, how old is the elder?|20|19|17|18|3|Elder's age = 3 x 6 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:6.|3:4|4:3|8:3|4:6|1|Divide both terms by 2 to get 4:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 3, 9 and 9 in proportion?|Cannot tell|Yes|Only if k = 1|No|1|3/3 = 9/9, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:4 = x:2, what is x?|5|4|2|3|3|x = 6 x 2 / 4 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:6. If the first scored 45 marks, what did the second score?|55|53|56|54|3|Second student's marks = 6 x 9 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:5?|5:7|7:5|12:5|7:12|0|The inverse ratio swaps the terms: 5:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 6, 24 and 24 in proportion?|Only if k = 1|Cannot tell|No|Yes|3|6/6 = 24/24, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:3 = x:2, what is x?|6|4|3|5|1|x = 6 x 2 / 3 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:36.|9:2|2:36|8:9|2:9|3|Divide both terms by 4 to get 2:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:7 as a fraction?|8/15|7/8|8/7|15/7|2|The ratio a:b equals a/b = 8/7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 88 in the ratio 3:5. What is the second share?|57|54|55|56|2|Second share = 5/(8) x 88 = 55.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 15 years old, how old is the elder?|16|17|15|14|2|Elder's age = 3 x 5 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:5. If the first scored 63 marks, what did the second score?|34|37|35|36|2|Second student's marks = 5 x 7 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 27:15.|9:5|9:15|5:9|27:5|0|Divide both terms by 3 to get 9:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 63 in the ratio 5:4. What is the first share?|35|34|37|36|0|First share = 5/(9) x 63 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 54 in the ratio 1:1. What is the second share?|27|26|28|29|0|Second share = 1/(2) x 54 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:4. If the younger is 28 years old, how old is the elder?|29|27|30|28|3|Elder's age = 4 x 7 = 28 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:5. If the first scored 30 marks, what did the second score?|49|51|50|52|2|Second student's marks = 5 x 10 = 50.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 8 and 9.|24|26|25|23|0|Fourth proportional x satisfies 3:8 = 9:x, so x = 8 x 9 / 3 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 25 years old, how old is the elder?|29|30|31|32|1|Elder's age = 6 x 5 = 30 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:3. If the first scored 18 marks, what did the second score?|17|19|18|20|2|Second student's marks = 3 x 6 = 18.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 6, 8 and 24 in proportion?|No|Cannot tell|Yes|Only if k = 1|2|2/6 = 8/24, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 16 years old, how old is the elder?|19|22|21|20|3|Elder's age = 5 x 4 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:15.|2:3|2:15|3:2|10:3|0|Divide both terms by 5 to get 2:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 5, 6 and 10 in proportion?|No|Only if k = 1|Cannot tell|Yes|3|3/5 = 6/10, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:3. If the younger is 15 years old, how old is the elder?|21|22|19|20|3|Elder's age = 4 x 5 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:6. If the first scored 54 marks, what did the second score?|54|53|55|56|0|Second student's marks = 6 x 9 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 4:9 as a fraction?|9/4|4/9|4/13|13/9|1|The ratio a:b equals a/b = 4/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 5, 15 and 15 in proportion?|No|Yes|Cannot tell|Only if k = 1|1|5/5 = 15/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 24 years old, how old is the elder?|17|15|16|18|2|Elder's age = 4 x 4 = 16 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 3:5?|3:8|8:5|5:3|3:5|2|The inverse ratio swaps the terms: 5:3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 9, 3 and 9.|3|5|2|4|0|Fourth proportional x satisfies 9:3 = 9:x, so x = 3 x 9 / 9 = 3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 6, 15 and 18 in proportion?|Yes|Cannot tell|No|Only if k = 1|0|5/6 = 15/18, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 72 marks, what did the second score?|37|36|38|35|1|Second student's marks = 3 x 12 = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 54 in the ratio 3:3. What is the first share?|29|28|27|26|2|First share = 3/(6) x 54 = 27.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 72 in the ratio 3:3. What is the second share?|37|36|38|35|1|Second share = 3/(6) x 72 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:5 = x:5, what is x?|9|8|10|11|0|x = 9 x 5 / 5 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 15 years old, how old is the elder?|27|25|24|26|1|Elder's age = 5 x 5 = 25 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:12.|7:4|7:12|21:4|4:7|0|Divide both terms by 3 to get 7:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 6, 20 and 24 in proportion?|Only if k = 1|Cannot tell|Yes|No|2|5/6 = 20/24, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:8. If the first scored 77 marks, what did the second score?|88|87|90|89|0|Second student's marks = 8 x 11 = 88.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 8, 8 and 7.|9|6|7|8|2|Fourth proportional x satisfies 8:8 = 7:x, so x = 8 x 7 / 8 = 7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:9 = x:9, what is x?|3|6|5|4|3|x = 4 x 9 / 9 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:5. If the younger is 45 years old, how old is the elder?|19|17|18|20|2|Elder's age = 2 x 9 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:4. If the first scored 80 marks, what did the second score?|41|40|39|42|1|Second student's marks = 4 x 10 = 40.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 9 and 4.|11|14|12|13|2|Fourth proportional x satisfies 3:9 = 4:x, so x = 9 x 4 / 3 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 18 years old, how old is the elder?|36|38|37|35|0|Elder's age = 6 x 6 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:5. If the first scored 65 marks, what did the second score?|64|65|67|66|1|Second student's marks = 5 x 13 = 65.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 35:10.|2:7|7:2|7:10|35:2|1|Divide both terms by 5 to get 7:2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 5.|20|21|22|19|0|Fourth proportional x satisfies 2:8 = 5:x, so x = 8 x 5 / 2 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 45 years old, how old is the elder?|56|55|53|54|3|Elder's age = 6 x 9 = 54 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:6. If the first scored 16 marks, what did the second score?|49|48|50|47|1|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:9 as a fraction?|16/9|9/7|7/9|7/16|2|The ratio a:b equals a/b = 7/9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:9 = x:7, what is x?|7|8|6|9|0|x = 9 x 7 / 9 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:6. If the younger is 42 years old, how old is the elder?|37|36|35|34|2|Elder's age = 5 x 7 = 35 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:4. If the first scored 84 marks, what did the second score?|48|47|50|49|0|Second student's marks = 4 x 12 = 48.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 3.|12|14|11|13|0|Fourth proportional x satisfies 2:8 = 3:x, so x = 8 x 3 / 2 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 42 in the ratio 2:4. What is the first share?|15|14|16|13|1|First share = 2/(6) x 42 = 14.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 3, 30 and 15 in proportion?|No|Only if k = 1|Cannot tell|Yes|3|6/3 = 30/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:2. If the younger is 6 years old, how old is the elder?|8|5|6|7|2|Elder's age = 2 x 3 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:9. If the first scored 18 marks, what did the second score?|82|83|80|81|3|Second student's marks = 9 x 9 = 81.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:3.|4:3|1:4|12:3|4:1|3|Divide both terms by 3: 12/3 = 4, so the ratio is 4:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 98 in the ratio 5:2. What is the second share?|28|29|30|27|0|Second share = 2/(7) x 98 = 28.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 7:2 = x:8, what is x?|29|27|30|28|3|x = 7 x 8 / 2 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:3. If the first scored 48 marks, what did the second score?|25|24|26|23|1|Second student's marks = 3 x 8 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 10 years old, how old is the elder?|22|20|21|19|1|Elder's age = 4 x 5 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:3. If the first scored 45 marks, what did the second score?|14|16|15|17|2|Second student's marks = 3 x 5 = 15.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:36.|9:6|6:36|6:9|24:9|2|Divide both terms by 4 to get 6:9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 20 years old, how old is the elder?|11|12|14|13|1|Elder's age = 3 x 4 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 75 marks, what did the second score?|119|121|120|122|2|Second student's marks = 8 x 15 = 120.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 9, 9 and 7.|9|7|6|8|1|Fourth proportional x satisfies 9:9 = 7:x, so x = 9 x 7 / 9 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 72 in the ratio 1:3. What is the second share?|56|54|53|55|1|Second share = 3/(4) x 72 = 54.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 6, 6 and 12 in proportion?|Yes|Cannot tell|Only if k = 1|No|0|3/6 = 6/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:4. If the younger is 16 years old, how old is the elder?|7|8|9|10|1|Elder's age = 2 x 4 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:8. If the first scored 45 marks, what did the second score?|119|120|121|122|1|Second student's marks = 8 x 15 = 120.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 3, 24 and 12 in proportion?|No|Yes|Cannot tell|Only if k = 1|1|6/3 = 24/12, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 36 years old, how old is the elder?|45|44|47|46|0|Elder's age = 5 x 9 = 45 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:3. If the first scored 21 marks, what did the second score?|21|20|22|23|0|Second student's marks = 3 x 7 = 21.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 3:2 as a fraction?|2/3|3/2|3/5|5/2|1|The ratio a:b equals a/b = 3/2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:4 = x:8, what is x?|3|6|5|4|3|x = 2 x 8 / 4 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 16 years old, how old is the elder?|33|32|31|34|1|Elder's age = 4 x 8 = 32 years.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:2 = x:5, what is x?|22|21|19|20|3|x = 8 x 5 / 2 = 20.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:6. If the first scored 18 marks, what did the second score?|56|53|54|55|2|Second student's marks = 6 x 9 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 35:25.|7:5|7:25|35:5|5:7|0|Divide both terms by 5 to get 7:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 9, 9 and 5.|6|5|4|7|1|Fourth proportional x satisfies 9:9 = 5:x, so x = 9 x 5 / 9 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 28 in the ratio 1:1. What is the first share?|16|13|15|14|3|First share = 1/(2) x 28 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 90 in the ratio 3:3. What is the second share?|45|47|44|46|0|Second share = 3/(6) x 90 = 45.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 3, 15 and 9 in proportion?|Cannot tell|No|Only if k = 1|Yes|3|5/3 = 15/9, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:7. If the first scored 48 marks, what did the second score?|85|83|84|86|2|Second student's marks = 7 x 12 = 84.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 92 in the ratio 1:1. What is the second share?|46|47|45|48|0|Second share = 1/(2) x 92 = 46.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 42 years old, how old is the elder?|42|41|44|43|0|Elder's age = 6 x 7 = 42 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:6. If the first scored 20 marks, what did the second score?|31|32|29|30|3|Second student's marks = 6 x 5 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:18.|5:18|15:6|6:5|5:6|3|Divide both terms by 3 to get 5:6.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 8 and 6.|17|18|15|16|3|Fourth proportional x satisfies 3:8 = 6:x, so x = 8 x 6 / 3 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 92 in the ratio 2:2. What is the first share?|48|47|45|46|3|First share = 2/(4) x 92 = 46.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 56 in the ratio 2:2. What is the second share?|30|27|28|29|2|Second share = 2/(4) x 56 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:5. If the first scored 108 marks, what did the second score?|61|62|60|59|2|Second student's marks = 5 x 12 = 60.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:7. If the first scored 56 marks, what did the second score?|56|57|58|55|0|Second student's marks = 7 x 8 = 56.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 8:6?|14:6|8:6|6:8|8:14|2|The inverse ratio swaps the terms: 6:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 98 in the ratio 1:1. What is the first share?|51|49|48|50|1|First share = 1/(2) x 98 = 49.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:3. If the first scored 70 marks, what did the second score?|29|30|31|32|1|Second student's marks = 3 x 10 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 16:28.|16:7|7:4|4:7|4:28|2|Divide both terms by 4 to get 4:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 6 and 3.|11|8|9|10|2|Fourth proportional x satisfies 2:6 = 3:x, so x = 6 x 3 / 2 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 84 in the ratio 2:1. What is the second share?|28|29|30|27|0|Second share = 1/(3) x 84 = 28.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:5 = x:5, what is x?|7|10|8|9|2|x = 8 x 5 / 5 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 36 years old, how old is the elder?|38|35|37|36|3|Elder's age = 6 x 6 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:5. If the first scored 30 marks, what did the second score?|74|76|75|77|2|Second student's marks = 5 x 15 = 75.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 6:5?|6:5|5:6|6:11|11:5|1|The inverse ratio swaps the terms: 5:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:20.|5:3|3:20|3:5|12:5|2|Divide both terms by 4 to get 3:5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:8 = x:8, what is x?|10|7|9|8|3|x = 8 x 8 / 8 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:2. If the younger is 18 years old, how old is the elder?|35|37|38|36|3|Elder's age = 4 x 9 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 6 and 8.|25|23|24|26|2|Fourth proportional x satisfies 2:6 = 8:x, so x = 6 x 8 / 2 = 24.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:7 = x:7, what is x?|8|7|6|5|2|x = 6 x 7 / 7 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:5. If the younger is 25 years old, how old is the elder?|22|21|19|20|3|Elder's age = 4 x 5 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:6. If the first scored 48 marks, what did the second score?|47|50|49|48|3|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:20.|5:20|25:4|4:5|5:4|3|Divide both terms by 5 to get 5:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:6. If the first scored 32 marks, what did the second score?|48|50|47|49|0|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 7:5 as a fraction?|7/5|12/5|7/12|5/7|0|The ratio a:b equals a/b = 7/5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 10 years old, how old is the elder?|15|17|16|14|0|Elder's age = 3 x 5 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:6. If the first scored 24 marks, what did the second score?|36|35|38|37|0|Second student's marks = 6 x 6 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:9 = x:6, what is x?|4|2|3|1|1|x = 3 x 6 / 9 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:2. If the younger is 4 years old, how old is the elder?|12|14|11|13|0|Elder's age = 6 x 2 = 12 years.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 6 and 2.|5|4|6|3|1|Fourth proportional x satisfies 3:6 = 2:x, so x = 6 x 2 / 3 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 88 in the ratio 1:1. What is the second share?|46|43|45|44|3|Second share = 1/(2) x 88 = 44.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 21 years old, how old is the elder?|13|15|14|16|2|Elder's age = 2 x 7 = 14 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:6. If the first scored 24 marks, what did the second score?|48|50|47|49|0|Second student's marks = 6 x 8 = 48.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 45:30.|6:9|9:30|45:6|9:6|3|Divide both terms by 5 to get 9:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 6:7 as a fraction?|7/6|6/13|13/7|6/7|3|The ratio a:b equals a/b = 6/7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 3, 12 and 6 in proportion?|Yes|No|Cannot tell|Only if k = 1|0|6/3 = 12/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:7. If the first scored 39 marks, what did the second score?|90|91|92|93|1|Second student's marks = 7 x 13 = 91.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:24.|5:24|15:8|5:8|8:5|2|Divide both terms by 3 to get 5:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:10.|3:10|15:2|2:3|3:2|3|Divide both terms by 5 to get 3:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 62 in the ratio 1:1. What is the second share?|31|30|33|32|0|Second share = 1/(2) x 62 = 31.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:9 = x:5, what is x?|5|7|4|6|0|x = 9 x 5 / 9 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:2.|9:1|18:2|1:9|9:2|0|Divide both terms by 2: 18/2 = 9, so the ratio is 9:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 9:15.|3:15|3:5|9:5|5:3|1|Divide both terms by 3 to get 3:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 2:4 as a fraction?|6/4|4/2|2/4|2/6|2|The ratio a:b equals a/b = 2/4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 30 in the ratio 1:5. What is the first share?|4|6|5|7|2|First share = 1/(6) x 30 = 5.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 2, 6 and 6 in proportion?|No|Yes|Only if k = 1|Cannot tell|1|2/2 = 6/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:5. If the first scored 49 marks, what did the second score?|37|36|34|35|3|Second student's marks = 5 x 7 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 14:10.|14:5|7:5|7:10|5:7|1|Divide both terms by 2 to get 7:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 8:3 as a fraction?|8/3|11/3|8/11|3/8|0|The ratio a:b equals a/b = 8/3.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 8 and 9.|18|20|19|17|0|Fourth proportional x satisfies 4:8 = 9:x, so x = 8 x 9 / 4 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:8. If the first scored 36 marks, what did the second score?|72|73|71|74|0|Second student's marks = 8 x 9 = 72.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 7:2?|9:2|2:7|7:2|7:9|1|The inverse ratio swaps the terms: 2:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:21.|18:7|6:21|7:6|6:7|3|Divide both terms by 3 to get 6:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 9, 6 and 3.|4|2|3|1|1|Fourth proportional x satisfies 9:6 = 3:x, so x = 6 x 3 / 9 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:4. If the younger is 24 years old, how old is the elder?|35|36|38|37|1|Elder's age = 6 x 6 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:5. If the first scored 44 marks, what did the second score?|57|56|55|54|2|Second student's marks = 5 x 11 = 55.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:16.|6:16|24:4|4:6|6:4|3|Divide both terms by 4 to get 6:4.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 9, 5 and 9.|5|4|6|7|0|Fourth proportional x satisfies 9:5 = 9:x, so x = 5 x 9 / 9 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:5. If the younger is 20 years old, how old is the elder?|19|21|22|20|3|Elder's age = 5 x 4 = 20 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:7. If the first scored 40 marks, what did the second score?|72|70|71|69|1|Second student's marks = 7 x 10 = 70.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:5. If the first scored 36 marks, what did the second score?|31|32|29|30|3|Second student's marks = 5 x 6 = 30.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:12.|4:2|2:12|2:4|6:4|2|Divide both terms by 3 to get 2:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 84 in the ratio 3:4. What is the first share?|36|38|37|35|0|First share = 3/(7) x 84 = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 96 in the ratio 2:1. What is the second share?|33|34|31|32|3|Second share = 1/(3) x 96 = 32.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:2 = x:4, what is x?|16|15|18|17|0|x = 8 x 4 / 2 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:8. If the first scored 56 marks, what did the second score?|64|66|65|63|0|Second student's marks = 8 x 8 = 64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 30:35.|6:7|6:35|30:7|7:6|0|Divide both terms by 5 to get 6:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 3 and 4.|4|3|5|2|1|Fourth proportional x satisfies 4:3 = 4:x, so x = 3 x 4 / 4 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:2. If the younger is 6 years old, how old is the elder?|17|18|20|19|1|Elder's age = 6 x 3 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:2. If the first scored 56 marks, what did the second score?|15|16|17|18|1|Second student's marks = 2 x 8 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:6.|2:7|7:2|21:2|7:6|1|Divide both terms by 3 to get 7:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:8?|2:8|8:2|10:8|2:10|1|The inverse ratio swaps the terms: 8:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 90 in the ratio 2:1. What is the second share?|31|30|32|29|1|Second share = 1/(3) x 90 = 30.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 9:3 = x:4, what is x?|14|12|13|11|1|x = 9 x 4 / 3 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:7. If the first scored 42 marks, what did the second score?|43|44|41|42|3|Second student's marks = 7 x 6 = 42.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:4. If the first scored 112 marks, what did the second score?|55|56|58|57|1|Second student's marks = 4 x 14 = 56.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 15:3.|15:3|5:1|1:5|5:3|1|Divide both terms by 3: 15/3 = 5, so the ratio is 5:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 20:32.|20:8|5:32|8:5|5:8|3|Divide both terms by 4 to get 5:8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 6, 6 and 6.|7|6|8|5|1|Fourth proportional x satisfies 6:6 = 6:x, so x = 6 x 6 / 6 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:4. If the first scored 18 marks, what did the second score?|24|26|25|23|0|Second student's marks = 4 x 6 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 64 in the ratio 5:3. What is the first share?|42|39|40|41|2|First share = 5/(8) x 64 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:7. If the first scored 77 marks, what did the second score?|78|76|79|77|3|Second student's marks = 7 x 11 = 77.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 2 and 2.|1|3|2|0|0|Fourth proportional x satisfies 4:2 = 2:x, so x = 2 x 2 / 4 = 1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 35 in the ratio 3:2. What is the first share?|20|22|21|23|2|First share = 3/(5) x 35 = 21.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:5 = x:5, what is x?|8|6|5|7|1|x = 6 x 5 / 5 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:3. If the younger is 27 years old, how old is the elder?|45|47|46|44|0|Elder's age = 5 x 9 = 45 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:9. If the first scored 40 marks, what did the second score?|71|74|73|72|3|Second student's marks = 9 x 8 = 72.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:24.|7:8|21:8|7:24|8:7|0|Divide both terms by 3 to get 7:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 27:21.|7:9|9:7|27:7|9:21|1|Divide both terms by 3 to get 9:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 6 years old, how old is the elder?|15|17|14|16|0|Elder's age = 5 x 3 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:6. If the first scored 112 marks, what did the second score?|84|85|86|83|0|Second student's marks = 6 x 14 = 84.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:24.|6:2|2:6|8:6|2:24|1|Divide both terms by 4 to get 2:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 96 in the ratio 1:5. What is the first share?|18|17|15|16|3|First share = 1/(6) x 96 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:9. If the first scored 99 marks, what did the second score?|98|101|99|100|2|Second student's marks = 9 x 11 = 99.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 68 in the ratio 1:3. What is the second share?|50|52|53|51|3|Second share = 3/(4) x 68 = 51.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 3:5 = x:5, what is x?|5|2|4|3|3|x = 3 x 5 / 5 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:9. If the first scored 126 marks, what did the second score?|128|127|125|126|3|Second student's marks = 9 x 14 = 126.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 76 in the ratio 1:3. What is the second share?|58|57|56|59|1|Second share = 3/(4) x 76 = 57.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:4. If the younger is 28 years old, how old is the elder?|21|20|23|22|0|Elder's age = 3 x 7 = 21 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 90 in the ratio 1:5. What is the second share?|77|74|76|75|3|Second share = 5/(6) x 90 = 75.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 5, 5, 25 and 25 in proportion?|No|Cannot tell|Yes|Only if k = 1|2|5/5 = 25/25, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 92 in the ratio 1:3. What is the first share?|24|22|23|25|2|First share = 1/(4) x 92 = 23.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:6. If the younger is 12 years old, how old is the elder?|6|7|5|8|0|Elder's age = 3 x 2 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:9. If the first scored 84 marks, what did the second score?|107|108|109|110|1|Second student's marks = 9 x 12 = 108.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 6:16.|6:8|3:8|3:16|8:3|1|Divide both terms by 2 to get 3:8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 8 and 8.|34|31|32|33|2|Fourth proportional x satisfies 2:8 = 8:x, so x = 8 x 8 / 2 = 32.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 56 in the ratio 4:4. What is the second share?|28|29|27|30|0|Second share = 4/(8) x 56 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:6. If the younger is 12 years old, how old is the elder?|10|12|11|9|0|Elder's age = 5 x 2 = 10 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:2. If the first scored 18 marks, what did the second score?|14|11|13|12|3|Second student's marks = 2 x 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 42 in the ratio 1:2. What is the first share?|14|15|16|13|0|First share = 1/(3) x 42 = 14.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 10 years old, how old is the elder?|8|7|6|5|2|Elder's age = 3 x 2 = 6 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:6. If the first scored 42 marks, what did the second score?|37|36|35|38|1|Second student's marks = 6 x 6 = 36.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 4, 5 and 4.|4|7|6|5|3|Fourth proportional x satisfies 4:5 = 4:x, so x = 5 x 4 / 4 = 5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 70 in the ratio 5:5. What is the first share?|37|34|36|35|3|First share = 5/(10) x 70 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 36 in the ratio 5:4. What is the second share?|17|15|16|18|2|Second share = 4/(9) x 36 = 16.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:3. If the first scored 49 marks, what did the second score?|21|20|23|22|0|Second student's marks = 3 x 7 = 21.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the inverse ratio of 2:7?|7:2|2:7|9:7|2:9|0|The inverse ratio swaps the terms: 7:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:2. If the younger is 12 years old, how old is the elder?|19|17|20|18|3|Elder's age = 3 x 6 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:8. If the first scored 20 marks, what did the second score?|42|41|39|40|3|Second student's marks = 8 x 5 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 18:4.|9:4|9:2|2:9|18:2|1|Divide both terms by 2 to get 9:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 28 in the ratio 3:1. What is the first share?|21|22|20|23|0|First share = 3/(4) x 28 = 21.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 8:2 = x:3, what is x?|11|14|13|12|3|x = 8 x 3 / 2 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:5. If the younger is 25 years old, how old is the elder?|14|17|15|16|2|Elder's age = 3 x 5 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:2. If the first scored 54 marks, what did the second score?|18|17|20|19|0|Second student's marks = 2 x 9 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:45.|5:45|9:5|25:9|5:9|3|Divide both terms by 5 to get 5:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 7 and 4.|5|4|6|3|1|Fourth proportional x satisfies 7:7 = 4:x, so x = 7 x 4 / 7 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 99 in the ratio 2:1. What is the first share?|67|65|68|66|3|First share = 2/(3) x 99 = 66.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:4. If the younger is 20 years old, how old is the elder?|30|32|29|31|0|Elder's age = 6 x 5 = 30 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:4. If the first scored 27 marks, what did the second score?|38|35|37|36|3|Second student's marks = 4 x 9 = 36.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:5. If the younger is 35 years old, how old is the elder?|43|41|44|42|3|Elder's age = 6 x 7 = 42 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:2. If the first scored 33 marks, what did the second score?|22|21|24|23|0|Second student's marks = 2 x 11 = 22.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:15.|5:7|7:15|21:5|7:5|3|Divide both terms by 3 to get 7:5.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 75 in the ratio 1:4. What is the first share?|17|14|16|15|3|First share = 1/(5) x 75 = 15.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:4. If the first scored 88 marks, what did the second score?|45|43|44|46|2|Second student's marks = 4 x 11 = 44.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 81 in the ratio 2:1. What is the first share?|55|53|56|54|3|First share = 2/(3) x 81 = 54.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 5, 9 and 15 in proportion?|No|Cannot tell|Yes|Only if k = 1|2|3/5 = 9/15, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 2:9 = x:9, what is x?|1|3|4|2|3|x = 2 x 9 / 9 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:3. If the first scored 40 marks, what did the second score?|26|23|25|24|3|Second student's marks = 3 x 8 = 24.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 10:40.|2:8|2:40|10:8|8:2|0|Divide both terms by 5 to get 2:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:2. If the younger is 14 years old, how old is the elder?|36|34|37|35|3|Elder's age = 5 x 7 = 35 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:4. If the first scored 28 marks, what did the second score?|29|28|27|30|1|Second student's marks = 4 x 7 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:32.|12:8|3:8|8:3|3:32|1|Divide both terms by 4 to get 3:8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:2. If the first scored 54 marks, what did the second score?|12|13|11|14|0|Second student's marks = 2 x 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 60 in the ratio 1:3. What is the first share?|17|14|15|16|2|First share = 1/(4) x 60 = 15.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:8. If the first scored 24 marks, what did the second score?|64|66|65|63|0|Second student's marks = 8 x 8 = 64.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 5, 5 and 6.|5|8|7|6|3|Fourth proportional x satisfies 5:5 = 6:x, so x = 5 x 6 / 5 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 77 in the ratio 5:2. What is the second share?|23|24|21|22|3|Second share = 2/(7) x 77 = 22.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 4:9. If the first scored 48 marks, what did the second score?|110|109|108|107|2|Second student's marks = 9 x 12 = 108.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 25:10.|5:10|2:5|5:2|25:2|2|Divide both terms by 5 to get 5:2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:5. If the younger is 45 years old, how old is the elder?|38|35|36|37|2|Elder's age = 4 x 9 = 36 years.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 7, 7 and 2.|3|4|2|1|2|Fourth proportional x satisfies 7:7 = 2:x, so x = 7 x 2 / 7 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:6. If the first scored 65 marks, what did the second score?|78|79|80|77|0|Second student's marks = 6 x 13 = 78.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:3. If the first scored 117 marks, what did the second score?|39|40|38|41|0|Second student's marks = 3 x 13 = 39.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 4:8.|2:8|4:2|4:4|2:4|3|Divide both terms by 2 to get 2:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 56 in the ratio 3:5. What is the first share?|22|21|23|20|1|First share = 3/(8) x 56 = 21.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 2, 4, 4 and 8 in proportion?|Cannot tell|No|Yes|Only if k = 1|2|2/4 = 4/8, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:8. If the first scored 30 marks, what did the second score?|79|81|80|82|2|Second student's marks = 8 x 10 = 80.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 8:14.|4:7|4:14|7:4|8:7|0|Divide both terms by 2 to get 4:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 3:3. If the younger is 21 years old, how old is the elder?|23|21|22|20|1|Elder's age = 3 x 7 = 21 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:7. If the first scored 104 marks, what did the second score?|92|90|91|93|2|Second student's marks = 7 x 13 = 91.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 9:21.|3:7|3:21|7:3|9:7|0|Divide both terms by 3 to get 3:7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 8, 8 and 2.|3|2|4|1|1|Fourth proportional x satisfies 8:8 = 2:x, so x = 8 x 2 / 8 = 2.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:2. If the first scored 60 marks, what did the second score?|19|22|21|20|3|Second student's marks = 2 x 10 = 20.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 2, 4 and 2.|4|3|6|5|0|Fourth proportional x satisfies 2:4 = 2:x, so x = 4 x 2 / 2 = 4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:7. If the first scored 108 marks, what did the second score?|85|86|84|83|2|Second student's marks = 7 x 12 = 84.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:3. If the younger is 12 years old, how old is the elder?|23|26|25|24|3|Elder's age = 6 x 4 = 24 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:7. If the first scored 24 marks, what did the second score?|86|83|84|85|2|Second student's marks = 7 x 12 = 84.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 100 in the ratio 4:1. What is the first share?|79|82|80|81|2|First share = 4/(5) x 100 = 80.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:8 = x:6, what is x?|3|5|2|4|0|x = 4 x 6 / 8 = 3.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:2. If the first scored 26 marks, what did the second score?|28|26|25|27|1|Second student's marks = 2 x 13 = 26.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 21:3.|7:1|7:3|1:7|21:3|0|Divide both terms by 3: 21/3 = 7, so the ratio is 7:1.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 40:30.|40:6|8:6|8:30|6:8|1|Divide both terms by 5 to get 8:6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 24 in the ratio 4:2. What is the second share?|8|7|9|10|0|Second share = 2/(6) x 24 = 8.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 7:7. If the first scored 98 marks, what did the second score?|98|99|97|100|0|Second student's marks = 7 x 14 = 98.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 6:8. If the first scored 78 marks, what did the second score?|103|104|105|106|1|Second student's marks = 8 x 13 = 104.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 3, 6, 12 and 24 in proportion?|Cannot tell|Yes|Only if k = 1|No|1|3/6 = 12/24, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:7. If the first scored 15 marks, what did the second score?|37|36|35|34|2|Second student's marks = 7 x 5 = 35.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 24:28.|6:7|6:28|24:7|7:6|0|Divide both terms by 4 to get 6:7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 80 in the ratio 5:5. What is the second share?|42|41|39|40|3|Second share = 5/(10) x 80 = 40.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 4:6. If the younger is 12 years old, how old is the elder?|9|8|7|10|1|Elder's age = 4 x 2 = 8 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 2:2. If the first scored 12 marks, what did the second score?|14|11|13|12|3|Second student's marks = 2 x 6 = 12.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 6, 2, 12 and 4 in proportion?|Only if k = 1|No|Cannot tell|Yes|3|6/2 = 12/4, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:4. If the younger is 28 years old, how old is the elder?|16|13|15|14|3|Elder's age = 2 x 7 = 14 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 93 in the ratio 2:1. What is the first share?|62|61|64|63|0|First share = 2/(3) x 93 = 62.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 65 in the ratio 4:1. What is the first share?|52|53|51|54|0|First share = 4/(5) x 65 = 52.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 6:6. If the younger is 30 years old, how old is the elder?|32|31|29|30|3|Elder's age = 6 x 5 = 30 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:9. If the first scored 30 marks, what did the second score?|54|56|55|53|0|Second student's marks = 9 x 6 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 12:36.|3:36|9:3|12:9|3:9|3|Divide both terms by 4 to get 3:9.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 4:2 = x:9, what is x?|18|19|17|20|0|x = 4 x 9 / 2 = 18.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:3. If the younger is 15 years old, how old is the elder?|12|10|11|9|1|Elder's age = 2 x 5 = 10 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:9. If the first scored 117 marks, what did the second score?|119|118|116|117|3|Second student's marks = 9 x 13 = 117.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 5, 7 and 5.|7|8|9|6|0|Fourth proportional x satisfies 5:7 = 5:x, so x = 7 x 5 / 5 = 7.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:4 = x:6, what is x?|9|11|8|10|0|x = 6 x 6 / 4 = 9.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 5:8. If the first scored 70 marks, what did the second score?|112|111|113|114|0|Second student's marks = 8 x 14 = 112.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 5, 2 and 5.|3|4|2|1|2|Fourth proportional x satisfies 5:2 = 5:x, so x = 2 x 5 / 5 = 2.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Are 4, 2, 12 and 6 in proportion?|Cannot tell|Yes|Only if k = 1|No|1|4/2 = 12/6, so the four numbers are in proportion.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 6:6 = x:7, what is x?|7|6|9|8|0|x = 6 x 7 / 6 = 7.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 5:4. If the younger is 12 years old, how old is the elder?|14|17|16|15|3|Elder's age = 5 x 3 = 15 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 3:9. If the first scored 18 marks, what did the second score?|53|56|54|55|2|Second student's marks = 9 x 6 = 54.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 78 in the ratio 1:1. What is the first share?|41|38|39|40|2|First share = 1/(2) x 78 = 39.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 9:4. If the first scored 63 marks, what did the second score?|30|28|27|29|1|Second student's marks = 4 x 7 = 28.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Simplify the ratio 27:12.|9:12|27:4|4:9|9:4|3|Divide both terms by 3 to get 9:4.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Divide Rs 100 in the ratio 1:3. What is the second share?|77|74|76|75|3|Second share = 3/(4) x 100 = 75.
+Class 9 Mathematics|Ratio and Proportion|Proportion|If 5:5 = x:6, what is x?|6|8|5|7|0|x = 5 x 6 / 5 = 6.
+Class 9 Mathematics|Ratio and Proportion|Ratio|The ages of two brothers are in the ratio 2:6. If the younger is 54 years old, how old is the elder?|17|19|18|20|2|Elder's age = 2 x 9 = 18 years.
+Class 9 Mathematics|Ratio and Proportion|Ratio|Two students' marks are in the ratio 8:8. If the first scored 64 marks, what did the second score?|65|66|64|63|2|Second student's marks = 8 x 8 = 64.
+Class 9 Mathematics|Ratio and Proportion|Ratio|What is the ratio 9:8 as a fraction?|17/8|8/9|9/8|9/17|2|The ratio a:b equals a/b = 9/8.
+Class 9 Mathematics|Ratio and Proportion|Proportion|Find the fourth proportional to 3, 6 and 8.|18|15|17|16|3|Fourth proportional x satisfies 3:6 = 8:x, so x = 6 x 8 / 3 = 16.

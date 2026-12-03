@@ -1,0 +1,1000 @@
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 1000?|4|2|5|3|3|10 to the power 3 = 1000, so log base 10 of 1000 = 3.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(1000000)?|6|8|7|5|0|10 to the power 6 = 1000000, so log10(1000000) = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 1?|1|2|0|-1|2|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 5?|2|3|0|1|3|5 to the power 1 is 5, so log base 5 of 5 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log2(8) = 3 and log2(4) = 2, what is log2(8 x 4)?|4|6|5|7|2|log(8 x 4) = log 8 + log 4 = 3 + 2 = 5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 9 x 9?|6|3|5|4|3|log(9 x 9) = log 9 + log 9 = 2 + 2 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 125 divided by 25?|1|2|0|3|0|log(125/25) = log 125 - log 25 = 3 - 2 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (16) to the power 3?|12|11|14|13|0|log((16)^3) = 3 x log(16) = 3 x 4 = 12.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of sqrt(4)?|2|3|1|0|2|sqrt(4) = 2 to the power 2/2, so the log is 1.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 4 (base 10)?|9999|10001|10000|10002|2|Antilog of 4 is 10 to the power 4 = 10000.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(2500)?|4|2|5|3|3|log10(2500) lies between 3 and 4, so its characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 46000.0 in scientific notation?|4.6 x 10^5|4.6 x 10^3|46.0 x 10^3|4.6 x 10^4|3|46000.0 = 4.6 x 10^4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.00033999999999999997 in scientific notation?|34.0 x 10^-4|3.4 x 10^4|3.4 x 10^-4|3.4 x 10^-5|2|0.00033999999999999997 = 3.4 x 10^-4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 5 of x = 5, what is x?|3125|3126|3127|3124|0|x = 5 to the power 5 = 3125.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log x = 4 and the base is 10, and x = 10 to the power 4, what is x when 4 = 4?|10002|10001|9999|10000|3|x = 10 to the power 4 = 10000.
+Class 9 Mathematics|Logarithms|Change of base|What is log base 8 of 4?|2|1/2|3/2|2/3|3|log base 8 of 4 = log 4 / log 8 = 2/3.
+Class 9 Mathematics|Logarithms|Change of base|What is log base 4 of 8?|2/3|1/2|2|3/2|3|log base 4 of 8 = log 8 / log 4 = 3/2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010, what is log10(8)?|0.3010|0.9030|1.2040|0.6020|1|log10(8) = log10(2 cubed) = 3 x 0.3010 = 0.9030.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010 and log10(3) = 0.4771, what is log10(6)?|0.9030|0.7781|1.2040|0.1761|1|log10(6) = log10(2) + log10(3) = 0.3010 + 0.4771 = 0.7781.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010, what is log10(5)?|0.9030|0.3010|0.6020|0.6990|3|log10(5) = log10(10/2) = 1 - 0.3010 = 0.6990.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 16?|6|4|5|3|1|2 to the power 4 = 16, so log base 2 of 16 = 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 1/3?|-2|-1|0|1|1|1/3 = 3 to the power -1, so the log is -1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010, what is log10(64)?|0.3010|1.5050|2.1070|1.8060|3|log10(64) = 6 x log10(2) = 6 x 0.3010 = 1.8060.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771, what is log10(243)?|1.9084|0.4771|2.3855|2.8626|2|log10(243) = 5 x log10(3) = 5 x 0.4771 = 2.3855.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(47637)?|3|5|6|4|3|47637 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.75)?|1|-1|-2|0|1|log10(0.75) lies between -1 and 0, so its characteristic is -1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 140000.0 in scientific notation?|1.4 x 10^6|1.4 x 10^5|1.4 x 10^4|14.0 x 10^4|1|140000.0 = 1.4 x 10^5.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 3.3010 (base 10), given antilog 0.3010 = 2?|2000|2002|2001|1999|0|Antilog of 3.3010 = 2 x 10 to the power 3 = 2000.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 11 of x = 5, what is x?|161051|161050|161052|161053|0|x = 11 to the power 5 = 161051.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 6 of (x) = 4.|1295|1298|1297|1296|3|x = 6 to the power 4 = 1296.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(8) = 0.9031, what is log10(64)?|1.9062|1.8062|0.0000|0.9031|1|log10(8 x 8) = log10(8) + log10(8) = 0.9031 + 0.9031 = 1.8062.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|The mantissa of a common logarithm is always what?|Greater than 1|An integer|Negative|Positive and less than 1|3|The mantissa is the positive fractional part of the logarithm, between 0 and 1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|log of 0 is what?|Undefined|Infinity as a number|1|0|0|No power of a positive base gives 0, so log 0 is undefined.
+Class 9 Mathematics|Logarithms|Definition of logarithm|log of a negative number (with positive base) is what?|1|0|Undefined in real numbers|-1|2|A positive base raised to a real power is always positive, so the log of a negative number is not a real number.
+Class 9 Mathematics|Logarithms|Common and natural logarithms|What is the base of the natural logarithm?|10|pi|2|e|3|Natural logarithms use base e, about 2.718.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 10 of 10 to the power 6?|7|8|5|6|3|log10(10^6) = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 25?|3|2|1|4|1|5 to the power 2 = 25, so log base 5 of 25 = 2.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(1000)?|5|4|3|2|2|10 to the power 3 = 1000, so log10(1000) = 3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 1?|2|0|1|-1|1|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 8?|2|1|3|0|1|8 to the power 1 is 8, so log base 8 of 8 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 x 16?|9|8|10|7|1|log(16 x 16) = log 16 + log 16 = 4 + 4 = 8.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 625 divided by 25?|3|4|1|2|3|log(625/25) = log 625 - log 25 = 4 - 2 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (16) to the power 2?|8|7|9|10|0|log((16)^2) = 2 x log(16) = 2 x 4 = 8.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of sqrt(64)?|5|3|4|2|1|sqrt(64) = 2 to the power 6/2, so the log is 3.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 1 (base 10)?|12|11|9|10|3|Antilog of 1 is 10 to the power 1 = 10.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(3.5)?|-1|1|0|2|2|log10(3.5) lies between 0 and 1, so its characteristic is 0.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 12000.0 in scientific notation?|1.2 x 10^3|1.2 x 10^5|1.2 x 10^4|12.0 x 10^3|2|12000.0 = 1.2 x 10^4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.034 in scientific notation?|34.0 x 10^-2|3.4 x 10^2|3.4 x 10^-2|3.4 x 10^-3|2|0.034 = 3.4 x 10^-2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 3 of x = 4, what is x?|81|82|83|80|0|x = 3 to the power 4 = 81.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 343?|2|5|4|3|3|7 to the power 3 = 343, so log base 7 of 343 = 3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 1/8?|-4|-2|-1|-3|3|1/8 = 2 to the power -3, so the log is -3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010, what is log10(16)?|0.9030|0.3010|1.2040|1.5050|2|log10(16) = 4 x log10(2) = 4 x 0.3010 = 1.2040.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771, what is log10(81)?|2.3855|1.4313|1.9084|0.4771|2|log10(81) = 4 x log10(3) = 4 x 0.4771 = 1.9084.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(92249)?|5|4|3|6|1|92249 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.35)?|0|-2|-1|1|2|log10(0.35) lies between -1 and 0, so its characteristic is -1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 49000.0 in scientific notation?|4.9 x 10^3|4.9 x 10^4|49.0 x 10^3|4.9 x 10^5|1|49000.0 = 4.9 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 12 of x = 2, what is x?|145|143|144|146|2|x = 12 to the power 2 = 144.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 9 of (x) = 4.|6561|6562|6563|6560|0|x = 9 to the power 4 = 6561.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(4) = 0.6021, what is log10(8)?|1.0031|0.3010|-0.3011|0.9031|3|log10(2 x 4) = log10(2) + log10(4) = 0.301 + 0.6021 = 0.9031.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(4) = 0.6021, what is log10(100/4)?|2.0000|2.6021|1.3979|1.4979|2|log10(100/4) = log10(100) - log10(4) = 2.0 - 0.6021 = 1.3979.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 10 of 10 to the power 4?|5|4|6|3|1|log10(10^4) = 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 32?|7|4|6|5|3|2 to the power 5 = 32, so log base 2 of 32 = 5.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(10000)?|4|5|6|3|0|10 to the power 4 = 10000, so log10(10000) = 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1?|2|0|1|-1|1|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 9?|2|0|1|3|2|9 to the power 1 is 9, so log base 9 of 9 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 2 x 2?|4|2|3|1|1|log(2 x 2) = log 2 + log 2 = 1 + 1 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 625 divided by 5?|3|4|5|2|0|log(625/5) = log 625 - log 5 = 4 - 1 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (9) to the power 3?|5|7|6|8|2|log((9)^3) = 3 x log(9) = 3 x 2 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(250)?|2|4|1|3|0|log10(250) lies between 2 and 3, so its characteristic is 2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 459.99999999999994 in scientific notation?|4.6 x 10^1|4.6 x 10^3|46.0 x 10^1|4.6 x 10^2|3|459.99999999999994 = 4.6 x 10^2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.0025 in scientific notation?|2.5 x 10^-3|2.5 x 10^-4|25.0 x 10^-3|2.5 x 10^3|0|0.0025 = 2.5 x 10^-3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 100000?|7|4|6|5|3|10 to the power 5 = 100000, so log base 10 of 100000 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1/64?|-4|-3|-1|-2|1|1/64 = 4 to the power -3, so the log is -3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(23612)?|3|6|4|5|2|23612 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.5)?|0|-1|1|-2|1|log10(0.5) lies between -1 and 0, so its characteristic is -1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 58.0 in scientific notation?|5.8 x 10^0|5.8 x 10^2|5.8 x 10^1|58.0 x 10^0|2|58.0 = 5.8 x 10^1.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 0.3010 (base 10), given antilog 0.3010 = 2?|2|3|1|4|0|Antilog of 0.3010 = 2 x 10 to the power 0 = 2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 11 of x = 3, what is x?|1332|1333|1330|1331|3|x = 11 to the power 3 = 1331.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 5 of (x) = 4.|624|625|626|627|1|x = 5 to the power 4 = 625.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(100) = 2.0, what is log10(10000)?|2.0000|4.1000|0.0000|4.0000|3|log10(100 x 100) = log10(100) + log10(100) = 2.0 + 2.0 = 4.0000.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 10 of 10 to the power 5?|6|5|7|4|1|log10(10^5) = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 27?|2|3|4|5|1|3 to the power 3 = 27, so log base 3 of 27 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 625 divided by 125?|1|2|0|3|0|log(625/125) = log 625 - log 125 = 4 - 3 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (81) to the power 4?|18|17|15|16|3|log((81)^4) = 4 x log(81) = 4 x 4 = 16.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 120000.0 in scientific notation?|1.2 x 10^6|12.0 x 10^4|1.2 x 10^5|1.2 x 10^4|2|120000.0 = 1.2 x 10^5.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.00011999999999999999 in scientific notation?|12.0 x 10^-4|1.2 x 10^-5|1.2 x 10^-4|1.2 x 10^4|2|0.00011999999999999999 = 1.2 x 10^-4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 2 of x = 2, what is x?|3|5|4|6|2|x = 2 to the power 2 = 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log x = 3 and the base is 10, and x = 10 to the power 3, what is x when 3 = 3?|999|1002|1000|1001|2|x = 10 to the power 3 = 1000.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 1/2?|-2|0|1|-1|3|1/2 = 2 to the power -1, so the log is -1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(40043)?|5|4|3|6|1|40043 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9000000.0 in scientific notation?|9.0 x 10^5|9.0 x 10^6|90.0 x 10^5|9.0 x 10^7|1|9000000.0 = 9.0 x 10^6.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 1.3010 (base 10), given antilog 0.3010 = 2?|20|19|22|21|0|Antilog of 1.3010 = 2 x 10 to the power 1 = 20.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 9 of (x) = 3.|729|731|728|730|0|x = 9 to the power 3 = 729.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(9) = 0.9542, what is log10(45)?|1.7532|-0.2552|0.6990|1.6532|3|log10(5 x 9) = log10(5) + log10(9) = 0.699 + 0.9542 = 1.6532.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(100)?|1|2|4|3|1|10 to the power 2 = 100, so log10(100) = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 1?|-1|2|0|1|2|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 3?|0|3|2|1|3|3 to the power 1 is 3, so log base 3 of 3 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 3 x 3?|3|2|4|1|1|log(3 x 3) = log 3 + log 3 = 1 + 1 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (27) to the power 2?|5|7|8|6|3|log((27)^2) = 2 x log(27) = 2 x 3 = 6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of sqrt(16)?|4|1|3|2|3|sqrt(16) = 2 to the power 4/2, so the log is 2.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 3 (base 10)?|1000|1002|999|1001|0|Antilog of 3 is 10 to the power 3 = 1000.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25)?|3|0|2|1|3|log10(25) lies between 1 and 2, so its characteristic is 1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2500.0 in scientific notation?|2.5 x 10^4|2.5 x 10^2|25.0 x 10^2|2.5 x 10^3|3|2500.0 = 2.5 x 10^3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.025 in scientific notation?|25.0 x 10^-2|2.5 x 10^-3|2.5 x 10^-2|2.5 x 10^2|2|0.025 = 2.5 x 10^-2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 2 of x = 5, what is x?|33|34|32|31|2|x = 2 to the power 5 = 32.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log x = 2 and the base is 10, and x = 10 to the power 2, what is x when 2 = 2?|100|99|102|101|0|x = 10 to the power 2 = 100.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 3125?|5|7|6|4|0|5 to the power 5 = 3125, so log base 5 of 3125 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(62966)?|6|3|4|5|2|62966 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 30.0 in scientific notation?|30.0 x 10^0|3.0 x 10^0|3.0 x 10^2|3.0 x 10^1|3|30.0 = 3.0 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 11 of x = 2, what is x?|121|120|122|123|0|x = 11 to the power 2 = 121.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 5 of (x) = 2.|24|25|27|26|1|x = 5 to the power 2 = 25.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(10) = 1.0, what is log10(80)?|-0.0969|2.0031|0.9031|1.9031|3|log10(8 x 10) = log10(8) + log10(10) = 0.9031 + 1.0 = 1.9031.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(10)?|2|1|0|3|1|10 to the power 1 = 10, so log10(10) = 1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 1?|0|2|1|-1|0|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 x 3?|6|5|3|4|3|log(27 x 3) = log 27 + log 3 = 3 + 1 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 divided by 4?|3|1|2|0|1|log(8/4) = log 8 - log 4 = 3 - 2 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (4) to the power 2?|5|3|6|4|3|log((4)^2) = 2 x log(4) = 2 x 2 = 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 120.0 in scientific notation?|12.0 x 10^1|1.2 x 10^2|1.2 x 10^3|1.2 x 10^1|1|120.0 = 1.2 x 10^2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 243?|4|7|5|6|2|3 to the power 5 = 243, so log base 3 of 243 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(52177)?|4|3|5|6|0|52177 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 73000000.0 in scientific notation?|7.3 x 10^8|73.0 x 10^6|7.3 x 10^7|7.3 x 10^6|2|73000000.0 = 7.3 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 3 of x = 5, what is x?|242|244|243|245|2|x = 3 to the power 5 = 243.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 4 of (x) = 2.|16|15|17|18|0|x = 4 to the power 2 = 16.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(5) = 0.699, what is log10(50)?|1.0000|1.7990|0.3010|1.6990|3|log10(10 x 5) = log10(10) + log10(5) = 1.0 + 0.699 = 1.6990.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(10) = 1.0, what is log10(100/10)?|3.0000|1.1000|1.0000|2.0000|2|log10(100/10) = log10(100) - log10(10) = 2.0 - 1.0 = 1.0000.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 10000?|4|5|6|3|0|10 to the power 4 = 10000, so log base 10 of 10000 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 4 x 4?|4|3|5|6|0|log(4 x 4) = log 4 + log 4 = 2 + 2 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 3125 divided by 625?|0|1|3|2|1|log(3125/625) = log 3125 - log 625 = 5 - 4 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (9) to the power 4?|9|10|7|8|3|log((9)^4) = 4 x log(9) = 4 x 2 = 8.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 2 (base 10)?|100|102|99|101|0|Antilog of 2 is 10 to the power 2 = 100.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 34000.0 in scientific notation?|3.4 x 10^4|3.4 x 10^3|34.0 x 10^3|3.4 x 10^5|0|34000.0 = 3.4 x 10^4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 1000000?|5|6|7|8|1|10 to the power 6 = 1000000, so log base 10 of 1000000 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 1/625?|-3|-5|-4|-2|2|1/625 = 5 to the power -4, so the log is -4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74229)?|6|5|3|4|3|74229 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.05)?|-1|0|-2|-3|2|log10(0.05) lies between -2 and -1, so its characteristic is -2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 39.0 in scientific notation?|3.9 x 10^0|3.9 x 10^2|39.0 x 10^0|3.9 x 10^1|3|39.0 = 3.9 x 10^1.
+Class 9 Mathematics|Logarithms|Antilogarithms|What is the antilog of 2.3010 (base 10), given antilog 0.3010 = 2?|201|200|202|199|1|Antilog of 2.3010 = 2 x 10 to the power 2 = 200.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 3 of x = 3, what is x?|28|29|27|26|2|x = 3 to the power 3 = 27.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 8 of (x) = 2.|64|65|63|66|0|x = 8 to the power 2 = 64.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(2) = 0.301, what is log10(50)?|1.6989|1.0969|1.3979|1.7989|0|log10(25 x 2) = log10(25) + log10(2) = 1.3979 + 0.301 = 1.6989.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 10 of 10 to the power 3?|4|3|5|2|1|log10(10^3) = 3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 625?|3|5|4|6|2|5 to the power 4 = 625, so log base 5 of 625 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 4 x 16?|6|7|8|5|0|log(4 x 16) = log 4 + log 16 = 2 + 4 = 6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 9 divided by 3?|1|0|2|3|0|log(9/3) = log 9 - log 3 = 2 - 1 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (8) to the power 4?|14|13|11|12|3|log((8)^4) = 4 x log(8) = 4 x 3 = 12.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3400.0 in scientific notation?|3.4 x 10^3|34.0 x 10^2|3.4 x 10^4|3.4 x 10^2|0|3400.0 = 3.4 x 10^3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.012 in scientific notation?|1.2 x 10^2|1.2 x 10^-3|1.2 x 10^-2|12.0 x 10^-2|2|0.012 = 1.2 x 10^-2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 9?|2|4|1|3|0|3 to the power 2 = 9, so log base 3 of 9 = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 1/16?|-4|-2|-5|-3|0|1/16 = 2 to the power -4, so the log is -4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93355)?|4|3|6|5|0|93355 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4700000.0 in scientific notation?|47.0 x 10^5|4.7 x 10^6|4.7 x 10^5|4.7 x 10^7|1|4700000.0 = 4.7 x 10^6.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 12 of x = 5, what is x?|248833|248834|248831|248832|3|x = 12 to the power 5 = 248832.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(9) = 0.9542, what is log10(90)?|0.0458|1.9542|1.0000|2.0542|1|log10(10 x 9) = log10(10) + log10(9) = 1.0 + 0.9542 = 1.9542.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 4?|2|1|3|0|1|4 to the power 1 is 4, so log base 4 of 4 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 32 divided by 4?|2|5|4|3|3|log(32/4) = log 32 - log 4 = 5 - 2 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.025)?|-1|0|-2|-3|2|log10(0.025) lies between -2 and -1, so its characteristic is -2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 2 of x = 4, what is x?|16|15|18|17|0|x = 2 to the power 4 = 16.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.3010, what is log10(32)?|1.8060|1.5050|0.3010|1.2040|1|log10(32) = 5 x log10(2) = 5 x 0.3010 = 1.5050.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(30897)?|3|6|4|5|2|30897 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 81000.0 in scientific notation?|8.1 x 10^4|81.0 x 10^3|8.1 x 10^3|8.1 x 10^5|0|81000.0 = 8.1 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 10 of x = 1, what is x?|10|11|12|9|0|x = 10 to the power 1 = 10.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 3 of (x) = 3.|27|26|28|29|0|x = 3 to the power 3 = 27.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(9) = 0.9542, what is log10(72)?|1.9573|-0.0511|1.8573|0.9031|2|log10(8 x 9) = log10(8) + log10(9) = 0.9031 + 0.9542 = 1.8573.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 9 x 3?|2|3|4|5|1|log(9 x 3) = log 9 + log 3 = 2 + 1 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (81) to the power 2?|7|9|10|8|3|log((81)^2) = 2 x log(81) = 2 x 4 = 8.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 3 of x = 2, what is x?|10|11|8|9|3|x = 3 to the power 2 = 9.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 46656?|6|8|7|5|0|6 to the power 6 = 46656, so log base 6 of 46656 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 1/125?|-2|-4|-3|-1|2|1/125 = 5 to the power -3, so the log is -3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771, what is log10(27)?|0.4771|1.4313|0.9542|1.9084|1|log10(27) = 3 x log10(3) = 3 x 0.4771 = 1.4313.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(78872)?|4|6|3|5|0|78872 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 20000000.0 in scientific notation?|2.0 x 10^8|20.0 x 10^6|2.0 x 10^6|2.0 x 10^7|3|20000000.0 = 2.0 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 9 of x = 2, what is x?|80|81|83|82|1|x = 9 to the power 2 = 81.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(5) = 0.699, what is log10(25/5)?|1.3979|0.7989|2.0969|0.6989|3|log10(25/5) = log10(25) - log10(5) = 1.3979 - 0.699 = 0.6989.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 10 of 10 to the power 2?|3|4|1|2|3|log10(10^2) = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 4?|1|2|3|4|1|2 to the power 2 = 4, so log base 2 of 4 = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 1?|2|1|0|-1|2|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 6?|1|2|0|3|0|6 to the power 1 is 6, so log base 6 of 6 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 4 x 8?|6|4|7|5|3|log(4 x 8) = log 4 + log 8 = 2 + 3 = 5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 4 divided by 2?|2|3|1|0|2|log(4/2) = log 4 - log 2 = 2 - 1 = 1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(45757)?|4|6|3|5|0|45757 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 10 of x = 3, what is x?|1001|1002|1000|999|2|x = 10 to the power 3 = 1000.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 2 of (x) = 2.|5|3|6|4|3|x = 2 to the power 2 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(100) = 2.0, what is log10(900)?|-1.0458|2.9542|3.0542|0.9542|1|log10(9 x 100) = log10(9) + log10(100) = 0.9542 + 2.0 = 2.9542.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 125?|5|3|4|2|1|5 to the power 3 = 125, so log base 5 of 125 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 divided by 2?|2|4|5|3|3|log(16/2) = log 16 - log 2 = 4 - 1 = 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4600.0 in scientific notation?|4.6 x 10^4|46.0 x 10^2|4.6 x 10^2|4.6 x 10^3|3|4600.0 = 4.6 x 10^3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.0034 in scientific notation?|34.0 x 10^-3|3.4 x 10^3|3.4 x 10^-4|3.4 x 10^-3|3|0.0034 = 3.4 x 10^-3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(76566)?|5|6|4|3|2|76566 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.075)?|-1|-3|-2|0|2|log10(0.075) lies between -2 and -1, so its characteristic is -2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 220.00000000000003 in scientific notation?|2.2 x 10^2|22.0 x 10^1|2.2 x 10^1|2.2 x 10^3|0|220.00000000000003 = 2.2 x 10^2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 11 of x = 4, what is x?|14643|14640|14641|14642|2|x = 11 to the power 4 = 14641.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 7 of (x) = 4.|2402|2400|2403|2401|3|x = 7 to the power 4 = 2401.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(9) = 0.9542, what is log10(81)?|1.9084|2.0084|0.9542|0.0000|0|log10(9 x 9) = log10(9) + log10(9) = 0.9542 + 0.9542 = 1.9084.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 2?|3|1|2|0|1|2 to the power 1 is 2, so log base 2 of 2 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 divided by 8?|3|1|2|0|1|log(16/8) = log 16 - log 8 = 4 - 3 = 1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.0012 in scientific notation?|1.2 x 10^-4|1.2 x 10^-3|12.0 x 10^-3|1.2 x 10^3|1|0.0012 = 1.2 x 10^-3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 15625?|5|6|7|8|1|5 to the power 6 = 15625, so log base 5 of 15625 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 1/5?|-1|1|0|-2|0|1/5 = 5 to the power -1, so the log is -1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(98940)?|6|3|4|5|2|98940 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.25)?|-1|-2|1|0|0|log10(0.25) lies between -1 and 0, so its characteristic is -1.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 97000.0 in scientific notation?|9.7 x 10^3|9.7 x 10^4|97.0 x 10^3|9.7 x 10^5|1|97000.0 = 9.7 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 4 of (x) = 4.|257|258|255|256|3|x = 4 to the power 4 = 256.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(25) = 1.3979, what is log10(250)?|2.3979|-0.3979|2.4979|1.0000|0|log10(10 x 25) = log10(10) + log10(25) = 1.0 + 1.3979 = 2.3979.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(1000) = 3.0 and log10(2) = 0.301, what is log10(1000/2)?|3.0000|3.3010|2.7990|2.6990|3|log10(1000/2) = log10(1000) - log10(2) = 3.0 - 0.301 = 2.6990.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (4) to the power 3?|6|7|5|8|0|log((4)^3) = 3 x log(4) = 3 x 2 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18199)?|6|3|5|4|3|18199 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 58000000.0 in scientific notation?|5.8 x 10^8|58.0 x 10^6|5.8 x 10^7|5.8 x 10^6|2|58000000.0 = 5.8 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 2 of (x) = 4.|18|16|15|17|1|x = 2 to the power 4 = 16.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(2) = 0.301, what is log10(20)?|0.6990|1.0000|1.3010|1.4010|2|log10(10 x 2) = log10(10) + log10(2) = 1.0 + 0.301 = 1.3010.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 100?|4|2|3|1|1|10 to the power 2 = 100, so log base 10 of 100 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 25 divided by 5?|3|1|0|2|1|log(25/5) = log 25 - log 5 = 2 - 1 = 1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 117649?|8|7|5|6|3|7 to the power 6 = 117649, so log base 7 of 117649 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(40098)?|5|6|3|4|3|40098 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 91.0 in scientific notation?|9.1 x 10^0|9.1 x 10^2|91.0 x 10^0|9.1 x 10^1|3|91.0 = 9.1 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 8 of x = 1, what is x?|7|8|10|9|1|x = 8 to the power 1 = 8.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 1?|0|-1|1|2|0|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 divided by 3?|3|5|4|2|0|log(81/3) = log 81 - log 3 = 4 - 1 = 3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 2 of x = 3, what is x?|8|7|9|10|0|x = 2 to the power 3 = 8.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 1771561?|8|5|7|6|3|11 to the power 6 = 1771561, so log base 11 of 1771561 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 1/9?|0|-2|-1|-3|1|1/9 = 3 to the power -2, so the log is -2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(96491)?|5|6|3|4|3|96491 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 97000000.0 in scientific notation?|9.7 x 10^7|9.7 x 10^6|97.0 x 10^6|9.7 x 10^8|0|97000000.0 = 9.7 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 6 of (x) = 3.|217|216|215|218|1|x = 6 to the power 3 = 216.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(5) = 0.699, what is log10(45)?|0.2552|0.9542|1.7532|1.6532|3|log10(9 x 5) = log10(9) + log10(5) = 0.9542 + 0.699 = 1.6532.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 1?|-1|2|1|0|3|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 divided by 27?|0|1|2|3|1|log(81/27) = log 81 - log 27 = 4 - 3 = 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (27) to the power 4?|12|13|14|11|0|log((27)^4) = 4 x log(27) = 4 x 3 = 12.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 250.0 in scientific notation?|2.5 x 10^2|2.5 x 10^1|2.5 x 10^3|25.0 x 10^1|0|250.0 = 2.5 x 10^2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 5 of x = 4, what is x?|627|625|624|626|1|x = 5 to the power 4 = 625.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1/256?|-2|-4|-5|-3|1|1/256 = 4 to the power -4, so the log is -4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89154)?|3|5|4|6|2|89154 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 28000000.0 in scientific notation?|2.8 x 10^8|2.8 x 10^6|2.8 x 10^7|28.0 x 10^6|2|28000000.0 = 2.8 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 6 of (x) = 2.|37|36|38|35|1|x = 6 to the power 2 = 36.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(2) = 0.301, what is log10(200)?|2.4010|2.0000|1.6990|2.3010|3|log10(100 x 2) = log10(100) + log10(2) = 2.0 + 0.301 = 2.3010.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(2) = 0.301, what is log10(8/2)?|0.7021|0.9031|0.6021|1.2041|2|log10(8/2) = log10(8) - log10(2) = 0.9031 - 0.301 = 0.6021.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 10?|2|1|3|0|1|10 to the power 1 is 10, so log base 10 of 10 is 1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 x 81?|8|9|6|7|3|log(27 x 81) = log 27 + log 81 = 3 + 4 = 7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(87814)?|3|6|5|4|3|87814 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 740000.0 in scientific notation?|7.4 x 10^5|7.4 x 10^4|74.0 x 10^4|7.4 x 10^6|0|740000.0 = 7.4 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 9 of x = 1, what is x?|9|8|11|10|0|x = 9 to the power 1 = 9.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 8 of (x) = 3.|512|513|511|514|0|x = 8 to the power 3 = 512.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(3) = 0.4771, what is log10(6)?|0.8781|0.3010|0.7781|-0.1761|2|log10(2 x 3) = log10(2) + log10(3) = 0.301 + 0.4771 = 0.7781.
+Class 9 Mathematics|Logarithms|Common logarithms|What is log10(100000)?|4|7|6|5|3|10 to the power 5 = 100000, so log10(100000) = 5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 9 x 81?|8|6|5|7|1|log(9 x 81) = log 9 + log 81 = 2 + 4 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 262144?|5|7|8|6|3|8 to the power 6 = 262144, so log base 8 of 262144 = 6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 1/4?|-3|-2|-1|0|1|1/4 = 2 to the power -2, so the log is -2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(52643)?|3|6|5|4|3|52643 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 270000.0 in scientific notation?|2.7 x 10^4|2.7 x 10^5|2.7 x 10^6|27.0 x 10^4|1|270000.0 = 2.7 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 9 of (x) = 2.|82|80|81|83|2|x = 9 to the power 2 = 81.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (9) to the power 2?|4|6|5|3|0|log((9)^2) = 2 x log(9) = 2 x 2 = 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 340000.0 in scientific notation?|3.4 x 10^6|34.0 x 10^4|3.4 x 10^5|3.4 x 10^4|2|340000.0 = 3.4 x 10^5.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 0.00025 in scientific notation?|2.5 x 10^-4|2.5 x 10^4|2.5 x 10^-5|25.0 x 10^-4|0|0.00025 = 2.5 x 10^-4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1/4?|-1|1|0|-2|0|1/4 = 4 to the power -1, so the log is -1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(72271)?|4|6|5|3|0|72271 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 9 of x = 5, what is x?|59051|59050|59049|59048|2|x = 9 to the power 5 = 59049.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(2) = 0.301, what is log10(6)?|0.1761|0.4771|0.7781|0.8781|2|log10(3 x 2) = log10(3) + log10(2) = 0.4771 + 0.301 = 0.7781.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 10 of 1?|2|1|-1|0|3|Any base to the power 0 is 1, so log of 1 is 0.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 x 27?|6|7|5|8|0|log(27 x 27) = log 27 + log 27 = 3 + 3 = 6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 243 divided by 9?|5|4|3|2|2|log(243/9) = log 243 - log 9 = 5 - 2 = 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 25000.0 in scientific notation?|2.5 x 10^5|2.5 x 10^3|2.5 x 10^4|25.0 x 10^3|2|25000.0 = 2.5 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(47297)?|4|6|5|3|0|47297 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8700.0 in scientific notation?|8.7 x 10^4|8.7 x 10^2|8.7 x 10^3|87.0 x 10^2|2|8700.0 = 8.7 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 12 of x = 4, what is x?|20737|20736|20735|20738|1|x = 12 to the power 4 = 20736.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(25) = 1.3979, what is log10(225)?|2.3521|-0.4437|2.4521|0.9542|0|log10(9 x 25) = log10(9) + log10(25) = 0.9542 + 1.3979 = 2.3521.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 9 x 27?|6|7|5|4|2|log(9 x 27) = log 9 + log 27 = 2 + 3 = 5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 3125 divided by 125?|1|2|3|4|1|log(3125/125) = log 3125 - log 125 = 5 - 3 = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 64?|2|1|4|3|0|8 to the power 2 = 64, so log base 8 of 64 = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 5 of 1/25?|-3|-2|-1|0|1|1/25 = 5 to the power -2, so the log is -2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(24925)?|6|4|3|5|1|24925 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 94.0 in scientific notation?|94.0 x 10^0|9.4 x 10^2|9.4 x 10^1|9.4 x 10^0|2|94.0 = 9.4 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(4) = 0.6021, what is log10(20)?|1.4011|0.0969|1.3011|0.6990|2|log10(5 x 4) = log10(5) + log10(4) = 0.699 + 0.6021 = 1.3011.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 divided by 4?|2|3|4|1|0|log(16/4) = log 16 - log 4 = 4 - 2 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (8) to the power 2?|8|6|7|5|1|log((8)^2) = 2 x log(8) = 2 x 3 = 6.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 459999.99999999994 in scientific notation?|4.6 x 10^6|4.6 x 10^4|4.6 x 10^5|46.0 x 10^4|2|459999.99999999994 = 4.6 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(34855)?|5|4|6|3|1|34855 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4200.0 in scientific notation?|42.0 x 10^2|4.2 x 10^2|4.2 x 10^4|4.2 x 10^3|3|4200.0 = 4.2 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 4 of x = 2, what is x?|16|18|17|15|0|x = 4 to the power 2 = 16.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(10) = 1.0, what is log10(30)?|0.4771|1.4771|-0.5229|1.5771|1|log10(3 x 10) = log10(3) + log10(10) = 0.4771 + 1.0 = 1.4771.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 2 x 8?|5|4|6|3|1|log(2 x 8) = log 2 + log 8 = 1 + 3 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89042)?|6|4|3|5|1|89042 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.035)?|0|-2|-1|-3|1|log10(0.035) lies between -2 and -1, so its characteristic is -2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 730000.0 in scientific notation?|7.3 x 10^4|7.3 x 10^6|7.3 x 10^5|73.0 x 10^4|2|730000.0 = 7.3 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 8 of x = 5, what is x?|32770|32768|32769|32767|1|x = 8 to the power 5 = 32768.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 3 of (x) = 2.|10|8|9|11|2|x = 3 to the power 2 = 9.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(3) = 0.4771, what is log10(15)?|0.2219|1.2761|1.1761|0.6990|2|log10(5 x 3) = log10(5) + log10(3) = 0.699 + 0.4771 = 1.1761.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 3 x 27?|5|4|6|3|1|log(3 x 27) = log 3 + log 27 = 1 + 3 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (27) to the power 3?|9|11|8|10|0|log((27)^3) = 3 x log(27) = 3 x 3 = 9.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(40888)?|6|5|4|3|2|40888 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8300.0 in scientific notation?|83.0 x 10^2|8.3 x 10^2|8.3 x 10^3|8.3 x 10^4|2|8300.0 = 8.3 x 10^3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(10) = 1.0, what is log10(100)?|1.0000|0.0000|2.1000|2.0000|3|log10(10 x 10) = log10(10) + log10(10) = 1.0 + 1.0 = 2.0000.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 7?|3|2|0|1|3|7 to the power 1 is 7, so log base 7 of 7 is 1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 2985984?|7|6|5|8|1|12 to the power 6 = 2985984, so log base 12 of 2985984 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85380)?|6|3|4|5|2|85380 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 53000000.0 in scientific notation?|5.3 x 10^8|53.0 x 10^6|5.3 x 10^6|5.3 x 10^7|3|53000000.0 = 5.3 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 6 of x = 4, what is x?|1297|1295|1296|1298|2|x = 6 to the power 4 = 1296.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(25) = 1.3979, what is log10(625)?|0.0000|2.8958|1.3979|2.7958|3|log10(25 x 25) = log10(25) + log10(25) = 1.3979 + 1.3979 = 2.7958.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 x 4?|8|5|7|6|3|log(16 x 4) = log 16 + log 4 = 4 + 2 = 6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 243 divided by 3?|4|3|6|5|0|log(243/3) = log 243 - log 3 = 5 - 1 = 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 729?|3|5|2|4|0|9 to the power 3 = 729, so log base 9 of 729 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(90710)?|3|5|4|6|2|90710 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 29000.0 in scientific notation?|29.0 x 10^3|2.9 x 10^5|2.9 x 10^4|2.9 x 10^3|2|29000.0 = 2.9 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 10 of x = 2, what is x?|102|99|100|101|2|x = 10 to the power 2 = 100.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(10) = 1.0, what is log10(20)?|0.3010|1.3010|1.4010|-0.6990|1|log10(2 x 10) = log10(2) + log10(10) = 0.301 + 1.0 = 1.3010.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 divided by 9?|2|0|1|3|2|log(27/9) = log 27 - log 9 = 3 - 2 = 1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(84815)?|3|4|5|6|1|84815 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(0.005)?|-3|-2|-1|-4|0|log10(0.005) lies between -3 and -2, so its characteristic is -3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 810000.0 in scientific notation?|81.0 x 10^4|8.1 x 10^6|8.1 x 10^4|8.1 x 10^5|3|810000.0 = 8.1 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 6 of x = 3, what is x?|217|218|216|215|2|x = 6 to the power 3 = 216.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 2 of (x) = 3.|9|10|8|7|2|x = 2 to the power 3 = 8.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(25) = 1.3979, what is log10(100)?|-0.7958|0.6021|2.0000|2.1000|2|log10(4 x 25) = log10(4) + log10(25) = 0.6021 + 1.3979 = 2.0000.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(27) = 1.4314 and log10(3) = 0.4771, what is log10(27/3)?|1.9085|0.9543|1.4314|1.0543|1|log10(27/3) = log10(27) - log10(3) = 1.4314 - 0.4771 = 0.9543.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 32 divided by 16?|2|3|0|1|3|log(32/16) = log 32 - log 16 = 5 - 4 = 1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 16807?|5|4|6|7|0|7 to the power 5 = 16807, so log base 7 of 16807 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1/16?|-1|0|-2|-3|2|1/16 = 4 to the power -2, so the log is -2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85090)?|5|3|6|4|3|85090 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 94000000.0 in scientific notation?|9.4 x 10^6|9.4 x 10^7|94.0 x 10^6|9.4 x 10^8|1|94000000.0 = 9.4 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(100) = 2.0, what is log10(500)?|2.7990|0.6990|2.6990|-1.3010|2|log10(5 x 100) = log10(5) + log10(100) = 0.699 + 2.0 = 2.6990.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 x 81?|10|8|9|7|1|log(81 x 81) = log 81 + log 81 = 4 + 4 = 8.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 340.0 in scientific notation?|3.4 x 10^2|34.0 x 10^1|3.4 x 10^1|3.4 x 10^3|0|340.0 = 3.4 x 10^2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 64?|2|5|4|3|3|4 to the power 3 = 64, so log base 4 of 64 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6557)?|4|3|5|2|1|6557 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5800.0 in scientific notation?|58.0 x 10^2|5.8 x 10^4|5.8 x 10^2|5.8 x 10^3|3|5800.0 = 5.8 x 10^3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(8) = 0.9031, what is log10(72)?|1.9573|1.8573|0.0511|0.9542|1|log10(9 x 8) = log10(9) + log10(8) = 0.9542 + 0.9031 = 1.8573.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(16) = 1.2041 and log10(4) = 0.6021, what is log10(16/4)?|1.2041|1.8062|0.6020|0.7020|2|log10(16/4) = log10(16) - log10(4) = 1.2041 - 0.6021 = 0.6020.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 2 x 4?|2|5|3|4|2|log(2 x 4) = log 2 + log 4 = 1 + 2 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (4) to the power 4?|8|10|9|7|0|log((4)^4) = 4 x log(4) = 4 x 2 = 8.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 5 of x = 2, what is x?|24|27|25|26|2|x = 5 to the power 2 = 25.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 1/27?|-4|-1|-3|-2|2|1/27 = 3 to the power -3, so the log is -3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75935)?|5|6|4|3|2|75935 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 59000000.0 in scientific notation?|5.9 x 10^7|5.9 x 10^6|5.9 x 10^8|59.0 x 10^6|0|59000000.0 = 5.9 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(9) = 0.9542, what is log10(225)?|1.3979|0.4437|2.4521|2.3521|3|log10(25 x 9) = log10(25) + log10(9) = 1.3979 + 0.9542 = 2.3521.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 81?|4|6|3|5|0|3 to the power 4 = 81, so log base 3 of 81 = 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 125 divided by 5?|1|4|2|3|2|log(125/5) = log 125 - log 5 = 3 - 1 = 2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1200.0 in scientific notation?|12.0 x 10^2|1.2 x 10^3|1.2 x 10^2|1.2 x 10^4|1|1200.0 = 1.2 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(61342)?|3|6|5|4|3|61342 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2700000.0 in scientific notation?|2.7 x 10^5|2.7 x 10^6|27.0 x 10^5|2.7 x 10^7|1|2700000.0 = 2.7 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (8) to the power 3?|9|8|10|11|0|log((8)^3) = 3 x log(8) = 3 x 3 = 9.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 1331?|4|3|5|2|1|11 to the power 3 = 1331, so log base 11 of 1331 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(845)?|2|3|1|4|0|845 lies between 10 to the power 2 and 10 to the power 3, so the characteristic is 2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 200000.0 in scientific notation?|20.0 x 10^4|2.0 x 10^6|2.0 x 10^4|2.0 x 10^5|3|200000.0 = 2.0 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 10 of x = 5, what is x?|100000|100002|100001|99999|0|x = 10 to the power 5 = 100000.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(3) = 0.4771, what is log10(9)?|0.0000|1.0542|0.9542|0.4771|2|log10(3 x 3) = log10(3) + log10(3) = 0.4771 + 0.4771 = 0.9542.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 x 2?|6|5|3|4|3|log(8 x 2) = log 8 + log 2 = 3 + 1 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(33865)?|5|6|4|3|2|33865 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 11000000.0 in scientific notation?|1.1 x 10^8|1.1 x 10^7|11.0 x 10^6|1.1 x 10^6|1|11000000.0 = 1.1 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(5) = 0.699, what is log10(20)?|-0.0969|1.3011|1.4011|0.6021|1|log10(4 x 5) = log10(4) + log10(5) = 0.6021 + 0.699 = 1.3011.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 x 16?|9|8|6|7|3|log(8 x 16) = log 8 + log 16 = 3 + 4 = 7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 3125 divided by 25?|2|5|3|4|2|log(3125/25) = log 3125 - log 25 = 5 - 2 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75673)?|4|6|3|5|0|75673 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 61.0 in scientific notation?|6.1 x 10^2|6.1 x 10^1|61.0 x 10^0|6.1 x 10^0|1|61.0 = 6.1 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 10 of x = 4, what is x?|10000|10001|9999|10002|0|x = 10 to the power 4 = 10000.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(4) = 0.6021, what is log10(12)?|1.1792|0.4771|1.0792|-0.1250|2|log10(3 x 4) = log10(3) + log10(4) = 0.4771 + 0.6021 = 1.0792.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 243 divided by 81?|1|0|3|2|0|log(243/81) = log 243 - log 81 = 5 - 4 = 1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(1791)?|2|3|5|4|1|1791 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7500.0 in scientific notation?|75.0 x 10^2|7.5 x 10^2|7.5 x 10^4|7.5 x 10^3|3|7500.0 = 7.5 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 12 of x = 3, what is x?|1727|1728|1729|1730|1|x = 12 to the power 3 = 1728.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(8) = 0.9031, what is log10(200)?|2.4010|0.4948|2.3010|1.3979|2|log10(25 x 8) = log10(25) + log10(8) = 1.3979 + 0.9031 = 2.3010.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 x 8?|5|8|7|6|3|log(8 x 8) = log 8 + log 8 = 3 + 3 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56304)?|3|6|4|5|2|56304 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 680000.0 in scientific notation?|68.0 x 10^4|6.8 x 10^6|6.8 x 10^4|6.8 x 10^5|3|680000.0 = 6.8 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(1000) = 3.0 and log10(10) = 1.0, what is log10(1000/10)?|2.0000|4.0000|2.1000|3.0000|0|log10(1000/10) = log10(1000) - log10(10) = 3.0 - 1.0 = 2.0000.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 x 3?|6|7|5|4|2|log(81 x 3) = log 81 + log 3 = 4 + 1 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 531441?|6|7|8|5|0|9 to the power 6 = 531441, so log base 9 of 531441 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(54938)?|6|3|5|4|3|54938 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 80.0 in scientific notation?|8.0 x 10^0|8.0 x 10^2|8.0 x 10^1|80.0 x 10^0|2|80.0 = 8.0 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 5 of 3125 divided by 5?|4|5|3|6|0|log(3125/5) = log 3125 - log 5 = 5 - 1 = 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 4096?|4|6|3|5|0|8 to the power 4 = 4096, so log base 8 of 4096 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(20852)?|4|5|6|3|0|20852 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 78000000.0 in scientific notation?|7.8 x 10^6|7.8 x 10^8|7.8 x 10^7|78.0 x 10^6|2|78000000.0 = 7.8 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 9 of x = 4, what is x?|6560|6563|6561|6562|2|x = 9 to the power 4 = 6561.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(9) = 0.9542, what is log10(36)?|0.6021|1.6563|1.5563|-0.3521|2|log10(4 x 9) = log10(4) + log10(9) = 0.6021 + 0.9542 = 1.5563.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 2 x 16?|7|6|5|4|2|log(2 x 16) = log 2 + log 16 = 1 + 4 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 1/81?|-4|-5|-2|-3|0|1/81 = 3 to the power -4, so the log is -4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(32224)?|3|6|4|5|2|32224 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(3) = 0.4771, what is log10(300)?|2.4771|1.5229|2.5771|2.0000|0|log10(100 x 3) = log10(100) + log10(3) = 2.0 + 0.4771 = 2.4771.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(79809)?|6|3|4|5|2|79809 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 61000.0 in scientific notation?|61.0 x 10^3|6.1 x 10^4|6.1 x 10^3|6.1 x 10^5|1|61000.0 = 6.1 x 10^4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 3 of 729?|6|7|5|8|0|3 to the power 6 = 729, so log base 3 of 729 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(16069)?|4|6|3|5|0|16069 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 65.0 in scientific notation?|6.5 x 10^0|65.0 x 10^0|6.5 x 10^1|6.5 x 10^2|2|65.0 = 6.5 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 7 of (x) = 3.|344|343|342|345|1|x = 7 to the power 3 = 343.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(22564)?|5|6|3|4|3|22564 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 250000.0 in scientific notation?|2.5 x 10^6|2.5 x 10^4|25.0 x 10^4|2.5 x 10^5|3|250000.0 = 2.5 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 3 x 9?|2|3|4|5|1|log(3 x 9) = log 3 + log 9 = 1 + 2 = 3.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 216?|2|3|4|5|1|6 to the power 3 = 216, so log base 6 of 216 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(57879)?|5|6|3|4|3|57879 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 260000.0 in scientific notation?|2.6 x 10^6|2.6 x 10^5|26.0 x 10^4|2.6 x 10^4|1|260000.0 = 2.6 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 7 of x = 1, what is x?|6|8|7|9|2|x = 7 to the power 1 = 7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 7 of (x) = 2.|50|48|49|51|2|x = 7 to the power 2 = 49.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(4) = 0.6021, what is log10(400)?|2.7021|2.6021|1.3979|2.0000|1|log10(100 x 4) = log10(100) + log10(4) = 2.0 + 0.6021 = 2.6021.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(16) = 1.2041 and log10(2) = 0.301, what is log10(16/2)?|1.2041|0.9031|1.0031|1.5051|1|log10(16/2) = log10(16) - log10(2) = 1.2041 - 0.301 = 0.9031.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(42238)?|4|5|3|6|0|42238 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 40000000.0 in scientific notation?|40.0 x 10^6|4.0 x 10^7|4.0 x 10^6|4.0 x 10^8|1|40000000.0 = 4.0 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 12 of x = 1, what is x?|11|13|14|12|3|x = 12 to the power 1 = 12.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(2) = 0.301, what is log10(4)?|0.3010|0.0000|0.7020|0.6020|3|log10(2 x 2) = log10(2) + log10(2) = 0.301 + 0.301 = 0.6020.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(32) = 1.5051 and log10(2) = 0.301, what is log10(32/2)?|1.8061|1.3041|1.2041|1.5051|2|log10(32/2) = log10(32) - log10(2) = 1.5051 - 0.301 = 1.2041.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 divided by 3?|4|3|2|1|2|log(27/3) = log 27 - log 3 = 3 - 1 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(26614)?|6|5|4|3|2|26614 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3700000.0 in scientific notation?|3.7 x 10^5|3.7 x 10^6|37.0 x 10^5|3.7 x 10^7|1|3700000.0 = 3.7 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(25) = 1.3979, what is log10(125)?|-0.6989|2.0969|2.1969|0.6990|1|log10(5 x 25) = log10(5) + log10(25) = 0.699 + 1.3979 = 2.0969.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(70092)?|3|4|6|5|1|70092 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 41000000.0 in scientific notation?|41.0 x 10^6|4.1 x 10^8|4.1 x 10^6|4.1 x 10^7|3|41000000.0 = 4.1 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 8 of (x) = 4.|4098|4097|4095|4096|3|x = 8 to the power 4 = 4096.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 144?|3|2|1|4|1|12 to the power 2 = 144, so log base 12 of 144 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(94992)?|3|5|6|4|3|94992 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 90000.0 in scientific notation?|9.0 x 10^3|9.0 x 10^5|9.0 x 10^4|90.0 x 10^3|2|90000.0 = 9.0 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(8) = 0.9031, what is log10(80)?|1.9031|0.0969|2.0031|1.0000|0|log10(10 x 8) = log10(10) + log10(8) = 1.0 + 0.9031 = 1.9031.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of (16) to the power 4?|18|16|17|15|1|log((16)^4) = 4 x log(16) = 4 x 4 = 16.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85384)?|4|3|5|6|0|85384 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 17000000.0 in scientific notation?|1.7 x 10^8|17.0 x 10^6|1.7 x 10^7|1.7 x 10^6|2|17000000.0 = 1.7 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(100) = 2.0, what is log10(800)?|2.9031|3.0031|-1.0969|0.9031|0|log10(8 x 100) = log10(8) + log10(100) = 0.9031 + 2.0 = 2.9031.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(3) = 0.4771, what is log10(9/3)?|1.4313|0.5771|0.9542|0.4771|3|log10(9/3) = log10(9) - log10(3) = 0.9542 - 0.4771 = 0.4771.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 256?|6|4|5|3|1|4 to the power 4 = 256, so log base 4 of 256 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93532)?|3|5|6|4|3|93532 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 91000.0 in scientific notation?|9.1 x 10^4|9.1 x 10^5|91.0 x 10^3|9.1 x 10^3|0|91000.0 = 9.1 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 5 of x = 1, what is x?|5|7|6|4|0|x = 5 to the power 1 = 5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(10) = 1.0, what is log10(50)?|-0.3010|1.6990|1.7990|0.6990|1|log10(5 x 10) = log10(5) + log10(10) = 0.699 + 1.0 = 1.6990.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(32361)?|4|5|3|6|0|32361 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4000.0 in scientific notation?|4.0 x 10^3|40.0 x 10^2|4.0 x 10^4|4.0 x 10^2|0|4000.0 = 4.0 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 6 of x = 2, what is x?|37|35|36|38|2|x = 6 to the power 2 = 36.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 8?|2|4|5|3|3|2 to the power 3 = 8, so log base 2 of 8 = 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 x 2?|4|6|7|5|3|log(16 x 2) = log 16 + log 2 = 4 + 1 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 248832?|6|4|7|5|3|12 to the power 5 = 248832, so log base 12 of 248832 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(50059)?|6|5|3|4|3|50059 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 65000000.0 in scientific notation?|6.5 x 10^8|6.5 x 10^7|6.5 x 10^6|65.0 x 10^6|1|65000000.0 = 6.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(1561)?|2|5|3|4|2|1561 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7600.0 in scientific notation?|7.6 x 10^4|76.0 x 10^2|7.6 x 10^2|7.6 x 10^3|3|7600.0 = 7.6 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 5 of x = 3, what is x?|125|126|127|124|0|x = 5 to the power 3 = 125.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(77418)?|6|5|3|4|3|77418 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2900000.0 in scientific notation?|29.0 x 10^5|2.9 x 10^5|2.9 x 10^7|2.9 x 10^6|3|2900000.0 = 2.9 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(5) = 0.699, what is log10(25)?|0.6990|1.3980|1.4980|0.0000|1|log10(5 x 5) = log10(5) + log10(5) = 0.699 + 0.699 = 1.3980.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 2401?|4|6|5|3|0|7 to the power 4 = 2401, so log base 7 of 2401 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8931)?|5|2|4|3|3|8931 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 33000.0 in scientific notation?|3.3 x 10^5|3.3 x 10^3|33.0 x 10^3|3.3 x 10^4|3|33000.0 = 3.3 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4669)?|3|5|2|4|0|4669 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 87.0 in scientific notation?|8.7 x 10^0|87.0 x 10^0|8.7 x 10^2|8.7 x 10^1|3|87.0 = 8.7 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 divided by 9?|4|2|1|3|1|log(81/9) = log 81 - log 9 = 4 - 2 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(69182)?|4|3|6|5|0|69182 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8000000.0 in scientific notation?|80.0 x 10^5|8.0 x 10^7|8.0 x 10^6|8.0 x 10^5|2|8000000.0 = 8.0 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(2) = 0.301, what is log10(100/2)?|2.0000|1.7990|1.6990|2.3010|2|log10(100/2) = log10(100) - log10(2) = 2.0 - 0.301 = 1.6990.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56951)?|3|4|5|6|1|56951 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 85000000.0 in scientific notation?|8.5 x 10^8|8.5 x 10^6|8.5 x 10^7|85.0 x 10^6|2|85000000.0 = 8.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(17735)?|6|5|3|4|3|17735 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 869999.9999999999 in scientific notation?|8.7 x 10^5|87.0 x 10^4|8.7 x 10^6|8.7 x 10^4|0|869999.9999999999 = 8.7 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(8) = 0.9031, what is log10(32)?|1.6052|-0.3010|0.6021|1.5052|3|log10(4 x 8) = log10(4) + log10(8) = 0.6021 + 0.9031 = 1.5052.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 1024?|6|4|7|5|3|4 to the power 5 = 1024, so log base 4 of 1024 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18462)?|4|6|3|5|0|18462 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 830000.0000000001 in scientific notation?|8.3 x 10^6|83.0 x 10^4|8.3 x 10^4|8.3 x 10^5|3|830000.0000000001 = 8.3 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 divided by 2?|1|4|2|3|2|log(8/2) = log 8 - log 2 = 3 - 1 = 2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 32768?|7|4|6|5|3|8 to the power 5 = 32768, so log base 8 of 32768 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85885)?|5|4|3|6|1|85885 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 55000.0 in scientific notation?|5.5 x 10^3|5.5 x 10^4|55.0 x 10^3|5.5 x 10^5|1|55000.0 = 5.5 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 7 of x = 2, what is x?|48|49|51|50|1|x = 7 to the power 2 = 49.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 32 divided by 8?|3|4|2|1|2|log(32/8) = log 32 - log 8 = 5 - 3 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(82861)?|3|6|4|5|2|82861 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 640.0 in scientific notation?|6.4 x 10^1|6.4 x 10^3|6.4 x 10^2|64.0 x 10^1|2|640.0 = 6.4 x 10^2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(25) = 1.3979, what is log10(50)?|-1.0969|1.6989|1.7989|0.3010|1|log10(2 x 25) = log10(2) + log10(25) = 0.301 + 1.3979 = 1.6989.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(4) = 0.6021, what is log10(8/4)?|0.3010|0.4010|0.9031|1.5052|0|log10(8/4) = log10(8) - log10(4) = 0.9031 - 0.6021 = 0.3010.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(92310)?|4|6|5|3|0|92310 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 420.0 in scientific notation?|4.2 x 10^2|42.0 x 10^1|4.2 x 10^3|4.2 x 10^1|0|420.0 = 4.2 x 10^2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(9) = 0.9542, what is log10(18)?|0.3010|1.2552|-0.6532|1.3552|1|log10(2 x 9) = log10(2) + log10(9) = 0.301 + 0.9542 = 1.2552.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 243 divided by 27?|4|1|2|3|2|log(243/27) = log 243 - log 27 = 5 - 3 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(95170)?|6|5|3|4|3|95170 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(22260)?|4|5|3|6|0|22260 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 71000000.0 in scientific notation?|7.1 x 10^8|71.0 x 10^6|7.1 x 10^6|7.1 x 10^7|3|71000000.0 = 7.1 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 x 9?|8|5|6|7|2|log(81 x 9) = log 81 + log 9 = 4 + 2 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(13548)?|6|5|4|3|2|13548 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 42.0 in scientific notation?|42.0 x 10^0|4.2 x 10^1|4.2 x 10^0|4.2 x 10^2|1|42.0 = 4.2 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(32) = 1.5051 and log10(4) = 0.6021, what is log10(32/4)?|1.5051|2.1072|0.9030|1.0030|2|log10(32/4) = log10(32) - log10(4) = 1.5051 - 0.6021 = 0.9030.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(13672)?|6|4|5|3|1|13672 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 40000.0 in scientific notation?|40.0 x 10^3|4.0 x 10^3|4.0 x 10^5|4.0 x 10^4|3|40000.0 = 4.0 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(10) = 1.0, what is log10(250)?|2.3979|2.4979|0.3979|1.3979|0|log10(25 x 10) = log10(25) + log10(10) = 1.3979 + 1.0 = 2.3979.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(28287)?|4|6|3|5|0|28287 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 300000.0 in scientific notation?|3.0 x 10^4|3.0 x 10^6|30.0 x 10^4|3.0 x 10^5|3|300000.0 = 3.0 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(5) = 0.699, what is log10(15)?|-0.2219|1.2761|1.1761|0.4771|2|log10(3 x 5) = log10(3) + log10(5) = 0.4771 + 0.699 = 1.1761.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 16 x 8?|8|6|9|7|3|log(16 x 8) = log 16 + log 8 = 4 + 3 = 7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8856)?|3|5|4|2|0|8856 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 69.0 in scientific notation?|69.0 x 10^0|6.9 x 10^2|6.9 x 10^0|6.9 x 10^1|3|69.0 = 6.9 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(3) = 0.4771, what is log10(27)?|1.5313|0.9542|0.4771|1.4313|3|log10(9 x 3) = log10(9) + log10(3) = 0.9542 + 0.4771 = 1.4313.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 8 x 4?|4|7|5|6|2|log(8 x 4) = log 8 + log 4 = 3 + 2 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75119)?|6|5|4|3|2|75119 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 520000.0 in scientific notation?|52.0 x 10^4|5.2 x 10^6|5.2 x 10^5|5.2 x 10^4|2|520000.0 = 5.2 x 10^5.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 6 of x = 5, what is x?|7775|7778|7777|7776|3|x = 6 to the power 5 = 7776.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 5 of (x) = 3.|127|125|124|126|1|x = 5 to the power 3 = 125.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(9) = 0.9542, what is log10(900)?|3.0542|2.0000|1.0458|2.9542|3|log10(100 x 9) = log10(100) + log10(9) = 2.0 + 0.9542 = 2.9542.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(1000) = 3.0 and log10(5) = 0.699, what is log10(1000/5)?|3.0000|2.4010|3.6990|2.3010|3|log10(1000/5) = log10(1000) - log10(5) = 3.0 - 0.699 = 2.3010.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(86472)?|3|6|4|5|2|86472 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 95.0 in scientific notation?|9.5 x 10^1|9.5 x 10^2|95.0 x 10^0|9.5 x 10^0|0|95.0 = 9.5 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(1000) = 3.0 and log10(4) = 0.6021, what is log10(1000/4)?|2.3979|2.4979|3.6021|3.0000|0|log10(1000/4) = log10(1000) - log10(4) = 3.0 - 0.6021 = 2.3979.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(34442)?|5|3|4|6|2|34442 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 87000.0 in scientific notation?|87.0 x 10^3|8.7 x 10^4|8.7 x 10^5|8.7 x 10^3|1|87000.0 = 8.7 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25334)?|4|6|5|3|0|25334 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 49000000.0 in scientific notation?|4.9 x 10^8|49.0 x 10^6|4.9 x 10^6|4.9 x 10^7|3|49000000.0 = 4.9 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 7 of x = 4, what is x?|2403|2401|2400|2402|1|x = 7 to the power 4 = 2401.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 3 of (x) = 4.|82|80|83|81|3|x = 3 to the power 4 = 81.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(4) = 0.6021, what is log10(100)?|2.0000|0.7958|2.1000|1.3979|0|log10(25 x 4) = log10(25) + log10(4) = 1.3979 + 0.6021 = 2.0000.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 161051?|5|7|6|4|0|11 to the power 5 = 161051, so log base 11 of 161051 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(63782)?|4|6|5|3|0|63782 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 480.0 in scientific notation?|4.8 x 10^3|4.8 x 10^2|48.0 x 10^1|4.8 x 10^1|1|480.0 = 4.8 x 10^2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 2 of x = 1, what is x?|2|1|3|4|0|x = 2 to the power 1 = 2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(5) = 0.699, what is log10(125)?|0.6989|2.0969|1.3979|2.1969|1|log10(25 x 5) = log10(25) + log10(5) = 1.3979 + 0.699 = 2.0969.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(36699)?|5|4|3|6|1|36699 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3200000.0 in scientific notation?|3.2 x 10^5|3.2 x 10^6|32.0 x 10^5|3.2 x 10^7|1|3200000.0 = 3.2 x 10^6.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 7776?|5|6|4|7|0|6 to the power 5 = 7776, so log base 6 of 7776 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(84193)?|4|5|3|6|0|84193 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 4 x 2?|5|2|3|4|2|log(4 x 2) = log 4 + log 2 = 2 + 1 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(77530)?|3|5|6|4|3|77530 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25217)?|5|6|4|3|2|25217 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 41.0 in scientific notation?|4.1 x 10^2|4.1 x 10^0|4.1 x 10^1|41.0 x 10^0|2|41.0 = 4.1 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 8 of x = 2, what is x?|66|63|64|65|2|x = 8 to the power 2 = 64.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(61159)?|5|3|6|4|3|61159 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 12.0 in scientific notation?|12.0 x 10^0|1.2 x 10^0|1.2 x 10^1|1.2 x 10^2|2|12.0 = 1.2 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 7 of x = 3, what is x?|343|342|345|344|0|x = 7 to the power 3 = 343.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(31672)?|4|5|3|6|0|31672 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3400000.0 in scientific notation?|3.4 x 10^6|3.4 x 10^7|3.4 x 10^5|34.0 x 10^5|0|3400000.0 = 3.4 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(60792)?|6|4|3|5|1|60792 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 170000.0 in scientific notation?|1.7 x 10^4|1.7 x 10^6|1.7 x 10^5|17.0 x 10^4|2|170000.0 = 1.7 x 10^5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 2 of 64?|8|5|6|7|2|2 to the power 6 = 64, so log base 2 of 64 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(50163)?|6|5|4|3|2|50163 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2300.0 in scientific notation?|23.0 x 10^2|2.3 x 10^3|2.3 x 10^2|2.3 x 10^4|1|2300.0 = 2.3 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(32777)?|5|6|4|3|2|32777 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 13000000.0 in scientific notation?|1.3 x 10^7|1.3 x 10^8|13.0 x 10^6|1.3 x 10^6|0|13000000.0 = 1.3 x 10^7.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 6561?|3|5|4|6|2|9 to the power 4 = 6561, so log base 9 of 6561 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(90606)?|5|6|3|4|3|90606 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 30000000.0 in scientific notation?|30.0 x 10^6|3.0 x 10^6|3.0 x 10^7|3.0 x 10^8|2|30000000.0 = 3.0 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(100) = 2.0, what is log10(2500)?|3.3979|-0.6021|3.4979|1.3979|0|log10(25 x 100) = log10(25) + log10(100) = 1.3979 + 2.0 = 3.3979.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 81 x 27?|9|7|8|6|1|log(81 x 27) = log 81 + log 27 = 4 + 3 = 7.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 16?|2|1|3|4|0|4 to the power 2 = 16, so log base 4 of 16 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85121)?|4|6|3|5|0|85121 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 35.0 in scientific notation?|3.5 x 10^2|3.5 x 10^1|3.5 x 10^0|35.0 x 10^0|1|35.0 = 3.5 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 4 of x = 1, what is x?|6|4|5|3|1|x = 4 to the power 1 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74522)?|3|4|5|6|1|74522 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 48000.0 in scientific notation?|4.8 x 10^5|4.8 x 10^3|4.8 x 10^4|48.0 x 10^3|2|48000.0 = 4.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(58981)?|6|5|3|4|3|58981 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 25.0 in scientific notation?|2.5 x 10^2|2.5 x 10^0|25.0 x 10^0|2.5 x 10^1|3|25.0 = 2.5 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(5) = 0.699 and log10(2) = 0.301, what is log10(10)?|0.3980|0.6990|1.1000|1.0000|3|log10(5 x 2) = log10(5) + log10(2) = 0.699 + 0.301 = 1.0000.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(19105)?|3|5|6|4|3|19105 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 86.0 in scientific notation?|8.6 x 10^1|8.6 x 10^0|86.0 x 10^0|8.6 x 10^2|0|86.0 = 8.6 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|Solve for x: log base 4 of (x) = 3.|64|66|63|65|0|x = 4 to the power 3 = 64.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(22696)?|3|5|4|6|2|22696 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 370000.0 in scientific notation?|3.7 x 10^4|37.0 x 10^4|3.7 x 10^5|3.7 x 10^6|2|370000.0 = 3.7 x 10^5.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(4) = 0.6021, what is log10(36)?|1.6563|1.5563|0.9542|0.3521|1|log10(9 x 4) = log10(9) + log10(4) = 0.9542 + 0.6021 = 1.5563.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(63056)?|4|3|6|5|0|63056 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7900000.0 in scientific notation?|7.9 x 10^7|7.9 x 10^6|79.0 x 10^5|7.9 x 10^5|1|7900000.0 = 7.9 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(25) = 1.3979, what is log10(2500)?|3.4979|2.0000|3.3979|0.6021|2|log10(100 x 25) = log10(100) + log10(25) = 2.0 + 1.3979 = 3.3979.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(11805)?|4|3|5|6|0|11805 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 14.0 in scientific notation?|1.4 x 10^2|14.0 x 10^0|1.4 x 10^1|1.4 x 10^0|2|14.0 = 1.4 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 9 of x = 3, what is x?|729|731|730|728|0|x = 9 to the power 3 = 729.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(5) = 0.699, what is log10(10)?|1.0000|0.3010|1.1000|-0.3980|0|log10(2 x 5) = log10(2) + log10(5) = 0.301 + 0.699 = 1.0000.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56859)?|4|6|3|5|0|56859 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 950.0 in scientific notation?|95.0 x 10^1|9.5 x 10^3|9.5 x 10^1|9.5 x 10^2|3|950.0 = 9.5 x 10^2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 1296?|4|6|5|3|0|6 to the power 4 = 1296, so log base 6 of 1296 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(12129)?|6|3|4|5|2|12129 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 710.0 in scientific notation?|7.1 x 10^1|7.1 x 10^3|71.0 x 10^1|7.1 x 10^2|3|710.0 = 7.1 x 10^2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(5) = 0.699, what is log10(100/5)?|1.3010|1.4010|2.6990|2.0000|0|log10(100/5) = log10(100) - log10(5) = 2.0 - 0.699 = 1.3010.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 11?|0|3|1|2|2|11 to the power 1 = 11, so log base 11 of 11 = 1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(30840)?|3|6|4|5|2|30840 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 75000000.0 in scientific notation?|7.5 x 10^6|75.0 x 10^6|7.5 x 10^8|7.5 x 10^7|3|75000000.0 = 7.5 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(10) = 1.0, what is log10(90)?|-0.0458|1.9542|2.0542|0.9542|1|log10(9 x 10) = log10(9) + log10(10) = 0.9542 + 1.0 = 1.9542.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(12701)?|3|6|5|4|3|12701 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(73250)?|3|4|5|6|1|73250 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 52000.0 in scientific notation?|52.0 x 10^3|5.2 x 10^3|5.2 x 10^5|5.2 x 10^4|3|52000.0 = 5.2 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(87658)?|6|3|5|4|3|87658 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 71.0 in scientific notation?|71.0 x 10^0|7.1 x 10^1|7.1 x 10^2|7.1 x 10^0|1|71.0 = 7.1 x 10^1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 81?|4|3|1|2|3|9 to the power 2 = 81, so log base 9 of 81 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(7965)?|5|2|4|3|3|7965 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 580000.0 in scientific notation?|5.8 x 10^5|58.0 x 10^4|5.8 x 10^4|5.8 x 10^6|0|580000.0 = 5.8 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(65001)?|3|5|4|6|2|65001 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 86000.0 in scientific notation?|86.0 x 10^3|8.6 x 10^3|8.6 x 10^5|8.6 x 10^4|3|86000.0 = 8.6 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(10) = 1.0, what is log10(40)?|1.7021|1.6021|0.6021|-0.3979|1|log10(4 x 10) = log10(4) + log10(10) = 0.6021 + 1.0 = 1.6021.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8456)?|5|4|3|2|2|8456 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 42000000.0 in scientific notation?|4.2 x 10^7|4.2 x 10^8|42.0 x 10^6|4.2 x 10^6|0|42000000.0 = 4.2 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(9) = 0.9542, what is log10(27)?|-0.4771|0.4771|1.4313|1.5313|2|log10(3 x 9) = log10(3) + log10(9) = 0.4771 + 0.9542 = 1.4313.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(11138)?|4|3|5|6|0|11138 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 700000.0 in scientific notation?|7.0 x 10^6|7.0 x 10^4|70.0 x 10^4|7.0 x 10^5|3|700000.0 = 7.0 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(10180)?|4|5|3|6|0|10180 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7400.0 in scientific notation?|7.4 x 10^3|7.4 x 10^4|74.0 x 10^2|7.4 x 10^2|0|7400.0 = 7.4 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(55421)?|4|3|6|5|0|55421 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 53.0 in scientific notation?|5.3 x 10^1|5.3 x 10^2|53.0 x 10^0|5.3 x 10^0|0|53.0 = 5.3 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59494)?|5|6|4|3|2|59494 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 810.0 in scientific notation?|81.0 x 10^1|8.1 x 10^2|8.1 x 10^1|8.1 x 10^3|1|810.0 = 8.1 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(67843)?|6|3|4|5|2|67843 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1100000.0 in scientific notation?|11.0 x 10^5|1.1 x 10^6|1.1 x 10^5|1.1 x 10^7|1|1100000.0 = 1.1 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56410)?|3|5|4|6|2|56410 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 55.0 in scientific notation?|5.5 x 10^1|55.0 x 10^0|5.5 x 10^2|5.5 x 10^0|0|55.0 = 5.5 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(65340)?|6|3|5|4|3|65340 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(8) = 0.9031, what is log10(24)?|1.4802|-0.4260|0.4771|1.3802|3|log10(3 x 8) = log10(3) + log10(8) = 0.4771 + 0.9031 = 1.3802.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 27 x 9?|5|7|6|4|0|log(27 x 9) = log 27 + log 9 = 3 + 2 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(50734)?|5|6|3|4|3|50734 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 44.0 in scientific notation?|44.0 x 10^0|4.4 x 10^1|4.4 x 10^0|4.4 x 10^2|1|44.0 = 4.4 x 10^1.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(9) = 0.9542 and log10(2) = 0.301, what is log10(18)?|1.2552|0.6532|1.3552|0.9542|0|log10(9 x 2) = log10(9) + log10(2) = 0.9542 + 0.301 = 1.2552.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(81195)?|6|4|3|5|1|81195 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 480000.0 in scientific notation?|4.8 x 10^5|48.0 x 10^4|4.8 x 10^6|4.8 x 10^4|0|480000.0 = 4.8 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(82700)?|6|5|3|4|3|82700 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 93000000.0 in scientific notation?|9.3 x 10^7|93.0 x 10^6|9.3 x 10^6|9.3 x 10^8|0|93000000.0 = 9.3 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(33502)?|3|6|5|4|3|33502 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 390000.0 in scientific notation?|39.0 x 10^4|3.9 x 10^5|3.9 x 10^4|3.9 x 10^6|1|390000.0 = 3.9 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25581)?|6|3|5|4|3|25581 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 77000.0 in scientific notation?|77.0 x 10^3|7.7 x 10^4|7.7 x 10^3|7.7 x 10^5|1|77000.0 = 7.7 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(92412)?|3|6|4|5|2|92412 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 229999.99999999997 in scientific notation?|2.3 x 10^6|23.0 x 10^4|2.3 x 10^5|2.3 x 10^4|2|229999.99999999997 = 2.3 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(57863)?|4|3|5|6|0|57863 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(95495)?|4|3|6|5|0|95495 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1600000.0 in scientific notation?|16.0 x 10^5|1.6 x 10^7|1.6 x 10^6|1.6 x 10^5|2|1600000.0 = 1.6 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(20660)?|3|5|6|4|3|20660 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 60.0 in scientific notation?|6.0 x 10^2|6.0 x 10^0|60.0 x 10^0|6.0 x 10^1|3|60.0 = 6.0 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(5531)?|4|5|2|3|3|5531 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 43000.0 in scientific notation?|4.3 x 10^4|4.3 x 10^5|4.3 x 10^3|43.0 x 10^3|0|43000.0 = 4.3 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 8 of x = 3, what is x?|512|513|511|514|0|x = 8 to the power 3 = 512.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59524)?|3|5|6|4|3|59524 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 50000000.0 in scientific notation?|5.0 x 10^7|5.0 x 10^6|50.0 x 10^6|5.0 x 10^8|0|50000000.0 = 5.0 x 10^7.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(3) = 0.4771, what is log10(24)?|0.9031|0.4260|1.4802|1.3802|3|log10(8 x 3) = log10(8) + log10(3) = 0.9031 + 0.4771 = 1.3802.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(57554)?|5|4|6|3|1|57554 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 740.0 in scientific notation?|74.0 x 10^1|7.4 x 10^3|7.4 x 10^1|7.4 x 10^2|3|740.0 = 7.4 x 10^2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 4 of 4096?|8|7|5|6|3|4 to the power 6 = 4096, so log base 4 of 4096 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(58902)?|3|4|5|6|1|58902 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2500000.0 in scientific notation?|2.5 x 10^5|2.5 x 10^6|2.5 x 10^7|25.0 x 10^5|1|2500000.0 = 2.5 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(44327)?|6|3|4|5|2|44327 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 75000.0 in scientific notation?|7.5 x 10^5|7.5 x 10^3|75.0 x 10^3|7.5 x 10^4|3|75000.0 = 7.5 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18946)?|5|3|4|6|2|18946 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 56000.0 in scientific notation?|56.0 x 10^3|5.6 x 10^3|5.6 x 10^5|5.6 x 10^4|3|56000.0 = 5.6 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(60669)?|6|4|3|5|1|60669 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 819.9999999999999 in scientific notation?|8.2 x 10^2|8.2 x 10^3|8.2 x 10^1|82.0 x 10^1|0|819.9999999999999 = 8.2 x 10^2.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 14641?|5|3|6|4|3|11 to the power 4 = 14641, so log base 11 of 14641 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(97085)?|6|3|5|4|3|97085 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 99000.0 in scientific notation?|9.9 x 10^4|9.9 x 10^5|99.0 x 10^3|9.9 x 10^3|0|99000.0 = 9.9 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(4) = 0.6021, what is log10(16)?|0.6021|0.0000|1.3042|1.2042|3|log10(4 x 4) = log10(4) + log10(4) = 0.6021 + 0.6021 = 1.2042.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(54188)?|3|5|4|6|2|54188 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3800000.0 in scientific notation?|3.8 x 10^6|3.8 x 10^5|3.8 x 10^7|38.0 x 10^5|0|3800000.0 = 3.8 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(49531)?|6|3|5|4|3|49531 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 12?|2|1|0|3|1|12 to the power 1 = 12, so log base 12 of 12 = 1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(91228)?|5|3|4|6|2|91228 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5000000.0 in scientific notation?|5.0 x 10^7|50.0 x 10^5|5.0 x 10^5|5.0 x 10^6|3|5000000.0 = 5.0 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(9777)?|5|4|3|2|2|9777 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9600000.0 in scientific notation?|9.6 x 10^7|96.0 x 10^5|9.6 x 10^5|9.6 x 10^6|3|9600000.0 = 9.6 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4315)?|2|3|4|5|1|4315 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of (81) to the power 3?|11|13|12|14|2|log((81)^3) = 3 x log(81) = 3 x 4 = 12.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(70541)?|5|3|4|6|2|70541 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 15.0 in scientific notation?|15.0 x 10^0|1.5 x 10^1|1.5 x 10^2|1.5 x 10^0|1|15.0 = 1.5 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(13647)?|4|5|3|6|0|13647 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 16.0 in scientific notation?|1.6 x 10^0|16.0 x 10^0|1.6 x 10^1|1.6 x 10^2|2|16.0 = 1.6 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(82378)?|6|4|5|3|1|82378 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5600000.0 in scientific notation?|5.6 x 10^6|5.6 x 10^5|56.0 x 10^5|5.6 x 10^7|0|5600000.0 = 5.6 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(25) = 1.3979, what is log10(200)?|0.9031|-0.4948|2.4010|2.3010|3|log10(8 x 25) = log10(8) + log10(25) = 0.9031 + 1.3979 = 2.3010.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(27786)?|4|6|3|5|0|27786 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 26000.0 in scientific notation?|26.0 x 10^3|2.6 x 10^3|2.6 x 10^4|2.6 x 10^5|2|26000.0 = 2.6 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(67422)?|5|6|3|4|3|67422 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 45000.0 in scientific notation?|4.5 x 10^5|45.0 x 10^3|4.5 x 10^4|4.5 x 10^3|2|45000.0 = 4.5 x 10^4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 6 of x = 1, what is x?|7|6|5|8|1|x = 6 to the power 1 = 6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93828)?|4|3|5|6|0|93828 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 17000.0 in scientific notation?|1.7 x 10^5|1.7 x 10^3|1.7 x 10^4|17.0 x 10^3|2|17000.0 = 1.7 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(1327)?|5|2|4|3|3|1327 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(23209)?|5|4|6|3|1|23209 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4800000.0 in scientific notation?|4.8 x 10^6|48.0 x 10^5|4.8 x 10^7|4.8 x 10^5|0|4800000.0 = 4.8 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59176)?|5|6|3|4|3|59176 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(3) = 0.4771, what is log10(30)?|1.0000|1.4771|0.5229|1.5771|1|log10(10 x 3) = log10(10) + log10(3) = 1.0 + 0.4771 = 1.4771.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(86884)?|3|5|4|6|2|86884 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4800.0 in scientific notation?|4.8 x 10^4|48.0 x 10^2|4.8 x 10^3|4.8 x 10^2|2|4800.0 = 4.8 x 10^3.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 11 of x = 1, what is x?|12|10|13|11|3|x = 11 to the power 1 = 11.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(2) = 0.301 and log10(100) = 2.0, what is log10(200)?|2.3010|-1.6990|0.3010|2.4010|0|log10(2 x 100) = log10(2) + log10(100) = 0.301 + 2.0 = 2.3010.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(5147)?|3|2|4|5|0|5147 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 850.0 in scientific notation?|8.5 x 10^3|85.0 x 10^1|8.5 x 10^1|8.5 x 10^2|3|850.0 = 8.5 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(94222)?|4|6|5|3|0|94222 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 82000.0 in scientific notation?|8.2 x 10^3|8.2 x 10^4|82.0 x 10^3|8.2 x 10^5|1|82000.0 = 8.2 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(26345)?|6|3|5|4|3|26345 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 89000.0 in scientific notation?|89.0 x 10^3|8.9 x 10^4|8.9 x 10^5|8.9 x 10^3|1|89000.0 = 8.9 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(19828)?|5|3|4|6|2|19828 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 990000.0 in scientific notation?|9.9 x 10^5|99.0 x 10^4|9.9 x 10^6|9.9 x 10^4|0|990000.0 = 9.9 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(300)?|1|3|2|4|2|300 lies between 10 to the power 2 and 10 to the power 3, so the characteristic is 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(77114)?|5|4|3|6|1|77114 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 23000.0 in scientific notation?|23.0 x 10^3|2.3 x 10^5|2.3 x 10^3|2.3 x 10^4|3|23000.0 = 2.3 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 3 of 3 x 81?|7|4|6|5|3|log(3 x 81) = log 3 + log 81 = 1 + 4 = 5.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 1728?|2|4|3|5|2|12 to the power 3 = 1728, so log base 12 of 1728 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(27611)?|5|3|6|4|3|27611 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 51000.0 in scientific notation?|5.1 x 10^3|51.0 x 10^3|5.1 x 10^5|5.1 x 10^4|3|51000.0 = 5.1 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(98877)?|5|3|6|4|3|98877 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4900.0 in scientific notation?|4.9 x 10^2|4.9 x 10^4|4.9 x 10^3|49.0 x 10^2|2|4900.0 = 4.9 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(92256)?|6|3|4|5|2|92256 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 96000000.0 in scientific notation?|9.6 x 10^8|96.0 x 10^6|9.6 x 10^6|9.6 x 10^7|3|96000000.0 = 9.6 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(659)?|3|2|1|4|1|659 lies between 10 to the power 2 and 10 to the power 3, so the characteristic is 2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 150.0 in scientific notation?|1.5 x 10^3|1.5 x 10^1|1.5 x 10^2|15.0 x 10^1|2|150.0 = 1.5 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74028)?|6|4|3|5|1|74028 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(4) = 0.6021, what is log10(32)?|0.3010|0.9031|1.5052|1.6052|2|log10(8 x 4) = log10(8) + log10(4) = 0.9031 + 0.6021 = 1.5052.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(43601)?|6|3|5|4|3|43601 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(54483)?|5|4|3|6|1|54483 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59783)?|5|3|4|6|2|59783 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 59.0 in scientific notation?|5.9 x 10^2|5.9 x 10^1|59.0 x 10^0|5.9 x 10^0|1|59.0 = 5.9 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(12801)?|3|4|5|6|1|12801 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 81.0 in scientific notation?|8.1 x 10^0|8.1 x 10^1|81.0 x 10^0|8.1 x 10^2|1|81.0 = 8.1 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(77838)?|4|3|5|6|0|77838 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 730.0 in scientific notation?|7.3 x 10^3|7.3 x 10^1|7.3 x 10^2|73.0 x 10^1|2|730.0 = 7.3 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(12705)?|3|5|4|6|2|12705 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 590.0 in scientific notation?|5.9 x 10^1|5.9 x 10^3|5.9 x 10^2|59.0 x 10^1|2|590.0 = 5.9 x 10^2.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 3 of x = 1, what is x?|4|5|3|2|2|x = 3 to the power 1 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(80361)?|6|4|3|5|1|80361 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 45000000.0 in scientific notation?|4.5 x 10^6|4.5 x 10^8|4.5 x 10^7|45.0 x 10^6|2|45000000.0 = 4.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(42209)?|4|5|6|3|0|42209 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9900.0 in scientific notation?|9.9 x 10^4|9.9 x 10^2|99.0 x 10^2|9.9 x 10^3|3|9900.0 = 9.9 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(91984)?|5|4|6|3|1|91984 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 38000.0 in scientific notation?|3.8 x 10^3|3.8 x 10^4|38.0 x 10^3|3.8 x 10^5|1|38000.0 = 3.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(20805)?|6|5|3|4|3|20805 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(2) = 0.301, what is log10(8)?|0.6021|1.0031|0.3011|0.9031|3|log10(4 x 2) = log10(4) + log10(2) = 0.6021 + 0.301 = 0.9031.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(42002)?|3|5|4|6|2|42002 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 840.0 in scientific notation?|84.0 x 10^1|8.4 x 10^3|8.4 x 10^2|8.4 x 10^1|2|840.0 = 8.4 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(98560)?|3|4|5|6|1|98560 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 610000.0 in scientific notation?|61.0 x 10^4|6.1 x 10^4|6.1 x 10^5|6.1 x 10^6|2|610000.0 = 6.1 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59365)?|5|4|6|3|1|59365 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 7 of x = 5, what is x?|16808|16806|16807|16809|2|x = 7 to the power 5 = 16807.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75780)?|6|5|4|3|2|75780 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2400000.0 in scientific notation?|24.0 x 10^5|2.4 x 10^5|2.4 x 10^6|2.4 x 10^7|2|2400000.0 = 2.4 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(20480)?|4|5|3|6|0|20480 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 890.0 in scientific notation?|8.9 x 10^1|8.9 x 10^3|8.9 x 10^2|89.0 x 10^1|2|890.0 = 8.9 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25997)?|5|4|3|6|1|25997 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 6800.0 in scientific notation?|6.8 x 10^4|6.8 x 10^3|6.8 x 10^2|68.0 x 10^2|1|6800.0 = 6.8 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(55646)?|6|4|5|3|1|55646 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 420000.0 in scientific notation?|4.2 x 10^4|4.2 x 10^6|42.0 x 10^4|4.2 x 10^5|3|420000.0 = 4.2 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74300)?|5|6|4|3|2|74300 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(4) = 0.6021 and log10(100) = 2.0, what is log10(400)?|0.6021|2.6021|-1.3979|2.7021|1|log10(4 x 100) = log10(4) + log10(100) = 0.6021 + 2.0 = 2.6021.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 9 of 59049?|5|6|4|7|0|9 to the power 5 = 59049, so log base 9 of 59049 = 5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(84910)?|4|6|3|5|0|84910 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7200000.0 in scientific notation?|7.2 x 10^5|7.2 x 10^7|72.0 x 10^5|7.2 x 10^6|3|7200000.0 = 7.2 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18699)?|4|6|5|3|0|18699 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4900000.0 in scientific notation?|49.0 x 10^5|4.9 x 10^5|4.9 x 10^7|4.9 x 10^6|3|4900000.0 = 4.9 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(45812)?|5|3|4|6|2|45812 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6767)?|3|4|2|5|0|6767 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 660.0 in scientific notation?|6.6 x 10^1|6.6 x 10^3|6.6 x 10^2|66.0 x 10^1|2|660.0 = 6.6 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(28839)?|4|3|5|6|0|28839 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1500000.0 in scientific notation?|1.5 x 10^7|15.0 x 10^5|1.5 x 10^6|1.5 x 10^5|2|1500000.0 = 1.5 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(29240)?|6|4|3|5|1|29240 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(45520)?|5|4|6|3|1|45520 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(99711)?|3|6|5|4|3|99711 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9700000.0 in scientific notation?|9.7 x 10^5|97.0 x 10^5|9.7 x 10^7|9.7 x 10^6|3|9700000.0 = 9.7 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(11719)?|4|5|6|3|0|11719 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2800.0 in scientific notation?|2.8 x 10^2|2.8 x 10^3|2.8 x 10^4|28.0 x 10^2|1|2800.0 = 2.8 x 10^3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(2) = 0.301, what is log10(16)?|0.6021|1.3041|1.2041|0.9031|2|log10(8 x 2) = log10(8) + log10(2) = 0.9031 + 0.301 = 1.2041.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(15766)?|4|5|3|6|0|15766 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5200000.0 in scientific notation?|5.2 x 10^5|5.2 x 10^7|52.0 x 10^5|5.2 x 10^6|3|5200000.0 = 5.2 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(7226)?|5|2|4|3|3|7226 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|What is log base 2 of 32 divided by 2?|3|6|4|5|2|log(32/2) = log 32 - log 2 = 5 - 1 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25426)?|5|4|6|3|1|25426 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 6800000.0 in scientific notation?|6.8 x 10^7|6.8 x 10^6|68.0 x 10^5|6.8 x 10^5|1|6800000.0 = 6.8 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(97267)?|4|5|6|3|0|97267 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2700.0 in scientific notation?|2.7 x 10^3|2.7 x 10^2|27.0 x 10^2|2.7 x 10^4|0|2700.0 = 2.7 x 10^3.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(100) = 2.0, what is log10(1000)?|1.0000|-1.0000|3.0000|3.1000|2|log10(10 x 100) = log10(10) + log10(100) = 1.0 + 2.0 = 3.0000.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(73569)?|6|3|4|5|2|73569 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 4 of x = 4, what is x?|256|258|255|257|0|x = 4 to the power 4 = 256.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68637)?|5|4|6|3|1|68637 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8700000.0 in scientific notation?|8.7 x 10^7|8.7 x 10^6|8.7 x 10^5|87.0 x 10^5|1|8700000.0 = 8.7 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68796)?|5|6|4|3|2|68796 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93918)?|4|6|5|3|0|93918 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(15070)?|5|3|6|4|3|15070 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 55000000.0 in scientific notation?|5.5 x 10^8|5.5 x 10^6|55.0 x 10^6|5.5 x 10^7|3|55000000.0 = 5.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(15183)?|6|4|3|5|1|15183 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 76.0 in scientific notation?|76.0 x 10^0|7.6 x 10^1|7.6 x 10^2|7.6 x 10^0|1|76.0 = 7.6 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(52298)?|5|6|4|3|2|52298 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(54635)?|5|4|3|6|1|54635 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 4400.0 in scientific notation?|4.4 x 10^2|44.0 x 10^2|4.4 x 10^3|4.4 x 10^4|2|4400.0 = 4.4 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(33283)?|6|4|5|3|1|33283 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(98381)?|4|6|3|5|0|98381 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 15000000.0 in scientific notation?|15.0 x 10^6|1.5 x 10^8|1.5 x 10^6|1.5 x 10^7|3|15000000.0 = 1.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(20585)?|4|5|3|6|0|20585 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8300000.000000001 in scientific notation?|8.3 x 10^7|83.0 x 10^5|8.3 x 10^6|8.3 x 10^5|2|8300000.000000001 = 8.3 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(63042)?|4|3|6|5|0|63042 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 8 of 512?|2|5|3|4|2|8 to the power 3 = 512, so log base 8 of 512 = 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(25346)?|6|4|5|3|1|25346 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 470.0 in scientific notation?|4.7 x 10^2|47.0 x 10^1|4.7 x 10^1|4.7 x 10^3|0|470.0 = 4.7 x 10^2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(25) = 1.3979 and log10(3) = 0.4771, what is log10(75)?|1.8750|1.9750|0.9208|1.3979|0|log10(25 x 3) = log10(25) + log10(3) = 1.3979 + 0.4771 = 1.8750.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93751)?|5|3|4|6|2|93751 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 51.0 in scientific notation?|5.1 x 10^1|51.0 x 10^0|5.1 x 10^0|5.1 x 10^2|0|51.0 = 5.1 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(91193)?|6|3|4|5|2|91193 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 74000.0 in scientific notation?|7.4 x 10^4|74.0 x 10^3|7.4 x 10^5|7.4 x 10^3|0|74000.0 = 7.4 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56693)?|4|3|6|5|0|56693 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(95501)?|5|4|6|3|1|95501 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1700.0 in scientific notation?|1.7 x 10^3|1.7 x 10^2|1.7 x 10^4|17.0 x 10^2|0|1700.0 = 1.7 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(38510)?|6|5|3|4|3|38510 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 24000000.0 in scientific notation?|24.0 x 10^6|2.4 x 10^7|2.4 x 10^6|2.4 x 10^8|1|24000000.0 = 2.4 x 10^7.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 4 of x = 3, what is x?|63|64|65|66|1|x = 4 to the power 3 = 64.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6657)?|3|4|2|5|0|6657 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 48.0 in scientific notation?|4.8 x 10^2|48.0 x 10^0|4.8 x 10^1|4.8 x 10^0|2|48.0 = 4.8 x 10^1.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 8 of x = 4, what is x?|4096|4095|4097|4098|0|x = 8 to the power 4 = 4096.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(86895)?|6|3|4|5|2|86895 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 54.0 in scientific notation?|5.4 x 10^2|54.0 x 10^0|5.4 x 10^0|5.4 x 10^1|3|54.0 = 5.4 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(26166)?|6|3|4|5|2|26166 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4961)?|2|4|3|5|2|4961 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 32000000.0 in scientific notation?|32.0 x 10^6|3.2 x 10^6|3.2 x 10^7|3.2 x 10^8|2|32000000.0 = 3.2 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(91599)?|6|3|5|4|3|91599 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(3205)?|2|4|3|5|2|3205 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 79.0 in scientific notation?|79.0 x 10^0|7.9 x 10^2|7.9 x 10^1|7.9 x 10^0|2|79.0 = 7.9 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(79279)?|5|4|6|3|1|79279 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(99125)?|4|3|5|6|0|99125 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(84049)?|5|3|6|4|3|84049 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 6 of 36?|3|2|4|1|1|6 to the power 2 = 36, so log base 6 of 36 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4251)?|4|3|5|2|1|4251 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(99157)?|4|6|5|3|0|99157 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93285)?|5|3|4|6|2|93285 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(28278)?|3|4|6|5|1|28278 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2800000.0 in scientific notation?|2.8 x 10^5|28.0 x 10^5|2.8 x 10^7|2.8 x 10^6|3|2800000.0 = 2.8 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(78655)?|6|4|3|5|1|78655 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 919999.9999999999 in scientific notation?|92.0 x 10^4|9.2 x 10^5|9.2 x 10^6|9.2 x 10^4|1|919999.9999999999 = 9.2 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(88729)?|5|4|6|3|1|88729 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 43.0 in scientific notation?|43.0 x 10^0|4.3 x 10^2|4.3 x 10^0|4.3 x 10^1|3|43.0 = 4.3 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(7134)?|4|3|2|5|1|7134 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 360000.0 in scientific notation?|3.6 x 10^6|36.0 x 10^4|3.6 x 10^4|3.6 x 10^5|3|360000.0 = 3.6 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8732)?|5|2|3|4|2|8732 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4)?|0|-1|1|2|0|4 lies between 10 to the power 0 and 10 to the power 1, so the characteristic is 0.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75831)?|5|4|6|3|1|75831 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 13000.0 in scientific notation?|13.0 x 10^3|1.3 x 10^4|1.3 x 10^3|1.3 x 10^5|1|13000.0 = 1.3 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8095)?|4|5|2|3|3|8095 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8600000.0 in scientific notation?|86.0 x 10^5|8.6 x 10^7|8.6 x 10^6|8.6 x 10^5|2|8600000.0 = 8.6 x 10^6.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(10) = 1.0 and log10(4) = 0.6021, what is log10(40)?|1.7021|1.6021|0.3979|1.0000|1|log10(10 x 4) = log10(10) + log10(4) = 1.0 + 0.6021 = 1.6021.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(35935)?|6|4|3|5|1|35935 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6717)?|5|2|4|3|3|6717 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18958)?|5|4|3|6|1|18958 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(72174)?|3|6|5|4|3|72174 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 67.0 in scientific notation?|6.7 x 10^2|67.0 x 10^0|6.7 x 10^1|6.7 x 10^0|2|67.0 = 6.7 x 10^1.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 7 of 49?|3|1|2|4|2|7 to the power 2 = 49, so log base 7 of 49 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(79461)?|4|3|5|6|0|79461 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 36000.0 in scientific notation?|3.6 x 10^4|3.6 x 10^5|3.6 x 10^3|36.0 x 10^3|0|36000.0 = 3.6 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(21953)?|6|5|4|3|2|21953 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Logarithmic equations|If log base 4 of x = 5, what is x?|1023|1026|1025|1024|3|x = 4 to the power 5 = 1024.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(100) = 2.0, what is log10(300)?|0.4771|2.4771|2.5771|-1.5229|1|log10(3 x 100) = log10(3) + log10(100) = 0.4771 + 2.0 = 2.4771.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(57147)?|5|3|4|6|2|57147 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 310.0 in scientific notation?|3.1 x 10^1|3.1 x 10^2|31.0 x 10^1|3.1 x 10^3|1|310.0 = 3.1 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68027)?|4|3|6|5|0|68027 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(94645)?|6|5|3|4|3|94645 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 63000000.0 in scientific notation?|6.3 x 10^8|6.3 x 10^7|63.0 x 10^6|6.3 x 10^6|1|63000000.0 = 6.3 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56700)?|3|5|4|6|2|56700 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 13.0 in scientific notation?|1.3 x 10^1|13.0 x 10^0|1.3 x 10^0|1.3 x 10^2|0|13.0 = 1.3 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(84570)?|4|5|6|3|0|84570 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 56.0 in scientific notation?|5.6 x 10^1|56.0 x 10^0|5.6 x 10^0|5.6 x 10^2|0|56.0 = 5.6 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(3742)?|5|3|4|2|1|3742 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(95659)?|3|5|6|4|3|95659 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 76000000.0 in scientific notation?|7.6 x 10^8|7.6 x 10^7|7.6 x 10^6|76.0 x 10^6|1|76000000.0 = 7.6 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(21436)?|5|3|4|6|2|21436 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 540000.0 in scientific notation?|5.4 x 10^5|5.4 x 10^4|5.4 x 10^6|54.0 x 10^4|0|540000.0 = 5.4 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(79027)?|5|6|3|4|3|79027 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(53220)?|3|6|5|4|3|53220 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3000000.0 in scientific notation?|30.0 x 10^5|3.0 x 10^5|3.0 x 10^7|3.0 x 10^6|3|3000000.0 = 3.0 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(43517)?|3|4|5|6|1|43517 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(31017)?|3|4|6|5|1|31017 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3600000.0 in scientific notation?|3.6 x 10^7|36.0 x 10^5|3.6 x 10^5|3.6 x 10^6|3|3600000.0 = 3.6 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(9669)?|5|4|3|2|2|9669 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 89.0 in scientific notation?|8.9 x 10^2|8.9 x 10^0|8.9 x 10^1|89.0 x 10^0|2|89.0 = 8.9 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68734)?|4|3|5|6|0|68734 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 960000.0 in scientific notation?|9.6 x 10^5|96.0 x 10^4|9.6 x 10^4|9.6 x 10^6|0|960000.0 = 9.6 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(57980)?|5|4|6|3|1|57980 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 770.0 in scientific notation?|7.7 x 10^2|77.0 x 10^1|7.7 x 10^1|7.7 x 10^3|0|770.0 = 7.7 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(23479)?|5|6|4|3|2|23479 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 98000.0 in scientific notation?|9.8 x 10^5|9.8 x 10^4|9.8 x 10^3|98.0 x 10^3|1|98000.0 = 9.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(17198)?|4|6|3|5|0|17198 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 78000.0 in scientific notation?|78.0 x 10^3|7.8 x 10^4|7.8 x 10^3|7.8 x 10^5|1|78000.0 = 7.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(79626)?|4|3|5|6|0|79626 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(97404)?|6|3|5|4|3|97404 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(22934)?|5|4|6|3|1|22934 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 88.0 in scientific notation?|8.8 x 10^2|88.0 x 10^0|8.8 x 10^0|8.8 x 10^1|3|88.0 = 8.8 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68108)?|6|4|5|3|1|68108 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(3) = 0.4771 and log10(25) = 1.3979, what is log10(75)?|1.8750|1.9750|0.4771|-0.9208|0|log10(3 x 25) = log10(3) + log10(25) = 0.4771 + 1.3979 = 1.8750.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85001)?|4|3|5|6|0|85001 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 64000000.0 in scientific notation?|64.0 x 10^6|6.4 x 10^7|6.4 x 10^8|6.4 x 10^6|1|64000000.0 = 6.4 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(43291)?|5|6|3|4|3|43291 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2000.0 in scientific notation?|2.0 x 10^3|2.0 x 10^2|20.0 x 10^2|2.0 x 10^4|0|2000.0 = 2.0 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74602)?|3|4|6|5|1|74602 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 34000000.0 in scientific notation?|3.4 x 10^6|3.4 x 10^7|3.4 x 10^8|34.0 x 10^6|1|34000000.0 = 3.4 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(17346)?|6|3|4|5|2|17346 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 350000.0 in scientific notation?|3.5 x 10^5|3.5 x 10^4|35.0 x 10^4|3.5 x 10^6|0|350000.0 = 3.5 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(4735)?|5|4|2|3|3|4735 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 72000.0 in scientific notation?|72.0 x 10^3|7.2 x 10^4|7.2 x 10^3|7.2 x 10^5|1|72000.0 = 7.2 x 10^4.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(8) = 0.9031 and log10(5) = 0.699, what is log10(40)?|1.7021|0.2041|1.6021|0.9031|2|log10(8 x 5) = log10(8) + log10(5) = 0.9031 + 0.699 = 1.6021.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(41892)?|5|4|6|3|1|41892 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 360.0 in scientific notation?|36.0 x 10^1|3.6 x 10^2|3.6 x 10^1|3.6 x 10^3|1|360.0 = 3.6 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(32602)?|6|5|4|3|2|32602 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 130.0 in scientific notation?|1.3 x 10^1|1.3 x 10^3|13.0 x 10^1|1.3 x 10^2|3|130.0 = 1.3 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(66949)?|6|5|4|3|2|66949 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 6700000.0 in scientific notation?|67.0 x 10^5|6.7 x 10^5|6.7 x 10^6|6.7 x 10^7|2|6700000.0 = 6.7 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(18036)?|3|4|5|6|1|18036 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89190)?|5|3|4|6|2|89190 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 110.00000000000001 in scientific notation?|11.0 x 10^1|1.1 x 10^3|1.1 x 10^2|1.1 x 10^1|2|110.00000000000001 = 1.1 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(39341)?|5|4|3|6|1|39341 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 780.0 in scientific notation?|7.8 x 10^2|7.8 x 10^1|78.0 x 10^1|7.8 x 10^3|0|780.0 = 7.8 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59597)?|5|4|3|6|1|59597 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 88000.0 in scientific notation?|8.8 x 10^5|88.0 x 10^3|8.8 x 10^4|8.8 x 10^3|2|88000.0 = 8.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(30236)?|5|6|3|4|3|30236 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(44079)?|4|5|6|3|0|44079 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 450000.0 in scientific notation?|4.5 x 10^5|4.5 x 10^4|45.0 x 10^4|4.5 x 10^6|0|450000.0 = 4.5 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89459)?|5|6|3|4|3|89459 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 190.0 in scientific notation?|1.9 x 10^2|1.9 x 10^3|1.9 x 10^1|19.0 x 10^1|0|190.0 = 1.9 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(70841)?|4|5|6|3|0|70841 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5600.0 in scientific notation?|56.0 x 10^2|5.6 x 10^3|5.6 x 10^4|5.6 x 10^2|1|5600.0 = 5.6 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(43056)?|3|6|5|4|3|43056 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(43413)?|4|3|5|6|0|43413 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 590000.0 in scientific notation?|59.0 x 10^4|5.9 x 10^5|5.9 x 10^4|5.9 x 10^6|1|590000.0 = 5.9 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(21135)?|3|4|5|6|1|21135 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 980000.0000000001 in scientific notation?|9.8 x 10^4|9.8 x 10^5|9.8 x 10^6|98.0 x 10^4|1|980000.0000000001 = 9.8 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(68433)?|3|5|6|4|3|68433 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9000.0 in scientific notation?|9.0 x 10^4|90.0 x 10^2|9.0 x 10^3|9.0 x 10^2|2|9000.0 = 9.0 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(10330)?|5|4|6|3|1|10330 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 70.0 in scientific notation?|7.0 x 10^1|7.0 x 10^0|70.0 x 10^0|7.0 x 10^2|0|70.0 = 7.0 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(78598)?|4|3|6|5|0|78598 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 35000000.0 in scientific notation?|35.0 x 10^6|3.5 x 10^8|3.5 x 10^7|3.5 x 10^6|2|35000000.0 = 3.5 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(2221)?|5|3|2|4|1|2221 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(69282)?|5|4|3|6|1|69282 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 92000.0 in scientific notation?|9.2 x 10^5|9.2 x 10^4|92.0 x 10^3|9.2 x 10^3|1|92000.0 = 9.2 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89185)?|3|6|4|5|2|89185 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(14112)?|6|4|3|5|1|14112 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 77000000.0 in scientific notation?|77.0 x 10^6|7.7 x 10^7|7.7 x 10^6|7.7 x 10^8|1|77000000.0 = 7.7 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(10923)?|6|4|3|5|1|10923 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 92000000.0 in scientific notation?|92.0 x 10^6|9.2 x 10^8|9.2 x 10^7|9.2 x 10^6|2|92000000.0 = 9.2 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(11218)?|4|3|5|6|0|11218 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 37000000.0 in scientific notation?|3.7 x 10^6|3.7 x 10^7|37.0 x 10^6|3.7 x 10^8|1|37000000.0 = 3.7 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(9529)?|2|3|5|4|1|9529 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 28000.0 in scientific notation?|2.8 x 10^3|28.0 x 10^3|2.8 x 10^4|2.8 x 10^5|2|28000.0 = 2.8 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(52113)?|3|6|4|5|2|52113 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(89608)?|3|6|5|4|3|89608 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(15089)?|5|4|3|6|1|15089 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 37000.0 in scientific notation?|37.0 x 10^3|3.7 x 10^5|3.7 x 10^3|3.7 x 10^4|3|37000.0 = 3.7 x 10^4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 12 of 20736?|5|3|4|6|2|12 to the power 4 = 20736, so log base 12 of 20736 = 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(41158)?|6|5|4|3|2|41158 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 6900000.0 in scientific notation?|6.9 x 10^6|6.9 x 10^7|6.9 x 10^5|69.0 x 10^5|0|6900000.0 = 6.9 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(67730)?|6|4|5|3|1|67730 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(39252)?|5|4|3|6|1|39252 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 940000.0 in scientific notation?|94.0 x 10^4|9.4 x 10^4|9.4 x 10^5|9.4 x 10^6|2|940000.0 = 9.4 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(37815)?|3|5|4|6|2|37815 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(62061)?|6|5|4|3|2|62061 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(34196)?|6|3|5|4|3|34196 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3100.0 in scientific notation?|3.1 x 10^2|3.1 x 10^3|3.1 x 10^4|31.0 x 10^2|1|3100.0 = 3.1 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(64419)?|3|6|4|5|2|64419 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 240000.0 in scientific notation?|2.4 x 10^5|2.4 x 10^6|2.4 x 10^4|24.0 x 10^4|0|240000.0 = 2.4 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(77591)?|6|3|4|5|2|77591 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(40054)?|4|3|6|5|0|40054 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 3200.0 in scientific notation?|3.2 x 10^4|3.2 x 10^3|32.0 x 10^2|3.2 x 10^2|1|3200.0 = 3.2 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(47927)?|3|6|5|4|3|47927 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2200.0 in scientific notation?|2.2 x 10^4|22.0 x 10^2|2.2 x 10^2|2.2 x 10^3|3|2200.0 = 2.2 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(26904)?|3|5|6|4|3|26904 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5400.0 in scientific notation?|5.4 x 10^4|5.4 x 10^3|5.4 x 10^2|54.0 x 10^2|1|5400.0 = 5.4 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(95073)?|3|4|6|5|1|95073 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 49.0 in scientific notation?|4.9 x 10^2|49.0 x 10^0|4.9 x 10^0|4.9 x 10^1|3|49.0 = 4.9 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(96667)?|3|5|6|4|3|96667 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 96.0 in scientific notation?|96.0 x 10^0|9.6 x 10^1|9.6 x 10^2|9.6 x 10^0|1|96.0 = 9.6 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(88476)?|4|5|6|3|0|88476 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 72.0 in scientific notation?|7.2 x 10^0|72.0 x 10^0|7.2 x 10^2|7.2 x 10^1|3|72.0 = 7.2 x 10^1.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(50079)?|4|3|5|6|0|50079 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(8084)?|4|2|3|5|2|8084 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9900000.0 in scientific notation?|9.9 x 10^7|9.9 x 10^5|9.9 x 10^6|99.0 x 10^5|2|9900000.0 = 9.9 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(278)?|4|2|3|1|1|278 lies between 10 to the power 2 and 10 to the power 3, so the characteristic is 2.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1300000.0 in scientific notation?|13.0 x 10^5|1.3 x 10^5|1.3 x 10^7|1.3 x 10^6|3|1300000.0 = 1.3 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(30476)?|6|3|4|5|2|30476 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(15176)?|6|5|3|4|3|15176 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(74903)?|5|4|3|6|1|74903 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(64833)?|5|3|6|4|3|64833 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Definition of logarithm|What is log base 11 of 121?|4|3|2|1|2|11 to the power 2 = 121, so log base 11 of 121 = 2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(60243)?|5|4|6|3|1|60243 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(37354)?|3|6|4|5|2|37354 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(93741)?|6|3|5|4|3|93741 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1300.0 in scientific notation?|1.3 x 10^3|1.3 x 10^2|1.3 x 10^4|13.0 x 10^2|0|1300.0 = 1.3 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(24821)?|6|3|5|4|3|24821 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 50000.0 in scientific notation?|5.0 x 10^4|5.0 x 10^5|50.0 x 10^3|5.0 x 10^3|0|50000.0 = 5.0 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6521)?|2|5|4|3|3|6521 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 560000.0 in scientific notation?|5.6 x 10^4|56.0 x 10^4|5.6 x 10^6|5.6 x 10^5|3|560000.0 = 5.6 x 10^5.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 9500.0 in scientific notation?|9.5 x 10^3|95.0 x 10^2|9.5 x 10^4|9.5 x 10^2|0|9500.0 = 9.5 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(35102)?|6|5|3|4|3|35102 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(29021)?|3|5|4|6|2|29021 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 60000.0 in scientific notation?|6.0 x 10^4|60.0 x 10^3|6.0 x 10^3|6.0 x 10^5|0|60000.0 = 6.0 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(47119)?|6|4|3|5|1|47119 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56251)?|3|4|6|5|1|56251 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 180.0 in scientific notation?|1.8 x 10^3|1.8 x 10^2|1.8 x 10^1|18.0 x 10^1|1|180.0 = 1.8 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(58338)?|3|6|4|5|2|58338 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(33432)?|6|4|5|3|1|33432 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(59839)?|6|5|4|3|2|59839 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(10531)?|3|4|6|5|1|10531 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 560.0 in scientific notation?|56.0 x 10^1|5.6 x 10^1|5.6 x 10^3|5.6 x 10^2|3|560.0 = 5.6 x 10^2.
+Class 9 Mathematics|Logarithms|Laws of logarithms|If log10(100) = 2.0 and log10(5) = 0.699, what is log10(500)?|2.6990|2.7990|1.3010|2.0000|0|log10(100 x 5) = log10(100) + log10(5) = 2.0 + 0.699 = 2.6990.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(5696)?|2|4|3|5|2|5696 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 2100.0 in scientific notation?|2.1 x 10^4|2.1 x 10^2|21.0 x 10^2|2.1 x 10^3|3|2100.0 = 2.1 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(16900)?|5|3|4|6|2|16900 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 7700000.0 in scientific notation?|77.0 x 10^5|7.7 x 10^7|7.7 x 10^5|7.7 x 10^6|3|7700000.0 = 7.7 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(6613)?|3|2|5|4|0|6613 lies between 10 to the power 3 and 10 to the power 4, so the characteristic is 3.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 6500000.0 in scientific notation?|6.5 x 10^6|65.0 x 10^5|6.5 x 10^7|6.5 x 10^5|0|6500000.0 = 6.5 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(16631)?|3|6|4|5|2|16631 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 969.9999999999999 in scientific notation?|9.7 x 10^1|9.7 x 10^2|9.7 x 10^3|97.0 x 10^1|1|969.9999999999999 = 9.7 x 10^2.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75585)?|3|5|6|4|3|75585 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 63000.0 in scientific notation?|6.3 x 10^5|63.0 x 10^3|6.3 x 10^4|6.3 x 10^3|2|63000.0 = 6.3 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(50584)?|3|6|4|5|2|50584 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 8000.0 in scientific notation?|8.0 x 10^2|8.0 x 10^3|80.0 x 10^2|8.0 x 10^4|1|8000.0 = 8.0 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(75608)?|5|6|4|3|2|75608 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(53581)?|6|4|3|5|1|53581 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 770000.0 in scientific notation?|77.0 x 10^4|7.7 x 10^6|7.7 x 10^5|7.7 x 10^4|2|770000.0 = 7.7 x 10^5.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(24839)?|4|3|6|5|0|24839 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 54000000.0 in scientific notation?|54.0 x 10^6|5.4 x 10^7|5.4 x 10^8|5.4 x 10^6|1|54000000.0 = 5.4 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(56085)?|5|4|6|3|1|56085 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 33000000.0 in scientific notation?|3.3 x 10^7|33.0 x 10^6|3.3 x 10^8|3.3 x 10^6|0|33000000.0 = 3.3 x 10^7.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(34783)?|5|4|6|3|1|34783 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1900.0 in scientific notation?|19.0 x 10^2|1.9 x 10^2|1.9 x 10^3|1.9 x 10^4|2|1900.0 = 1.9 x 10^3.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(85098)?|5|3|4|6|2|85098 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 5900000.0 in scientific notation?|5.9 x 10^6|5.9 x 10^5|5.9 x 10^7|59.0 x 10^5|0|5900000.0 = 5.9 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(78504)?|4|6|5|3|0|78504 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 1900000.0 in scientific notation?|1.9 x 10^7|1.9 x 10^5|19.0 x 10^5|1.9 x 10^6|3|1900000.0 = 1.9 x 10^6.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(30636)?|3|4|5|6|1|30636 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(21150)?|5|3|6|4|3|21150 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
+Class 9 Mathematics|Logarithms|Scientific notation|What is 94000.0 in scientific notation?|9.4 x 10^4|9.4 x 10^3|94.0 x 10^3|9.4 x 10^5|0|94000.0 = 9.4 x 10^4.
+Class 9 Mathematics|Logarithms|Characteristic and mantissa|What is the characteristic of log10(45343)?|6|5|4|3|2|45343 lies between 10 to the power 4 and 10 to the power 5, so the characteristic is 4.
