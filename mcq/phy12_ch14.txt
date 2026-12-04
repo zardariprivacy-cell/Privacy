@@ -1,0 +1,1000 @@
+Class 12 Physics|Particles Physics|Particle Physics|The Standard Model describes the fundamental particles and their|sizes only|interactions|charges only|masses only|1|The Standard Model explains particles and the forces between them.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the Standard Model describes the fundamental particles and their|sizes only|interactions|charges only|masses only|1|The Standard Model explains particles and the forces between them.
+Class 12 Physics|Particles Physics|Particle Physics|Leptons are particles that do not take part in the|electromagnetic interaction|gravitational interaction|weak interaction|strong interaction|3|Leptons (electron, muon, neutrino) feel no strong force.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: leptons are particles that do not take part in the|electromagnetic interaction|strong interaction|gravitational interaction|weak interaction|1|Leptons (electron, muon, neutrino) feel no strong force.
+Class 12 Physics|Particles Physics|Particle Physics|The electron, muon and tau are|baryons|mesons|quarks|leptons|3|Electron, muon and tau are charged leptons.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the electron, muon and tau are|quarks|baryons|leptons|mesons|2|Electron, muon and tau are charged leptons.
+Class 12 Physics|Particles Physics|Particle Physics|Quarks are the building blocks of|photons|neutrinos|hadrons|leptons|2|Hadrons (protons, neutrons) are made of quarks.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: quarks are the building blocks of|photons|neutrinos|leptons|hadrons|3|Hadrons (protons, neutrons) are made of quarks.
+Class 12 Physics|Particles Physics|Particle Physics|A proton is made of|two down quarks and one up quark|three down quarks|three up quarks|two up quarks and one down quark|3|Proton = uud.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: a proton is made of|three down quarks|three up quarks|two down quarks and one up quark|two up quarks and one down quark|3|Proton = uud.
+Class 12 Physics|Particles Physics|Particle Physics|A neutron is made of|three up quarks|two down quarks and one up quark|two up quarks and one down quark|three down quarks|1|Neutron = udd.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: a neutron is made of|two down quarks and one up quark|three up quarks|two up quarks and one down quark|three down quarks|0|Neutron = udd.
+Class 12 Physics|Particles Physics|Particle Physics|The up quark has charge|+1 e|-2/3 e|-1/3 e|+2/3 e|3|Up quark charge = +2/3 e.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the up quark has charge|+2/3 e|-1/3 e|+1 e|-2/3 e|0|Up quark charge = +2/3 e.
+Class 12 Physics|Particles Physics|Particle Physics|The down quark has charge|-1/3 e|+1 e|+2/3 e|-2/3 e|0|Down quark charge = -1/3 e.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the down quark has charge|-2/3 e|+2/3 e|-1/3 e|+1 e|2|Down quark charge = -1/3 e.
+Class 12 Physics|Particles Physics|Particle Physics|Baryons are made of|two quarks|a quark and an antiquark|one quark|three quarks|3|Baryons (proton, neutron) have three quarks.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: baryons are made of|a quark and an antiquark|two quarks|one quark|three quarks|3|Baryons (proton, neutron) have three quarks.
+Class 12 Physics|Particles Physics|Particle Physics|Mesons are made of|two quarks|three quarks|a quark and an antiquark|leptons|2|Mesons are quark-antiquark pairs.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: mesons are made of|leptons|a quark and an antiquark|three quarks|two quarks|1|Mesons are quark-antiquark pairs.
+Class 12 Physics|Particles Physics|Particle Physics|The photon is the exchange particle of the|electromagnetic force|strong force|gravitational force|weak force|0|Photons carry the electromagnetic force.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the photon is the exchange particle of the|gravitational force|electromagnetic force|strong force|weak force|1|Photons carry the electromagnetic force.
+Class 12 Physics|Particles Physics|Particle Physics|The gluon is the exchange particle of the|strong force|weak force|gravitational force|electromagnetic force|0|Gluons carry the strong force.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the gluon is the exchange particle of the|weak force|gravitational force|electromagnetic force|strong force|3|Gluons carry the strong force.
+Class 12 Physics|Particles Physics|Particle Physics|The W and Z bosons are the exchange particles of the|gravitational force|electromagnetic force|weak force|strong force|2|W and Z bosons carry the weak force.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the W and Z bosons are the exchange particles of the|electromagnetic force|weak force|gravitational force|strong force|1|W and Z bosons carry the weak force.
+Class 12 Physics|Particles Physics|Particle Physics|The Higgs boson gives mass to|itself only|neutrinos only|other particles|photons only|2|The Higgs field gives mass to fundamental particles.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the Higgs boson gives mass to|other particles|neutrinos only|photons only|itself only|0|The Higgs field gives mass to fundamental particles.
+Class 12 Physics|Particles Physics|Particle Physics|An antiparticle has the same mass as its particle but opposite|speed|charge|mass|spin|1|Antiparticles have opposite charge and same mass.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: an antiparticle has the same mass as its particle but opposite|spin|mass|speed|charge|3|Antiparticles have opposite charge and same mass.
+Class 12 Physics|Particles Physics|Particle Physics|The positron is the antiparticle of the|photon|proton|electron|neutron|2|The positron is the anti-electron.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the positron is the antiparticle of the|proton|neutron|electron|photon|2|The positron is the anti-electron.
+Class 12 Physics|Particles Physics|Particle Physics|Annihilation of an electron and a positron produces|two photons|one photon|a neutron|a proton|0|e+ + e- annihilate into two gamma photons.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: annihilation of an electron and a positron produces|one photon|two photons|a neutron|a proton|1|e+ + e- annihilate into two gamma photons.
+Class 12 Physics|Particles Physics|Particle Physics|The energy released when an electron and positron annihilate is|0.26 MeV|1.02 MeV|0.51 MeV|2.04 MeV|1|Two photons of 0.51 MeV each, total 1.02 MeV.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the energy released when an electron and positron annihilate is|1.02 MeV|0.51 MeV|0.26 MeV|2.04 MeV|0|Two photons of 0.51 MeV each, total 1.02 MeV.
+Class 12 Physics|Particles Physics|Particle Physics|Neutrinos interact only through the|electromagnetic force|strong and weak forces|strong force|weak force (and gravity)|3|Neutrinos feel only the weak force and gravity.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: neutrinos interact only through the|strong force|weak force (and gravity)|electromagnetic force|strong and weak forces|1|Neutrinos feel only the weak force and gravity.
+Class 12 Physics|Particles Physics|Particle Physics|The four fundamental forces are gravitational, electromagnetic, strong and|frictional|magnetic|nuclear|weak|3|The four forces are gravity, electromagnetism, strong and weak.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the four fundamental forces are gravitational, electromagnetic, strong and|nuclear|magnetic|frictional|weak|3|The four forces are gravity, electromagnetism, strong and weak.
+Class 12 Physics|Particles Physics|Particle Physics|The strongest of the fundamental forces is the|weak force|gravitational force|strong nuclear force|electromagnetic force|2|The strong force is the strongest, but short-ranged.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the strongest of the fundamental forces is the|electromagnetic force|gravitational force|strong nuclear force|weak force|2|The strong force is the strongest, but short-ranged.
+Class 12 Physics|Particles Physics|Particle Physics|The weakest of the fundamental forces is the|electromagnetic force|gravitational force|strong force|weak force|1|Gravity is by far the weakest force.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the weakest of the fundamental forces is the|gravitational force|strong force|weak force|electromagnetic force|0|Gravity is by far the weakest force.
+Class 12 Physics|Particles Physics|Particle Physics|The Large Hadron Collider is located at|CERN, Geneva|DESY, Germany|Fermilab, USA|KEK, Japan|0|The LHC is at CERN near Geneva.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the Large Hadron Collider is located at|Fermilab, USA|KEK, Japan|CERN, Geneva|DESY, Germany|2|The LHC is at CERN near Geneva.
+Class 12 Physics|Particles Physics|Particle Physics|A quark can never be found alone because of|its charge|confinement|its spin|its mass|1|Colour confinement keeps quarks bound in hadrons.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: a quark can never be found alone because of|its mass|confinement|its spin|its charge|1|Colour confinement keeps quarks bound in hadrons.
+Class 12 Physics|Particles Physics|Particle Physics|The six flavours of quarks are up, down, charm, strange, top and|left|bottom|right|heavy|1|The six quark flavours are up, down, charm, strange, top, bottom.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the six flavours of quarks are up, down, charm, strange, top and|heavy|left|right|bottom|3|The six quark flavours are up, down, charm, strange, top, bottom.
+Class 12 Physics|Particles Physics|Particle Physics|The muon is about 200 times heavier than the|neutron|proton|tau|electron|3|Muon mass is about 207 times the electron mass.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the muon is about 200 times heavier than the|neutron|tau|proton|electron|3|Muon mass is about 207 times the electron mass.
+Class 12 Physics|Particles Physics|Particle Physics|The tau lepton is heavier than the|proton|muon|neutron|top quark|1|The tau is the heaviest lepton.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the tau lepton is heavier than the|proton|muon|neutron|top quark|1|The tau is the heaviest lepton.
+Class 12 Physics|Particles Physics|Particle Physics|Dark matter is thought to make up about|27 percent of the universe|5 percent|68 percent|95 percent|0|Dark matter is about 27 percent; dark energy about 68 percent.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: dark matter is thought to make up about|68 percent|5 percent|95 percent|27 percent of the universe|3|Dark matter is about 27 percent; dark energy about 68 percent.
+Class 12 Physics|Particles Physics|Particle Physics|The Standard Model does not include|electromagnetism|the weak force|gravity|the strong force|2|Gravity is not part of the Standard Model.
+Class 12 Physics|Particles Physics|Particle Physics|Choose the correct answer: the Standard Model does not include|gravity|the weak force|electromagnetism|the strong force|0|Gravity is not part of the Standard Model.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 1 electron-positron pairs annihilate is|2.02 MeV|0.51 MeV|2.04 MeV|1.02 MeV|3|Each pair gives 1.02 MeV, so 1 pairs give 1.02 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a bottom quark is|-1 e|-1/3 e|0|+1 e|1|The bottom quark has charge -1/3 e.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 9 electron-positron pairs annihilate is|18.36 MeV|4.59 MeV|9.18 MeV|10.18 MeV|2|Each pair gives 1.02 MeV, so 9 pairs give 9.18 MeV.
+Class 12 Physics|Particles Physics|Leptons|The tau is about 3477 times heavier than the electron. Its mass is about|1738 m_e|3477 m_e|6954 m_e|m_e|1|The tau mass is about 3477 times the electron mass.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a tau is about|1777 MeV|1877 MeV|888.5 MeV|3554 MeV|0|The tau rest energy is 1777 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a up quark is|+2/3 e|+1 e|-1 e|0|0|The up quark has charge +2/3 e.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a neutron is about|939.6 MeV|1039.6 MeV|1879.2 MeV|469.8 MeV|0|The neutron rest energy is 939.6 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The total charge of a neutron (udd) is|+2/3 e|0|-1 e|+1 e|1|Charge = 2/3 - 1/3 - 1/3 = 0.
+Class 12 Physics|Particles Physics|Leptons|The muon is about 207 times heavier than the electron. Its mass is about|207 m_e|103 m_e|m_e|414 m_e|0|The muon mass is about 207 times the electron mass.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a proton is about|1038.3 MeV|469.15 MeV|1876.6 MeV|938.3 MeV|3|The proton rest energy is 938.3 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 7 electron-positron pairs annihilate is|7.14 MeV|14.28 MeV|8.14 MeV|3.57 MeV|0|Each pair gives 1.02 MeV, so 7 pairs give 7.14 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The total charge of a proton (uud) is|-1 e|+2/3 e|0|+1 e|3|Charge = 2/3 + 2/3 - 1/3 = +1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a top quark is|-1 e|+1 e|+2/3 e|0|2|The top quark has charge +2/3 e.
+Class 12 Physics|Particles Physics|Quark Model|The number of flavours of quarks is|6|4|3|12|0|There are six quark flavours: up, down, charm, strange, top, bottom.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 6 electron-positron pairs annihilate is|6.12 MeV|3.06 MeV|12.24 MeV|7.12 MeV|0|Each pair gives 1.02 MeV, so 6 pairs give 6.12 MeV.
+Class 12 Physics|Particles Physics|Exchange Particles|The exchange particle of the weak force is the|gluon|Higgs boson|W and Z bosons|photon|2|The weak force is carried by the W and Z bosons.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 8 electron-positron pairs annihilate is|8.16 MeV|4.08 MeV|9.16 MeV|16.32 MeV|0|Each pair gives 1.02 MeV, so 8 pairs give 8.16 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a muon is about|105.7 MeV|52.85 MeV|205.7 MeV|211.4 MeV|0|The muon rest energy is 105.7 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a electron is about|0.511 MeV|100.511 MeV|0.2555 MeV|1.022 MeV|0|The electron rest energy is 0.511 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 10 electron-positron pairs annihilate is|10.2 MeV|11.2 MeV|20.4 MeV|5.1 MeV|0|Each pair gives 1.02 MeV, so 10 pairs give 10.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a charm quark is|0|+1 e|+2/3 e|-1 e|2|The charm quark has charge +2/3 e.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 4 electron-positron pairs annihilate is|5.08 MeV|2.04 MeV|8.16 MeV|4.08 MeV|3|Each pair gives 1.02 MeV, so 4 pairs give 4.08 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a down quark is|0|-1/3 e|-1 e|+1 e|1|The down quark has charge -1/3 e.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 2 electron-positron pairs annihilate is|1.02 MeV|3.04 MeV|4.08 MeV|2.04 MeV|3|Each pair gives 1.02 MeV, so 2 pairs give 2.04 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 5 electron-positron pairs annihilate is|10.2 MeV|5.1 MeV|6.1 MeV|2.55 MeV|1|Each pair gives 1.02 MeV, so 5 pairs give 5.1 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 3 electron-positron pairs annihilate is|1.53 MeV|4.06 MeV|3.06 MeV|6.12 MeV|2|Each pair gives 1.02 MeV, so 3 pairs give 3.06 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a strange quark is|0|-1/3 e|+1 e|-1 e|1|The strange quark has charge -1/3 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the proton?|uuu|ddd|udd|uud|3|The proton is made of uud quarks.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the neutron?|uud|uuu|ddd|udd|3|The neutron is made of udd quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the Delta++ baryon/meson (uuu) is|+1 e|0|-1 e|+2 e|3|Charge = 2/3 + 2/3 + 2/3 = +2 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Delta++?|uud|udd|ddd|uuu|3|The Delta++ is made of uuu quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the Delta- baryon/meson (ddd) is|-1 e|+1 e|+2 e|0|0|Charge = -1/3 - 1/3 - 1/3 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Lambda?|uds|uuu|uud|udd|0|The Lambda is made of uds quarks.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Sigma+?|udd|uus|uuu|uud|1|The Sigma+ is made of uus quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the Sigma- baryon/meson (dds) is|-1 e|+1 e|0|+2 e|0|Charge = -1/3 - 1/3 - 1/3 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Xi0?|udd|uud|uss|uuu|2|The Xi0 is made of uss quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the Xi- baryon/meson (dss) is|+2 e|+1 e|0|-1 e|3|Charge = -1/3 - 1/3 - 1/3 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Xi-?|uud|uuu|dss|udd|2|The Xi- is made of dss quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the Omega- baryon/meson (sss) is|+1 e|-1 e|+2 e|0|1|Charge = -1/3 - 1/3 - 1/3 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the Omega-?|udd|uuu|sss|uud|2|The Omega- is made of sss quarks.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the pion+?|udd|uud|u anti-d|uuu|2|The pion+ is made of u anti-d quarks.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the pion- baryon/meson (d anti-u) is|+2 e|+1 e|0|-1 e|3|Charge = -1/3 - 2/3 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the pion0?|uud|udd|u anti-u|uuu|2|The pion0 is made of u anti-u quarks.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the kaon+?|udd|u anti-s|uuu|uud|1|The kaon+ is made of u anti-s quarks.
+Class 12 Physics|Particles Physics|Quark Model|Which quark combination makes the kaon0?|d anti-s|udd|uud|uuu|0|The kaon0 is made of d anti-s quarks.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the electron is about|0.511 MeV|10.511 MeV|1.022 MeV|0.2555 MeV|0|The electron rest energy is about 0.511 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the electron in GeV is about|1.02 x 10^-3 GeV|5.11 x 10^-4 GeV|5.11 x 10^-3 GeV|2.56 x 10^-4 GeV|1|0.511 MeV = 5.11 x 10^-4 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the muon is about|52.85 MeV|211.4 MeV|105.7 MeV|115.7 MeV|2|The muon rest energy is about 105.7 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the muon in GeV is about|0.11 GeV|0.21 GeV|1.06 GeV|0.05 GeV|0|105.7 MeV = 0.11 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the tau is about|3554 MeV|1777 MeV|888.5 MeV|1787 MeV|1|The tau rest energy is about 1777 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the tau in GeV is about|17.77 GeV|1.78 GeV|0.89 GeV|3.55 GeV|1|1777 MeV = 1.78 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the proton is about|469.15 MeV|938.3 MeV|948.3 MeV|1876.6 MeV|1|The proton rest energy is about 938.3 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the proton in GeV is about|0.47 GeV|1.88 GeV|9.38 GeV|0.94 GeV|3|938.3 MeV = 0.94 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the neutron is about|469.8 MeV|939.6 MeV|1879.2 MeV|949.6 MeV|1|The neutron rest energy is about 939.6 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the neutron in GeV is about|9.4 GeV|1.88 GeV|0.47 GeV|0.94 GeV|3|939.6 MeV = 0.94 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the pion is about|139.6 MeV|279.2 MeV|149.6 MeV|69.8 MeV|0|The pion rest energy is about 139.6 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the pion in GeV is about|0.07 GeV|0.14 GeV|1.4 GeV|0.28 GeV|1|139.6 MeV = 0.14 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the kaon is about|503.7 MeV|987.4 MeV|246.85 MeV|493.7 MeV|3|The kaon rest energy is about 493.7 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the kaon in GeV is about|0.25 GeV|0.99 GeV|0.49 GeV|4.94 GeV|2|493.7 MeV = 0.49 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the W boson is about|40.2 GeV|80.4 GeV|160.8 GeV|90.4 GeV|1|The W boson rest energy is about 80.4 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the Z boson is about|101.2 GeV|182.4 GeV|91.2 GeV|45.6 GeV|2|The Z boson rest energy is about 91.2 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the Higgs boson is about|62.5 GeV|250 GeV|135 GeV|125 GeV|3|The Higgs boson rest energy is about 125 GeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of the top quark is about|346 GeV|173 GeV|86.5 GeV|183 GeV|1|The top quark rest energy is about 173 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of proton to electron is about|918.0|1936|3672|1836|3|The mass ratio of proton to electron is about 1836.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the proton than the electron?|3672 times|1 time|918.0 times|1836 times|3|The mass ratio is about 1836.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of neutron to electron is about|1939|1839|919.5|3678|1|The mass ratio of neutron to electron is about 1839.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the neutron than the electron?|1839 times|919.5 times|3678 times|1 time|0|The mass ratio is about 1839.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of muon to electron is about|207|414|103.5|307|0|The mass ratio of muon to electron is about 207.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the muon than the electron?|207 times|414 times|1 time|103.5 times|0|The mass ratio is about 207.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of tau to electron is about|3577|3477|6954|1738.5|1|The mass ratio of tau to electron is about 3477.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the tau than the electron?|6954 times|1 time|1738.5 times|3477 times|3|The mass ratio is about 3477.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of tau to muon is about|116.8|8.4|16.8|33.6|2|The mass ratio of tau to muon is about 16.8.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the tau than the muon?|16.8 times|33.6 times|8.4 times|1 time|0|The mass ratio is about 16.8.
+Class 12 Physics|Particles Physics|Particle Masses|The mass ratio of proton to muon is about|108.9|17.8|4.45|8.9|3|The mass ratio of proton to muon is about 8.9.
+Class 12 Physics|Particles Physics|Particle Masses|How many times heavier is the proton than the muon?|4.45 times|17.8 times|1 time|8.9 times|3|The mass ratio is about 8.9.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the muon is about|2.2 microseconds|1 nanosecond|1 microsecond|1 s|0|The muon lives about 2.2 microseconds.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the tau is about|1 nanosecond|1 s|1 microsecond|2.9 x 10^-13 s|3|The tau lives about 2.9 x 10^-13 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the charged pion is about|2.6 x 10^-8 s|1 nanosecond|1 s|1 microsecond|0|The charged pion lives about 2.6 x 10^-8 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the neutral pion is about|8.4 x 10^-17 s|1 nanosecond|1 microsecond|1 s|0|The neutral pion lives about 8.4 x 10^-17 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the free neutron is about|880 s|1 nanosecond|1 s|1 microsecond|0|The free neutron lives about 880 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the Lambda is about|1 microsecond|2.6 x 10^-10 s|1 s|1 nanosecond|1|The Lambda lives about 2.6 x 10^-10 s.
+Class 12 Physics|Particles Physics|Fundamental Forces|The range of the strong force is about|1 m|10^-15 m|10^-10 m|10^-18 m|1|The strong force has a range of about 10^-15 m.
+Class 12 Physics|Particles Physics|Fundamental Forces|The range of the weak force is about|1 m|10^-18 m|10^-15 m|10^-10 m|1|The weak force has a range of about 10^-18 m.
+Class 12 Physics|Particles Physics|Fundamental Forces|The range of the electromagnetic force is about|10^-15 m|infinite|10^-10 m|1 m|1|The electromagnetic force has a range of about infinite.
+Class 12 Physics|Particles Physics|Fundamental Forces|The range of the gravitational force is about|1 m|infinite|10^-15 m|10^-10 m|1|The gravitational force has a range of about infinite.
+Class 12 Physics|Particles Physics|Discovery of Particles|The electron was discovered in|1907|1917|1897|1887|2|The electron was discovered in 1897.
+Class 12 Physics|Particles Physics|Discovery of Particles|The proton was discovered in|1927|1907|1937|1917|3|The proton was discovered in 1917.
+Class 12 Physics|Particles Physics|Discovery of Particles|The neutron was discovered in|1942|1952|1932|1922|2|The neutron was discovered in 1932.
+Class 12 Physics|Particles Physics|Discovery of Particles|The positron was discovered in|1942|1922|1932|1952|2|The positron was discovered in 1932.
+Class 12 Physics|Particles Physics|Discovery of Particles|The muon was discovered in|1926|1946|1956|1936|3|The muon was discovered in 1936.
+Class 12 Physics|Particles Physics|Discovery of Particles|The pion was discovered in|1967|1957|1937|1947|3|The pion was discovered in 1947.
+Class 12 Physics|Particles Physics|Discovery of Particles|The neutrino was discovered in|1956|1946|1976|1966|0|The neutrino was discovered in 1956.
+Class 12 Physics|Particles Physics|Discovery of Particles|The top quark was discovered in|1985|2005|1995|2015|2|The top quark was discovered in 1995.
+Class 12 Physics|Particles Physics|Discovery of Particles|The Higgs boson was discovered in|2012|2002|2032|2022|0|The Higgs boson was discovered in 2012.
+Class 12 Physics|Particles Physics|Discovery of Particles|The tau lepton was discovered in|1965|1985|1975|1995|2|The tau lepton was discovered in 1975.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a particle of 938.3 MeV in joules is|1.5 x 10^-10 J|7.51 x 10^-11 J|3 x 10^-10 J|1 J|0|E = 938.3 MeV = 938.3 times 10^6 times 1.6 x 10^-19 = 1.5 x 10^-10 J.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 6 electron-positron pairs is|7.12 MeV|12.24 MeV|3.06 MeV|6.12 MeV|3|Each pair gives 1.02 MeV, so 6 pairs give 6.12 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 20 proton-antiproton pairs annihilate is about|37533 MeV|18766 MeV|37532 MeV|75064 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 20 pairs give 37532 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 17 electron-positron pairs annihilate is|17.34 MeV|8.67 MeV|34.68 MeV|18.34 MeV|0|Each pair gives 1.02 MeV, so 17 pairs give 17.34 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a particle of 939.6 MeV in joules is|1.5 x 10^-10 J|3.01 x 10^-10 J|1 J|7.52 x 10^-11 J|0|E = 939.6 MeV = 939.6 times 10^6 times 1.6 x 10^-19 = 1.5 x 10^-10 J.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 15 proton-antiproton pairs annihilate is about|28150 MeV|56298 MeV|14074.5 MeV|28149 MeV|3|Each pair releases about 1876.6 MeV (2 times 938.3), so 15 pairs give 28149 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 5 electron-positron pairs is|5.1 MeV|6.1 MeV|10.2 MeV|2.55 MeV|0|Each pair gives 1.02 MeV, so 5 pairs give 5.1 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 8 electron-positron pairs is|16.32 MeV|9.16 MeV|8.16 MeV|4.08 MeV|2|Each pair gives 1.02 MeV, so 8 pairs give 8.16 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 30 electron-positron pairs annihilate is|15.3 MeV|61.2 MeV|30.6 MeV|31.6 MeV|2|Each pair gives 1.02 MeV, so 30 pairs give 30.6 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 3 electron-positron pairs is|3.06 MeV|4.06 MeV|6.12 MeV|1.53 MeV|0|Each pair gives 1.02 MeV, so 3 pairs give 3.06 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 8 proton-antiproton pairs annihilate is about|15012.8 MeV|30025.6 MeV|15013.8 MeV|7506.4 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 8 pairs give 15012.8 MeV.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a particle of 105.7 MeV in joules is|8.46 x 10^-12 J|1 J|1.69 x 10^-11 J|3.38 x 10^-11 J|2|E = 105.7 MeV = 105.7 times 10^6 times 1.6 x 10^-19 = 1.69 x 10^-11 J.
+Class 12 Physics|Particles Physics|Rest Energy|The rest energy of a particle of 0.511 MeV in joules is|4.09 x 10^-14 J|1 J|1.64 x 10^-13 J|8.18 x 10^-14 J|3|E = 0.511 MeV = 0.511 times 10^6 times 1.6 x 10^-19 = 8.18 x 10^-14 J.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 10 proton-antiproton pairs annihilate is about|9383 MeV|37532 MeV|18767 MeV|18766 MeV|3|Each pair releases about 1876.6 MeV (2 times 938.3), so 10 pairs give 18766 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 2 electron-positron pairs is|3.04 MeV|4.08 MeV|1.02 MeV|2.04 MeV|3|Each pair gives 1.02 MeV, so 2 pairs give 2.04 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 24 electron-positron pairs annihilate is|25.48 MeV|48.96 MeV|12.24 MeV|24.48 MeV|3|Each pair gives 1.02 MeV, so 24 pairs give 24.48 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 31 electron-positron pairs annihilate is|63.24 MeV|31.62 MeV|15.81 MeV|32.62 MeV|1|Each pair gives 1.02 MeV, so 31 pairs give 31.62 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 21 electron-positron pairs annihilate is|21.42 MeV|42.84 MeV|22.42 MeV|10.71 MeV|0|Each pair gives 1.02 MeV, so 21 pairs give 21.42 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 12 electron-positron pairs is|13.24 MeV|6.12 MeV|24.48 MeV|12.24 MeV|3|Each pair gives 1.02 MeV, so 12 pairs give 12.24 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 1 electron-positron pairs is|2.04 MeV|2.02 MeV|0.51 MeV|1.02 MeV|3|Each pair gives 1.02 MeV, so 1 pairs give 1.02 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 22 electron-positron pairs annihilate is|22.44 MeV|11.22 MeV|23.44 MeV|44.88 MeV|0|Each pair gives 1.02 MeV, so 22 pairs give 22.44 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 17 electron-positron pairs is|34.68 MeV|17.34 MeV|8.67 MeV|18.34 MeV|1|Each pair gives 1.02 MeV, so 17 pairs give 17.34 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 9 proton-antiproton pairs annihilate is about|16889.4 MeV|33778.8 MeV|16890.4 MeV|8444.7 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 9 pairs give 16889.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 12 proton-antiproton pairs annihilate is about|22519.2 MeV|22520.2 MeV|45038.4 MeV|11259.6 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 12 pairs give 22519.2 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 18 electron-positron pairs is|9.18 MeV|18.36 MeV|36.72 MeV|19.36 MeV|1|Each pair gives 1.02 MeV, so 18 pairs give 18.36 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 2 proton-antiproton pairs annihilate is about|7506.4 MeV|1876.6 MeV|3753.2 MeV|3754.2 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 2 pairs give 3753.2 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 11 proton-antiproton pairs annihilate is about|41285.2 MeV|20643.6 MeV|20642.6 MeV|10321.3 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 11 pairs give 20642.6 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 11 electron-positron pairs annihilate is|11.22 MeV|5.61 MeV|22.44 MeV|12.22 MeV|0|Each pair gives 1.02 MeV, so 11 pairs give 11.22 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 28 electron-positron pairs annihilate is|14.28 MeV|29.56 MeV|57.12 MeV|28.56 MeV|3|Each pair gives 1.02 MeV, so 28 pairs give 28.56 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 7 electron-positron pairs is|8.14 MeV|3.57 MeV|14.28 MeV|7.14 MeV|3|Each pair gives 1.02 MeV, so 7 pairs give 7.14 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 4 proton-antiproton pairs annihilate is about|3753.2 MeV|7507.4 MeV|15012.8 MeV|7506.4 MeV|3|Each pair releases about 1876.6 MeV (2 times 938.3), so 4 pairs give 7506.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 36 electron-positron pairs annihilate is|37.72 MeV|73.44 MeV|36.72 MeV|18.36 MeV|2|Each pair gives 1.02 MeV, so 36 pairs give 36.72 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 6 proton-antiproton pairs annihilate is about|5629.8 MeV|11259.6 MeV|22519.2 MeV|11260.6 MeV|1|Each pair releases about 1876.6 MeV (2 times 938.3), so 6 pairs give 11259.6 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 42 electron-positron pairs annihilate is|43.84 MeV|42.84 MeV|21.42 MeV|85.68 MeV|1|Each pair gives 1.02 MeV, so 42 pairs give 42.84 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 9 electron-positron pairs is|10.18 MeV|9.18 MeV|18.36 MeV|4.59 MeV|1|Each pair gives 1.02 MeV, so 9 pairs give 9.18 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 16 proton-antiproton pairs annihilate is about|15012.8 MeV|60051.2 MeV|30025.6 MeV|30026.6 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 16 pairs give 30025.6 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 16 electron-positron pairs is|17.32 MeV|8.16 MeV|32.64 MeV|16.32 MeV|3|Each pair gives 1.02 MeV, so 16 pairs give 16.32 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 27 electron-positron pairs annihilate is|27.54 MeV|28.54 MeV|55.08 MeV|13.77 MeV|0|Each pair gives 1.02 MeV, so 27 pairs give 27.54 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 18 proton-antiproton pairs annihilate is about|33779.8 MeV|33778.8 MeV|16889.4 MeV|67557.6 MeV|1|Each pair releases about 1876.6 MeV (2 times 938.3), so 18 pairs give 33778.8 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 16 electron-positron pairs annihilate is|17.32 MeV|32.64 MeV|8.16 MeV|16.32 MeV|3|Each pair gives 1.02 MeV, so 16 pairs give 16.32 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 50 electron-positron pairs annihilate is|51 MeV|102 MeV|25.5 MeV|52 MeV|0|Each pair gives 1.02 MeV, so 50 pairs give 51 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 19 electron-positron pairs annihilate is|20.38 MeV|38.76 MeV|19.38 MeV|9.69 MeV|2|Each pair gives 1.02 MeV, so 19 pairs give 19.38 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 19 proton-antiproton pairs annihilate is about|35655.4 MeV|35656.4 MeV|17827.7 MeV|71310.8 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 19 pairs give 35655.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 5 proton-antiproton pairs annihilate is about|9383 MeV|9384 MeV|4691.5 MeV|18766 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 5 pairs give 9383 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 25 electron-positron pairs annihilate is|12.75 MeV|25.5 MeV|51 MeV|26.5 MeV|1|Each pair gives 1.02 MeV, so 25 pairs give 25.5 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 43 electron-positron pairs annihilate is|21.93 MeV|44.86 MeV|43.86 MeV|87.72 MeV|2|Each pair gives 1.02 MeV, so 43 pairs give 43.86 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 1 proton-antiproton pairs annihilate is about|938.3 MeV|1876.6 MeV|1877.6 MeV|3753.2 MeV|1|Each pair releases about 1876.6 MeV (2 times 938.3), so 1 pairs give 1876.6 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 19 electron-positron pairs is|20.38 MeV|9.69 MeV|19.38 MeV|38.76 MeV|2|Each pair gives 1.02 MeV, so 19 pairs give 19.38 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 12 electron-positron pairs annihilate is|13.24 MeV|24.48 MeV|6.12 MeV|12.24 MeV|3|Each pair gives 1.02 MeV, so 12 pairs give 12.24 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 11 electron-positron pairs is|11.22 MeV|22.44 MeV|12.22 MeV|5.61 MeV|0|Each pair gives 1.02 MeV, so 11 pairs give 11.22 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 41 electron-positron pairs annihilate is|41.82 MeV|20.91 MeV|42.82 MeV|83.64 MeV|0|Each pair gives 1.02 MeV, so 41 pairs give 41.82 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 7 proton-antiproton pairs annihilate is about|6568.1 MeV|26272.4 MeV|13136.2 MeV|13137.2 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 7 pairs give 13136.2 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 13 proton-antiproton pairs annihilate is about|12197.9 MeV|48791.6 MeV|24395.8 MeV|24396.8 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 13 pairs give 24395.8 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 15 electron-positron pairs annihilate is|30.6 MeV|15.3 MeV|16.3 MeV|7.65 MeV|1|Each pair gives 1.02 MeV, so 15 pairs give 15.3 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 13 electron-positron pairs is|13.26 MeV|6.63 MeV|14.26 MeV|26.52 MeV|0|Each pair gives 1.02 MeV, so 13 pairs give 13.26 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 14 electron-positron pairs is|28.56 MeV|15.28 MeV|14.28 MeV|7.14 MeV|2|Each pair gives 1.02 MeV, so 14 pairs give 14.28 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 20 electron-positron pairs is|10.2 MeV|20.4 MeV|21.4 MeV|40.8 MeV|1|Each pair gives 1.02 MeV, so 20 pairs give 20.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 44 electron-positron pairs annihilate is|44.88 MeV|89.76 MeV|22.44 MeV|45.88 MeV|0|Each pair gives 1.02 MeV, so 44 pairs give 44.88 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 39 electron-positron pairs annihilate is|40.78 MeV|19.89 MeV|39.78 MeV|79.56 MeV|2|Each pair gives 1.02 MeV, so 39 pairs give 39.78 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 49 electron-positron pairs annihilate is|24.99 MeV|50.98 MeV|99.96 MeV|49.98 MeV|3|Each pair gives 1.02 MeV, so 49 pairs give 49.98 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 4 electron-positron pairs is|4.08 MeV|5.08 MeV|2.04 MeV|8.16 MeV|0|Each pair gives 1.02 MeV, so 4 pairs give 4.08 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 20 electron-positron pairs annihilate is|10.2 MeV|20.4 MeV|21.4 MeV|40.8 MeV|1|Each pair gives 1.02 MeV, so 20 pairs give 20.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 10 electron-positron pairs is|10.2 MeV|11.2 MeV|5.1 MeV|20.4 MeV|0|Each pair gives 1.02 MeV, so 10 pairs give 10.2 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 18 electron-positron pairs annihilate is|19.36 MeV|18.36 MeV|36.72 MeV|9.18 MeV|1|Each pair gives 1.02 MeV, so 18 pairs give 18.36 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 3 proton-antiproton pairs annihilate is about|2814.9 MeV|11259.6 MeV|5630.8 MeV|5629.8 MeV|3|Each pair releases about 1876.6 MeV (2 times 938.3), so 3 pairs give 5629.8 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 40 electron-positron pairs annihilate is|41.8 MeV|20.4 MeV|40.8 MeV|81.6 MeV|2|Each pair gives 1.02 MeV, so 40 pairs give 40.8 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 46 electron-positron pairs annihilate is|47.92 MeV|23.46 MeV|46.92 MeV|93.84 MeV|2|Each pair gives 1.02 MeV, so 46 pairs give 46.92 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 13 electron-positron pairs annihilate is|13.26 MeV|26.52 MeV|6.63 MeV|14.26 MeV|0|Each pair gives 1.02 MeV, so 13 pairs give 13.26 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 32 electron-positron pairs annihilate is|33.64 MeV|65.28 MeV|32.64 MeV|16.32 MeV|2|Each pair gives 1.02 MeV, so 32 pairs give 32.64 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 29 electron-positron pairs annihilate is|29.58 MeV|14.79 MeV|59.16 MeV|30.58 MeV|0|Each pair gives 1.02 MeV, so 29 pairs give 29.58 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy of photons from the annihilation of 15 electron-positron pairs is|16.3 MeV|15.3 MeV|30.6 MeV|7.65 MeV|1|Each pair gives 1.02 MeV, so 15 pairs give 15.3 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 48 electron-positron pairs annihilate is|97.92 MeV|48.96 MeV|24.48 MeV|49.96 MeV|1|Each pair gives 1.02 MeV, so 48 pairs give 48.96 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 34 electron-positron pairs annihilate is|69.36 MeV|34.68 MeV|35.68 MeV|17.34 MeV|1|Each pair gives 1.02 MeV, so 34 pairs give 34.68 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 23 electron-positron pairs annihilate is|23.46 MeV|11.73 MeV|46.92 MeV|24.46 MeV|0|Each pair gives 1.02 MeV, so 23 pairs give 23.46 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 14 electron-positron pairs annihilate is|7.14 MeV|15.28 MeV|14.28 MeV|28.56 MeV|2|Each pair gives 1.02 MeV, so 14 pairs give 14.28 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 17 proton-antiproton pairs annihilate is about|15951.1 MeV|63804.4 MeV|31902.2 MeV|31903.2 MeV|2|Each pair releases about 1876.6 MeV (2 times 938.3), so 17 pairs give 31902.2 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 37 electron-positron pairs annihilate is|38.74 MeV|37.74 MeV|18.87 MeV|75.48 MeV|1|Each pair gives 1.02 MeV, so 37 pairs give 37.74 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 26 electron-positron pairs annihilate is|27.52 MeV|13.26 MeV|26.52 MeV|53.04 MeV|2|Each pair gives 1.02 MeV, so 26 pairs give 26.52 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 47 electron-positron pairs annihilate is|23.97 MeV|47.94 MeV|95.88 MeV|48.94 MeV|1|Each pair gives 1.02 MeV, so 47 pairs give 47.94 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The total energy released when 14 proton-antiproton pairs annihilate is about|26272.4 MeV|13136.2 MeV|52544.8 MeV|26273.4 MeV|0|Each pair releases about 1876.6 MeV (2 times 938.3), so 14 pairs give 26272.4 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 45 electron-positron pairs annihilate is|91.8 MeV|45.9 MeV|22.95 MeV|46.9 MeV|1|Each pair gives 1.02 MeV, so 45 pairs give 45.9 MeV.
+Class 12 Physics|Particles Physics|Annihilation|The energy released when 33 electron-positron pairs annihilate is|34.66 MeV|67.32 MeV|16.83 MeV|33.66 MeV|3|Each pair gives 1.02 MeV, so 33 pairs give 33.66 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, strange quarks (sum of quark masses) is about|173097.2 MeV|86548.6 MeV|173197.2 MeV|346194.4 MeV|0|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a charm quark and an anti-strange is|+1 e|1 e|0|-1 e|1|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the down quark is about|4.7 MeV|9.4 MeV|14.7 MeV|2.35 MeV|0|The down quark mass is about 4.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, charm, top quarks is|2 e|+1 e|0|-1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the strange quark is about|190 MeV|95 MeV|47.5 MeV|105 MeV|1|The strange quark mass is about 95 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-down (sum of quark masses) is about|173104.7 MeV|173004.7 MeV|86502.35 MeV|346009.4 MeV|1|Adding the quark masses gives about 173004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, top, up quarks (sum of quark masses) is about|173104.4 MeV|346008.8 MeV|86502.2 MeV|173004.4 MeV|3|Adding the quark masses gives about 173004.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a bottom quark and an anti-top is|+1 e|+2 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the charm quark is about|1280 MeV|635.0 MeV|1270 MeV|2540 MeV|2|The charm quark mass is about 1270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, up, up quarks (sum of quark masses) is about|106.6 MeV|6.6 MeV|13.2 MeV|3.3 MeV|1|Adding the quark masses gives about 6.6 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the top quark is about|173000 MeV|173010 MeV|346000 MeV|86500.0 MeV|0|The top quark mass is about 173000 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, down, bottom quarks is|0|+1 e|+2 e|-1 e|3|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, up, top quarks is|0|+1 e|-1 e|1 e|3|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, top, down quarks (sum of quark masses) is about|86504.7 MeV|173009.4 MeV|346018.8 MeV|173109.4 MeV|1|Adding the quark masses gives about 173009.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the up quark is about|4.4 MeV|2.2 MeV|12.2 MeV|1.1 MeV|1|The up quark mass is about 2.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, top, bottom quarks is|0|-1 e|+1 e|1 e|3|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, strange, strange quarks (sum of quark masses) is about|173190 MeV|346380 MeV|86595 MeV|173290 MeV|0|Adding the quark masses gives about 173190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, down, charm quarks (sum of quark masses) is about|1379.4 MeV|639.7 MeV|1279.4 MeV|2558.8 MeV|2|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, down, up quarks (sum of quark masses) is about|1376.9 MeV|638.45 MeV|2553.8 MeV|1276.9 MeV|3|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-up (sum of quark masses) is about|1272.2 MeV|636.1 MeV|1372.2 MeV|2544.4 MeV|0|Adding the quark masses gives about 1272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, strange, strange quarks (sum of quark masses) is about|1560 MeV|730 MeV|1460 MeV|2920 MeV|2|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-charm (sum of quark masses) is about|1465 MeV|2730 MeV|1365 MeV|682.5 MeV|2|Adding the quark masses gives about 1365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, up quarks (sum of quark masses) is about|2093.45 MeV|4286.9 MeV|8373.8 MeV|4186.9 MeV|3|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, strange, strange quarks (sum of quark masses) is about|96.1 MeV|384.4 MeV|192.2 MeV|292.2 MeV|2|Adding the quark masses gives about 192.2 MeV.
+Class 12 Physics|Particles Physics|Exchange Particles|The mass of the W boson is about|40.2 GeV|125 GeV|80.4 GeV|90.4 GeV|2|The W boson has mass about 80.4 GeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-strange (sum of quark masses) is about|4275 MeV|8550 MeV|4375 MeV|2137.5 MeV|0|Adding the quark masses gives about 4275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a top quark and an anti-strange is|+1 e|0|-1 e|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-bottom (sum of quark masses) is about|2091.1 MeV|8364.4 MeV|4282.2 MeV|4182.2 MeV|3|Adding the quark masses gives about 4182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a strange quark and an anti-charm is|+1 e|0|-1 e|+2 e|2|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, bottom, down quarks (sum of quark masses) is about|4286.9 MeV|8373.8 MeV|4186.9 MeV|2093.45 MeV|2|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a down quark and an anti-charm is|+2 e|+1 e|-1 e|0|2|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-strange (sum of quark masses) is about|97.2 MeV|194.4 MeV|48.6 MeV|197.2 MeV|0|Adding the quark masses gives about 97.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, up quarks (sum of quark masses) is about|2726.1 MeV|10904.4 MeV|5552.2 MeV|5452.2 MeV|3|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, bottom, down quarks (sum of quark masses) is about|177184.7 MeV|177284.7 MeV|88592.35 MeV|354369.4 MeV|0|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, top, charm quarks is|2 e|0|+1 e|-1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-top (sum of quark masses) is about|173002.2 MeV|86501.1 MeV|346004.4 MeV|173102.2 MeV|0|Adding the quark masses gives about 173002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-strange (sum of quark masses) is about|173095 MeV|86547.5 MeV|173195 MeV|346190 MeV|0|Adding the quark masses gives about 173095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a up quark and an anti-down is|+1 e|0|-1 e|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a up quark and an anti-strange is|1 e|0|-1 e|+1 e|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Exchange Particles|The mass of the Z boson is about|101.2 GeV|91.2 GeV|45.6 GeV|125 GeV|1|The Z boson has mass about 91.2 GeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a up quark and an anti-bottom is|+1 e|1 e|0|-1 e|1|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Exchange Particles|The mass of the photon is about|1 GeV|125 GeV|0|0.5 GeV|2|The photon has mass about 0 GeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a strange quark and an anti-up is|-1 e|+1 e|0|+2 e|0|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-top (sum of quark masses) is about|88590 MeV|354360 MeV|177180 MeV|177280 MeV|2|Adding the quark masses gives about 177180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a down quark and an anti-top is|+2 e|+1 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-bottom (sum of quark masses) is about|8460 MeV|16720 MeV|8360 MeV|4180 MeV|2|Adding the quark masses gives about 8360 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, strange, up quarks (sum of quark masses) is about|4277.2 MeV|2138.6 MeV|8554.4 MeV|4377.2 MeV|0|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-strange (sum of quark masses) is about|2730 MeV|1465 MeV|682.5 MeV|1365 MeV|3|Adding the quark masses gives about 1365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, up, up quarks (sum of quark masses) is about|4184.4 MeV|8368.8 MeV|2092.2 MeV|4284.4 MeV|0|Adding the quark masses gives about 4184.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-top (sum of quark masses) is about|86547.5 MeV|173095 MeV|173195 MeV|346190 MeV|1|Adding the quark masses gives about 173095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, bottom, strange quarks is|+2 e|+1 e|-1 e|0|2|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, strange, up quarks (sum of quark masses) is about|49.7 MeV|99.4 MeV|199.4 MeV|198.8 MeV|1|Adding the quark masses gives about 99.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-down (sum of quark masses) is about|4.7 MeV|109.4 MeV|18.8 MeV|9.4 MeV|3|Adding the quark masses gives about 9.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, bottom, strange quarks (sum of quark masses) is about|4370 MeV|8740 MeV|4470 MeV|2185 MeV|0|Adding the quark masses gives about 4370 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, bottom, top quarks is|1 e|-1 e|+1 e|0|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, charm, down quarks (sum of quark masses) is about|348549.4 MeV|174274.7 MeV|87137.35 MeV|174374.7 MeV|1|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-top (sum of quark masses) is about|86502.35 MeV|173104.7 MeV|346009.4 MeV|173004.7 MeV|3|Adding the quark masses gives about 173004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, strange, charm quarks is|0|+1 e|1 e|-1 e|2|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, charm, charm quarks is|+1 e|-1 e|0|2 e|3|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, top, down quarks (sum of quark masses) is about|173199.7 MeV|346199.4 MeV|173099.7 MeV|86549.85 MeV|2|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, down, strange quarks is|+1 e|0|-1 e|+2 e|2|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, charm, up quarks is|1 e|+1 e|0|-1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, bottom quarks is|+1 e|1 e|0|-1 e|1|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, up, up quarks is|+1 e|-1 e|1 e|0|2|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, strange, down quarks (sum of quark masses) is about|2139.85 MeV|4279.7 MeV|8559.4 MeV|4379.7 MeV|1|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-charm (sum of quark masses) is about|174270 MeV|174370 MeV|87135 MeV|348540 MeV|0|Adding the quark masses gives about 174270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, top, top quarks (sum of quark masses) is about|346195 MeV|173047.5 MeV|346095 MeV|692190 MeV|2|Adding the quark masses gives about 346095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, top, top quarks is|+1 e|0|-1 e|1 e|3|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Exchange Particles|The mass of the gluon is about|1 GeV|0|0.5 GeV|125 GeV|1|The gluon has mass about 0 GeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, charm, up quarks (sum of quark masses) is about|5452.2 MeV|2726.1 MeV|10904.4 MeV|5552.2 MeV|0|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, bottom, up quarks (sum of quark masses) is about|8368.8 MeV|4184.4 MeV|4284.4 MeV|2092.2 MeV|1|Adding the quark masses gives about 4184.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, top, bottom quarks (sum of quark masses) is about|700360 MeV|350180 MeV|175090 MeV|350280 MeV|1|Adding the quark masses gives about 350180 MeV.
+Class 12 Physics|Particles Physics|Exchange Particles|The mass of the Higgs boson is about|91.2 GeV|62.5 GeV|125 GeV|135 GeV|2|The Higgs boson has mass about 125 GeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, down, down quarks is|+1 e|0|-1 e|+2 e|2|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-charm (sum of quark masses) is about|2549.4 MeV|1274.7 MeV|1374.7 MeV|637.35 MeV|1|Adding the quark masses gives about 1274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, strange, up quarks is|+1 e|0|-1 e|1 e|3|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, charm, up quarks is|1 e|0|-1 e|+1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-down (sum of quark masses) is about|2092.35 MeV|8369.4 MeV|4284.7 MeV|4184.7 MeV|3|Adding the quark masses gives about 4184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The mass of the bottom quark is about|2090.0 MeV|4180 MeV|4190 MeV|8360 MeV|1|The bottom quark mass is about 4180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, charm quarks (sum of quark masses) is about|10909.4 MeV|5454.7 MeV|5554.7 MeV|2727.35 MeV|1|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-top (sum of quark masses) is about|87135 MeV|174370 MeV|348540 MeV|174270 MeV|3|Adding the quark masses gives about 174270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a charm quark and an anti-down is|1 e|-1 e|0|+1 e|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-down (sum of quark masses) is about|637.35 MeV|1374.7 MeV|2549.4 MeV|1274.7 MeV|3|Adding the quark masses gives about 1274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, charm, charm quarks is|-1 e|0|+1 e|2 e|3|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, strange, down quarks is|0|+1 e|+2 e|-1 e|3|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, charm, bottom quarks is|-1 e|+1 e|0|1 e|3|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, charm, top quarks is|-1 e|+1 e|1 e|0|2|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-charm (sum of quark masses) is about|5550 MeV|10900 MeV|2725 MeV|5450 MeV|3|Adding the quark masses gives about 5450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, down, top quarks (sum of quark masses) is about|346013.8 MeV|173006.9 MeV|173106.9 MeV|86503.45 MeV|1|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, strange, down quarks (sum of quark masses) is about|204.4 MeV|104.4 MeV|52.2 MeV|208.8 MeV|1|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, up, top quarks is|-1 e|2 e|0|+1 e|1|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-down (sum of quark masses) is about|13.8 MeV|3.45 MeV|106.9 MeV|6.9 MeV|3|Adding the quark masses gives about 6.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, top, charm quarks (sum of quark masses) is about|348549.4 MeV|174374.7 MeV|174274.7 MeV|87137.35 MeV|2|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, charm, top quarks (sum of quark masses) is about|178450 MeV|178550 MeV|356900 MeV|89225 MeV|0|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a top quark and an anti-bottom is|+1 e|0|1 e|-1 e|2|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, down, down quarks is|+2 e|+1 e|0|-1 e|3|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, strange, strange quarks (sum of quark masses) is about|4370 MeV|2185 MeV|8740 MeV|4470 MeV|0|Adding the quark masses gives about 4370 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-charm (sum of quark masses) is about|636.1 MeV|1272.2 MeV|2544.4 MeV|1372.2 MeV|1|Adding the quark masses gives about 1272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, bottom, charm quarks (sum of quark masses) is about|9730 MeV|9630 MeV|4815 MeV|19260 MeV|1|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, charm, up quarks (sum of quark masses) is about|5084.4 MeV|2542.2 MeV|1271.1 MeV|2642.2 MeV|1|Adding the quark masses gives about 2542.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, bottom, down quarks is|-1 e|0|+2 e|+1 e|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-bottom (sum of quark masses) is about|4275 MeV|4375 MeV|2137.5 MeV|8550 MeV|0|Adding the quark masses gives about 4275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, down, strange quarks (sum of quark masses) is about|50.95 MeV|203.8 MeV|201.9 MeV|101.9 MeV|3|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, top quarks (sum of quark masses) is about|178550 MeV|356900 MeV|89225 MeV|178450 MeV|3|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, up, charm quarks is|2 e|+1 e|0|-1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-down (sum of quark masses) is about|199.4 MeV|199.7 MeV|49.85 MeV|99.7 MeV|3|Adding the quark masses gives about 99.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, charm, down quarks (sum of quark masses) is about|2727.35 MeV|10909.4 MeV|5454.7 MeV|5554.7 MeV|2|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, top, bottom quarks (sum of quark masses) is about|362720 MeV|181460 MeV|90680 MeV|181360 MeV|3|Adding the quark masses gives about 181360 MeV.
+Class 12 Physics|Particles Physics|Exchange Particles|The charge of the W boson is|0|-1 e|+1 e|+1 or -1 e|3|The W boson has charge +1 or -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, down, up quarks (sum of quark masses) is about|9.1 MeV|4.55 MeV|109.1 MeV|18.2 MeV|0|Adding the quark masses gives about 9.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, strange, bottom quarks is|+2 e|-1 e|0|+1 e|1|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, strange, top quarks (sum of quark masses) is about|174465 MeV|348730 MeV|87182.5 MeV|174365 MeV|3|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, up, top quarks is|+1 e|1 e|0|-1 e|1|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, down, up quarks (sum of quark masses) is about|111.6 MeV|5.8 MeV|11.6 MeV|23.2 MeV|2|Adding the quark masses gives about 11.6 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-bottom (sum of quark masses) is about|2092.35 MeV|8369.4 MeV|4184.7 MeV|4284.7 MeV|2|Adding the quark masses gives about 4184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, up, top quarks (sum of quark masses) is about|173006.9 MeV|173106.9 MeV|346013.8 MeV|86503.45 MeV|0|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, strange, strange quarks (sum of quark masses) is about|385 MeV|285 MeV|142.5 MeV|570 MeV|1|Adding the quark masses gives about 285 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, strange quarks is|-1 e|0|1 e|+1 e|2|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, bottom, strange quarks (sum of quark masses) is about|4279.7 MeV|8559.4 MeV|4379.7 MeV|2139.85 MeV|0|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, bottom, bottom quarks (sum of quark masses) is about|8364.7 MeV|8464.7 MeV|16729.4 MeV|4182.35 MeV|0|Adding the quark masses gives about 8364.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, charm quarks is|0|-1 e|2 e|+1 e|2|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-strange (sum of quark masses) is about|380 MeV|190 MeV|290 MeV|95 MeV|1|Adding the quark masses gives about 190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a down quark and an anti-up is|-1 e|0|+1 e|+2 e|0|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, down, up quarks is|1 e|+1 e|-1 e|0|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, charm, up quarks (sum of quark masses) is about|174272.2 MeV|174372.2 MeV|87136.1 MeV|348544.4 MeV|0|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, down, bottom quarks is|-1 e|+1 e|0|+2 e|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, top, down quarks is|0|-1 e|1 e|+1 e|2|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, up, down quarks is|0|1 e|-1 e|+1 e|1|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, top, up quarks is|0|1 e|+1 e|-1 e|1|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, up, top quarks (sum of quark masses) is about|174272.2 MeV|87136.1 MeV|174372.2 MeV|348544.4 MeV|0|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, down, bottom quarks (sum of quark masses) is about|5554.7 MeV|10909.4 MeV|5454.7 MeV|2727.35 MeV|2|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, down, charm quarks is|-1 e|0|1 e|+1 e|2|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a top quark and an anti-down is|1 e|0|-1 e|+1 e|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, charm, charm quarks is|1 e|0|+1 e|-1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, charm, up quarks (sum of quark masses) is about|1467.2 MeV|1367.2 MeV|2734.4 MeV|683.6 MeV|1|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, top quarks (sum of quark masses) is about|173001.1 MeV|346102.2 MeV|346002.2 MeV|692004.4 MeV|2|Adding the quark masses gives about 346002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, strange, bottom quarks (sum of quark masses) is about|177375 MeV|177275 MeV|354550 MeV|88637.5 MeV|1|Adding the quark masses gives about 177275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a bottom quark and an anti-charm is|+1 e|+2 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, strange, strange quarks is|-1 e|+2 e|+1 e|0|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a up quark and an anti-up (sum of quark masses) is about|8.8 MeV|104.4 MeV|4.4 MeV|2.2 MeV|2|Adding the quark masses gives about 4.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, charm, bottom quarks is|1 e|+1 e|-1 e|0|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, top, charm quarks (sum of quark masses) is about|174465 MeV|174365 MeV|348730 MeV|87182.5 MeV|1|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, down, top quarks (sum of quark masses) is about|346104.7 MeV|692009.4 MeV|346004.7 MeV|173002.35 MeV|2|Adding the quark masses gives about 346004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, strange, charm quarks (sum of quark masses) is about|730 MeV|2920 MeV|1460 MeV|1560 MeV|2|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, top, up quarks (sum of quark masses) is about|177182.2 MeV|177282.2 MeV|354364.4 MeV|88591.1 MeV|0|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, charm, bottom quarks is|0|+1 e|1 e|-1 e|2|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, strange, top quarks is|+1 e|1 e|-1 e|0|1|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a strange quark and an anti-top is|+2 e|-1 e|0|+1 e|1|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, charm, down quarks (sum of quark masses) is about|2739.4 MeV|684.85 MeV|1369.7 MeV|1469.7 MeV|2|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, down, down quarks (sum of quark masses) is about|204.4 MeV|104.4 MeV|52.2 MeV|208.8 MeV|1|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, up quarks is|+1 e|-1 e|2 e|0|2|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-bottom (sum of quark masses) is about|177280 MeV|354360 MeV|88590 MeV|177180 MeV|3|Adding the quark masses gives about 177180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, bottom, strange quarks (sum of quark masses) is about|8455 MeV|4227.5 MeV|16910 MeV|8555 MeV|0|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, strange, bottom quarks (sum of quark masses) is about|16910 MeV|4227.5 MeV|8455 MeV|8555 MeV|2|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, charm, up quarks is|2 e|-1 e|0|+1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-charm (sum of quark masses) is about|2640 MeV|1270 MeV|5080 MeV|2540 MeV|3|Adding the quark masses gives about 2540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, top quarks (sum of quark masses) is about|174274.7 MeV|174374.7 MeV|87137.35 MeV|348549.4 MeV|0|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, down quarks (sum of quark masses) is about|346013.8 MeV|86503.45 MeV|173006.9 MeV|173106.9 MeV|2|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, top, up quarks is|+1 e|0|-1 e|1 e|3|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, charm, charm quarks is|1 e|0|+1 e|-1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, down, up quarks is|1 e|-1 e|+1 e|0|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a charm quark and an anti-bottom is|1 e|+1 e|-1 e|0|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, down, charm quarks (sum of quark masses) is about|1469.7 MeV|1369.7 MeV|2739.4 MeV|684.85 MeV|1|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a strange quark and an anti-up (sum of quark masses) is about|194.4 MeV|197.2 MeV|48.6 MeV|97.2 MeV|3|Adding the quark masses gives about 97.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, up, bottom quarks (sum of quark masses) is about|8554.4 MeV|4277.2 MeV|2138.6 MeV|4377.2 MeV|1|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, up, charm quarks (sum of quark masses) is about|2542.2 MeV|1271.1 MeV|5084.4 MeV|2642.2 MeV|0|Adding the quark masses gives about 2542.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-top (sum of quark masses) is about|692000 MeV|346000 MeV|173000 MeV|346100 MeV|1|Adding the quark masses gives about 346000 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, top quarks (sum of quark masses) is about|177284.7 MeV|177184.7 MeV|88592.35 MeV|354369.4 MeV|1|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, strange, down quarks (sum of quark masses) is about|2739.4 MeV|1469.7 MeV|1369.7 MeV|684.85 MeV|2|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, up quarks (sum of quark masses) is about|86502.2 MeV|346008.8 MeV|173104.4 MeV|173004.4 MeV|3|Adding the quark masses gives about 173004.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, up, charm quarks is|0|-1 e|+1 e|1 e|3|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, top, down quarks (sum of quark masses) is about|88592.35 MeV|177284.7 MeV|177184.7 MeV|354369.4 MeV|2|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, bottom, bottom quarks is|-1 e|+2 e|0|+1 e|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-up (sum of quark masses) is about|106.9 MeV|3.45 MeV|6.9 MeV|13.8 MeV|2|Adding the quark masses gives about 6.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a bottom quark and an anti-up (sum of quark masses) is about|8364.4 MeV|4182.2 MeV|4282.2 MeV|2091.1 MeV|1|Adding the quark masses gives about 4182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, charm, charm quarks (sum of quark masses) is about|7620 MeV|3810 MeV|3910 MeV|1905 MeV|1|Adding the quark masses gives about 3810 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, top, bottom quarks is|1 e|+1 e|0|-1 e|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, charm, strange quarks is|0|+1 e|-1 e|1 e|3|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, strange, down quarks is|0|-1 e|+1 e|+2 e|1|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, up, top quarks (sum of quark masses) is about|346008.8 MeV|173104.4 MeV|86502.2 MeV|173004.4 MeV|3|Adding the quark masses gives about 173004.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, charm, charm quarks is|0|-1 e|1 e|+1 e|2|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, strange quarks (sum of quark masses) is about|5645 MeV|11090 MeV|5545 MeV|2772.5 MeV|2|Adding the quark masses gives about 5545 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, down, bottom quarks (sum of quark masses) is about|4379.7 MeV|8559.4 MeV|4279.7 MeV|2139.85 MeV|2|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, bottom quarks (sum of quark masses) is about|9730 MeV|19260 MeV|9630 MeV|4815 MeV|2|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, bottom, bottom quarks is|+1 e|0|-1 e|+2 e|2|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, top, strange quarks (sum of quark masses) is about|692190 MeV|173047.5 MeV|346095 MeV|346195 MeV|2|Adding the quark masses gives about 346095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, charm, top quarks is|0|-1 e|2 e|+1 e|2|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, bottom, down quarks (sum of quark masses) is about|8559.4 MeV|2139.85 MeV|4379.7 MeV|4279.7 MeV|3|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, bottom, top quarks is|0|1 e|-1 e|+1 e|1|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, charm, down quarks (sum of quark masses) is about|2553.8 MeV|1276.9 MeV|638.45 MeV|1376.9 MeV|1|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, bottom, bottom quarks (sum of quark masses) is about|4181.1 MeV|8362.2 MeV|16724.4 MeV|8462.2 MeV|1|Adding the quark masses gives about 8362.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, strange, up quarks (sum of quark masses) is about|101.9 MeV|203.8 MeV|50.95 MeV|201.9 MeV|0|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, up, top quarks (sum of quark masses) is about|173197.2 MeV|346194.4 MeV|173097.2 MeV|86548.6 MeV|2|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, down, down quarks (sum of quark masses) is about|173009.4 MeV|346018.8 MeV|173109.4 MeV|86504.7 MeV|0|Adding the quark masses gives about 173009.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, up, strange quarks is|1 e|-1 e|0|+1 e|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, up, strange quarks (sum of quark masses) is about|96.1 MeV|192.2 MeV|384.4 MeV|292.2 MeV|1|Adding the quark masses gives about 192.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, bottom, charm quarks (sum of quark masses) is about|356900 MeV|178550 MeV|178450 MeV|89225 MeV|2|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, charm, top quarks is|0|1 e|-1 e|+1 e|1|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, strange, charm quarks (sum of quark masses) is about|683.6 MeV|1467.2 MeV|1367.2 MeV|2734.4 MeV|2|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, top, down quarks is|-1 e|+1 e|0|1 e|3|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a top quark and an anti-up (sum of quark masses) is about|346004.4 MeV|173102.2 MeV|173002.2 MeV|86501.1 MeV|2|Adding the quark masses gives about 173002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, up quarks (sum of quark masses) is about|2553.8 MeV|1276.9 MeV|638.45 MeV|1376.9 MeV|1|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, top, bottom quarks (sum of quark masses) is about|89225 MeV|178450 MeV|178550 MeV|356900 MeV|1|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, strange quarks (sum of quark masses) is about|2139.85 MeV|4379.7 MeV|4279.7 MeV|8559.4 MeV|2|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, charm, strange quarks (sum of quark masses) is about|1560 MeV|730 MeV|1460 MeV|2920 MeV|2|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, up, charm quarks (sum of quark masses) is about|1274.4 MeV|2548.8 MeV|637.2 MeV|1374.4 MeV|0|Adding the quark masses gives about 1274.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, strange, down quarks (sum of quark masses) is about|173099.7 MeV|86549.85 MeV|346199.4 MeV|173199.7 MeV|0|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, up, down quarks (sum of quark masses) is about|2553.8 MeV|1276.9 MeV|1376.9 MeV|638.45 MeV|1|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, bottom, bottom quarks is|+2 e|-1 e|+1 e|0|1|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, top, top quarks (sum of quark masses) is about|346002.2 MeV|346102.2 MeV|692004.4 MeV|173001.1 MeV|0|Adding the quark masses gives about 346002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, top, strange quarks is|1 e|+1 e|-1 e|0|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, top, down quarks is|1 e|0|+1 e|-1 e|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, bottom, charm quarks (sum of quark masses) is about|10909.4 MeV|5554.7 MeV|5454.7 MeV|2727.35 MeV|2|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, charm quarks (sum of quark masses) is about|6820 MeV|13440 MeV|3360 MeV|6720 MeV|3|Adding the quark masses gives about 6720 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, down, charm quarks (sum of quark masses) is about|174274.7 MeV|348549.4 MeV|87137.35 MeV|174374.7 MeV|0|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, bottom, top quarks (sum of quark masses) is about|354364.4 MeV|88591.1 MeV|177182.2 MeV|177282.2 MeV|2|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, up, up quarks is|1 e|0|-1 e|+1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, top, bottom quarks (sum of quark masses) is about|177282.2 MeV|88591.1 MeV|354364.4 MeV|177182.2 MeV|3|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, charm, up quarks is|1 e|+1 e|-1 e|0|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, up, up quarks (sum of quark masses) is about|1374.4 MeV|637.2 MeV|1274.4 MeV|2548.8 MeV|2|Adding the quark masses gives about 1274.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, bottom, top quarks (sum of quark masses) is about|177275 MeV|177375 MeV|354550 MeV|88637.5 MeV|0|Adding the quark masses gives about 177275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, charm, strange quarks is|+1 e|0|1 e|-1 e|2|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, up, charm quarks (sum of quark masses) is about|2734.4 MeV|683.6 MeV|1367.2 MeV|1467.2 MeV|2|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, strange, charm quarks is|+1 e|1 e|0|-1 e|1|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, down quarks is|1 e|0|+1 e|-1 e|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, down quarks (sum of quark masses) is about|2094.7 MeV|8378.8 MeV|4189.4 MeV|4289.4 MeV|2|Adding the quark masses gives about 4189.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, down, strange quarks (sum of quark masses) is about|52.2 MeV|204.4 MeV|208.8 MeV|104.4 MeV|3|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a charm quark and an anti-bottom (sum of quark masses) is about|5550 MeV|10900 MeV|2725 MeV|5450 MeV|3|Adding the quark masses gives about 5450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, down, charm quarks is|0|-1 e|1 e|+1 e|2|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, charm, strange quarks (sum of quark masses) is about|174365 MeV|348730 MeV|87182.5 MeV|174465 MeV|0|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, bottom, down quarks (sum of quark masses) is about|5554.7 MeV|5454.7 MeV|2727.35 MeV|10909.4 MeV|1|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, bottom, strange quarks is|0|-1 e|+2 e|+1 e|1|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, down, down quarks (sum of quark masses) is about|11.6 MeV|5.8 MeV|111.6 MeV|23.2 MeV|0|Adding the quark masses gives about 11.6 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, up, charm quarks (sum of quark masses) is about|2553.8 MeV|1376.9 MeV|1276.9 MeV|638.45 MeV|2|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a meson made of a down quark and an anti-strange (sum of quark masses) is about|199.4 MeV|199.7 MeV|99.7 MeV|49.85 MeV|2|Adding the quark masses gives about 99.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, bottom, down quarks (sum of quark masses) is about|16729.4 MeV|4182.35 MeV|8364.7 MeV|8464.7 MeV|2|Adding the quark masses gives about 8364.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, strange, down quarks is|0|+2 e|-1 e|+1 e|2|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, bottom, top quarks (sum of quark masses) is about|181460 MeV|362720 MeV|181360 MeV|90680 MeV|2|Adding the quark masses gives about 181360 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, strange, top quarks (sum of quark masses) is about|173199.7 MeV|173099.7 MeV|86549.85 MeV|346199.4 MeV|1|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, strange quarks (sum of quark masses) is about|1469.7 MeV|1369.7 MeV|684.85 MeV|2739.4 MeV|1|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, strange, top quarks (sum of quark masses) is about|173190 MeV|346380 MeV|86595 MeV|173290 MeV|0|Adding the quark masses gives about 173190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, strange, up quarks (sum of quark masses) is about|86548.6 MeV|173197.2 MeV|346194.4 MeV|173097.2 MeV|3|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, charm, up quarks is|+1 e|0|-1 e|2 e|3|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, charm, strange quarks (sum of quark masses) is about|1317.5 MeV|5270 MeV|2735 MeV|2635 MeV|3|Adding the quark masses gives about 2635 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a meson made of a bottom quark and an anti-up is|+2 e|-1 e|0|+1 e|1|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, up, down quarks (sum of quark masses) is about|109.1 MeV|9.1 MeV|4.55 MeV|18.2 MeV|1|Adding the quark masses gives about 9.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, up, charm quarks is|+1 e|1 e|-1 e|0|1|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, up, bottom quarks (sum of quark masses) is about|8362.2 MeV|4181.1 MeV|8462.2 MeV|16724.4 MeV|0|Adding the quark masses gives about 8362.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, bottom, charm quarks (sum of quark masses) is about|10904.4 MeV|5452.2 MeV|5552.2 MeV|2726.1 MeV|1|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, top, charm quarks (sum of quark masses) is about|348544.4 MeV|87136.1 MeV|174372.2 MeV|174272.2 MeV|3|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, strange, top quarks (sum of quark masses) is about|86548.6 MeV|173197.2 MeV|173097.2 MeV|346194.4 MeV|2|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, top, charm quarks (sum of quark masses) is about|89225 MeV|178550 MeV|356900 MeV|178450 MeV|3|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, strange, charm quarks (sum of quark masses) is about|2739.4 MeV|684.85 MeV|1469.7 MeV|1369.7 MeV|3|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of bottom, down, strange quarks is|+1 e|-1 e|+2 e|0|1|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, charm, bottom quarks (sum of quark masses) is about|9630 MeV|19260 MeV|4815 MeV|9730 MeV|0|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, top, bottom quarks (sum of quark masses) is about|177284.7 MeV|177184.7 MeV|88592.35 MeV|354369.4 MeV|1|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, top, strange quarks is|1 e|+1 e|0|-1 e|0|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, strange, top quarks (sum of quark masses) is about|346095 MeV|173047.5 MeV|346195 MeV|692190 MeV|0|Adding the quark masses gives about 346095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, up, bottom quarks is|-1 e|0|1 e|+1 e|2|Charge = 0.67 + 0.67 + -0.33 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, down, top quarks is|1 e|+1 e|0|-1 e|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, bottom, bottom quarks (sum of quark masses) is about|8455 MeV|4227.5 MeV|16910 MeV|8555 MeV|0|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, charm quarks (sum of quark masses) is about|174272.2 MeV|348544.4 MeV|87136.1 MeV|174372.2 MeV|0|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, up, strange quarks (sum of quark masses) is about|2138.6 MeV|8554.4 MeV|4277.2 MeV|4377.2 MeV|2|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, up, charm quarks is|+1 e|-1 e|0|1 e|3|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, up, up quarks (sum of quark masses) is about|9.1 MeV|109.1 MeV|18.2 MeV|4.55 MeV|0|Adding the quark masses gives about 9.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, top, down quarks (sum of quark masses) is about|173002.35 MeV|346004.7 MeV|692009.4 MeV|346104.7 MeV|1|Adding the quark masses gives about 346004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, down, down quarks (sum of quark masses) is about|1279.4 MeV|1379.4 MeV|2558.8 MeV|639.7 MeV|0|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, top, up quarks is|+1 e|2 e|-1 e|0|1|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, bottom, strange quarks is|+1 e|+2 e|0|-1 e|3|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, strange, bottom quarks is|-1 e|0|+2 e|+1 e|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, charm, top quarks (sum of quark masses) is about|348730 MeV|174365 MeV|87182.5 MeV|174465 MeV|1|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of up, up, bottom quarks (sum of quark masses) is about|4184.4 MeV|4284.4 MeV|2092.2 MeV|8368.8 MeV|0|Adding the quark masses gives about 4184.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, down, top quarks (sum of quark masses) is about|86549.85 MeV|346199.4 MeV|173099.7 MeV|173199.7 MeV|2|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, up, charm quarks (sum of quark masses) is about|2726.1 MeV|10904.4 MeV|5452.2 MeV|5552.2 MeV|2|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, bottom, charm quarks is|1 e|+1 e|-1 e|0|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, charm, top quarks (sum of quark masses) is about|175640 MeV|175540 MeV|87770 MeV|351080 MeV|1|Adding the quark masses gives about 175540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, bottom, charm quarks is|+1 e|0|1 e|-1 e|2|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, top, charm quarks is|2 e|0|+1 e|-1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, charm, down quarks (sum of quark masses) is about|2644.7 MeV|5089.4 MeV|1272.35 MeV|2544.7 MeV|3|Adding the quark masses gives about 2544.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, strange, up quarks is|-1 e|+1 e|1 e|0|2|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, bottom, up quarks is|1 e|0|+1 e|-1 e|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, bottom, top quarks (sum of quark masses) is about|175090 MeV|350280 MeV|350180 MeV|700360 MeV|2|Adding the quark masses gives about 350180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, up, top quarks is|-1 e|0|2 e|+1 e|2|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, down, top quarks (sum of quark masses) is about|346018.8 MeV|86504.7 MeV|173009.4 MeV|173109.4 MeV|2|Adding the quark masses gives about 173009.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of charm, strange, bottom quarks (sum of quark masses) is about|2772.5 MeV|11090 MeV|5545 MeV|5645 MeV|2|Adding the quark masses gives about 5545 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of down, top, charm quarks is|1 e|+1 e|0|-1 e|0|Charge = -0.33 + 0.67 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, bottom quarks (sum of quark masses) is about|5554.7 MeV|10909.4 MeV|5454.7 MeV|2727.35 MeV|2|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, bottom, up quarks is|1 e|0|+1 e|-1 e|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, bottom, up quarks is|+1 e|1 e|-1 e|0|1|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, charm quarks (sum of quark masses) is about|1272.35 MeV|2644.7 MeV|5089.4 MeV|2544.7 MeV|3|Adding the quark masses gives about 2544.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of up, strange, up quarks is|-1 e|1 e|+1 e|0|1|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of charm, top, up quarks is|2 e|+1 e|0|-1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, down, bottom quarks (sum of quark masses) is about|4289.4 MeV|4189.4 MeV|2094.7 MeV|8378.8 MeV|1|Adding the quark masses gives about 4189.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of down, charm, down quarks (sum of quark masses) is about|1279.4 MeV|639.7 MeV|1379.4 MeV|2558.8 MeV|0|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, up, bottom quarks (sum of quark masses) is about|177282.2 MeV|177182.2 MeV|354364.4 MeV|88591.1 MeV|1|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, down, bottom quarks (sum of quark masses) is about|16729.4 MeV|4182.35 MeV|8364.7 MeV|8464.7 MeV|2|Adding the quark masses gives about 8364.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of bottom, strange, top quarks (sum of quark masses) is about|177275 MeV|88637.5 MeV|177375 MeV|354550 MeV|0|Adding the quark masses gives about 177275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, down, top quarks is|1 e|+1 e|-1 e|0|0|Charge = 0.67 + -0.33 + 0.67 = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of top, down, bottom quarks (sum of quark masses) is about|88592.35 MeV|177184.7 MeV|354369.4 MeV|177284.7 MeV|1|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of top, charm, up quarks is|2 e|-1 e|0|+1 e|0|Charge = 0.67 + 0.67 + 0.67 = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The approximate mass of a baryon made of strange, down, up quarks (sum of quark masses) is about|203.8 MeV|50.95 MeV|101.9 MeV|201.9 MeV|2|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of a baryon made of strange, strange, strange quarks is|-1 e|+2 e|+1 e|0|0|Charge = -0.33 + -0.33 + -0.33 = -1 e.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the antiparticle of the pion+ (u anti-d) is|+2 e|-1 e|+1 e|0|1|The antiparticle has the opposite charge: -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tcs (top, charm, strange). What is its charge?|+1 e|-1 e|1 e|0|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Fundamental Forces|Which force binds electrons to the nucleus?|weak force|gravitational force|strong force|electromagnetic force|3|The answer is the electromagnetic force.
+Class 12 Physics|Particles Physics|Fundamental Forces|Which force is mediated by photons?|weak force|strong force|gravitational force|electromagnetic force|3|The answer is the electromagnetic force.
+Class 12 Physics|Particles Physics|Fundamental Forces|Which force is responsible for the decay of a free neutron?|gravitational force|electromagnetic force|strong force|weak force|3|The answer is the weak force.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tst (top, strange, top). What is its charge?|-1 e|0|1 e|+1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Fundamental Forces|The relative strength of the gravitational force (strong = 1) is about|10^-6|1|1/137|10^-38|3|The gravitational force has relative strength about 10^-38.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the antiparticle of the Sigma+ (uus) is|+1 e|-1 e|+2 e|0|1|The antiparticle has the opposite charge: -1 e.
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the pion+ (u anti-d)?|3|2|1|0|2|The pion+ (u anti-d) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utt (up, top, top). What is its charge?|-1 e|0|+1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Fundamental Forces|Which force is responsible for beta decay?|strong force|weak force|electromagnetic force|gravitational force|1|The answer is the weak force.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the antiparticle of the kaon+ (u anti-s) is|-1 e|+1 e|+2 e|0|0|The antiparticle has the opposite charge: -1 e.
+Class 12 Physics|Particles Physics|Fundamental Forces|The relative strength of the weak force (strong = 1) is about|10^-6|1|10^-38|1/137|0|The weak force has relative strength about 10^-6.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uuc (up, up, charm). What is its charge?|+1 e|-1 e|2 e|0|2|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cdt (charm, down, top). What is its charge?|-1 e|+1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utu (up, top, up). What is its charge?|+1 e|0|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the antiparticle of the proton (uud) is|+2 e|+1 e|-1 e|0|2|The antiparticle has the opposite charge: -1 e.
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the Lambda (uds)?|0|2|1|3|2|The Lambda (uds) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the Xi0 (uss)?|3|0|1|2|2|The Xi0 (uss) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the neutron (udd)?|0|1|2|3|1|The neutron (udd) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of up, strange, strange quarks is|-2|-3|0|-1|0|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the pion- (d anti-u)?|0|2|1|3|2|The pion- (d anti-u) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucu (up, charm, up). What is its charge?|2 e|-1 e|0|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content suu (strange, up, up). What is its charge?|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|How many up quarks are in the kaon+ (u anti-s)?|1|2|0|3|0|The kaon+ (u anti-s) contains 1 up quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccb (charm, charm, bottom). What is its charge?|1 e|+1 e|-1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, up, charm quarks is|3|2|0|1|1|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the antiparticle of the Delta++ (uuu) is|-2 e|-1 e|+1 e|0|0|The antiparticle has the opposite charge: -2 e.
+Class 12 Physics|Particles Physics|Fundamental Forces|Which force acts between electric charges?|strong force|weak force|gravitational force|electromagnetic force|3|The answer is the electromagnetic force.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbb (down, bottom, bottom). What is its charge?|+2 e|-1 e|0|+1 e|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utd (up, top, down). What is its charge?|0|+1 e|-1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucd (up, charm, down). What is its charge?|0|1 e|-1 e|+1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btu (bottom, top, up). What is its charge?|0|-1 e|1 e|+1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucb (up, charm, bottom). What is its charge?|1 e|-1 e|+1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cuc (charm, up, charm). What is its charge?|0|+1 e|2 e|-1 e|2|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubt (up, bottom, top). What is its charge?|+1 e|0|-1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dct (down, charm, top). What is its charge?|0|-1 e|1 e|+1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ctc (charm, top, charm). What is its charge?|-1 e|2 e|0|+1 e|1|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content udt (up, down, top). What is its charge?|+1 e|-1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cts (charm, top, strange). What is its charge?|0|-1 e|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dcu (down, charm, up). What is its charge?|+1 e|-1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucs (up, charm, strange). What is its charge?|-1 e|1 e|+1 e|0|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccd (charm, charm, down). What is its charge?|-1 e|+1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uus (up, up, strange). What is its charge?|+1 e|-1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bdd (bottom, down, down). What is its charge?|-1 e|0|+1 e|+2 e|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sds (strange, down, strange). What is its charge?|-1 e|+1 e|+2 e|0|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttt (top, top, top). What is its charge?|+1 e|2 e|0|-1 e|1|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cus (charm, up, strange). What is its charge?|1 e|0|+1 e|-1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdd (strange, down, down). What is its charge?|-1 e|0|+1 e|+2 e|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tsu (top, strange, up). What is its charge?|1 e|-1 e|0|+1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttu (top, top, up). What is its charge?|0|+1 e|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tct (top, charm, top). What is its charge?|2 e|0|-1 e|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttb (top, top, bottom). What is its charge?|1 e|+1 e|-1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tts (top, top, strange). What is its charge?|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tut (top, up, top). What is its charge?|2 e|-1 e|0|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tcd (top, charm, down). What is its charge?|+1 e|-1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, up, strange quarks is|-3|-1|-2|0|2|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content suc (strange, up, charm). What is its charge?|1 e|-1 e|+1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of top, strange, strange quarks is|-2|-1|-3|0|0|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content usu (up, strange, up). What is its charge?|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, charm, strange quarks is|1|3|2|0|2|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubc (up, bottom, charm). What is its charge?|0|+1 e|1 e|-1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content scu (strange, charm, up). What is its charge?|0|1 e|+1 e|-1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbb (strange, bottom, bottom). What is its charge?|0|-1 e|+2 e|+1 e|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ssd (strange, strange, down). What is its charge?|+1 e|+2 e|-1 e|0|2|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, strange, charm quarks is|2|1|0|3|0|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, charm, strange quarks is|0|-3|-2|-1|2|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ctu (charm, top, up). What is its charge?|0|-1 e|+1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, strange, charm quarks is|-1|0|-2|-3|2|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utc (up, top, charm). What is its charge?|2 e|0|-1 e|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bds (bottom, down, strange). What is its charge?|-1 e|+2 e|0|+1 e|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubu (up, bottom, up). What is its charge?|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cub (charm, up, bottom). What is its charge?|1 e|0|-1 e|+1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of top, charm, charm quarks is|0|1|2|3|2|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttc (top, top, charm). What is its charge?|+1 e|0|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btc (bottom, top, charm). What is its charge?|0|1 e|-1 e|+1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, charm, charm quarks is|0|3|4|2|1|Charm = number of charm quarks = 3.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bct (bottom, charm, top). What is its charge?|1 e|-1 e|0|+1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of bottom, charm, charm quarks is|2|0|1|3|0|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bss (bottom, strange, strange). What is its charge?|+1 e|+2 e|-1 e|0|2|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, bottom, strange quarks is|-3|-2|0|-1|1|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbs (strange, bottom, strange). What is its charge?|-1 e|+1 e|+2 e|0|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, strange, bottom quarks is|-2|0|-3|-1|0|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uut (up, up, top). What is its charge?|2 e|+1 e|0|-1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, bottom, charm quarks is|0|2|3|1|1|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dut (down, up, top). What is its charge?|+1 e|1 e|-1 e|0|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbd (down, bottom, down). What is its charge?|0|+1 e|+2 e|-1 e|3|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ddb (down, down, bottom). What is its charge?|+1 e|+2 e|-1 e|0|2|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of bottom, strange, strange quarks is|-2|-3|-1|0|0|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cdc (charm, down, charm). What is its charge?|1 e|0|-1 e|+1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content stt (strange, top, top). What is its charge?|-1 e|1 e|0|+1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucc (up, charm, charm). What is its charge?|2 e|0|-1 e|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bsb (bottom, strange, bottom). What is its charge?|+1 e|-1 e|0|+2 e|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccs (charm, charm, strange). What is its charge?|1 e|+1 e|0|-1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ctt (charm, top, top). What is its charge?|+1 e|2 e|0|-1 e|1|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, charm, bottom quarks is|3|1|2|0|2|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, top, charm quarks is|3|1|0|2|3|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uts (up, top, strange). What is its charge?|-1 e|1 e|0|+1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttd (top, top, down). What is its charge?|1 e|+1 e|-1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, strange, up quarks is|0|-1|-2|-3|2|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cuu (charm, up, up). What is its charge?|0|+1 e|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of strange, charm, charm quarks is|2|1|3|0|0|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content udc (up, down, charm). What is its charge?|-1 e|+1 e|1 e|0|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccc (charm, charm, charm). What is its charge?|-1 e|0|2 e|+1 e|2|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of down, strange, strange quarks is|-2|0|-1|-3|0|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tcc (top, charm, charm). What is its charge?|+1 e|0|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, charm, down quarks is|0|3|1|2|3|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dtu (down, top, up). What is its charge?|+1 e|-1 e|1 e|0|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content but (bottom, up, top). What is its charge?|+1 e|0|-1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cbu (charm, bottom, up). What is its charge?|1 e|0|+1 e|-1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, strange, top quarks is|-1|0|-2|-3|2|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbd (strange, bottom, down). What is its charge?|-1 e|0|+2 e|+1 e|0|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of charm, down, charm quarks is|1|0|3|2|3|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content csu (charm, strange, up). What is its charge?|-1 e|0|1 e|+1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The charm number of a baryon made of up, charm, charm quarks is|1|3|0|2|3|Charm = number of charm quarks = 2.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sss (strange, strange, strange). What is its charge?|+1 e|+2 e|0|-1 e|3|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ust (up, strange, top). What is its charge?|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content duu (down, up, up). What is its charge?|1 e|0|-1 e|+1 e|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bcu (bottom, charm, up). What is its charge?|-1 e|+1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|The strangeness of a baryon made of strange, top, strange quarks is|0|-2|-1|-3|1|Strangeness = minus the number of strange quarks = -2.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-down quark is|0|+1/3 e|+2/3 e|-1/3 e|1|The anti-down quark has the opposite charge of the down quark: +1/3 e.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-up quark is|-1/3 e|-2/3 e|+2/3 e|0|1|The anti-up quark has the opposite charge of the up quark: -2/3 e.
+Class 12 Physics|Particles Physics|Standard Model|How many fundamental particles are there in the Standard Model?|17|6|3|12|0|The answer is 17.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tbt. Its approximate mass (sum of quark masses) is about|350280 MeV|350180 MeV|175090 MeV|700360 MeV|1|Adding the quark masses gives about 350180 MeV.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-strange quark is|0|+2/3 e|-1/3 e|+1/3 e|3|The anti-strange quark has the opposite charge of the strange quark: +1/3 e.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-top quark is|-1/3 e|+2/3 e|-2/3 e|0|2|The anti-top quark has the opposite charge of the top quark: -2/3 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content scd. Its approximate mass (sum of quark masses) is about|2739.4 MeV|1469.7 MeV|684.85 MeV|1369.7 MeV|3|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many strange quarks are in the kaon0 (d anti-s)?|3|2|0|1|3|The kaon0 (d anti-s) contains 1 strange quark(s).
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the Xi- (dss)?|3|2|0|1|3|The Xi- (dss) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Quark Model|How many strange quarks are in the kaon+ (u anti-s)?|3|1|0|2|1|The kaon+ (u anti-s) contains 1 strange quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content s and anti-top. What is its charge?|0|+2 e|+1 e|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Standard Model|How many generations of fermions are there?|6|3|17|12|1|The answer is 3.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content c and anti-down. What is its charge?|-1 e|0|+1 e|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content s and anti-charm. What is its charge?|-1 e|+1 e|0|+2 e|0|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbs. Its approximate mass (sum of quark masses) is about|8559.4 MeV|4279.7 MeV|4379.7 MeV|2139.85 MeV|1|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdu. Its approximate mass (sum of quark masses) is about|101.9 MeV|203.8 MeV|201.9 MeV|50.95 MeV|0|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the Lambda (uds)?|2|0|3|1|3|The Lambda (uds) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Standard Model|How many exchange bosons are there in the Standard Model?|6|12|17|5|3|The answer is 5.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content usb. Its approximate mass (sum of quark masses) is about|2138.6 MeV|8554.4 MeV|4377.2 MeV|4277.2 MeV|3|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content t and anti-strange. What is its charge?|1 e|+1 e|0|-1 e|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|How many strange quarks are in the Sigma+ (uus)?|3|1|0|2|1|The Sigma+ (uus) contains 1 strange quark(s).
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the pion+ (u anti-d)?|3|2|1|0|2|The pion+ (u anti-d) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content buu. Its approximate mass (sum of quark masses) is about|4184.4 MeV|2092.2 MeV|4284.4 MeV|8368.8 MeV|0|Adding the quark masses gives about 4184.4 MeV.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-bottom quark is|-1/3 e|+1/3 e|0|+2/3 e|1|The anti-bottom quark has the opposite charge of the bottom quark: +1/3 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ctt. Its approximate mass (sum of quark masses) is about|347270 MeV|694540 MeV|173635 MeV|347370 MeV|0|Adding the quark masses gives about 347270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cub. Its approximate mass (sum of quark masses) is about|2726.1 MeV|5552.2 MeV|5452.2 MeV|10904.4 MeV|2|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many strange quarks are in the Lambda (uds)?|3|0|2|1|3|The Lambda (uds) contains 1 strange quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucb. Its approximate mass (sum of quark masses) is about|10904.4 MeV|5452.2 MeV|5552.2 MeV|2726.1 MeV|1|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uct. Its approximate mass (sum of quark masses) is about|174272.2 MeV|87136.1 MeV|348544.4 MeV|174372.2 MeV|0|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Antimatter|The charge of the anti-charm quark is|0|-1/3 e|-2/3 e|+2/3 e|2|The anti-charm quark has the opposite charge of the charm quark: -2/3 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucs. Its approximate mass (sum of quark masses) is about|1367.2 MeV|683.6 MeV|2734.4 MeV|1467.2 MeV|0|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dsu. Its approximate mass (sum of quark masses) is about|101.9 MeV|50.95 MeV|203.8 MeV|201.9 MeV|0|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbb. Its approximate mass (sum of quark masses) is about|8455 MeV|4227.5 MeV|8555 MeV|16910 MeV|0|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content t and anti-bottom. What is its charge?|0|1 e|-1 e|+1 e|1|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bbd. Its approximate mass (sum of quark masses) is about|8364.7 MeV|4182.35 MeV|16729.4 MeV|8464.7 MeV|0|Adding the quark masses gives about 8364.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cds. Its approximate mass (sum of quark masses) is about|1369.7 MeV|1469.7 MeV|2739.4 MeV|684.85 MeV|0|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content udt. Its approximate mass (sum of quark masses) is about|173006.9 MeV|346013.8 MeV|86503.45 MeV|173106.9 MeV|0|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ssc. Its approximate mass (sum of quark masses) is about|730 MeV|2920 MeV|1460 MeV|1560 MeV|2|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ctd. Its approximate mass (sum of quark masses) is about|174274.7 MeV|87137.35 MeV|348549.4 MeV|174374.7 MeV|0|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ssu. Its approximate mass (sum of quark masses) is about|96.1 MeV|192.2 MeV|292.2 MeV|384.4 MeV|1|Adding the quark masses gives about 192.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content b and anti-up. What is its charge?|+2 e|+1 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utu. Its approximate mass (sum of quark masses) is about|346008.8 MeV|173104.4 MeV|86502.2 MeV|173004.4 MeV|3|Adding the quark masses gives about 173004.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content b and anti-top. What is its charge?|-1 e|0|+1 e|+2 e|0|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|How many strange quarks are in the Sigma- (dds)?|0|1|3|2|1|The Sigma- (dds) contains 1 strange quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content u and anti-strange. What is its charge?|1 e|0|-1 e|+1 e|0|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content u and anti-down. What is its charge?|0|-1 e|+1 e|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dcs. Its approximate mass (sum of quark masses) is about|684.85 MeV|1469.7 MeV|2739.4 MeV|1369.7 MeV|3|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dub. Its approximate mass (sum of quark masses) is about|4286.9 MeV|8373.8 MeV|4186.9 MeV|2093.45 MeV|2|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content csd. Its approximate mass (sum of quark masses) is about|2739.4 MeV|1369.7 MeV|684.85 MeV|1469.7 MeV|1|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btt. Its approximate mass (sum of quark masses) is about|350180 MeV|700360 MeV|175090 MeV|350280 MeV|0|Adding the quark masses gives about 350180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content udc. Its approximate mass (sum of quark masses) is about|1376.9 MeV|638.45 MeV|2553.8 MeV|1276.9 MeV|3|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bdu. Its approximate mass (sum of quark masses) is about|8373.8 MeV|4286.9 MeV|2093.45 MeV|4186.9 MeV|3|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdc. Its approximate mass (sum of quark masses) is about|2739.4 MeV|684.85 MeV|1469.7 MeV|1369.7 MeV|3|Adding the quark masses gives about 1369.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbu. Its approximate mass (sum of quark masses) is about|4286.9 MeV|4186.9 MeV|8373.8 MeV|2093.45 MeV|1|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbt. Its approximate mass (sum of quark masses) is about|177284.7 MeV|177184.7 MeV|88592.35 MeV|354369.4 MeV|1|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the pion- (d anti-u)?|1|3|2|0|0|The pion- (d anti-u) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dtu. Its approximate mass (sum of quark masses) is about|173106.9 MeV|173006.9 MeV|86503.45 MeV|346013.8 MeV|1|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content d and anti-top. What is its charge?|+1 e|+2 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content usc. Its approximate mass (sum of quark masses) is about|683.6 MeV|2734.4 MeV|1367.2 MeV|1467.2 MeV|2|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucd. Its approximate mass (sum of quark masses) is about|1376.9 MeV|1276.9 MeV|638.45 MeV|2553.8 MeV|1|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tst. Its approximate mass (sum of quark masses) is about|692190 MeV|173047.5 MeV|346195 MeV|346095 MeV|3|Adding the quark masses gives about 346095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cuu. Its approximate mass (sum of quark masses) is about|2548.8 MeV|1374.4 MeV|637.2 MeV|1274.4 MeV|3|Adding the quark masses gives about 1274.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content scb. Its approximate mass (sum of quark masses) is about|11090 MeV|5545 MeV|2772.5 MeV|5645 MeV|1|Adding the quark masses gives about 5545 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccs. Its approximate mass (sum of quark masses) is about|1317.5 MeV|2635 MeV|2735 MeV|5270 MeV|1|Adding the quark masses gives about 2635 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bdb. Its approximate mass (sum of quark masses) is about|8364.7 MeV|16729.4 MeV|4182.35 MeV|8464.7 MeV|0|Adding the quark masses gives about 8364.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content csc. Its approximate mass (sum of quark masses) is about|2735 MeV|1317.5 MeV|5270 MeV|2635 MeV|3|Adding the quark masses gives about 2635 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ddt. Its approximate mass (sum of quark masses) is about|173109.4 MeV|86504.7 MeV|173009.4 MeV|346018.8 MeV|2|Adding the quark masses gives about 173009.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btb. Its approximate mass (sum of quark masses) is about|362720 MeV|181360 MeV|181460 MeV|90680 MeV|1|Adding the quark masses gives about 181360 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content d and anti-up. What is its charge?|-1 e|+2 e|+1 e|0|0|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbd. Its approximate mass (sum of quark masses) is about|8559.4 MeV|4379.7 MeV|2139.85 MeV|4279.7 MeV|3|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bub. Its approximate mass (sum of quark masses) is about|16724.4 MeV|8362.2 MeV|4181.1 MeV|8462.2 MeV|1|Adding the quark masses gives about 8362.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cdc. Its approximate mass (sum of quark masses) is about|2544.7 MeV|5089.4 MeV|2644.7 MeV|1272.35 MeV|0|Adding the quark masses gives about 2544.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dsd. Its approximate mass (sum of quark masses) is about|104.4 MeV|52.2 MeV|208.8 MeV|204.4 MeV|0|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content std. Its approximate mass (sum of quark masses) is about|86549.85 MeV|346199.4 MeV|173099.7 MeV|173199.7 MeV|2|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content suc. Its approximate mass (sum of quark masses) is about|2734.4 MeV|1467.2 MeV|1367.2 MeV|683.6 MeV|2|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ddd. Its approximate mass (sum of quark masses) is about|114.1 MeV|28.2 MeV|7.05 MeV|14.1 MeV|3|Adding the quark masses gives about 14.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content but. Its approximate mass (sum of quark masses) is about|88591.1 MeV|354364.4 MeV|177182.2 MeV|177282.2 MeV|2|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the proton (uud)?|0|2|3|1|3|The proton (uud) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dbc. Its approximate mass (sum of quark masses) is about|5454.7 MeV|5554.7 MeV|2727.35 MeV|10909.4 MeV|0|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|How many down quarks are in the kaon0 (d anti-s)?|2|3|1|0|2|The kaon0 (d anti-s) contains 1 down quark(s).
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utt. Its approximate mass (sum of quark masses) is about|346002.2 MeV|692004.4 MeV|346102.2 MeV|173001.1 MeV|0|Adding the quark masses gives about 346002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content c and anti-bottom. What is its charge?|+1 e|-1 e|0|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tbu. Its approximate mass (sum of quark masses) is about|177182.2 MeV|354364.4 MeV|177282.2 MeV|88591.1 MeV|0|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tsc. Its approximate mass (sum of quark masses) is about|174465 MeV|348730 MeV|87182.5 MeV|174365 MeV|3|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dcd. Its approximate mass (sum of quark masses) is about|639.7 MeV|2558.8 MeV|1379.4 MeV|1279.4 MeV|3|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content c and anti-strange. What is its charge?|+1 e|1 e|-1 e|0|1|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttc. Its approximate mass (sum of quark masses) is about|694540 MeV|347270 MeV|347370 MeV|173635 MeV|1|Adding the quark masses gives about 347270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbc. Its approximate mass (sum of quark masses) is about|5645 MeV|5545 MeV|2772.5 MeV|11090 MeV|1|Adding the quark masses gives about 5545 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sss. Its approximate mass (sum of quark masses) is about|385 MeV|570 MeV|142.5 MeV|285 MeV|3|Adding the quark masses gives about 285 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btu. Its approximate mass (sum of quark masses) is about|177282.2 MeV|88591.1 MeV|354364.4 MeV|177182.2 MeV|3|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdt. Its approximate mass (sum of quark masses) is about|173099.7 MeV|173199.7 MeV|86549.85 MeV|346199.4 MeV|0|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cst. Its approximate mass (sum of quark masses) is about|87182.5 MeV|174365 MeV|174465 MeV|348730 MeV|1|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdb. Its approximate mass (sum of quark masses) is about|4279.7 MeV|4379.7 MeV|2139.85 MeV|8559.4 MeV|0|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uus. Its approximate mass (sum of quark masses) is about|49.7 MeV|99.4 MeV|199.4 MeV|198.8 MeV|1|Adding the quark masses gives about 99.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sus. Its approximate mass (sum of quark masses) is about|192.2 MeV|96.1 MeV|292.2 MeV|384.4 MeV|0|Adding the quark masses gives about 192.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content t and anti-down. What is its charge?|+1 e|1 e|0|-1 e|1|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bdd. Its approximate mass (sum of quark masses) is about|2094.7 MeV|8378.8 MeV|4189.4 MeV|4289.4 MeV|2|Adding the quark masses gives about 4189.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dct. Its approximate mass (sum of quark masses) is about|174274.7 MeV|174374.7 MeV|348549.4 MeV|87137.35 MeV|0|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uuu. Its approximate mass (sum of quark masses) is about|3.3 MeV|6.6 MeV|106.6 MeV|13.2 MeV|1|Adding the quark masses gives about 6.6 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content s and anti-up. What is its charge?|+2 e|0|-1 e|+1 e|2|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cct. Its approximate mass (sum of quark masses) is about|175540 MeV|351080 MeV|87770 MeV|175640 MeV|0|Adding the quark masses gives about 175540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bcu. Its approximate mass (sum of quark masses) is about|10904.4 MeV|2726.1 MeV|5552.2 MeV|5452.2 MeV|3|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content b and anti-charm. What is its charge?|+2 e|+1 e|0|-1 e|3|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bbs. Its approximate mass (sum of quark masses) is about|16910 MeV|4227.5 MeV|8555 MeV|8455 MeV|3|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uts. Its approximate mass (sum of quark masses) is about|173197.2 MeV|346194.4 MeV|86548.6 MeV|173097.2 MeV|3|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sst. Its approximate mass (sum of quark masses) is about|86595 MeV|173190 MeV|173290 MeV|346380 MeV|1|Adding the quark masses gives about 173190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tcd. Its approximate mass (sum of quark masses) is about|348549.4 MeV|87137.35 MeV|174274.7 MeV|174374.7 MeV|2|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tdt. Its approximate mass (sum of quark masses) is about|173002.35 MeV|346104.7 MeV|346004.7 MeV|692009.4 MeV|2|Adding the quark masses gives about 346004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccu. Its approximate mass (sum of quark masses) is about|2642.2 MeV|5084.4 MeV|1271.1 MeV|2542.2 MeV|3|Adding the quark masses gives about 2542.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tdu. Its approximate mass (sum of quark masses) is about|346013.8 MeV|86503.45 MeV|173106.9 MeV|173006.9 MeV|3|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content stt. Its approximate mass (sum of quark masses) is about|346195 MeV|692190 MeV|346095 MeV|173047.5 MeV|2|Adding the quark masses gives about 346095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dts. Its approximate mass (sum of quark masses) is about|173199.7 MeV|346199.4 MeV|86549.85 MeV|173099.7 MeV|3|Adding the quark masses gives about 173099.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dds. Its approximate mass (sum of quark masses) is about|104.4 MeV|204.4 MeV|208.8 MeV|52.2 MeV|0|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubd. Its approximate mass (sum of quark masses) is about|2093.45 MeV|8373.8 MeV|4286.9 MeV|4186.9 MeV|3|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tdd. Its approximate mass (sum of quark masses) is about|173109.4 MeV|346018.8 MeV|173009.4 MeV|86504.7 MeV|2|Adding the quark masses gives about 173009.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ust. Its approximate mass (sum of quark masses) is about|86548.6 MeV|346194.4 MeV|173197.2 MeV|173097.2 MeV|3|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cut. Its approximate mass (sum of quark masses) is about|348544.4 MeV|174372.2 MeV|174272.2 MeV|87136.1 MeV|2|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bud. Its approximate mass (sum of quark masses) is about|2093.45 MeV|4186.9 MeV|4286.9 MeV|8373.8 MeV|1|Adding the quark masses gives about 4186.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content d and anti-charm. What is its charge?|+1 e|-1 e|+2 e|0|1|Charge = -0.33 - (0.67) = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dut. Its approximate mass (sum of quark masses) is about|346013.8 MeV|173106.9 MeV|86503.45 MeV|173006.9 MeV|3|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bus. Its approximate mass (sum of quark masses) is about|4277.2 MeV|4377.2 MeV|2138.6 MeV|8554.4 MeV|0|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content suu. Its approximate mass (sum of quark masses) is about|49.7 MeV|99.4 MeV|199.4 MeV|198.8 MeV|1|Adding the quark masses gives about 99.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dtc. Its approximate mass (sum of quark masses) is about|174274.7 MeV|348549.4 MeV|174374.7 MeV|87137.35 MeV|0|Adding the quark masses gives about 174274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uud. Its approximate mass (sum of quark masses) is about|4.55 MeV|18.2 MeV|9.1 MeV|109.1 MeV|2|Adding the quark masses gives about 9.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content udu. Its approximate mass (sum of quark masses) is about|109.1 MeV|18.2 MeV|9.1 MeV|4.55 MeV|2|Adding the quark masses gives about 9.1 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbu. Its approximate mass (sum of quark masses) is about|4277.2 MeV|4377.2 MeV|8554.4 MeV|2138.6 MeV|0|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ccb. Its approximate mass (sum of quark masses) is about|13440 MeV|6820 MeV|6720 MeV|3360 MeV|2|Adding the quark masses gives about 6720 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bdt. Its approximate mass (sum of quark masses) is about|177184.7 MeV|177284.7 MeV|354369.4 MeV|88592.35 MeV|0|Adding the quark masses gives about 177184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ddc. Its approximate mass (sum of quark masses) is about|2558.8 MeV|1279.4 MeV|1379.4 MeV|639.7 MeV|1|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A meson has quark content u and anti-bottom. What is its charge?|+1 e|0|-1 e|1 e|3|Charge = 0.67 - (-0.33) = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sds. Its approximate mass (sum of quark masses) is about|97.35 MeV|294.7 MeV|194.7 MeV|389.4 MeV|2|Adding the quark masses gives about 194.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tuc. Its approximate mass (sum of quark masses) is about|174272.2 MeV|87136.1 MeV|174372.2 MeV|348544.4 MeV|0|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bds. Its approximate mass (sum of quark masses) is about|2139.85 MeV|8559.4 MeV|4379.7 MeV|4279.7 MeV|3|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubt. Its approximate mass (sum of quark masses) is about|177282.2 MeV|88591.1 MeV|354364.4 MeV|177182.2 MeV|3|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content usu. Its approximate mass (sum of quark masses) is about|199.4 MeV|49.7 MeV|198.8 MeV|99.4 MeV|3|Adding the quark masses gives about 99.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tcc. Its approximate mass (sum of quark masses) is about|175540 MeV|175640 MeV|351080 MeV|87770 MeV|0|Adding the quark masses gives about 175540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content scu. Its approximate mass (sum of quark masses) is about|2734.4 MeV|1367.2 MeV|683.6 MeV|1467.2 MeV|1|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content duc. Its approximate mass (sum of quark masses) is about|638.45 MeV|1276.9 MeV|1376.9 MeV|2553.8 MeV|1|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content btc. Its approximate mass (sum of quark masses) is about|178450 MeV|178550 MeV|356900 MeV|89225 MeV|0|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bsb. Its approximate mass (sum of quark masses) is about|8455 MeV|16910 MeV|8555 MeV|4227.5 MeV|0|Adding the quark masses gives about 8455 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sts. Its approximate mass (sum of quark masses) is about|173290 MeV|173190 MeV|86595 MeV|346380 MeV|1|Adding the quark masses gives about 173190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bbb. Its approximate mass (sum of quark masses) is about|12640 MeV|6270 MeV|25080 MeV|12540 MeV|3|Adding the quark masses gives about 12540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttd. Its approximate mass (sum of quark masses) is about|346104.7 MeV|692009.4 MeV|173002.35 MeV|346004.7 MeV|3|Adding the quark masses gives about 346004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttb. Its approximate mass (sum of quark masses) is about|700360 MeV|350180 MeV|350280 MeV|175090 MeV|1|Adding the quark masses gives about 350180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tsu. Its approximate mass (sum of quark masses) is about|86548.6 MeV|346194.4 MeV|173197.2 MeV|173097.2 MeV|3|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ucc. Its approximate mass (sum of quark masses) is about|2642.2 MeV|2542.2 MeV|5084.4 MeV|1271.1 MeV|1|Adding the quark masses gives about 2542.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sdd. Its approximate mass (sum of quark masses) is about|52.2 MeV|204.4 MeV|208.8 MeV|104.4 MeV|3|Adding the quark masses gives about 104.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubs. Its approximate mass (sum of quark masses) is about|4277.2 MeV|8554.4 MeV|4377.2 MeV|2138.6 MeV|0|Adding the quark masses gives about 4277.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cbu. Its approximate mass (sum of quark masses) is about|10904.4 MeV|2726.1 MeV|5452.2 MeV|5552.2 MeV|2|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utd. Its approximate mass (sum of quark masses) is about|173106.9 MeV|346013.8 MeV|86503.45 MeV|173006.9 MeV|3|Adding the quark masses gives about 173006.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cud. Its approximate mass (sum of quark masses) is about|1376.9 MeV|638.45 MeV|1276.9 MeV|2553.8 MeV|2|Adding the quark masses gives about 1276.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content csu. Its approximate mass (sum of quark masses) is about|2734.4 MeV|1367.2 MeV|1467.2 MeV|683.6 MeV|1|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ttt. Its approximate mass (sum of quark masses) is about|519100 MeV|1038000 MeV|519000 MeV|259500 MeV|2|Adding the quark masses gives about 519000 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sbs. Its approximate mass (sum of quark masses) is about|2185 MeV|8740 MeV|4370 MeV|4470 MeV|2|Adding the quark masses gives about 4370 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content css. Its approximate mass (sum of quark masses) is about|1560 MeV|2920 MeV|730 MeV|1460 MeV|3|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tsb. Its approximate mass (sum of quark masses) is about|177375 MeV|177275 MeV|354550 MeV|88637.5 MeV|1|Adding the quark masses gives about 177275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cus. Its approximate mass (sum of quark masses) is about|1467.2 MeV|1367.2 MeV|683.6 MeV|2734.4 MeV|1|Adding the quark masses gives about 1367.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cdb. Its approximate mass (sum of quark masses) is about|5554.7 MeV|10909.4 MeV|2727.35 MeV|5454.7 MeV|3|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cts. Its approximate mass (sum of quark masses) is about|174365 MeV|87182.5 MeV|174465 MeV|348730 MeV|0|Adding the quark masses gives about 174365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dsb. Its approximate mass (sum of quark masses) is about|4279.7 MeV|2139.85 MeV|8559.4 MeV|4379.7 MeV|0|Adding the quark masses gives about 4279.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bbc. Its approximate mass (sum of quark masses) is about|9730 MeV|4815 MeV|9630 MeV|19260 MeV|2|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dtt. Its approximate mass (sum of quark masses) is about|346104.7 MeV|346004.7 MeV|692009.4 MeV|173002.35 MeV|1|Adding the quark masses gives about 346004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ubc. Its approximate mass (sum of quark masses) is about|5452.2 MeV|2726.1 MeV|10904.4 MeV|5552.2 MeV|0|Adding the quark masses gives about 5452.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ssb. Its approximate mass (sum of quark masses) is about|4470 MeV|4370 MeV|2185 MeV|8740 MeV|1|Adding the quark masses gives about 4370 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content usd. Its approximate mass (sum of quark masses) is about|101.9 MeV|201.9 MeV|203.8 MeV|50.95 MeV|0|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tub. Its approximate mass (sum of quark masses) is about|177182.2 MeV|177282.2 MeV|354364.4 MeV|88591.1 MeV|0|Adding the quark masses gives about 177182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tbs. Its approximate mass (sum of quark masses) is about|88637.5 MeV|177275 MeV|354550 MeV|177375 MeV|1|Adding the quark masses gives about 177275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content scs. Its approximate mass (sum of quark masses) is about|2920 MeV|730 MeV|1560 MeV|1460 MeV|3|Adding the quark masses gives about 1460 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bcb. Its approximate mass (sum of quark masses) is about|4815 MeV|9730 MeV|9630 MeV|19260 MeV|2|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content utc. Its approximate mass (sum of quark masses) is about|174372.2 MeV|87136.1 MeV|348544.4 MeV|174272.2 MeV|3|Adding the quark masses gives about 174272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cbb. Its approximate mass (sum of quark masses) is about|4815 MeV|19260 MeV|9730 MeV|9630 MeV|3|Adding the quark masses gives about 9630 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uds. Its approximate mass (sum of quark masses) is about|50.95 MeV|201.9 MeV|101.9 MeV|203.8 MeV|2|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content bbu. Its approximate mass (sum of quark masses) is about|8362.2 MeV|8462.2 MeV|16724.4 MeV|4181.1 MeV|0|Adding the quark masses gives about 8362.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content dcb. Its approximate mass (sum of quark masses) is about|2727.35 MeV|5454.7 MeV|5554.7 MeV|10909.4 MeV|1|Adding the quark masses gives about 5454.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cdd. Its approximate mass (sum of quark masses) is about|2558.8 MeV|1279.4 MeV|639.7 MeV|1379.4 MeV|1|Adding the quark masses gives about 1279.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content uss. Its approximate mass (sum of quark masses) is about|96.1 MeV|292.2 MeV|384.4 MeV|192.2 MeV|3|Adding the quark masses gives about 192.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tuu. Its approximate mass (sum of quark masses) is about|173004.4 MeV|86502.2 MeV|346008.8 MeV|173104.4 MeV|0|Adding the quark masses gives about 173004.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tbb. Its approximate mass (sum of quark masses) is about|181360 MeV|362720 MeV|181460 MeV|90680 MeV|0|Adding the quark masses gives about 181360 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content ddb. Its approximate mass (sum of quark masses) is about|4189.4 MeV|2094.7 MeV|4289.4 MeV|8378.8 MeV|0|Adding the quark masses gives about 4189.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content cbs. Its approximate mass (sum of quark masses) is about|5545 MeV|11090 MeV|5645 MeV|2772.5 MeV|0|Adding the quark masses gives about 5545 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content tbc. Its approximate mass (sum of quark masses) is about|89225 MeV|178550 MeV|356900 MeV|178450 MeV|3|Adding the quark masses gives about 178450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sud. Its approximate mass (sum of quark masses) is about|201.9 MeV|50.95 MeV|101.9 MeV|203.8 MeV|2|Adding the quark masses gives about 101.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|A baryon has quark content sut. Its approximate mass (sum of quark masses) is about|173097.2 MeV|346194.4 MeV|173197.2 MeV|86548.6 MeV|0|Adding the quark masses gives about 173097.2 MeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the proton is about|1038.3 MeV/c^2|1876.6 MeV/c^2|938.3 MeV/c^2|469.15 MeV/c^2|2|The proton mass is about 938.3 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the proton in GeV/c^2 is about|9.38 GeV/c^2|1.88 GeV/c^2|0.94 GeV/c^2|0.47 GeV/c^2|2|938.3 MeV = 0.94 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the neutron is about|939.6 MeV/c^2|469.8 MeV/c^2|1039.6 MeV/c^2|1879.2 MeV/c^2|0|The neutron mass is about 939.6 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the neutron in GeV/c^2 is about|0.47 GeV/c^2|9.4 GeV/c^2|0.94 GeV/c^2|1.88 GeV/c^2|2|939.6 MeV = 0.94 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the pion is about|139.6 MeV/c^2|239.6 MeV/c^2|69.8 MeV/c^2|279.2 MeV/c^2|0|The pion mass is about 139.6 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the pion in GeV/c^2 is about|1.4 GeV/c^2|0.28 GeV/c^2|0.14 GeV/c^2|0.07 GeV/c^2|2|139.6 MeV = 0.14 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the kaon is about|593.7 MeV/c^2|493.7 MeV/c^2|987.4 MeV/c^2|246.85 MeV/c^2|1|The kaon mass is about 493.7 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the kaon in GeV/c^2 is about|4.94 GeV/c^2|0.99 GeV/c^2|0.49 GeV/c^2|0.25 GeV/c^2|2|493.7 MeV = 0.49 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Lambda is about|557.85 MeV/c^2|1215.7 MeV/c^2|2231.4 MeV/c^2|1115.7 MeV/c^2|3|The Lambda mass is about 1115.7 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Lambda in GeV/c^2 is about|1.12 GeV/c^2|0.56 GeV/c^2|2.23 GeV/c^2|11.16 GeV/c^2|0|1115.7 MeV = 1.12 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Sigma is about|2378 MeV/c^2|1289 MeV/c^2|594.5 MeV/c^2|1189 MeV/c^2|3|The Sigma mass is about 1189 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Sigma in GeV/c^2 is about|0.59 GeV/c^2|11.89 GeV/c^2|2.38 GeV/c^2|1.19 GeV/c^2|3|1189 MeV = 1.19 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Xi is about|1315 MeV/c^2|2630 MeV/c^2|657.5 MeV/c^2|1415 MeV/c^2|0|The Xi mass is about 1315 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Xi in GeV/c^2 is about|1.31 GeV/c^2|13.15 GeV/c^2|2.63 GeV/c^2|0.66 GeV/c^2|0|1315 MeV = 1.31 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Omega- is about|836.0 MeV/c^2|1672 MeV/c^2|3344 MeV/c^2|1772 MeV/c^2|1|The Omega- mass is about 1672 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Omega- in GeV/c^2 is about|0.84 GeV/c^2|16.72 GeV/c^2|3.34 GeV/c^2|1.67 GeV/c^2|3|1672 MeV = 1.67 GeV.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Delta is about|616.0 MeV/c^2|2464 MeV/c^2|1332 MeV/c^2|1232 MeV/c^2|3|The Delta mass is about 1232 MeV/c^2.
+Class 12 Physics|Particles Physics|Particle Masses|The mass of the Delta in GeV/c^2 is about|2.46 GeV/c^2|0.62 GeV/c^2|1.23 GeV/c^2|12.32 GeV/c^2|2|1232 MeV = 1.23 GeV.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the muon in seconds is about|2.2e-06 s|2.2e-05 s|2.2e-07 s|0.00022 s|0|The muon lives about 2.2e-06 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the tau in seconds is about|2.8999999999999997e-11 s|2.8999999999999996e-14 s|2.8999999999999998e-12 s|2.9e-13 s|3|The tau lives about 2.9e-13 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the charged pion in seconds is about|2.6e-06 s|2.6e-08 s|2.6e-09 s|2.6e-07 s|1|The charged pion lives about 2.6e-08 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the free neutron in seconds is about|88.0 s|880 s|8800 s|88000 s|1|The free neutron lives about 880 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the Lambda in seconds is about|2.5999999999999998e-08 s|2.5999999999999997e-11 s|2.5999999999999997e-09 s|2.6e-10 s|3|The Lambda lives about 2.6e-10 s.
+Class 12 Physics|Particles Physics|Particle Lifetimes|The mean lifetime of the neutral pion in seconds is about|8.4e-15 s|8.4e-17 s|8.399999999999999e-16 s|8.4e-18 s|1|The neutral pion lives about 8.4e-17 s.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-down.|4284.7 MeV|2092.35 MeV|4184.7 MeV|8369.4 MeV|2|Adding the quark masses gives about 4184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the strange quark in units of e is about|+1 e|0|-1 e|-0.33 e|3|The strange quark charge is about -0.33 e.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the down quark is the|antiproton|positron|antineutron|anti-down quark|3|The antiparticle of the down quark is the anti-down quark.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-charm.|1270 MeV|5080 MeV|2640 MeV|2540 MeV|3|Adding the quark masses gives about 2540 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, charm and top quarks?|2 e|0|+1 e|-1 e|0|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-top.|87135 MeV|174370 MeV|348540 MeV|174270 MeV|3|Adding the quark masses gives about 174270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-up.|13.8 MeV|106.9 MeV|3.45 MeV|6.9 MeV|3|Adding the quark masses gives about 6.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-down.|99.7 MeV|199.4 MeV|49.85 MeV|199.7 MeV|0|Adding the quark masses gives about 99.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the top quark in units of e is about|+0.67 e|0|+1 e|-1 e|0|The top quark charge is about +0.67 e.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the muon is the|antineutron|antiproton|anti-muon|positron|2|The antiparticle of the muon is the anti-muon.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the bottom quark in units of e is about|-0.33 e|+1 e|-1 e|0|0|The bottom quark charge is about -0.33 e.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the electron is the|antineutron|antiproton|positron|electron|2|The antiparticle of the electron is the positron.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the up quark is the|antiproton|antineutron|anti-up quark|positron|2|The antiparticle of the up quark is the anti-up quark.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the charm quark in units of e is about|+1 e|+0.67 e|-1 e|0|1|The charm quark charge is about +0.67 e.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the up quark in units of e is about|0|+1 e|+0.67 e|-1 e|2|The up quark charge is about +0.67 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and one charm quark and one up quark.|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and one charm quark and one top quark.|+1 e|0|-1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-charm.|637.35 MeV|1374.7 MeV|1274.7 MeV|2549.4 MeV|2|Adding the quark masses gives about 1274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-top.|177180 MeV|354360 MeV|88590 MeV|177280 MeV|0|Adding the quark masses gives about 177180 MeV.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the neutron is the|neutron|antineutron|antiproton|positron|1|The antiparticle of the neutron is the antineutron.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, top and up quarks?|-1 e|+1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the neutrino is the|positron|antineutron|antineutrino|antiproton|2|The antiparticle of the neutrino is the antineutrino.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-down.|86502.35 MeV|346009.4 MeV|173104.7 MeV|173004.7 MeV|3|Adding the quark masses gives about 173004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-top.|692000 MeV|173000 MeV|346000 MeV|346100 MeV|2|Adding the quark masses gives about 346000 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-down.|4.7 MeV|18.8 MeV|109.4 MeV|9.4 MeV|3|Adding the quark masses gives about 9.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-bottom.|2725 MeV|10900 MeV|5550 MeV|5450 MeV|3|Adding the quark masses gives about 5450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|The charge of the down quark in units of e is about|-0.33 e|+1 e|0|-1 e|0|The down quark charge is about -0.33 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-top.|173095 MeV|173195 MeV|86547.5 MeV|346190 MeV|0|Adding the quark masses gives about 173095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-bottom.|8460 MeV|16720 MeV|4180 MeV|8360 MeV|3|Adding the quark masses gives about 8360 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and one top quark and one up quark.|0|+1 e|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, charm and strange quarks?|-1 e|0|+1 e|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Antimatter|The antiparticle of the proton is the|antiproton|positron|antineutron|proton|0|The antiparticle of the proton is the antiproton.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-up.|4182.2 MeV|8364.4 MeV|4282.2 MeV|2091.1 MeV|0|Adding the quark masses gives about 4182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two bottom quarks and one down quark.|+2 e|0|+1 e|-1 e|3|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-strange.|173095 MeV|346190 MeV|86547.5 MeV|173195 MeV|0|Adding the quark masses gives about 173095 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-strange.|4375 MeV|2137.5 MeV|4275 MeV|8550 MeV|2|Adding the quark masses gives about 4275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and two top quarks.|2 e|0|-1 e|+1 e|0|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of strange, down and strange quarks?|+1 e|-1 e|+2 e|0|1|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and one down quark and one up quark.|-1 e|0|1 e|+1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and two strange quarks.|+2 e|0|-1 e|+1 e|2|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, top and top quarks?|-1 e|0|+1 e|2 e|3|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-strange.|1365 MeV|682.5 MeV|1465 MeV|2730 MeV|0|Adding the quark masses gives about 1365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and one down quark and one strange quark.|+2 e|+1 e|-1 e|0|2|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, top and charm quarks?|-1 e|0|2 e|+1 e|2|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content bottom and anti-charm.|10900 MeV|2725 MeV|5550 MeV|5450 MeV|3|Adding the quark masses gives about 5450 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-charm.|682.5 MeV|1365 MeV|1465 MeV|2730 MeV|1|Adding the quark masses gives about 1365 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and one strange quark and one top quark.|-1 e|+1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-charm.|174270 MeV|87135 MeV|348540 MeV|174370 MeV|0|Adding the quark masses gives about 174270 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, top and charm quarks?|1 e|+1 e|-1 e|0|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-strange.|95 MeV|380 MeV|190 MeV|290 MeV|2|Adding the quark masses gives about 190 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-up.|1272.2 MeV|1372.2 MeV|636.1 MeV|2544.4 MeV|0|Adding the quark masses gives about 1272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, down and bottom quarks?|+2 e|+1 e|0|-1 e|3|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-up.|104.4 MeV|2.2 MeV|8.8 MeV|4.4 MeV|3|Adding the quark masses gives about 4.4 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one strange quark and one top quark and one up quark.|0|-1 e|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-strange.|199.7 MeV|49.85 MeV|99.7 MeV|199.4 MeV|2|Adding the quark masses gives about 99.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, bottom and bottom quarks?|+2 e|-1 e|+1 e|0|1|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two charm quarks and one top quark.|-1 e|0|2 e|+1 e|2|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, charm and down quarks?|1 e|+1 e|0|-1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content charm and anti-down.|2549.4 MeV|1274.7 MeV|1374.7 MeV|637.35 MeV|1|Adding the quark masses gives about 1274.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-up.|197.2 MeV|48.6 MeV|97.2 MeV|194.4 MeV|2|Adding the quark masses gives about 97.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and one top quark and one up quark.|1 e|-1 e|+1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-bottom.|354360 MeV|88590 MeV|177280 MeV|177180 MeV|3|Adding the quark masses gives about 177180 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, strange and charm quarks?|1 e|0|-1 e|+1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, charm and charm quarks?|1 e|+1 e|0|-1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, charm and bottom quarks?|-1 e|+1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of strange, top and charm quarks?|-1 e|+1 e|1 e|0|2|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one down quark and two up quarks.|-1 e|1 e|0|+1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-down.|3.45 MeV|13.8 MeV|6.9 MeV|106.9 MeV|2|Adding the quark masses gives about 6.9 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and two up quarks.|1 e|+1 e|-1 e|0|0|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, charm and charm quarks?|+1 e|2 e|-1 e|0|1|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one down quark and one top quark and one up quark.|0|+1 e|1 e|-1 e|2|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, down and up quarks?|0|1 e|+1 e|-1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and one down quark and one top quark.|-1 e|+1 e|0|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, top and up quarks?|0|1 e|+1 e|-1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, up and strange quarks?|+1 e|-1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, down and up quarks?|-1 e|+1 e|1 e|0|2|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, top and top quarks?|2 e|-1 e|+1 e|0|0|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, strange and strange quarks?|-1 e|0|+1 e|+2 e|0|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, up and up quarks?|0|2 e|-1 e|+1 e|1|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, bottom and charm quarks?|-1 e|0|1 e|+1 e|2|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, charm and bottom quarks?|-1 e|1 e|0|+1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two down quarks and one strange quark.|0|-1 e|+1 e|+2 e|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of three bottom quarks.|+1 e|-1 e|0|+2 e|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two bottom quarks and one strange quark.|+2 e|0|+1 e|-1 e|3|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, charm and down quarks?|+1 e|1 e|-1 e|0|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-bottom.|8364.4 MeV|4282.2 MeV|4182.2 MeV|2091.1 MeV|2|Adding the quark masses gives about 4182.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, down and strange quarks?|-1 e|+1 e|+2 e|0|0|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, charm and charm quarks?|-1 e|2 e|+1 e|0|1|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and two top quarks.|+1 e|1 e|-1 e|0|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and one strange quark and one up quark.|0|1 e|+1 e|-1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, bottom and top quarks?|1 e|0|-1 e|+1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, bottom and bottom quarks?|0|+1 e|+2 e|-1 e|3|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-top.|86502.35 MeV|173104.7 MeV|346009.4 MeV|173004.7 MeV|3|Adding the quark masses gives about 173004.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, down and top quarks?|1 e|0|-1 e|+1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, up and charm quarks?|+1 e|0|1 e|-1 e|2|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content top and anti-up.|86501.1 MeV|173002.2 MeV|173102.2 MeV|346004.4 MeV|1|Adding the quark masses gives about 173002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one bottom quark and two down quarks.|+2 e|-1 e|+1 e|0|1|Adding the quark charges gives -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, up and top quarks?|+1 e|0|-1 e|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, charm and top quarks?|1 e|+1 e|-1 e|0|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, up and bottom quarks?|-1 e|0|+1 e|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, down and bottom quarks?|0|+2 e|-1 e|+1 e|2|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-top.|173002.2 MeV|173102.2 MeV|346004.4 MeV|86501.1 MeV|0|Adding the quark masses gives about 173002.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of strange, charm and up quarks?|+1 e|1 e|-1 e|0|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, bottom and charm quarks?|+1 e|-1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, strange and bottom quarks?|-1 e|+2 e|+1 e|0|0|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of strange, strange and strange quarks?|+2 e|0|-1 e|+1 e|2|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-charm.|1272.2 MeV|2544.4 MeV|1372.2 MeV|636.1 MeV|0|Adding the quark masses gives about 1272.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content up and anti-strange.|97.2 MeV|194.4 MeV|197.2 MeV|48.6 MeV|0|Adding the quark masses gives about 97.2 MeV.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content strange and anti-bottom.|4275 MeV|8550 MeV|2137.5 MeV|4375 MeV|0|Adding the quark masses gives about 4275 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, strange and down quarks?|+1 e|+2 e|-1 e|0|2|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, top and down quarks?|+1 e|1 e|0|-1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two charm quarks and one down quark.|-1 e|0|+1 e|1 e|3|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Estimate the mass of a meson with quark content down and anti-bottom.|4184.7 MeV|2092.35 MeV|4284.7 MeV|8369.4 MeV|0|Adding the quark masses gives about 4184.7 MeV.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, top and top quarks?|-1 e|2 e|0|+1 e|1|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one charm quark and two up quarks.|-1 e|0|+1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, top and up quarks?|0|+1 e|2 e|-1 e|2|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, bottom and down quarks?|+2 e|0|-1 e|+1 e|2|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, charm and up quarks?|+1 e|-1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, up and top quarks?|+1 e|1 e|-1 e|0|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one top quark and two up quarks.|0|2 e|+1 e|-1 e|1|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of two charm quarks and one up quark.|+1 e|0|-1 e|2 e|3|Adding the quark charges gives 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, top and strange quarks?|1 e|-1 e|0|+1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of bottom, strange and down quarks?|+1 e|0|+2 e|-1 e|3|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, top and down quarks?|0|1 e|-1 e|+1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, charm and charm quarks?|2 e|0|-1 e|+1 e|0|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, down and charm quarks?|-1 e|+1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, down and down quarks?|+2 e|+1 e|0|-1 e|3|Charge = -1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of strange, charm and charm quarks?|-1 e|+1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, charm and bottom quarks?|1 e|+1 e|0|-1 e|0|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one strange quark and two up quarks.|0|1 e|+1 e|-1 e|1|Adding the quark charges gives 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, top and strange quarks?|+1 e|-1 e|0|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of down, up and up quarks?|+1 e|1 e|0|-1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of up, top and bottom quarks?|-1 e|1 e|0|+1 e|1|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of charm, charm and strange quarks?|0|+1 e|-1 e|1 e|3|Charge = 1 e.
+Class 12 Physics|Particles Physics|Quark Model|What is the electric charge of a baryon consisting of top, charm and top quarks?|2 e|0|+1 e|-1 e|0|Charge = 2 e.
+Class 12 Physics|Particles Physics|Quark Model|Find the charge of a baryon composed of one down quark and two top quarks.|+1 e|1 e|0|-1 e|1|Adding the quark charges gives 1 e.
