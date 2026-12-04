@@ -1,0 +1,1000 @@
+Class 12 Chemistry|Biochemistry|Biochemistry|Biochemistry is the study of the chemistry of|rocks|minerals|metals|living organisms|3|Biochemistry studies the chemical processes in living things.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: biochemistry is the study of the chemistry of|rocks|living organisms|metals|minerals|1|Biochemistry studies the chemical processes in living things.
+Class 12 Chemistry|Biochemistry|Biochemistry|Carbohydrates are compounds of carbon, hydrogen and oxygen with the general formula|CxHy|Cx(H2O)y|Cx(H2O)2y|CxHyOz|1|Carbohydrates are hydrates of carbon, Cx(H2O)y.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: carbohydrates are compounds of carbon, hydrogen and oxygen with the general formula|Cx(H2O)2y|Cx(H2O)y|CxHy|CxHyOz|1|Carbohydrates are hydrates of carbon, Cx(H2O)y.
+Class 12 Chemistry|Biochemistry|Biochemistry|The simplest carbohydrate is|starch|cellulose|glucose|sucrose|2|Glucose is the simplest common carbohydrate (a monosaccharide).
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the simplest carbohydrate is|sucrose|cellulose|glucose|starch|2|Glucose is the simplest common carbohydrate (a monosaccharide).
+Class 12 Chemistry|Biochemistry|Biochemistry|Monosaccharides are sugars that|are polymers|cannot be hydrolysed further|contain nitrogen|can be hydrolysed to two sugars|1|Monosaccharides are the simplest sugars.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: monosaccharides are sugars that|contain nitrogen|are polymers|cannot be hydrolysed further|can be hydrolysed to two sugars|2|Monosaccharides are the simplest sugars.
+Class 12 Chemistry|Biochemistry|Biochemistry|Glucose and fructose are|monosaccharides|polysaccharides|oligosaccharides|disaccharides|0|Glucose and fructose are single-sugar units.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: glucose and fructose are|polysaccharides|monosaccharides|oligosaccharides|disaccharides|1|Glucose and fructose are single-sugar units.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: sucrose is a|polysaccharide|monosaccharide|oligosaccharide|disaccharide|3|Sucrose is made of glucose + fructose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: maltose is made of|two fructose units|two glucose units|glucose and fructose|glucose and galactose|1|Maltose is glucose + glucose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: lactose is made of|two fructose units|two glucose units|glucose and galactose|glucose and fructose|2|Lactose (milk sugar) is glucose + galactose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: starch is a|disaccharide|oligosaccharide|polysaccharide|monosaccharide|2|Starch is a polymer of glucose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: cellulose is a|polysaccharide|disaccharide|protein|monosaccharide|0|Cellulose is a polymer of glucose with beta linkages.
+Class 12 Chemistry|Biochemistry|Biochemistry|The storage carbohydrate in plants is|cellulose|starch|sucrose|glycogen|1|Plants store glucose as starch.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the storage carbohydrate in plants is|starch|cellulose|sucrose|glycogen|0|Plants store glucose as starch.
+Class 12 Chemistry|Biochemistry|Biochemistry|The storage carbohydrate in animals is|starch|cellulose|glycogen|sucrose|2|Animals store glucose as glycogen in the liver and muscles.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the storage carbohydrate in animals is|starch|cellulose|glycogen|sucrose|2|Animals store glucose as glycogen in the liver and muscles.
+Class 12 Chemistry|Biochemistry|Biochemistry|Glucose gives a positive test with Fehling's solution because it is a|acid|reducing sugar|non-reducing sugar|ketone|1|Glucose has a free aldehyde group, so it reduces Fehling's solution.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: glucose gives a positive test with Fehling's solution because it is a|ketone|non-reducing sugar|reducing sugar|acid|2|Glucose has a free aldehyde group, so it reduces Fehling's solution.
+Class 12 Chemistry|Biochemistry|Biochemistry|Sucrose does NOT give a positive Fehling's test because it is a|acid|non-reducing sugar|ketone|reducing sugar|1|Sucrose has no free aldehyde group, so it does not reduce Fehling's solution.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: sucrose does NOT give a positive Fehling's test because it is a|acid|reducing sugar|non-reducing sugar|ketone|2|Sucrose has no free aldehyde group, so it does not reduce Fehling's solution.
+Class 12 Chemistry|Biochemistry|Biochemistry|Proteins are polymers of|glucose|fatty acids|nucleotides|amino acids|3|Proteins are long chains of amino acids joined by peptide bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: proteins are polymers of|nucleotides|fatty acids|glucose|amino acids|3|Proteins are long chains of amino acids joined by peptide bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Amino acids are joined by|hydrogen bonds|ester bonds|peptide bonds|glycosidic bonds|2|A peptide bond (-CO-NH-) links two amino acids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: amino acids are joined by|glycosidic bonds|ester bonds|hydrogen bonds|peptide bonds|3|A peptide bond (-CO-NH-) links two amino acids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the simplest amino acid is|glycine|serine|cysteine|alanine|0|Glycine (H2N-CH2-COOH) is the simplest amino acid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Essential amino acids are those that the body|does not need|can make easily|makes from glucose|cannot make and must get from food|3|Essential amino acids must come from the diet.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: essential amino acids are those that the body|cannot make and must get from food|does not need|makes from glucose|can make easily|0|Essential amino acids must come from the diet.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the primary structure of a protein is its|subunits|folding|alpha helix|sequence of amino acids|3|Primary structure is the order of amino acids in the chain.
+Class 12 Chemistry|Biochemistry|Biochemistry|The alpha helix is an example of the|tertiary structure|secondary structure|quaternary structure|primary structure|1|Secondary structure is the local folding, like the alpha helix.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the alpha helix is an example of the|primary structure|quaternary structure|secondary structure|tertiary structure|2|Secondary structure is the local folding, like the alpha helix.
+Class 12 Chemistry|Biochemistry|Biochemistry|Denaturation of a protein destroys its|molecular mass|peptide bonds|three-dimensional shape|amino acid sequence|2|Denaturation unfolds the protein but does not break peptide bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: denaturation of a protein destroys its|molecular mass|three-dimensional shape|amino acid sequence|peptide bonds|1|Denaturation unfolds the protein but does not break peptide bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: enzymes are|vitamins|lipids|hormones|biological catalysts|3|Enzymes are proteins that speed up biochemical reactions.
+Class 12 Chemistry|Biochemistry|Biochemistry|Enzymes work best at an|very high temperature|very low pH|any temperature|optimum temperature and pH|3|Each enzyme has an optimum temperature and pH.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: enzymes work best at an|optimum temperature and pH|very low pH|very high temperature|any temperature|0|Each enzyme has an optimum temperature and pH.
+Class 12 Chemistry|Biochemistry|Biochemistry|The lock and key model explains enzyme|specificity|colour|size|speed|0|Each enzyme fits only its own substrate, like a lock and key.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the lock and key model explains enzyme|specificity|colour|size|speed|0|Each enzyme fits only its own substrate, like a lock and key.
+Class 12 Chemistry|Biochemistry|Biochemistry|Lipids are insoluble in water but soluble in|acids|organic solvents|salt water|bases|1|Lipids dissolve in non-polar solvents like ether.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: lipids are insoluble in water but soluble in|acids|bases|salt water|organic solvents|3|Lipids dissolve in non-polar solvents like ether.
+Class 12 Chemistry|Biochemistry|Biochemistry|Fats are esters of glycerol and|glucose|fatty acids|amino acids|phosphoric acid|1|Fats are triglycerides: glycerol + three fatty acids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: fats are esters of glycerol and|fatty acids|glucose|amino acids|phosphoric acid|0|Fats are triglycerides: glycerol + three fatty acids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Saturated fatty acids have|many double bonds|no double bonds|one double bond|two double bonds|1|Saturated fats have only single bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: saturated fatty acids have|one double bond|two double bonds|no double bonds|many double bonds|2|Saturated fats have only single bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Unsaturated fatty acids have|rings|triple bonds|no double bonds|one or more double bonds|3|Unsaturated fats contain C=C bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: unsaturated fatty acids have|no double bonds|rings|triple bonds|one or more double bonds|3|Unsaturated fats contain C=C bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Oils are liquid at room temperature because they contain|unsaturated fatty acids|no fatty acids|short chains|saturated fatty acids|0|Unsaturated fats pack poorly, so they are liquids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: oils are liquid at room temperature because they contain|saturated fatty acids|short chains|no fatty acids|unsaturated fatty acids|3|Unsaturated fats pack poorly, so they are liquids.
+Class 12 Chemistry|Biochemistry|Biochemistry|Saponification of a fat gives glycerol and|ester|alcohol|acid|soap|3|Fat + NaOH gives soap + glycerol.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: saponification of a fat gives glycerol and|ester|soap|alcohol|acid|1|Fat + NaOH gives soap + glycerol.
+Class 12 Chemistry|Biochemistry|Biochemistry|The iodine value measures the degree of|unsaturation of a fat|acidity|saturation|purity|0|Iodine value is the grams of iodine absorbed per 100 g of fat.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the iodine value measures the degree of|acidity|purity|saturation|unsaturation of a fat|3|Iodine value is the grams of iodine absorbed per 100 g of fat.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: dNA stands for|deoxyribose nucleic acid|deoxyribonucleic acid|deoxyribonucleic amine|diribonucleic acid|1|DNA is deoxyribonucleic acid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: rNA stands for|ribonucleic amide|ribose nucleic acid|ribonucleic amine|ribonucleic acid|3|RNA is ribonucleic acid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the sugar in DNA is|glucose|fructose|ribose|deoxyribose|3|DNA contains deoxyribose sugar.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the sugar in RNA is|fructose|deoxyribose|ribose|glucose|2|RNA contains ribose sugar.
+Class 12 Chemistry|Biochemistry|Biochemistry|The nitrogenous bases in DNA are adenine, thymine, guanine and|adenosine|uracil|cytosine|thymidine|2|DNA bases are A, T, G, C.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the nitrogenous bases in DNA are adenine, thymine, guanine and|thymidine|adenosine|cytosine|uracil|2|DNA bases are A, T, G, C.
+Class 12 Chemistry|Biochemistry|Biochemistry|In RNA, thymine is replaced by|cytosine|uracil|adenine|guanine|1|RNA has uracil (U) instead of thymine.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: in RNA, thymine is replaced by|cytosine|uracil|adenine|guanine|1|RNA has uracil (U) instead of thymine.
+Class 12 Chemistry|Biochemistry|Biochemistry|In DNA, adenine pairs with|guanine|thymine|uracil|cytosine|1|A pairs with T by two hydrogen bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: in DNA, adenine pairs with|guanine|cytosine|uracil|thymine|3|A pairs with T by two hydrogen bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|In DNA, guanine pairs with|adenine|uracil|thymine|cytosine|3|G pairs with C by three hydrogen bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: in DNA, guanine pairs with|thymine|cytosine|uracil|adenine|1|G pairs with C by three hydrogen bonds.
+Class 12 Chemistry|Biochemistry|Biochemistry|The double helix structure of DNA was proposed by|Watson and Crick|Pauling and Corey|Franklin and Wilkins|Mendel and Morgan|0|Watson and Crick proposed the double helix in 1953.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the double helix structure of DNA was proposed by|Franklin and Wilkins|Watson and Crick|Mendel and Morgan|Pauling and Corey|1|Watson and Crick proposed the double helix in 1953.
+Class 12 Chemistry|Biochemistry|Biochemistry|Vitamins are|fats|proteins|minerals|organic compounds needed in small amounts|3|Vitamins are essential organic micronutrients.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamins are|organic compounds needed in small amounts|fats|minerals|proteins|0|Vitamins are essential organic micronutrients.
+Class 12 Chemistry|Biochemistry|Biochemistry|Vitamin C is|calciferol|ascorbic acid|retinol|tocopherol|1|Vitamin C is ascorbic acid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamin C is|retinol|tocopherol|ascorbic acid|calciferol|2|Vitamin C is ascorbic acid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: deficiency of vitamin C causes|scurvy|rickets|beriberi|night blindness|0|Lack of vitamin C causes scurvy.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: deficiency of vitamin D causes|beriberi|scurvy|rickets|night blindness|2|Lack of vitamin D causes rickets in children.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: deficiency of vitamin A causes|beriberi|night blindness|scurvy|rickets|1|Lack of vitamin A causes night blindness.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: deficiency of vitamin B1 causes|rickets|pellagra|beriberi|scurvy|2|Lack of thiamine (B1) causes beriberi.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: deficiency of vitamin B3 causes|scurvy|beriberi|rickets|pellagra|3|Lack of niacin (B3) causes pellagra.
+Class 12 Chemistry|Biochemistry|Biochemistry|Vitamin D is also called|ascorbic acid|calciferol|tocopherol|retinol|1|Vitamin D is calciferol (sunshine vitamin).
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamin D is also called|ascorbic acid|calciferol|retinol|tocopherol|1|Vitamin D is calciferol (sunshine vitamin).
+Class 12 Chemistry|Biochemistry|Biochemistry|Vitamin A is also called|ascorbic acid|retinol|calciferol|tocopherol|1|Vitamin A is retinol.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamin A is also called|retinol|tocopherol|ascorbic acid|calciferol|0|Vitamin A is retinol.
+Class 12 Chemistry|Biochemistry|Biochemistry|Vitamin E is also called|tocopherol|retinol|calciferol|ascorbic acid|0|Vitamin E is tocopherol.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamin E is also called|retinol|ascorbic acid|tocopherol|calciferol|2|Vitamin E is tocopherol.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: vitamin K is needed for|bone growth|blood clotting|skin health|vision|1|Vitamin K helps blood to clot.
+Class 12 Chemistry|Biochemistry|Biochemistry|ATP is the|energy currency of the cell|enzyme|genetic material|structural protein|0|ATP stores and transfers energy in cells.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: aTP is the|genetic material|enzyme|energy currency of the cell|structural protein|2|ATP stores and transfers energy in cells.
+Class 12 Chemistry|Biochemistry|Biochemistry|The pH of human blood is about|6.5|7.4|8.0|7.0|1|Blood pH is maintained near 7.4.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the pH of human blood is about|6.5|8.0|7.4|7.0|2|Blood pH is maintained near 7.4.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: the pH of gastric juice is about|1.5 to 2|5.0|7.4|8.0|0|Stomach acid has pH about 1.5-2.
+Class 12 Chemistry|Biochemistry|Biochemistry|Haemoglobin carries|glucose|oxygen|carbon dioxide only|iron|1|Haemoglobin in red blood cells carries oxygen.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: haemoglobin carries|oxygen|carbon dioxide only|glucose|iron|0|Haemoglobin in red blood cells carries oxygen.
+Class 12 Chemistry|Biochemistry|Biochemistry|Insulin is a|enzyme|lipid|hormone that lowers blood sugar|vitamin|2|Insulin is a protein hormone that lowers blood glucose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: insulin is a|hormone that lowers blood sugar|vitamin|lipid|enzyme|0|Insulin is a protein hormone that lowers blood glucose.
+Class 12 Chemistry|Biochemistry|Biochemistry|Cholesterol is a|steroid|vitamin|carbohydrate|protein|0|Cholesterol is a steroid lipid.
+Class 12 Chemistry|Biochemistry|Biochemistry|Choose the correct answer: cholesterol is a|carbohydrate|steroid|protein|vitamin|1|Cholesterol is a steroid lipid.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 496 g of glutamic acid (C5H9NO4) is about|47.24 g|94.48 g|48.24 g|23.62 g|0|Mass of N = 496 times 14/147 = 47.24 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in alanine (C3H7NO2) is about|40.45 percent|80.9 percent|41.45 percent|20.22 percent|0|Mass of C = 12 times 3 = 36; total = 89; percentage = 40.45 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 306 amino acids is|305|610|152.5|306|0|Peptide bonds = amino acids - 1 = 306 - 1 = 305.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 431 g of ATP (C10H16N5O13P3) is|0.85 mol|1.7 mol|1.85 mol|0.43 mol|0|Moles = 431/507 = 0.85 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 110 g of retinol (C20H30O) is about|184.62 g|93.31 g|46.15 g|92.31 g|3|Mass of C = 110 times 240/286 = 92.31 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 21 A-T pairs and 36 G-C pairs. The total number of hydrogen bonds is|75|300|151|150|3|H-bonds = 2 times 21 + 3 times 36 = 150.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 389 g of serine (C3H7NO3) is about|12.97 g|26.93 g|51.87 g|25.93 g|3|Mass of H = 389 times 7/105 = 25.93 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 301 g of cysteine (C3H7NO2S) is|1.24 mol|2.49 mol|4.98 mol|3.49 mol|1|Moles = 301/121 = 2.49 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 190 g of urea (CH4N2O) is|1.58 mol|6.33 mol|4.17 mol|3.17 mol|3|Moles = 190/60 = 3.17 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 493 amino acids is|984|246|492|493|2|Peptide bonds = amino acids - 1 = 493 - 1 = 492.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 430 g of carbohydrate is about|1720 kcal|1721 kcal|860 kcal|3440 kcal|0|Energy = 430 g times 4 kcal/g = 1720 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 14 A-T pairs and 43 G-C pairs. The total number of hydrogen bonds is|158|78.5|314|157|3|H-bonds = 2 times 14 + 3 times 43 = 157.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 56 g of glycine (C2H5NO2) is|1.75 mol|0.75 mol|1.49 mol|0.37 mol|1|Moles = 56/75 = 0.75 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in ascorbic acid (C6H8O6) is about|4.55 percent|2.27 percent|9.09 percent|5.55 percent|0|Mass of H = 1 times 8 = 8; total = 176; percentage = 4.55 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 165 amino acids is|82|165|164|328|2|Peptide bonds = amino acids - 1 = 165 - 1 = 164.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 402 g of fructose (C6H12O6) is|2.23 mol|4.47 mol|1.12 mol|3.23 mol|0|Moles = 402/180 = 2.23 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 81 amino acids is|40|160|80|81|2|Peptide bonds = amino acids - 1 = 81 - 1 = 80.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of aspartic acid (C4H7NO4) is|66.5 g/mol|134 g/mol|266 g/mol|133 g/mol|3|Adding the atomic masses gives 133 g/mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 63 A-T pairs and 9 G-C pairs. The total number of hydrogen bonds is|306|76.5|154|153|3|H-bonds = 2 times 63 + 3 times 9 = 153.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 400 amino acids is|399|400|798|199.5|0|Peptide bonds = amino acids - 1 = 400 - 1 = 399.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in lactose (C12H22O11) is about|84.21 percent|42.11 percent|43.11 percent|21.05 percent|1|Mass of C = 12 times 12 = 144; total = 342; percentage = 42.11 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of N in serine (C3H7NO3) is about|14.33 percent|26.67 percent|13.33 percent|6.67 percent|2|Mass of N = 14 times 1 = 14; total = 105; percentage = 13.33 percent.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of lactose (C12H22O11) is|171 g/mol|684 g/mol|343 g/mol|342 g/mol|3|Adding the atomic masses gives 342 g/mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 123 g of alanine (C3H7NO2) is|1.38 mol|2.76 mol|2.38 mol|0.69 mol|0|Moles = 123/89 = 1.38 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 464 g of protein is about|928 kcal|1857 kcal|3712 kcal|1856 kcal|3|Energy = 464 g times 4 kcal/g = 1856 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 361 g of alanine (C3H7NO2) is about|292.04 g|146.02 g|73.01 g|147.02 g|1|Mass of C = 361 times 36/89 = 146.02 g.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of retinol (C20H30O) is|572 g/mol|287 g/mol|286 g/mol|143 g/mol|2|Adding the atomic masses gives 286 g/mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 171 g of fat is about|1539 kcal|769.5 kcal|3078 kcal|1540 kcal|0|Energy = 171 g times 9 kcal/g = 1539 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 127 amino acids is|126|252|127|63|0|Peptide bonds = amino acids - 1 = 127 - 1 = 126.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of lysine (C6H14N2O2) is|73 g/mol|146 g/mol|147 g/mol|292 g/mol|1|Adding the atomic masses gives 146 g/mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 35 A-T pairs and 10 G-C pairs. The total number of hydrogen bonds is|50|200|100|101|2|H-bonds = 2 times 35 + 3 times 10 = 100.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 23 A-T pairs and 38 G-C pairs. The total number of hydrogen bonds is|160|80|320|161|0|H-bonds = 2 times 23 + 3 times 38 = 160.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 166 g of glycine (C2H5NO2) is about|15.49 g|31.99 g|61.97 g|30.99 g|3|Mass of N = 166 times 14/75 = 30.99 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 43 A-T pairs and 30 G-C pairs. The total number of hydrogen bonds is|352|176|177|88|1|H-bonds = 2 times 43 + 3 times 30 = 176.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 326 g of fat is about|1467 kcal|5868 kcal|2935 kcal|2934 kcal|3|Energy = 326 g times 9 kcal/g = 2934 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 453 g of ATP (C10H16N5O13P3) is|0.89 mol|1.89 mol|1.79 mol|0.45 mol|0|Moles = 453/507 = 0.89 mol.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of fructose (C6H12O6) is|181 g/mol|360 g/mol|90 g/mol|180 g/mol|3|Adding the atomic masses gives 180 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 70 amino acids is|138|70|69|34.5|2|Peptide bonds = amino acids - 1 = 70 - 1 = 69.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 347 amino acids is|173|692|347|346|3|Peptide bonds = amino acids - 1 = 347 - 1 = 346.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 418 g of glycine (C2H5NO2) is|6.57 mol|2.79 mol|11.15 mol|5.57 mol|3|Moles = 418/75 = 5.57 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 244 amino acids is|486|121.5|244|243|3|Peptide bonds = amino acids - 1 = 244 - 1 = 243.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in maltose (C12H22O11) is about|6.43 percent|3.22 percent|7.43 percent|12.87 percent|0|Mass of H = 1 times 22 = 22; total = 342; percentage = 6.43 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 146 g of serine (C3H7NO3) is about|33.37 g|133.49 g|67.74 g|66.74 g|3|Mass of O = 146 times 48/105 = 66.74 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 303 amino acids is|151|604|302|303|2|Peptide bonds = amino acids - 1 = 303 - 1 = 302.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 146 g of lactose (C12H22O11) is about|75.13 g|76.13 g|150.27 g|37.57 g|0|Mass of O = 146 times 176/342 = 75.13 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 275 g of ATP (C10H16N5O13P3) is about|75.94 g|18.98 g|38.97 g|37.97 g|3|Mass of N = 275 times 70/507 = 37.97 g.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of cholesterol (C27H46O) is|387 g/mol|193 g/mol|386 g/mol|772 g/mol|2|Adding the atomic masses gives 386 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 256 amino acids is|127.5|256|510|255|3|Peptide bonds = amino acids - 1 = 256 - 1 = 255.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 289 amino acids is|144|288|576|289|1|Peptide bonds = amino acids - 1 = 289 - 1 = 288.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 260 g of lactose (C12H22O11) is about|17.73 g|8.36 g|16.73 g|33.45 g|2|Mass of H = 260 times 22/342 = 16.73 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 148 g of fructose (C6H12O6) is about|79.93 g|157.87 g|78.93 g|39.47 g|2|Mass of O = 148 times 96/180 = 78.93 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 316 g of glutamic acid (C5H9NO4) is|3.15 mol|2.15 mol|4.3 mol|1.07 mol|1|Moles = 316/147 = 2.15 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 98 A-T pairs and 56 G-C pairs. The total number of hydrogen bonds is|728|364|365|182|1|H-bonds = 2 times 98 + 3 times 56 = 364.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 475 g of protein is about|1901 kcal|1900 kcal|950 kcal|3800 kcal|1|Energy = 475 g times 4 kcal/g = 1900 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 451 g of fat is about|4060 kcal|2029.5 kcal|4059 kcal|8118 kcal|2|Energy = 451 g times 9 kcal/g = 4059 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 357 g of protein is about|1429 kcal|1428 kcal|714 kcal|2856 kcal|1|Energy = 357 g times 4 kcal/g = 1428 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 433 g of retinol (C20H30O) is|2.51 mol|0.76 mol|3.03 mol|1.51 mol|3|Moles = 433/286 = 1.51 mol.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of serine (C3H7NO3) is|106 g/mol|52.5 g/mol|105 g/mol|210 g/mol|2|Adding the atomic masses gives 105 g/mol.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of maltose (C12H22O11) is|684 g/mol|342 g/mol|171 g/mol|343 g/mol|1|Adding the atomic masses gives 342 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 225 amino acids is|225|448|112|224|3|Peptide bonds = amino acids - 1 = 225 - 1 = 224.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 82 A-T pairs and 88 G-C pairs. The total number of hydrogen bonds is|428|856|214|429|0|H-bonds = 2 times 82 + 3 times 88 = 428.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 151 g of ascorbic acid (C6H8O6) is about|164.73 g|41.18 g|82.36 g|83.36 g|2|Mass of O = 151 times 96/176 = 82.36 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 398 g of glucose (C6H12O6) is about|424.53 g|106.13 g|213.27 g|212.27 g|3|Mass of O = 398 times 96/180 = 212.27 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 167 amino acids is|83|166|332|167|1|Peptide bonds = amino acids - 1 = 167 - 1 = 166.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 34 A-T pairs and 73 G-C pairs. The total number of hydrogen bonds is|287|288|143.5|574|0|H-bonds = 2 times 34 + 3 times 73 = 287.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 43 A-T pairs and 44 G-C pairs. The total number of hydrogen bonds is|218|436|109|219|0|H-bonds = 2 times 43 + 3 times 44 = 218.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 31 g of sucrose (C12H22O11) is|1.09 mol|0.09 mol|0.05 mol|0.18 mol|1|Moles = 31/342 = 0.09 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 56 g of protein is about|448 kcal|112 kcal|224 kcal|225 kcal|2|Energy = 56 g times 4 kcal/g = 224 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 321 amino acids is|160|320|640|321|1|Peptide bonds = amino acids - 1 = 321 - 1 = 320.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 465 g of urea (CH4N2O) is|7.75 mol|15.5 mol|8.75 mol|3.88 mol|0|Moles = 465/60 = 7.75 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 73 A-T pairs and 2 G-C pairs. The total number of hydrogen bonds is|76|153|152|304|2|H-bonds = 2 times 73 + 3 times 2 = 152.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 193 g of fat is about|1737 kcal|868.5 kcal|1738 kcal|3474 kcal|0|Energy = 193 g times 9 kcal/g = 1737 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 242 g of protein is about|968 kcal|484 kcal|1936 kcal|969 kcal|0|Energy = 242 g times 4 kcal/g = 968 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in glutamic acid (C5H9NO4) is about|87.07 percent|43.54 percent|21.77 percent|44.54 percent|1|Mass of O = 16 times 4 = 64; total = 147; percentage = 43.54 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in linoleic acid (C18H32O2) is about|154.29 percent|77.14 percent|78.14 percent|38.57 percent|1|Mass of C = 12 times 18 = 216; total = 280; percentage = 77.14 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 263 g of maltose (C12H22O11) is about|55.37 g|221.47 g|111.74 g|110.74 g|3|Mass of C = 263 times 144/342 = 110.74 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 38 g of oleic acid (C18H34O2) is about|29.11 g|30.11 g|58.21 g|14.55 g|0|Mass of C = 38 times 216/282 = 29.11 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 72 g of lysine (C6H14N2O2) is about|36.51 g|71.01 g|17.75 g|35.51 g|3|Mass of C = 72 times 72/146 = 35.51 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 221 g of protein is about|885 kcal|442 kcal|1768 kcal|884 kcal|3|Energy = 221 g times 4 kcal/g = 884 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 28 g of lysine (C6H14N2O2) is|0.1 mol|1.19 mol|0.38 mol|0.19 mol|3|Moles = 28/146 = 0.19 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 138 g of protein is about|276 kcal|1104 kcal|553 kcal|552 kcal|3|Energy = 138 g times 4 kcal/g = 552 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 498 g of ascorbic acid (C6H8O6) is|5.66 mol|1.41 mol|3.83 mol|2.83 mol|3|Moles = 498/176 = 2.83 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 147 amino acids is|292|146|73|147|1|Peptide bonds = amino acids - 1 = 147 - 1 = 146.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 342 amino acids is|342|170.5|341|682|2|Peptide bonds = amino acids - 1 = 342 - 1 = 341.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in aspartic acid (C4H7NO4) is about|96.24 percent|24.06 percent|49.12 percent|48.12 percent|3|Mass of O = 16 times 4 = 64; total = 133; percentage = 48.12 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in sucrose (C12H22O11) is about|42.11 percent|84.21 percent|21.05 percent|43.11 percent|0|Mass of C = 12 times 12 = 144; total = 342; percentage = 42.11 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 394 g of sucrose (C12H22O11) is about|165.89 g|166.89 g|82.95 g|331.79 g|0|Mass of C = 394 times 144/342 = 165.89 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in fructose (C6H12O6) is about|53.33 percent|54.33 percent|106.67 percent|26.67 percent|0|Mass of O = 16 times 6 = 96; total = 180; percentage = 53.33 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 58 A-T pairs and 1 G-C pairs. The total number of hydrogen bonds is|238|59.5|119|120|2|H-bonds = 2 times 58 + 3 times 1 = 119.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 355 g of maltose (C12H22O11) is about|182.69 g|365.38 g|91.35 g|183.69 g|0|Mass of O = 355 times 176/342 = 182.69 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in retinol (C20H30O) is about|83.92 percent|84.92 percent|41.96 percent|167.83 percent|0|Mass of C = 12 times 20 = 240; total = 286; percentage = 83.92 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 473 g of urea (CH4N2O) is|7.88 mol|8.88 mol|3.94 mol|15.77 mol|0|Moles = 473/60 = 7.88 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 81 A-T pairs and 37 G-C pairs. The total number of hydrogen bonds is|273|274|136.5|546|0|H-bonds = 2 times 81 + 3 times 37 = 273.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in glutamic acid (C5H9NO4) is about|20.41 percent|81.63 percent|41.82 percent|40.82 percent|3|Mass of C = 12 times 5 = 60; total = 147; percentage = 40.82 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 317 g of glycine (C2H5NO2) is|8.45 mol|4.23 mol|2.11 mol|5.23 mol|1|Moles = 317/75 = 4.23 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 31 g of maltose (C12H22O11) is about|2.99 g|1.99 g|1 g|3.99 g|1|Mass of H = 31 times 22/342 = 1.99 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 53 amino acids is|26|53|52|104|2|Peptide bonds = amino acids - 1 = 53 - 1 = 52.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 99 g of lactose (C12H22O11) is|0.14 mol|0.29 mol|0.58 mol|1.29 mol|1|Moles = 99/342 = 0.29 mol.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of ATP (C10H16N5O13P3) is|1014 g/mol|253.5 g/mol|507 g/mol|508 g/mol|2|Adding the atomic masses gives 507 g/mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 400 g of carbohydrate is about|1600 kcal|800 kcal|3200 kcal|1601 kcal|0|Energy = 400 g times 4 kcal/g = 1600 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 179 g of fat is about|1612 kcal|805.5 kcal|1611 kcal|3222 kcal|2|Energy = 179 g times 9 kcal/g = 1611 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 45 amino acids is|44|88|22|45|0|Peptide bonds = amino acids - 1 = 45 - 1 = 44.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 316 g of alanine (C3H7NO2) is|3.55 mol|7.1 mol|4.55 mol|1.78 mol|0|Moles = 316/89 = 3.55 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 35 A-T pairs and 55 G-C pairs. The total number of hydrogen bonds is|236|235|470|117.5|1|H-bonds = 2 times 35 + 3 times 55 = 235.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of ascorbic acid (C6H8O6) is|88 g/mol|352 g/mol|177 g/mol|176 g/mol|3|Adding the atomic masses gives 176 g/mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 453 g of protein is about|1812 kcal|906 kcal|3624 kcal|1813 kcal|0|Energy = 453 g times 4 kcal/g = 1812 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in linoleic acid (C18H32O2) is about|11.43 percent|5.71 percent|22.86 percent|12.43 percent|0|Mass of O = 16 times 2 = 32; total = 280; percentage = 11.43 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 58 g of cysteine (C3H7NO2S) is about|13.42 g|7.71 g|6.71 g|3.36 g|2|Mass of N = 58 times 14/121 = 6.71 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 7 A-T pairs and 1 G-C pairs. The total number of hydrogen bonds is|18|34|17|8.5|2|H-bonds = 2 times 7 + 3 times 1 = 17.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 245 amino acids is|244|122|245|488|0|Peptide bonds = amino acids - 1 = 245 - 1 = 244.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 66 A-T pairs and 34 G-C pairs. The total number of hydrogen bonds is|234|468|117|235|0|H-bonds = 2 times 66 + 3 times 34 = 234.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in ascorbic acid (C6H8O6) is about|40.91 percent|20.45 percent|41.91 percent|81.82 percent|0|Mass of C = 12 times 6 = 72; total = 176; percentage = 40.91 percent.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of cysteine (C3H7NO2S) is|60.5 g/mol|122 g/mol|121 g/mol|242 g/mol|2|Adding the atomic masses gives 121 g/mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 79 g of alanine (C3H7NO2) is about|12.43 g|6.21 g|7.21 g|3.11 g|1|Mass of H = 79 times 7/89 = 6.21 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 78 g of ascorbic acid (C6H8O6) is|1.44 mol|0.44 mol|0.89 mol|0.22 mol|1|Moles = 78/176 = 0.44 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 370 amino acids is|184.5|369|738|370|1|Peptide bonds = amino acids - 1 = 370 - 1 = 369.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 375 amino acids is|187|748|375|374|3|Peptide bonds = amino acids - 1 = 375 - 1 = 374.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 488 g of sucrose (C12H22O11) is about|31.39 g|15.7 g|32.39 g|62.78 g|0|Mass of H = 488 times 22/342 = 31.39 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 8 A-T pairs and 82 G-C pairs. The total number of hydrogen bonds is|262|263|524|131|0|H-bonds = 2 times 8 + 3 times 82 = 262.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 382 g of fat is about|3438 kcal|3439 kcal|6876 kcal|1719 kcal|0|Energy = 382 g times 9 kcal/g = 3438 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 71 g of fat is about|639 kcal|319.5 kcal|1278 kcal|640 kcal|0|Energy = 71 g times 9 kcal/g = 639 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 60 g of aspartic acid (C4H7NO4) is|0.9 mol|1.45 mol|0.45 mol|0.23 mol|2|Moles = 60/133 = 0.45 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 348 g of cholesterol (C27H46O) is|1.8 mol|1.9 mol|0.9 mol|0.45 mol|2|Moles = 348/386 = 0.9 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 131 g of ATP (C10H16N5O13P3) is about|26.87 g|54.74 g|53.74 g|107.49 g|2|Mass of O = 131 times 208/507 = 53.74 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 391 g of oleic acid (C18H34O2) is about|48.14 g|94.28 g|47.14 g|23.57 g|2|Mass of H = 391 times 34/282 = 47.14 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 373 g of lactose (C12H22O11) is|0.55 mol|2.18 mol|1.09 mol|2.09 mol|2|Moles = 373/342 = 1.09 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of N in cysteine (C3H7NO2S) is about|11.57 percent|12.57 percent|23.14 percent|5.79 percent|0|Mass of N = 14 times 1 = 14; total = 121; percentage = 11.57 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 10 A-T pairs and 64 G-C pairs. The total number of hydrogen bonds is|213|424|212|106|2|H-bonds = 2 times 10 + 3 times 64 = 212.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 148 amino acids is|147|148|73.5|294|0|Peptide bonds = amino acids - 1 = 148 - 1 = 147.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 320 g of ascorbic acid (C6H8O6) is|2.82 mol|0.91 mol|1.82 mol|3.64 mol|2|Moles = 320/176 = 1.82 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 232 g of linoleic acid (C18H32O2) is|1.66 mol|0.41 mol|1.83 mol|0.83 mol|3|Moles = 232/280 = 0.83 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 494 amino acids is|493|246.5|986|494|0|Peptide bonds = amino acids - 1 = 494 - 1 = 493.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 62 A-T pairs and 46 G-C pairs. The total number of hydrogen bonds is|131|263|524|262|3|H-bonds = 2 times 62 + 3 times 46 = 262.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 92 A-T pairs and 18 G-C pairs. The total number of hydrogen bonds is|238|119|239|476|0|H-bonds = 2 times 92 + 3 times 18 = 238.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 135 amino acids is|134|268|135|67|0|Peptide bonds = amino acids - 1 = 135 - 1 = 134.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 42 g of protein is about|168 kcal|84 kcal|336 kcal|169 kcal|0|Energy = 42 g times 4 kcal/g = 168 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 124 g of serine (C3H7NO3) is|0.59 mol|1.18 mol|2.36 mol|2.18 mol|1|Moles = 124/105 = 1.18 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 83 A-T pairs and 53 G-C pairs. The total number of hydrogen bonds is|326|162.5|325|650|2|H-bonds = 2 times 83 + 3 times 53 = 325.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 81 A-T pairs and 40 G-C pairs. The total number of hydrogen bonds is|283|282|564|141|1|H-bonds = 2 times 81 + 3 times 40 = 282.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 222 g of linoleic acid (C18H32O2) is|1.79 mol|1.59 mol|0.79 mol|0.4 mol|2|Moles = 222/280 = 0.79 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 379 amino acids is|756|378|189|379|1|Peptide bonds = amino acids - 1 = 379 - 1 = 378.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 202 amino acids is|100.5|402|202|201|3|Peptide bonds = amino acids - 1 = 202 - 1 = 201.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 499 amino acids is|498|996|499|249|0|Peptide bonds = amino acids - 1 = 499 - 1 = 498.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 221 g of fat is about|1989 kcal|994.5 kcal|1990 kcal|3978 kcal|0|Energy = 221 g times 9 kcal/g = 1989 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 259 g of linoleic acid (C18H32O2) is|0.46 mol|0.93 mol|1.93 mol|1.85 mol|1|Moles = 259/280 = 0.93 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 433 g of carbohydrate is about|1732 kcal|1733 kcal|866 kcal|3464 kcal|0|Energy = 433 g times 4 kcal/g = 1732 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 232 g of protein is about|928 kcal|464 kcal|929 kcal|1856 kcal|0|Energy = 232 g times 4 kcal/g = 928 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 320 g of urea (CH4N2O) is about|64 g|128 g|65 g|32 g|0|Mass of C = 320 times 12/60 = 64 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 207 g of fat is about|3726 kcal|931.5 kcal|1864 kcal|1863 kcal|3|Energy = 207 g times 9 kcal/g = 1863 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 37 amino acids is|37|72|18|36|3|Peptide bonds = amino acids - 1 = 37 - 1 = 36.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 34 A-T pairs and 25 G-C pairs. The total number of hydrogen bonds is|71.5|286|144|143|3|H-bonds = 2 times 34 + 3 times 25 = 143.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 43 g of protein is about|172 kcal|344 kcal|86 kcal|173 kcal|0|Energy = 43 g times 4 kcal/g = 172 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 51 A-T pairs and 94 G-C pairs. The total number of hydrogen bonds is|768|385|384|192|2|H-bonds = 2 times 51 + 3 times 94 = 384.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 358 g of oleic acid (C18H34O2) is about|40.62 g|20.31 g|41.62 g|81.25 g|0|Mass of O = 358 times 32/282 = 40.62 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 337 g of alanine (C3H7NO2) is about|54.01 g|106.02 g|53.01 g|26.51 g|2|Mass of N = 337 times 14/89 = 53.01 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 288 g of maltose (C12H22O11) is about|149.21 g|148.21 g|74.11 g|296.42 g|1|Mass of O = 288 times 176/342 = 148.21 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 301 g of sucrose (C12H22O11) is|1.76 mol|1.88 mol|0.44 mol|0.88 mol|3|Moles = 301/342 = 0.88 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 140 amino acids is|278|140|69.5|139|3|Peptide bonds = amino acids - 1 = 140 - 1 = 139.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in glucose (C6H12O6) is about|20 percent|41 percent|80 percent|40 percent|3|Mass of C = 12 times 6 = 72; total = 180; percentage = 40 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 144 g of maltose (C12H22O11) is about|75.11 g|74.11 g|37.05 g|148.21 g|1|Mass of O = 144 times 176/342 = 74.11 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 26 amino acids is|12.5|26|50|25|3|Peptide bonds = amino acids - 1 = 26 - 1 = 25.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in ATP (C10H16N5O13P3) is about|42.03 percent|41.03 percent|20.51 percent|82.05 percent|1|Mass of O = 16 times 13 = 208; total = 507; percentage = 41.03 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in aspartic acid (C4H7NO4) is about|37.09 percent|72.18 percent|36.09 percent|18.05 percent|2|Mass of C = 12 times 4 = 48; total = 133; percentage = 36.09 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 224 g of serine (C3H7NO3) is about|59.73 g|30.87 g|14.93 g|29.87 g|3|Mass of N = 224 times 14/105 = 29.87 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 106 g of glycine (C2H5NO2) is about|16.96 g|33.92 g|67.84 g|34.92 g|1|Mass of C = 106 times 24/75 = 33.92 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 132 g of protein is about|529 kcal|528 kcal|264 kcal|1056 kcal|1|Energy = 132 g times 4 kcal/g = 528 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 460 g of ascorbic acid (C6H8O6) is about|10.45 g|20.91 g|41.82 g|21.91 g|1|Mass of H = 460 times 8/176 = 20.91 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 369 amino acids is|736|368|184|369|1|Peptide bonds = amino acids - 1 = 369 - 1 = 368.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 430 amino acids is|858|429|430|214.5|1|Peptide bonds = amino acids - 1 = 430 - 1 = 429.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 352 g of carbohydrate is about|704 kcal|1408 kcal|2816 kcal|1409 kcal|1|Energy = 352 g times 4 kcal/g = 1408 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 46 amino acids is|90|45|22.5|46|1|Peptide bonds = amino acids - 1 = 46 - 1 = 45.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 257 amino acids is|512|128|256|257|2|Peptide bonds = amino acids - 1 = 257 - 1 = 256.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 111 g of carbohydrate is about|888 kcal|445 kcal|444 kcal|222 kcal|2|Energy = 111 g times 4 kcal/g = 444 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 397 g of glycine (C2H5NO2) is about|338.77 g|84.69 g|169.39 g|170.39 g|2|Mass of O = 397 times 32/75 = 169.39 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 150 g of palmitic acid (C16H32O2) is about|19.75 g|18.75 g|37.5 g|9.38 g|1|Mass of O = 150 times 32/256 = 18.75 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 251 g of carbohydrate is about|1005 kcal|2008 kcal|1004 kcal|502 kcal|2|Energy = 251 g times 4 kcal/g = 1004 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 82 A-T pairs and 83 G-C pairs. The total number of hydrogen bonds is|414|206.5|413|826|2|H-bonds = 2 times 82 + 3 times 83 = 413.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 40 A-T pairs and 45 G-C pairs. The total number of hydrogen bonds is|216|107.5|430|215|3|H-bonds = 2 times 40 + 3 times 45 = 215.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 95 A-T pairs and 64 G-C pairs. The total number of hydrogen bonds is|191|382|764|383|1|H-bonds = 2 times 95 + 3 times 64 = 382.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 231 g of fat is about|2079 kcal|2080 kcal|1039.5 kcal|4158 kcal|0|Energy = 231 g times 9 kcal/g = 2079 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 169 g of retinol (C20H30O) is about|283.64 g|70.91 g|141.82 g|142.82 g|2|Mass of C = 169 times 240/286 = 141.82 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 103 amino acids is|51|103|204|102|3|Peptide bonds = amino acids - 1 = 103 - 1 = 102.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 52 g of protein is about|209 kcal|416 kcal|208 kcal|104 kcal|2|Energy = 52 g times 4 kcal/g = 208 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 380 amino acids is|189.5|758|380|379|3|Peptide bonds = amino acids - 1 = 380 - 1 = 379.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 110 g of lysine (C6H14N2O2) is about|10.55 g|11.55 g|5.27 g|21.1 g|0|Mass of H = 110 times 14/146 = 10.55 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 43 amino acids is|42|21|84|43|0|Peptide bonds = amino acids - 1 = 43 - 1 = 42.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 355 amino acids is|708|355|354|177|2|Peptide bonds = amino acids - 1 = 355 - 1 = 354.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 86 g of protein is about|344 kcal|172 kcal|345 kcal|688 kcal|0|Energy = 86 g times 4 kcal/g = 344 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 36 A-T pairs and 9 G-C pairs. The total number of hydrogen bonds is|99|198|49.5|100|0|H-bonds = 2 times 36 + 3 times 9 = 99.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 330 amino acids is|658|164.5|329|330|2|Peptide bonds = amino acids - 1 = 330 - 1 = 329.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 291 g of sucrose (C12H22O11) is about|61.26 g|123.53 g|122.53 g|245.05 g|2|Mass of C = 291 times 144/342 = 122.53 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 447 g of fat is about|2011.5 kcal|4024 kcal|8046 kcal|4023 kcal|3|Energy = 447 g times 9 kcal/g = 4023 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 374 g of fat is about|1683 kcal|6732 kcal|3367 kcal|3366 kcal|3|Energy = 374 g times 9 kcal/g = 3366 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 426 g of fat is about|7668 kcal|3834 kcal|3835 kcal|1917 kcal|1|Energy = 426 g times 9 kcal/g = 3834 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 52 A-T pairs and 69 G-C pairs. The total number of hydrogen bonds is|622|312|155.5|311|3|H-bonds = 2 times 52 + 3 times 69 = 311.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 350 g of glutamic acid (C5H9NO4) is about|21.43 g|42.86 g|10.71 g|22.43 g|0|Mass of H = 350 times 9/147 = 21.43 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 189 amino acids is|376|189|188|94|2|Peptide bonds = amino acids - 1 = 189 - 1 = 188.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 130 g of fat is about|1171 kcal|1170 kcal|2340 kcal|585 kcal|1|Energy = 130 g times 9 kcal/g = 1170 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 168 g of fat is about|756 kcal|3024 kcal|1513 kcal|1512 kcal|3|Energy = 168 g times 9 kcal/g = 1512 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 397 g of urea (CH4N2O) is|3.31 mol|7.62 mol|13.23 mol|6.62 mol|3|Moles = 397/60 = 6.62 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 279 g of fat is about|2512 kcal|2511 kcal|5022 kcal|1255.5 kcal|1|Energy = 279 g times 9 kcal/g = 2511 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 6 A-T pairs and 6 G-C pairs. The total number of hydrogen bonds is|31|15|30|60|2|H-bonds = 2 times 6 + 3 times 6 = 30.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 119 amino acids is|236|59|119|118|3|Peptide bonds = amino acids - 1 = 119 - 1 = 118.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 356 g of ATP (C10H16N5O13P3) is about|84.26 g|42.13 g|168.52 g|85.26 g|0|Mass of C = 356 times 120/507 = 84.26 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 484 g of aspartic acid (C4H7NO4) is|3.64 mol|1.82 mol|4.64 mol|7.28 mol|0|Moles = 484/133 = 3.64 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 356 g of fat is about|1602 kcal|3204 kcal|6408 kcal|3205 kcal|1|Energy = 356 g times 9 kcal/g = 3204 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 235 g of retinol (C20H30O) is about|13.15 g|14.15 g|26.29 g|6.57 g|0|Mass of O = 235 times 16/286 = 13.15 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 19 A-T pairs and 45 G-C pairs. The total number of hydrogen bonds is|346|173|174|86.5|1|H-bonds = 2 times 19 + 3 times 45 = 173.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 38 amino acids is|74|38|37|18.5|2|Peptide bonds = amino acids - 1 = 38 - 1 = 37.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 403 amino acids is|402|403|201|804|0|Peptide bonds = amino acids - 1 = 403 - 1 = 402.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 273 amino acids is|544|136|273|272|3|Peptide bonds = amino acids - 1 = 273 - 1 = 272.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 443 g of serine (C3H7NO3) is|8.44 mol|5.22 mol|4.22 mol|2.11 mol|2|Moles = 443/105 = 4.22 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 136 g of glutamic acid (C5H9NO4) is|0.93 mol|0.46 mol|1.85 mol|1.93 mol|0|Moles = 136/147 = 0.93 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 179 g of ATP (C10H16N5O13P3) is|0.71 mol|0.35 mol|1.35 mol|0.18 mol|1|Moles = 179/507 = 0.35 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 86 amino acids is|170|42.5|86|85|3|Peptide bonds = amino acids - 1 = 86 - 1 = 85.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 269 amino acids is|269|134|536|268|3|Peptide bonds = amino acids - 1 = 269 - 1 = 268.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 308 amino acids is|308|307|614|153.5|1|Peptide bonds = amino acids - 1 = 308 - 1 = 307.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 465 g of alanine (C3H7NO2) is about|94.04 g|188.09 g|189.09 g|376.18 g|1|Mass of C = 465 times 36/89 = 188.09 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 254 g of serine (C3H7NO3) is about|174.17 g|88.09 g|87.09 g|43.54 g|2|Mass of C = 254 times 36/105 = 87.09 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 420 g of lactose (C12H22O11) is|2.23 mol|0.61 mol|1.23 mol|2.46 mol|2|Moles = 420/342 = 1.23 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 213 g of glucose (C6H12O6) is about|227.2 g|114.6 g|56.8 g|113.6 g|3|Mass of O = 213 times 96/180 = 113.6 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 59 g of retinol (C20H30O) is about|3.3 g|4.3 g|1.65 g|6.6 g|0|Mass of O = 59 times 16/286 = 3.3 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 441 g of lysine (C6H14N2O2) is|1.51 mol|3.02 mol|6.04 mol|4.02 mol|1|Moles = 441/146 = 3.02 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 238 amino acids is|474|118.5|237|238|2|Peptide bonds = amino acids - 1 = 238 - 1 = 237.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 178 amino acids is|354|177|178|88.5|1|Peptide bonds = amino acids - 1 = 178 - 1 = 177.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 303 g of cysteine (C3H7NO2S) is|3.5 mol|2.5 mol|5.01 mol|1.25 mol|1|Moles = 303/121 = 2.5 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 104 amino acids is|206|104|51.5|103|3|Peptide bonds = amino acids - 1 = 104 - 1 = 103.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 437 g of lactose (C12H22O11) is about|92 g|368 g|184 g|185 g|2|Mass of C = 437 times 144/342 = 184 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 126 g of lysine (C6H14N2O2) is about|62.14 g|124.27 g|63.14 g|31.07 g|0|Mass of C = 126 times 72/146 = 62.14 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 470 g of fat is about|8460 kcal|4231 kcal|2115 kcal|4230 kcal|3|Energy = 470 g times 9 kcal/g = 4230 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 68 A-T pairs and 18 G-C pairs. The total number of hydrogen bonds is|191|380|190|95|2|H-bonds = 2 times 68 + 3 times 18 = 190.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 316 amino acids is|315|157.5|316|630|0|Peptide bonds = amino acids - 1 = 316 - 1 = 315.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 306 g of stearic acid (C18H36O2) is|1.08 mol|0.54 mol|2.08 mol|2.15 mol|0|Moles = 306/284 = 1.08 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 67 amino acids is|67|33|132|66|3|Peptide bonds = amino acids - 1 = 67 - 1 = 66.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 143 g of protein is about|572 kcal|1144 kcal|573 kcal|286 kcal|0|Energy = 143 g times 4 kcal/g = 572 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 484 g of stearic acid (C18H36O2) is about|184.06 g|736.23 g|369.11 g|368.11 g|3|Mass of C = 484 times 216/284 = 368.11 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 38 g of lysine (C6H14N2O2) is|0.13 mol|0.26 mol|0.52 mol|1.26 mol|1|Moles = 38/146 = 0.26 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 9 A-T pairs and 80 G-C pairs. The total number of hydrogen bonds is|516|258|259|129|1|H-bonds = 2 times 9 + 3 times 80 = 258.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 24 A-T pairs and 31 G-C pairs. The total number of hydrogen bonds is|282|141|70.5|142|1|H-bonds = 2 times 24 + 3 times 31 = 141.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 478 g of aspartic acid (C4H7NO4) is about|115.01 g|231.02 g|460.03 g|230.02 g|3|Mass of O = 478 times 64/133 = 230.02 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 72 A-T pairs and 98 G-C pairs. The total number of hydrogen bonds is|438|876|219|439|0|H-bonds = 2 times 72 + 3 times 98 = 438.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 405 g of fat is about|7290 kcal|1822.5 kcal|3645 kcal|3646 kcal|2|Energy = 405 g times 9 kcal/g = 3645 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 159 g of protein is about|637 kcal|636 kcal|318 kcal|1272 kcal|1|Energy = 159 g times 4 kcal/g = 636 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 421 g of alanine (C3H7NO2) is|9.46 mol|5.73 mol|4.73 mol|2.37 mol|2|Moles = 421/89 = 4.73 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 66 A-T pairs and 10 G-C pairs. The total number of hydrogen bonds is|163|324|162|81|2|H-bonds = 2 times 66 + 3 times 10 = 162.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 145 g of carbohydrate is about|290 kcal|581 kcal|1160 kcal|580 kcal|3|Energy = 145 g times 4 kcal/g = 580 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 14 A-T pairs and 33 G-C pairs. The total number of hydrogen bonds is|127|254|128|63.5|0|H-bonds = 2 times 14 + 3 times 33 = 127.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 319 g of fat is about|5742 kcal|1435.5 kcal|2871 kcal|2872 kcal|2|Energy = 319 g times 9 kcal/g = 2871 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 6 A-T pairs and 52 G-C pairs. The total number of hydrogen bonds is|336|169|84|168|3|H-bonds = 2 times 6 + 3 times 52 = 168.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 78 A-T pairs and 26 G-C pairs. The total number of hydrogen bonds is|117|468|235|234|3|H-bonds = 2 times 78 + 3 times 26 = 234.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 130 g of urea (CH4N2O) is about|30.33 g|60.67 g|121.33 g|61.67 g|1|Mass of N = 130 times 28/60 = 60.67 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 264 amino acids is|131.5|263|526|264|1|Peptide bonds = amino acids - 1 = 264 - 1 = 263.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 17 A-T pairs and 41 G-C pairs. The total number of hydrogen bonds is|158|78.5|157|314|2|H-bonds = 2 times 17 + 3 times 41 = 157.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 319 g of protein is about|2552 kcal|1276 kcal|1277 kcal|638 kcal|1|Energy = 319 g times 4 kcal/g = 1276 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 178 g of protein is about|713 kcal|1424 kcal|356 kcal|712 kcal|3|Energy = 178 g times 4 kcal/g = 712 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 139 g of fructose (C6H12O6) is about|27.8 g|56.6 g|111.2 g|55.6 g|3|Mass of C = 139 times 72/180 = 55.6 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 50 G-C pairs. The total number of hydrogen bonds is|134|536|268|269|2|H-bonds = 2 times 59 + 3 times 50 = 268.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of glutamic acid (C5H9NO4) is|148 g/mol|294 g/mol|147 g/mol|73.5 g/mol|2|Adding the atomic masses gives 147 g/mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 158 g of cysteine (C3H7NO2S) is|2.61 mol|1.31 mol|2.31 mol|0.65 mol|1|Moles = 158/121 = 1.31 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 152 g of lactose (C12H22O11) is about|79.22 g|156.44 g|39.11 g|78.22 g|3|Mass of O = 152 times 176/342 = 78.22 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 77 A-T pairs and 100 G-C pairs. The total number of hydrogen bonds is|227|908|454|455|2|H-bonds = 2 times 77 + 3 times 100 = 454.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 32 A-T pairs and 59 G-C pairs. The total number of hydrogen bonds is|242|241|482|120.5|1|H-bonds = 2 times 32 + 3 times 59 = 241.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 196 g of protein is about|784 kcal|392 kcal|785 kcal|1568 kcal|0|Energy = 196 g times 4 kcal/g = 784 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 89 A-T pairs and 95 G-C pairs. The total number of hydrogen bonds is|463|464|231.5|926|0|H-bonds = 2 times 89 + 3 times 95 = 463.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 469 g of glucose (C6H12O6) is about|500.27 g|125.07 g|250.13 g|251.13 g|2|Mass of O = 469 times 96/180 = 250.13 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 161 g of palmitic acid (C16H32O2) is about|21.12 g|10.06 g|20.12 g|40.25 g|2|Mass of H = 161 times 32/256 = 20.12 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 413 amino acids is|206|824|412|413|2|Peptide bonds = amino acids - 1 = 413 - 1 = 412.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 300 g of lysine (C6H14N2O2) is about|28.77 g|14.38 g|29.77 g|57.53 g|0|Mass of H = 300 times 14/146 = 28.77 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 406 g of glycine (C2H5NO2) is|2.71 mol|10.83 mol|5.41 mol|6.41 mol|2|Moles = 406/75 = 5.41 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 148 g of fat is about|666 kcal|1333 kcal|2664 kcal|1332 kcal|3|Energy = 148 g times 9 kcal/g = 1332 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 19 A-T pairs and 16 G-C pairs. The total number of hydrogen bonds is|43|86|87|172|1|H-bonds = 2 times 19 + 3 times 16 = 86.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 169 g of carbohydrate is about|677 kcal|676 kcal|1352 kcal|338 kcal|1|Energy = 169 g times 4 kcal/g = 676 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in alanine (C3H7NO2) is about|36.96 percent|71.91 percent|35.96 percent|17.98 percent|2|Mass of O = 16 times 2 = 32; total = 89; percentage = 35.96 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 483 g of carbohydrate is about|1932 kcal|966 kcal|3864 kcal|1933 kcal|0|Energy = 483 g times 4 kcal/g = 1932 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 313 g of urea (CH4N2O) is|5.22 mol|2.61 mol|10.43 mol|6.22 mol|0|Moles = 313/60 = 5.22 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 82 g of linoleic acid (C18H32O2) is|1.29 mol|0.15 mol|0.29 mol|0.59 mol|2|Moles = 82/280 = 0.29 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 43 A-T pairs and 32 G-C pairs. The total number of hydrogen bonds is|182|364|91|183|0|H-bonds = 2 times 43 + 3 times 32 = 182.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 281 g of aspartic acid (C4H7NO4) is|4.23 mol|2.11 mol|3.11 mol|1.06 mol|1|Moles = 281/133 = 2.11 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 68 A-T pairs and 1 G-C pairs. The total number of hydrogen bonds is|69.5|140|139|278|2|H-bonds = 2 times 68 + 3 times 1 = 139.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 88 A-T pairs and 60 G-C pairs. The total number of hydrogen bonds is|356|178|357|712|0|H-bonds = 2 times 88 + 3 times 60 = 356.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 437 g of sucrose (C12H22O11) is about|56.22 g|28.11 g|14.06 g|29.11 g|1|Mass of H = 437 times 22/342 = 28.11 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 369 g of glycine (C2H5NO2) is|4.92 mol|9.84 mol|2.46 mol|5.92 mol|0|Moles = 369/75 = 4.92 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in cysteine (C3H7NO2S) is about|27.45 percent|13.22 percent|52.89 percent|26.45 percent|3|Mass of O = 16 times 2 = 32; total = 121; percentage = 26.45 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 478 g of carbohydrate is about|3824 kcal|1912 kcal|1913 kcal|956 kcal|1|Energy = 478 g times 4 kcal/g = 1912 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 443 amino acids is|884|442|443|221|1|Peptide bonds = amino acids - 1 = 443 - 1 = 442.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 124 g of protein is about|248 kcal|497 kcal|496 kcal|992 kcal|2|Energy = 124 g times 4 kcal/g = 496 kcal.
+Class 12 Chemistry|Biochemistry|Molar Mass|The molar mass of linoleic acid (C18H32O2) is|281 g/mol|560 g/mol|140 g/mol|280 g/mol|3|Adding the atomic masses gives 280 g/mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 468 g of fructose (C6H12O6) is about|188.2 g|187.2 g|374.4 g|93.6 g|1|Mass of C = 468 times 72/180 = 187.2 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in serine (C3H7NO3) is about|22.86 percent|91.43 percent|45.71 percent|46.71 percent|2|Mass of O = 16 times 3 = 48; total = 105; percentage = 45.71 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 25 amino acids is|24|25|48|12|0|Peptide bonds = amino acids - 1 = 25 - 1 = 24.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 320 g of maltose (C12H22O11) is|0.47 mol|0.94 mol|1.87 mol|1.94 mol|1|Moles = 320/342 = 0.94 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 31 G-C pairs. The total number of hydrogen bonds is|105.5|212|422|211|3|H-bonds = 2 times 59 + 3 times 31 = 211.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 46 A-T pairs and 100 G-C pairs. The total number of hydrogen bonds is|393|784|392|196|2|H-bonds = 2 times 46 + 3 times 100 = 392.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 60 A-T pairs and 14 G-C pairs. The total number of hydrogen bonds is|162|81|163|324|0|H-bonds = 2 times 60 + 3 times 14 = 162.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 104 g of glutamic acid (C5H9NO4) is about|9.9 g|10.9 g|19.81 g|4.95 g|0|Mass of N = 104 times 14/147 = 9.9 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 135 g of protein is about|270 kcal|1080 kcal|541 kcal|540 kcal|3|Energy = 135 g times 4 kcal/g = 540 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 469 g of fat is about|8442 kcal|4221 kcal|2110.5 kcal|4222 kcal|1|Energy = 469 g times 9 kcal/g = 4221 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 404 g of glycine (C2H5NO2) is|5.39 mol|10.77 mol|6.39 mol|2.69 mol|0|Moles = 404/75 = 5.39 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 173 g of carbohydrate is about|1384 kcal|346 kcal|692 kcal|693 kcal|2|Energy = 173 g times 4 kcal/g = 692 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in aspartic acid (C4H7NO4) is about|10.53 percent|2.63 percent|6.26 percent|5.26 percent|3|Mass of H = 1 times 7 = 7; total = 133; percentage = 5.26 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 54 A-T pairs and 37 G-C pairs. The total number of hydrogen bonds is|219|109.5|438|220|0|H-bonds = 2 times 54 + 3 times 37 = 219.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 55 A-T pairs and 58 G-C pairs. The total number of hydrogen bonds is|142|284|285|568|1|H-bonds = 2 times 55 + 3 times 58 = 284.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 348 g of fat is about|3132 kcal|1566 kcal|3133 kcal|6264 kcal|0|Energy = 348 g times 9 kcal/g = 3132 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 462 amino acids is|461|922|462|230.5|0|Peptide bonds = amino acids - 1 = 462 - 1 = 461.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 180 amino acids is|358|179|180|89.5|1|Peptide bonds = amino acids - 1 = 180 - 1 = 179.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 338 g of protein is about|2704 kcal|1353 kcal|676 kcal|1352 kcal|3|Energy = 338 g times 4 kcal/g = 1352 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 290 g of oleic acid (C18H34O2) is about|65.82 g|33.91 g|16.45 g|32.91 g|3|Mass of O = 290 times 32/282 = 32.91 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 16 amino acids is|7.5|16|30|15|3|Peptide bonds = amino acids - 1 = 16 - 1 = 15.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 144 g of glutamic acid (C5H9NO4) is about|62.69 g|125.39 g|63.69 g|31.35 g|0|Mass of O = 144 times 64/147 = 62.69 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 427 amino acids is|852|213|426|427|2|Peptide bonds = amino acids - 1 = 427 - 1 = 426.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 380 g of maltose (C12H22O11) is about|161 g|80 g|320 g|160 g|3|Mass of C = 380 times 144/342 = 160 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 64 A-T pairs and 40 G-C pairs. The total number of hydrogen bonds is|124|249|496|248|3|H-bonds = 2 times 64 + 3 times 40 = 248.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 16 g of fat is about|72 kcal|288 kcal|144 kcal|145 kcal|2|Energy = 16 g times 9 kcal/g = 144 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in fructose (C6H12O6) is about|6.67 percent|13.33 percent|7.67 percent|3.33 percent|0|Mass of H = 1 times 12 = 12; total = 180; percentage = 6.67 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 335 g of palmitic acid (C16H32O2) is about|83.75 g|42.88 g|41.88 g|20.94 g|2|Mass of O = 335 times 32/256 = 41.88 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 61 A-T pairs and 1 G-C pairs. The total number of hydrogen bonds is|62.5|250|125|126|2|H-bonds = 2 times 61 + 3 times 1 = 125.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 82 amino acids is|162|82|40.5|81|3|Peptide bonds = amino acids - 1 = 82 - 1 = 81.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 117 g of urea (CH4N2O) is|3.9 mol|1.95 mol|0.97 mol|2.95 mol|1|Moles = 117/60 = 1.95 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 24 g of glutamic acid (C5H9NO4) is|0.16 mol|1.16 mol|0.33 mol|0.08 mol|0|Moles = 24/147 = 0.16 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 287 g of glucose (C6H12O6) is|2.59 mol|3.19 mol|1.59 mol|0.8 mol|2|Moles = 287/180 = 1.59 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 11 g of oleic acid (C18H34O2) is|0.04 mol|0.08 mol|0.02 mol|1.04 mol|0|Moles = 11/282 = 0.04 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 397 g of alanine (C3H7NO2) is|8.92 mol|4.46 mol|5.46 mol|2.23 mol|1|Moles = 397/89 = 4.46 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 449 amino acids is|449|448|896|224|1|Peptide bonds = amino acids - 1 = 449 - 1 = 448.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 270 g of stearic acid (C18H36O2) is about|206.35 g|205.35 g|410.7 g|102.68 g|1|Mass of C = 270 times 216/284 = 205.35 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 295 g of ascorbic acid (C6H8O6) is|1.68 mol|3.35 mol|2.68 mol|0.84 mol|0|Moles = 295/176 = 1.68 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 299 g of cysteine (C3H7NO2S) is|4.94 mol|2.47 mol|1.24 mol|3.47 mol|1|Moles = 299/121 = 2.47 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 76 g of glucose (C6H12O6) is about|10.13 g|6.07 g|5.07 g|2.53 g|2|Mass of H = 76 times 12/180 = 5.07 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 70 A-T pairs and 8 G-C pairs. The total number of hydrogen bonds is|82|164|328|165|1|H-bonds = 2 times 70 + 3 times 8 = 164.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 202 g of maltose (C12H22O11) is|1.18 mol|1.59 mol|0.59 mol|0.3 mol|2|Moles = 202/342 = 0.59 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 436 g of palmitic acid (C16H32O2) is about|109 g|54.5 g|27.25 g|55.5 g|1|Mass of O = 436 times 32/256 = 54.5 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 381 g of retinol (C20H30O) is about|79.93 g|39.97 g|19.98 g|40.97 g|1|Mass of H = 381 times 30/286 = 39.97 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in glutamic acid (C5H9NO4) is about|3.06 percent|7.12 percent|6.12 percent|12.24 percent|2|Mass of H = 1 times 9 = 9; total = 147; percentage = 6.12 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 481 g of glucose (C6H12O6) is|3.67 mol|2.67 mol|5.34 mol|1.34 mol|1|Moles = 481/180 = 2.67 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in serine (C3H7NO3) is about|7.67 percent|6.67 percent|13.33 percent|3.33 percent|1|Mass of H = 1 times 7 = 7; total = 105; percentage = 6.67 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 33 A-T pairs and 80 G-C pairs. The total number of hydrogen bonds is|612|153|306|307|2|H-bonds = 2 times 33 + 3 times 80 = 306.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 226 g of carbohydrate is about|904 kcal|1808 kcal|905 kcal|452 kcal|0|Energy = 226 g times 4 kcal/g = 904 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 77 amino acids is|76|38|152|77|0|Peptide bonds = amino acids - 1 = 77 - 1 = 76.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 152 g of retinol (C20H30O) is about|4.25 g|8.5 g|17.01 g|9.5 g|1|Mass of O = 152 times 16/286 = 8.5 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 242 g of fat is about|1089 kcal|2178 kcal|2179 kcal|4356 kcal|1|Energy = 242 g times 9 kcal/g = 2178 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 400 g of glutamic acid (C5H9NO4) is about|164.27 g|163.27 g|326.53 g|81.63 g|1|Mass of C = 400 times 60/147 = 163.27 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 87 amino acids is|86|87|172|43|0|Peptide bonds = amino acids - 1 = 87 - 1 = 86.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 284 g of cholesterol (C27H46O) is about|11.77 g|12.77 g|23.54 g|5.89 g|0|Mass of O = 284 times 16/386 = 11.77 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 494 g of protein is about|3952 kcal|1977 kcal|988 kcal|1976 kcal|3|Energy = 494 g times 4 kcal/g = 1976 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 231 amino acids is|460|230|115|231|1|Peptide bonds = amino acids - 1 = 231 - 1 = 230.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 155 g of carbohydrate is about|621 kcal|1240 kcal|620 kcal|310 kcal|2|Energy = 155 g times 4 kcal/g = 620 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 273 g of fat is about|1228.5 kcal|2457 kcal|2458 kcal|4914 kcal|1|Energy = 273 g times 9 kcal/g = 2457 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 272 g of lysine (C6H14N2O2) is about|268.27 g|67.07 g|135.14 g|134.14 g|3|Mass of C = 272 times 72/146 = 134.14 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 465 amino acids is|464|232|465|928|0|Peptide bonds = amino acids - 1 = 465 - 1 = 464.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 275 amino acids is|548|275|137|274|3|Peptide bonds = amino acids - 1 = 275 - 1 = 274.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 74 A-T pairs and 66 G-C pairs. The total number of hydrogen bonds is|173|692|346|347|2|H-bonds = 2 times 74 + 3 times 66 = 346.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 238 g of carbohydrate is about|952 kcal|1904 kcal|953 kcal|476 kcal|0|Energy = 238 g times 4 kcal/g = 952 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 463 g of protein is about|3704 kcal|1853 kcal|926 kcal|1852 kcal|3|Energy = 463 g times 4 kcal/g = 1852 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 33 amino acids is|16|64|32|33|2|Peptide bonds = amino acids - 1 = 33 - 1 = 32.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 489 g of maltose (C12H22O11) is|2.86 mol|1.43 mol|0.71 mol|2.43 mol|1|Moles = 489/342 = 1.43 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 16 g of carbohydrate is about|32 kcal|128 kcal|65 kcal|64 kcal|3|Energy = 16 g times 4 kcal/g = 64 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in maltose (C12H22O11) is about|43.11 percent|84.21 percent|42.11 percent|21.05 percent|2|Mass of C = 12 times 12 = 144; total = 342; percentage = 42.11 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 130 g of lactose (C12H22O11) is|0.76 mol|0.38 mol|0.19 mol|1.38 mol|1|Moles = 130/342 = 0.38 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 203 g of ascorbic acid (C6H8O6) is about|18.45 g|9.23 g|4.61 g|10.23 g|1|Mass of H = 203 times 8/176 = 9.23 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 459 g of linoleic acid (C18H32O2) is|2.64 mol|0.82 mol|1.64 mol|3.28 mol|2|Moles = 459/280 = 1.64 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in ATP (C10H16N5O13P3) is about|1.58 percent|3.16 percent|4.16 percent|6.31 percent|1|Mass of H = 1 times 16 = 16; total = 507; percentage = 3.16 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 363 g of protein is about|1452 kcal|1453 kcal|2904 kcal|726 kcal|0|Energy = 363 g times 4 kcal/g = 1452 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 204 amino acids is|203|101.5|406|204|0|Peptide bonds = amino acids - 1 = 204 - 1 = 203.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 160 g of cysteine (C3H7NO2S) is|2.64 mol|0.66 mol|2.32 mol|1.32 mol|3|Moles = 160/121 = 1.32 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 314 g of cholesterol (C27H46O) is|1.81 mol|1.63 mol|0.81 mol|0.41 mol|2|Moles = 314/386 = 0.81 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 89 amino acids is|44|88|89|176|1|Peptide bonds = amino acids - 1 = 89 - 1 = 88.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 372 g of carbohydrate is about|2976 kcal|744 kcal|1489 kcal|1488 kcal|3|Energy = 372 g times 4 kcal/g = 1488 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 211 g of ascorbic acid (C6H8O6) is about|115.09 g|57.55 g|116.09 g|230.18 g|0|Mass of O = 211 times 96/176 = 115.09 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 440 g of cysteine (C3H7NO2S) is about|26.45 g|12.73 g|50.91 g|25.45 g|3|Mass of H = 440 times 7/121 = 25.45 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 234 g of aspartic acid (C4H7NO4) is about|84.45 g|85.45 g|42.23 g|168.9 g|0|Mass of C = 234 times 48/133 = 84.45 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 298 g of cholesterol (C27H46O) is|0.39 mol|1.54 mol|1.77 mol|0.77 mol|3|Moles = 298/386 = 0.77 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in cholesterol (C27H46O) is about|8.29 percent|2.07 percent|4.15 percent|5.15 percent|2|Mass of O = 16 times 1 = 16; total = 386; percentage = 4.15 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 10 A-T pairs and 17 G-C pairs. The total number of hydrogen bonds is|35.5|71|72|142|1|H-bonds = 2 times 10 + 3 times 17 = 71.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 96 A-T pairs and 89 G-C pairs. The total number of hydrogen bonds is|918|459|229.5|460|1|H-bonds = 2 times 96 + 3 times 89 = 459.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 84 g of lysine (C6H14N2O2) is|1.15 mol|0.29 mol|0.58 mol|1.58 mol|2|Moles = 84/146 = 0.58 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 465 g of stearic acid (C18H36O2) is about|707.32 g|354.66 g|176.83 g|353.66 g|3|Mass of C = 465 times 216/284 = 353.66 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 334 g of glucose (C6H12O6) is about|134.6 g|133.6 g|66.8 g|267.2 g|1|Mass of C = 334 times 72/180 = 133.6 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 375 g of protein is about|1500 kcal|750 kcal|3000 kcal|1501 kcal|0|Energy = 375 g times 4 kcal/g = 1500 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 360 g of carbohydrate is about|2880 kcal|720 kcal|1441 kcal|1440 kcal|3|Energy = 360 g times 4 kcal/g = 1440 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 455 g of urea (CH4N2O) is about|92 g|91 g|182 g|45.5 g|1|Mass of C = 455 times 12/60 = 91 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 472 g of stearic acid (C18H36O2) is|3.32 mol|0.83 mol|1.66 mol|2.66 mol|2|Moles = 472/284 = 1.66 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 70 A-T pairs and 56 G-C pairs. The total number of hydrogen bonds is|309|308|154|616|1|H-bonds = 2 times 70 + 3 times 56 = 308.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 72 g of retinol (C20H30O) is about|60.42 g|61.42 g|120.84 g|30.21 g|0|Mass of C = 72 times 240/286 = 60.42 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 468 amino acids is|467|934|468|233.5|0|Peptide bonds = amino acids - 1 = 468 - 1 = 467.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 89 A-T pairs and 11 G-C pairs. The total number of hydrogen bonds is|212|422|105.5|211|3|H-bonds = 2 times 89 + 3 times 11 = 211.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 124 g of carbohydrate is about|248 kcal|992 kcal|496 kcal|497 kcal|2|Energy = 124 g times 4 kcal/g = 496 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 116 g of palmitic acid (C16H32O2) is about|174 g|87 g|43.5 g|88 g|1|Mass of C = 116 times 192/256 = 87 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in fructose (C6H12O6) is about|41 percent|80 percent|20 percent|40 percent|3|Mass of C = 12 times 6 = 72; total = 180; percentage = 40 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 127 g of palmitic acid (C16H32O2) is about|47.62 g|96.25 g|190.5 g|95.25 g|3|Mass of C = 127 times 192/256 = 95.25 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 206 g of cysteine (C3H7NO2S) is about|11.92 g|5.96 g|23.83 g|12.92 g|0|Mass of H = 206 times 7/121 = 11.92 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 483 g of glucose (C6H12O6) is|5.37 mol|1.34 mol|3.68 mol|2.68 mol|3|Moles = 483/180 = 2.68 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 356 g of lactose (C12H22O11) is about|366.41 g|184.2 g|183.2 g|91.6 g|2|Mass of O = 356 times 176/342 = 183.2 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 97 amino acids is|192|96|97|48|1|Peptide bonds = amino acids - 1 = 97 - 1 = 96.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 317 g of carbohydrate is about|2536 kcal|1269 kcal|1268 kcal|634 kcal|2|Energy = 317 g times 4 kcal/g = 1268 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 102 g of aspartic acid (C4H7NO4) is about|37.81 g|36.81 g|73.62 g|18.41 g|1|Mass of C = 102 times 48/133 = 36.81 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 60 A-T pairs and 30 G-C pairs. The total number of hydrogen bonds is|420|105|210|211|2|H-bonds = 2 times 60 + 3 times 30 = 210.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 475 g of carbohydrate is about|1901 kcal|3800 kcal|950 kcal|1900 kcal|3|Energy = 475 g times 4 kcal/g = 1900 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in lysine (C6H14N2O2) is about|49.32 percent|50.32 percent|24.66 percent|98.63 percent|0|Mass of C = 12 times 6 = 72; total = 146; percentage = 49.32 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 208 g of carbohydrate is about|833 kcal|832 kcal|1664 kcal|416 kcal|1|Energy = 208 g times 4 kcal/g = 832 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 81 A-T pairs and 81 G-C pairs. The total number of hydrogen bonds is|406|810|405|202.5|2|H-bonds = 2 times 81 + 3 times 81 = 405.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 72 A-T pairs and 85 G-C pairs. The total number of hydrogen bonds is|199.5|798|399|400|2|H-bonds = 2 times 72 + 3 times 85 = 399.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 164 g of cysteine (C3H7NO2S) is|2.36 mol|1.36 mol|2.71 mol|0.68 mol|1|Moles = 164/121 = 1.36 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 340 g of palmitic acid (C16H32O2) is about|42.5 g|85 g|21.25 g|43.5 g|0|Mass of H = 340 times 32/256 = 42.5 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 250 g of aspartic acid (C4H7NO4) is|3.76 mol|1.88 mol|0.94 mol|2.88 mol|1|Moles = 250/133 = 1.88 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 100 A-T pairs and 34 G-C pairs. The total number of hydrogen bonds is|302|303|151|604|0|H-bonds = 2 times 100 + 3 times 34 = 302.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 495 g of maltose (C12H22O11) is|2.89 mol|1.45 mol|2.45 mol|0.72 mol|1|Moles = 495/342 = 1.45 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 395 g of fat is about|3555 kcal|3556 kcal|7110 kcal|1777.5 kcal|0|Energy = 395 g times 9 kcal/g = 3555 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 273 g of aspartic acid (C4H7NO4) is|4.11 mol|2.05 mol|3.05 mol|1.03 mol|1|Moles = 273/133 = 2.05 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 20 A-T pairs and 12 G-C pairs. The total number of hydrogen bonds is|76|38|77|152|0|H-bonds = 2 times 20 + 3 times 12 = 76.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 75 g of glutamic acid (C5H9NO4) is about|4.59 g|5.59 g|9.18 g|2.3 g|0|Mass of H = 75 times 9/147 = 4.59 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 99 A-T pairs and 86 G-C pairs. The total number of hydrogen bonds is|457|912|228|456|3|H-bonds = 2 times 99 + 3 times 86 = 456.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 484 g of carbohydrate is about|1937 kcal|1936 kcal|3872 kcal|968 kcal|1|Energy = 484 g times 4 kcal/g = 1936 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 410 g of carbohydrate is about|1640 kcal|820 kcal|3280 kcal|1641 kcal|0|Energy = 410 g times 4 kcal/g = 1640 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 367 amino acids is|183|732|366|367|2|Peptide bonds = amino acids - 1 = 367 - 1 = 366.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 64 g of stearic acid (C18H36O2) is about|48.68 g|24.34 g|97.35 g|49.68 g|0|Mass of C = 64 times 216/284 = 48.68 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 181 g of carbohydrate is about|362 kcal|725 kcal|724 kcal|1448 kcal|2|Energy = 181 g times 4 kcal/g = 724 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 361 g of lactose (C12H22O11) is|1.06 mol|2.11 mol|2.06 mol|0.53 mol|0|Moles = 361/342 = 1.06 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 27 A-T pairs and 10 G-C pairs. The total number of hydrogen bonds is|42|168|85|84|3|H-bonds = 2 times 27 + 3 times 10 = 84.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 263 amino acids is|262|524|263|131|0|Peptide bonds = amino acids - 1 = 263 - 1 = 262.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 243 g of alanine (C3H7NO2) is|5.46 mol|1.37 mol|3.73 mol|2.73 mol|3|Moles = 243/89 = 2.73 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 79 A-T pairs and 42 G-C pairs. The total number of hydrogen bonds is|142|568|284|285|2|H-bonds = 2 times 79 + 3 times 42 = 284.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 292 amino acids is|291|145.5|292|582|0|Peptide bonds = amino acids - 1 = 292 - 1 = 291.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 461 g of lysine (C6H14N2O2) is about|227.34 g|454.68 g|228.34 g|113.67 g|0|Mass of C = 461 times 72/146 = 227.34 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 304 amino acids is|303|151.5|304|606|0|Peptide bonds = amino acids - 1 = 304 - 1 = 303.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in lysine (C6H14N2O2) is about|22.92 percent|43.84 percent|21.92 percent|10.96 percent|2|Mass of O = 16 times 2 = 32; total = 146; percentage = 21.92 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 469 g of carbohydrate is about|1876 kcal|938 kcal|1877 kcal|3752 kcal|0|Energy = 469 g times 4 kcal/g = 1876 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 433 g of sucrose (C12H22O11) is about|91.16 g|182.32 g|364.63 g|183.32 g|1|Mass of C = 433 times 144/342 = 182.32 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 209 g of carbohydrate is about|1672 kcal|837 kcal|836 kcal|418 kcal|2|Energy = 209 g times 4 kcal/g = 836 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 344 g of alanine (C3H7NO2) is about|55.11 g|27.06 g|108.22 g|54.11 g|3|Mass of N = 344 times 14/89 = 54.11 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 184 g of glucose (C6H12O6) is about|36.8 g|73.6 g|74.6 g|147.2 g|1|Mass of C = 184 times 72/180 = 73.6 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 233 g of lysine (C6H14N2O2) is|0.8 mol|2.6 mol|3.19 mol|1.6 mol|3|Moles = 233/146 = 1.6 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 323 g of maltose (C12H22O11) is|0.47 mol|1.89 mol|0.94 mol|1.94 mol|2|Moles = 323/342 = 0.94 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 439 amino acids is|438|439|219|876|0|Peptide bonds = amino acids - 1 = 439 - 1 = 438.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 377 amino acids is|376|377|188|752|0|Peptide bonds = amino acids - 1 = 377 - 1 = 376.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 346 amino acids is|172.5|346|690|345|3|Peptide bonds = amino acids - 1 = 346 - 1 = 345.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in cysteine (C3H7NO2S) is about|29.75 percent|14.88 percent|59.5 percent|30.75 percent|0|Mass of C = 12 times 3 = 36; total = 121; percentage = 29.75 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 216 amino acids is|107.5|215|216|430|1|Peptide bonds = amino acids - 1 = 216 - 1 = 215.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 477 amino acids is|238|952|476|477|2|Peptide bonds = amino acids - 1 = 477 - 1 = 476.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 15 g of ATP (C10H16N5O13P3) is|0.01 mol|0.03 mol|1.03 mol|0.06 mol|1|Moles = 15/507 = 0.03 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 439 g of cysteine (C3H7NO2S) is|3.63 mol|1.81 mol|7.26 mol|4.63 mol|0|Moles = 439/121 = 3.63 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 493 g of protein is about|986 kcal|3944 kcal|1973 kcal|1972 kcal|3|Energy = 493 g times 4 kcal/g = 1972 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 37 A-T pairs and 42 G-C pairs. The total number of hydrogen bonds is|400|201|200|100|2|H-bonds = 2 times 37 + 3 times 42 = 200.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 233 amino acids is|232|116|464|233|0|Peptide bonds = amino acids - 1 = 233 - 1 = 232.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 198 g of protein is about|1584 kcal|396 kcal|793 kcal|792 kcal|3|Energy = 198 g times 4 kcal/g = 792 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 214 g of ascorbic acid (C6H8O6) is|2.43 mol|1.22 mol|0.61 mol|2.22 mol|1|Moles = 214/176 = 1.22 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 62 A-T pairs and 64 G-C pairs. The total number of hydrogen bonds is|317|316|632|158|1|H-bonds = 2 times 62 + 3 times 64 = 316.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 51 A-T pairs and 6 G-C pairs. The total number of hydrogen bonds is|240|121|60|120|3|H-bonds = 2 times 51 + 3 times 6 = 120.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 30 g of ATP (C10H16N5O13P3) is about|6.15 g|12.31 g|13.31 g|24.62 g|1|Mass of O = 30 times 208/507 = 12.31 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 159 g of serine (C3H7NO3) is about|55.51 g|54.51 g|27.26 g|109.03 g|1|Mass of C = 159 times 36/105 = 54.51 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 81 A-T pairs and 74 G-C pairs. The total number of hydrogen bonds is|384|385|192|768|0|H-bonds = 2 times 81 + 3 times 74 = 384.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of P in 258 g of ATP (C10H16N5O13P3) is about|47.33 g|94.65 g|23.66 g|48.33 g|0|Mass of P = 258 times 93/507 = 47.33 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 290 amino acids is|144.5|578|290|289|3|Peptide bonds = amino acids - 1 = 290 - 1 = 289.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 333 g of serine (C3H7NO3) is about|45.4 g|88.8 g|22.2 g|44.4 g|3|Mass of N = 333 times 14/105 = 44.4 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 166 g of lysine (C6H14N2O2) is|2.27 mol|1.14 mol|2.14 mol|0.57 mol|1|Moles = 166/146 = 1.14 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 415 g of palmitic acid (C16H32O2) is about|155.62 g|311.25 g|312.25 g|622.5 g|1|Mass of C = 415 times 192/256 = 311.25 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 128 amino acids is|128|63.5|127|254|2|Peptide bonds = amino acids - 1 = 128 - 1 = 127.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in lactose (C12H22O11) is about|25.73 percent|52.46 percent|102.92 percent|51.46 percent|3|Mass of O = 16 times 11 = 176; total = 342; percentage = 51.46 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 281 g of glucose (C6H12O6) is about|224.8 g|112.4 g|56.2 g|113.4 g|1|Mass of C = 281 times 72/180 = 112.4 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in glycine (C2H5NO2) is about|32 percent|16 percent|64 percent|33 percent|0|Mass of C = 12 times 2 = 24; total = 75; percentage = 32 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 34 g of glycine (C2H5NO2) is|0.91 mol|0.45 mol|0.23 mol|1.45 mol|1|Moles = 34/75 = 0.45 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 389 g of ascorbic acid (C6H8O6) is about|212.18 g|106.09 g|424.36 g|213.18 g|0|Mass of O = 389 times 96/176 = 212.18 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 100 g of glutamic acid (C5H9NO4) is|0.34 mol|0.68 mol|1.36 mol|1.68 mol|1|Moles = 100/147 = 0.68 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 81 g of cholesterol (C27H46O) is|1.21 mol|0.1 mol|0.21 mol|0.42 mol|2|Moles = 81/386 = 0.21 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 400 g of fat is about|1800 kcal|3600 kcal|7200 kcal|3601 kcal|1|Energy = 400 g times 9 kcal/g = 3600 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 256 g of aspartic acid (C4H7NO4) is|1.92 mol|0.96 mol|2.92 mol|3.85 mol|0|Moles = 256/133 = 1.92 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 160 g of cholesterol (C27H46O) is|0.21 mol|1.41 mol|0.83 mol|0.41 mol|3|Moles = 160/386 = 0.41 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 153 g of cholesterol (C27H46O) is about|12.68 g|3.17 g|6.34 g|7.34 g|2|Mass of O = 153 times 16/386 = 6.34 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 96 g of protein is about|768 kcal|384 kcal|192 kcal|385 kcal|1|Energy = 96 g times 4 kcal/g = 384 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 44 A-T pairs and 39 G-C pairs. The total number of hydrogen bonds is|206|410|205|102.5|2|H-bonds = 2 times 44 + 3 times 39 = 205.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 376 g of fat is about|3384 kcal|1692 kcal|6768 kcal|3385 kcal|0|Energy = 376 g times 9 kcal/g = 3384 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 56 amino acids is|110|56|27.5|55|3|Peptide bonds = amino acids - 1 = 56 - 1 = 55.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 119 g of lactose (C12H22O11) is|0.7 mol|0.35 mol|0.17 mol|1.35 mol|1|Moles = 119/342 = 0.35 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 113 g of fructose (C6H12O6) is|1.26 mol|1.63 mol|0.31 mol|0.63 mol|3|Moles = 113/180 = 0.63 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 313 g of alanine (C3H7NO2) is about|98.47 g|50.24 g|24.62 g|49.24 g|3|Mass of N = 313 times 14/89 = 49.24 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 227 amino acids is|452|226|113|227|1|Peptide bonds = amino acids - 1 = 227 - 1 = 226.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 6 G-C pairs. The total number of hydrogen bonds is|272|68|137|136|3|H-bonds = 2 times 59 + 3 times 6 = 136.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 301 g of serine (C3H7NO3) is about|103.2 g|206.4 g|51.6 g|104.2 g|0|Mass of C = 301 times 36/105 = 103.2 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 246 amino acids is|245|122.5|246|490|0|Peptide bonds = amino acids - 1 = 246 - 1 = 245.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 16 A-T pairs and 67 G-C pairs. The total number of hydrogen bonds is|466|233|116.5|234|1|H-bonds = 2 times 16 + 3 times 67 = 233.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 68 A-T pairs and 100 G-C pairs. The total number of hydrogen bonds is|218|436|437|872|1|H-bonds = 2 times 68 + 3 times 100 = 436.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 16 A-T pairs and 55 G-C pairs. The total number of hydrogen bonds is|394|98.5|198|197|3|H-bonds = 2 times 16 + 3 times 55 = 197.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 204 g of protein is about|1632 kcal|816 kcal|817 kcal|408 kcal|1|Energy = 204 g times 4 kcal/g = 816 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 23 g of ascorbic acid (C6H8O6) is about|12.55 g|6.27 g|25.09 g|13.55 g|0|Mass of O = 23 times 96/176 = 12.55 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 301 amino acids is|150|600|301|300|3|Peptide bonds = amino acids - 1 = 301 - 1 = 300.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 335 g of retinol (C20H30O) is|2.17 mol|0.59 mol|1.17 mol|2.34 mol|2|Moles = 335/286 = 1.17 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 178 g of lysine (C6H14N2O2) is about|68.27 g|35.14 g|34.14 g|17.07 g|2|Mass of N = 178 times 28/146 = 34.14 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 83 A-T pairs and 91 G-C pairs. The total number of hydrogen bonds is|440|878|219.5|439|3|H-bonds = 2 times 83 + 3 times 91 = 439.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 30 A-T pairs and 9 G-C pairs. The total number of hydrogen bonds is|88|87|174|43.5|1|H-bonds = 2 times 30 + 3 times 9 = 87.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 87 A-T pairs and 33 G-C pairs. The total number of hydrogen bonds is|274|546|136.5|273|3|H-bonds = 2 times 87 + 3 times 33 = 273.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 81 G-C pairs. The total number of hydrogen bonds is|180.5|362|722|361|3|H-bonds = 2 times 59 + 3 times 81 = 361.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 61 g of glutamic acid (C5H9NO4) is|0.41 mol|1.41 mol|0.83 mol|0.21 mol|0|Moles = 61/147 = 0.41 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 84 A-T pairs and 40 G-C pairs. The total number of hydrogen bonds is|288|144|576|289|0|H-bonds = 2 times 84 + 3 times 40 = 288.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 197 g of stearic acid (C18H36O2) is|1.69 mol|1.39 mol|0.35 mol|0.69 mol|3|Moles = 197/284 = 0.69 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 294 amino acids is|146.5|294|586|293|3|Peptide bonds = amino acids - 1 = 294 - 1 = 293.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 82 g of fructose (C6H12O6) is about|65.6 g|32.8 g|16.4 g|33.8 g|1|Mass of C = 82 times 72/180 = 32.8 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 1 A-T pairs and 3 G-C pairs. The total number of hydrogen bonds is|5.5|12|22|11|3|H-bonds = 2 times 1 + 3 times 3 = 11.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 500 g of cysteine (C3H7NO2S) is|2.07 mol|4.13 mol|5.13 mol|8.26 mol|1|Moles = 500/121 = 4.13 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 278 g of protein is about|556 kcal|1112 kcal|1113 kcal|2224 kcal|1|Energy = 278 g times 4 kcal/g = 1112 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 275 g of carbohydrate is about|550 kcal|1101 kcal|1100 kcal|2200 kcal|2|Energy = 275 g times 4 kcal/g = 1100 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 14 g of lysine (C6H14N2O2) is|0.1 mol|1.1 mol|0.19 mol|0.05 mol|0|Moles = 14/146 = 0.1 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 37 g of palmitic acid (C16H32O2) is|0.07 mol|1.14 mol|0.29 mol|0.14 mol|3|Moles = 37/256 = 0.14 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 73 g of carbohydrate is about|292 kcal|584 kcal|146 kcal|293 kcal|0|Energy = 73 g times 4 kcal/g = 292 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 450 g of fat is about|8100 kcal|4051 kcal|4050 kcal|2025 kcal|2|Energy = 450 g times 9 kcal/g = 4050 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 433 amino acids is|864|432|216|433|1|Peptide bonds = amino acids - 1 = 433 - 1 = 432.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 41 g of carbohydrate is about|328 kcal|164 kcal|165 kcal|82 kcal|1|Energy = 41 g times 4 kcal/g = 164 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 227 g of fat is about|2043 kcal|2044 kcal|1021.5 kcal|4086 kcal|0|Energy = 227 g times 9 kcal/g = 2043 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 300 g of lysine (C6H14N2O2) is about|28.77 g|57.53 g|115.07 g|58.53 g|1|Mass of N = 300 times 28/146 = 57.53 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 51 A-T pairs and 33 G-C pairs. The total number of hydrogen bonds is|402|202|201|100.5|2|H-bonds = 2 times 51 + 3 times 33 = 201.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 419 g of palmitic acid (C16H32O2) is|2.64 mol|1.64 mol|0.82 mol|3.27 mol|1|Moles = 419/256 = 1.64 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 468 g of fat is about|2106 kcal|4212 kcal|8424 kcal|4213 kcal|1|Energy = 468 g times 9 kcal/g = 4212 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 52 A-T pairs and 19 G-C pairs. The total number of hydrogen bonds is|162|161|322|80.5|1|H-bonds = 2 times 52 + 3 times 19 = 161.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 15 A-T pairs and 6 G-C pairs. The total number of hydrogen bonds is|49|48|96|24|1|H-bonds = 2 times 15 + 3 times 6 = 48.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 297 g of lysine (C6H14N2O2) is|4.07 mol|1.02 mol|2.03 mol|3.03 mol|2|Moles = 297/146 = 2.03 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 15 g of urea (CH4N2O) is|0.25 mol|0.5 mol|1.25 mol|0.12 mol|0|Moles = 15/60 = 0.25 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 75 A-T pairs and 71 G-C pairs. The total number of hydrogen bonds is|726|181.5|363|364|2|H-bonds = 2 times 75 + 3 times 71 = 363.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 62 g of stearic acid (C18H36O2) is about|3.49 g|7.99 g|13.97 g|6.99 g|3|Mass of O = 62 times 32/284 = 6.99 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 98 A-T pairs and 7 G-C pairs. The total number of hydrogen bonds is|217|218|108.5|434|0|H-bonds = 2 times 98 + 3 times 7 = 217.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 91 A-T pairs and 42 G-C pairs. The total number of hydrogen bonds is|616|309|308|154|2|H-bonds = 2 times 91 + 3 times 42 = 308.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 495 g of protein is about|990 kcal|1980 kcal|3960 kcal|1981 kcal|1|Energy = 495 g times 4 kcal/g = 1980 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 198 g of lactose (C12H22O11) is about|83.37 g|84.37 g|166.74 g|41.68 g|0|Mass of C = 198 times 144/342 = 83.37 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 221 amino acids is|110|221|220|440|2|Peptide bonds = amino acids - 1 = 221 - 1 = 220.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of N in aspartic acid (C4H7NO4) is about|11.53 percent|10.53 percent|21.05 percent|5.26 percent|1|Mass of N = 14 times 1 = 14; total = 133; percentage = 10.53 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 417 g of fat is about|7506 kcal|1876.5 kcal|3754 kcal|3753 kcal|3|Energy = 417 g times 9 kcal/g = 3753 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of N in lysine (C6H14N2O2) is about|38.36 percent|9.59 percent|19.18 percent|20.18 percent|2|Mass of N = 14 times 2 = 28; total = 146; percentage = 19.18 percent.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 181 g of fat is about|1629 kcal|1630 kcal|814.5 kcal|3258 kcal|0|Energy = 181 g times 9 kcal/g = 1629 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 490 amino acids is|490|489|244.5|978|1|Peptide bonds = amino acids - 1 = 490 - 1 = 489.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 492 amino acids is|491|982|492|245.5|0|Peptide bonds = amino acids - 1 = 492 - 1 = 491.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 433 g of fructose (C6H12O6) is|1.2 mol|2.41 mol|3.41 mol|4.81 mol|1|Moles = 433/180 = 2.41 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 333 g of palmitic acid (C16H32O2) is|0.65 mol|2.6 mol|2.3 mol|1.3 mol|3|Moles = 333/256 = 1.3 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 3 A-T pairs and 11 G-C pairs. The total number of hydrogen bonds is|40|39|19.5|78|1|H-bonds = 2 times 3 + 3 times 11 = 39.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 422 amino acids is|842|421|422|210.5|1|Peptide bonds = amino acids - 1 = 422 - 1 = 421.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 212 g of cysteine (C3H7NO2S) is about|63.07 g|64.07 g|126.15 g|31.54 g|0|Mass of C = 212 times 36/121 = 63.07 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 367 g of fat is about|6606 kcal|1651.5 kcal|3303 kcal|3304 kcal|2|Energy = 367 g times 9 kcal/g = 3303 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 172 g of ATP (C10H16N5O13P3) is|0.17 mol|0.34 mol|1.34 mol|0.68 mol|1|Moles = 172/507 = 0.34 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 232 g of lactose (C12H22O11) is about|15.92 g|14.92 g|7.46 g|29.85 g|1|Mass of H = 232 times 22/342 = 14.92 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 85 A-T pairs and 1 G-C pairs. The total number of hydrogen bonds is|174|346|173|86.5|2|H-bonds = 2 times 85 + 3 times 1 = 173.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 131 g of carbohydrate is about|524 kcal|525 kcal|262 kcal|1048 kcal|0|Energy = 131 g times 4 kcal/g = 524 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 139 g of urea (CH4N2O) is|1.16 mol|4.63 mol|3.32 mol|2.32 mol|3|Moles = 139/60 = 2.32 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in linoleic acid (C18H32O2) is about|11.43 percent|22.86 percent|12.43 percent|5.71 percent|0|Mass of H = 1 times 32 = 32; total = 280; percentage = 11.43 percent.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 19 g of retinol (C20H30O) is about|0.53 g|2.13 g|1.06 g|2.06 g|2|Mass of O = 19 times 16/286 = 1.06 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 48 A-T pairs and 18 G-C pairs. The total number of hydrogen bonds is|300|150|75|151|1|H-bonds = 2 times 48 + 3 times 18 = 150.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 125 g of glutamic acid (C5H9NO4) is|1.7 mol|0.85 mol|0.43 mol|1.85 mol|1|Moles = 125/147 = 0.85 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 136 g of glutamic acid (C5H9NO4) is about|25.9 g|13.95 g|12.95 g|6.48 g|2|Mass of N = 136 times 14/147 = 12.95 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 348 g of protein is about|1393 kcal|1392 kcal|696 kcal|2784 kcal|1|Energy = 348 g times 4 kcal/g = 1392 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 95 amino acids is|94|188|47|95|0|Peptide bonds = amino acids - 1 = 95 - 1 = 94.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 280 g of cholesterol (C27H46O) is|0.73 mol|0.36 mol|1.45 mol|1.73 mol|0|Moles = 280/386 = 0.73 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of S in 129 g of cysteine (C3H7NO2S) is about|68.23 g|34.12 g|17.06 g|35.12 g|1|Mass of S = 129 times 32/121 = 34.12 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 175 amino acids is|175|348|174|87|2|Peptide bonds = amino acids - 1 = 175 - 1 = 174.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 382 g of oleic acid (C18H34O2) is about|47.06 g|23.03 g|46.06 g|92.11 g|2|Mass of H = 382 times 34/282 = 46.06 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 418 g of cholesterol (C27H46O) is|2.17 mol|1.08 mol|0.54 mol|2.08 mol|1|Moles = 418/386 = 1.08 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 343 g of protein is about|1373 kcal|686 kcal|1372 kcal|2744 kcal|2|Energy = 343 g times 4 kcal/g = 1372 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 373 amino acids is|744|372|186|373|1|Peptide bonds = amino acids - 1 = 373 - 1 = 372.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 27 amino acids is|52|27|13|26|3|Peptide bonds = amino acids - 1 = 27 - 1 = 26.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 26 A-T pairs and 4 G-C pairs. The total number of hydrogen bonds is|32|64|128|65|1|H-bonds = 2 times 26 + 3 times 4 = 64.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 255 g of ATP (C10H16N5O13P3) is about|52.31 g|105.62 g|104.62 g|209.23 g|2|Mass of O = 255 times 208/507 = 104.62 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 228 g of palmitic acid (C16H32O2) is|0.89 mol|1.89 mol|1.78 mol|0.45 mol|0|Moles = 228/256 = 0.89 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 74 G-C pairs. The total number of hydrogen bonds is|341|340|170|680|1|H-bonds = 2 times 59 + 3 times 74 = 340.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 268 amino acids is|267|133.5|534|268|0|Peptide bonds = amino acids - 1 = 268 - 1 = 267.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 31 amino acids is|15|31|60|30|3|Peptide bonds = amino acids - 1 = 31 - 1 = 30.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 19 A-T pairs and 35 G-C pairs. The total number of hydrogen bonds is|71.5|143|144|286|1|H-bonds = 2 times 19 + 3 times 35 = 143.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 9 A-T pairs and 77 G-C pairs. The total number of hydrogen bonds is|249|498|124.5|250|0|H-bonds = 2 times 9 + 3 times 77 = 249.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 100 g of cysteine (C3H7NO2S) is|1.83 mol|0.41 mol|0.83 mol|1.65 mol|2|Moles = 100/121 = 0.83 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 382 amino acids is|190.5|381|382|762|1|Peptide bonds = amino acids - 1 = 382 - 1 = 381.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 85 A-T pairs and 9 G-C pairs. The total number of hydrogen bonds is|394|197|198|98.5|1|H-bonds = 2 times 85 + 3 times 9 = 197.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 8 A-T pairs and 56 G-C pairs. The total number of hydrogen bonds is|92|368|185|184|3|H-bonds = 2 times 8 + 3 times 56 = 184.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 78 A-T pairs and 5 G-C pairs. The total number of hydrogen bonds is|85.5|171|342|172|1|H-bonds = 2 times 78 + 3 times 5 = 171.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 321 g of cysteine (C3H7NO2S) is|5.31 mol|2.65 mol|1.33 mol|3.65 mol|1|Moles = 321/121 = 2.65 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 25 A-T pairs and 68 G-C pairs. The total number of hydrogen bonds is|254|508|127|255|0|H-bonds = 2 times 25 + 3 times 68 = 254.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 304 g of stearic acid (C18H36O2) is|0.54 mol|2.14 mol|2.07 mol|1.07 mol|3|Moles = 304/284 = 1.07 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 187 g of aspartic acid (C4H7NO4) is about|9.84 g|10.84 g|19.68 g|4.92 g|0|Mass of H = 187 times 7/133 = 9.84 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 382 g of retinol (C20H30O) is about|21.37 g|22.37 g|10.69 g|42.74 g|0|Mass of O = 382 times 16/286 = 21.37 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 439 g of aspartic acid (C4H7NO4) is|4.3 mol|6.6 mol|1.65 mol|3.3 mol|3|Moles = 439/133 = 3.3 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 422 g of maltose (C12H22O11) is about|27.15 g|28.15 g|13.57 g|54.29 g|0|Mass of H = 422 times 22/342 = 27.15 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 475 g of fat is about|8550 kcal|4275 kcal|2137.5 kcal|4276 kcal|1|Energy = 475 g times 9 kcal/g = 4275 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in cysteine (C3H7NO2S) is about|2.89 percent|5.79 percent|6.79 percent|11.57 percent|1|Mass of H = 1 times 7 = 7; total = 121; percentage = 5.79 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 196 amino acids is|196|195|97.5|390|1|Peptide bonds = amino acids - 1 = 196 - 1 = 195.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 153 g of carbohydrate is about|612 kcal|1224 kcal|306 kcal|613 kcal|0|Energy = 153 g times 4 kcal/g = 612 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 201 amino acids is|400|200|201|100|1|Peptide bonds = amino acids - 1 = 201 - 1 = 200.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 228 g of lysine (C6H14N2O2) is about|22.86 g|43.73 g|21.86 g|10.93 g|2|Mass of H = 228 times 14/146 = 21.86 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 432 g of cysteine (C3H7NO2S) is|7.14 mol|4.57 mol|1.79 mol|3.57 mol|3|Moles = 432/121 = 3.57 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 176 g of ascorbic acid (C6H8O6) is about|4 g|16 g|8 g|9 g|2|Mass of H = 176 times 8/176 = 8 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 470 g of ascorbic acid (C6H8O6) is|5.34 mol|3.67 mol|1.34 mol|2.67 mol|3|Moles = 470/176 = 2.67 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 396 g of oleic acid (C18H34O2) is about|44.94 g|45.94 g|22.47 g|89.87 g|0|Mass of O = 396 times 32/282 = 44.94 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 202 g of glucose (C6H12O6) is about|81.8 g|40.4 g|161.6 g|80.8 g|3|Mass of C = 202 times 72/180 = 80.8 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 38 A-T pairs and 4 G-C pairs. The total number of hydrogen bonds is|176|44|88|89|2|H-bonds = 2 times 38 + 3 times 4 = 88.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 373 g of fat is about|3357 kcal|6714 kcal|3358 kcal|1678.5 kcal|0|Energy = 373 g times 9 kcal/g = 3357 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 423 g of protein is about|846 kcal|1693 kcal|3384 kcal|1692 kcal|3|Energy = 423 g times 4 kcal/g = 1692 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 182 g of palmitic acid (C16H32O2) is about|22.75 g|23.75 g|11.38 g|45.5 g|0|Mass of O = 182 times 32/256 = 22.75 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 497 g of glycine (C2H5NO2) is about|160.04 g|318.08 g|79.52 g|159.04 g|3|Mass of C = 497 times 24/75 = 159.04 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 65 A-T pairs and 20 G-C pairs. The total number of hydrogen bonds is|95|190|191|380|1|H-bonds = 2 times 65 + 3 times 20 = 190.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 96 A-T pairs and 31 G-C pairs. The total number of hydrogen bonds is|142.5|286|285|570|2|H-bonds = 2 times 96 + 3 times 31 = 285.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 402 g of carbohydrate is about|1608 kcal|3216 kcal|1609 kcal|804 kcal|0|Energy = 402 g times 4 kcal/g = 1608 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 499 g of fat is about|4491 kcal|8982 kcal|4492 kcal|2245.5 kcal|0|Energy = 499 g times 9 kcal/g = 4491 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 380 g of ATP (C10H16N5O13P3) is|0.37 mol|1.75 mol|0.75 mol|1.5 mol|2|Moles = 380/507 = 0.75 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 46 A-T pairs and 27 G-C pairs. The total number of hydrogen bonds is|86.5|346|173|174|2|H-bonds = 2 times 46 + 3 times 27 = 173.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 295 g of glutamic acid (C5H9NO4) is about|64.22 g|256.87 g|128.44 g|129.44 g|2|Mass of O = 295 times 64/147 = 128.44 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 141 amino acids is|280|70|141|140|3|Peptide bonds = amino acids - 1 = 141 - 1 = 140.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 208 g of palmitic acid (C16H32O2) is|1.81 mol|0.81 mol|0.41 mol|1.62 mol|1|Moles = 208/256 = 0.81 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 368 amino acids is|734|368|183.5|367|3|Peptide bonds = amino acids - 1 = 368 - 1 = 367.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 16 g of cholesterol (C27H46O) is|0.08 mol|0.02 mol|0.04 mol|1.04 mol|2|Moles = 16/386 = 0.04 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 155 amino acids is|155|308|154|77|2|Peptide bonds = amino acids - 1 = 155 - 1 = 154.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 59 A-T pairs and 23 G-C pairs. The total number of hydrogen bonds is|374|187|188|93.5|1|H-bonds = 2 times 59 + 3 times 23 = 187.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 468 g of aspartic acid (C4H7NO4) is about|168.9 g|84.45 g|337.8 g|169.9 g|0|Mass of C = 468 times 48/133 = 168.9 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 282 g of carbohydrate is about|1129 kcal|1128 kcal|564 kcal|2256 kcal|1|Energy = 282 g times 4 kcal/g = 1128 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 130 g of carbohydrate is about|520 kcal|260 kcal|521 kcal|1040 kcal|0|Energy = 130 g times 4 kcal/g = 520 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 478 g of alanine (C3H7NO2) is|10.74 mol|2.69 mol|5.37 mol|6.37 mol|2|Moles = 478/89 = 5.37 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 77 A-T pairs and 86 G-C pairs. The total number of hydrogen bonds is|412|413|824|206|0|H-bonds = 2 times 77 + 3 times 86 = 412.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 34 A-T pairs and 85 G-C pairs. The total number of hydrogen bonds is|324|161.5|646|323|3|H-bonds = 2 times 34 + 3 times 85 = 323.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 200 amino acids is|199|99.5|398|200|0|Peptide bonds = amino acids - 1 = 200 - 1 = 199.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 92 A-T pairs and 7 G-C pairs. The total number of hydrogen bonds is|205|206|102.5|410|0|H-bonds = 2 times 92 + 3 times 7 = 205.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 172 g of lysine (C6H14N2O2) is about|37.7 g|18.85 g|38.7 g|75.4 g|0|Mass of O = 172 times 32/146 = 37.7 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 116 g of ATP (C10H16N5O13P3) is|0.23 mol|1.23 mol|0.46 mol|0.11 mol|0|Moles = 116/507 = 0.23 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 336 g of carbohydrate is about|2688 kcal|1345 kcal|672 kcal|1344 kcal|3|Energy = 336 g times 4 kcal/g = 1344 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 240 g of fat is about|2161 kcal|4320 kcal|2160 kcal|1080 kcal|2|Energy = 240 g times 9 kcal/g = 2160 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 80 amino acids is|158|80|79|39.5|2|Peptide bonds = amino acids - 1 = 80 - 1 = 79.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 285 amino acids is|285|284|142|568|1|Peptide bonds = amino acids - 1 = 285 - 1 = 284.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 236 g of ascorbic acid (C6H8O6) is|2.34 mol|1.34 mol|0.67 mol|2.68 mol|1|Moles = 236/176 = 1.34 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 393 g of carbohydrate is about|1573 kcal|3144 kcal|786 kcal|1572 kcal|3|Energy = 393 g times 4 kcal/g = 1572 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 88 A-T pairs and 44 G-C pairs. The total number of hydrogen bonds is|308|616|309|154|0|H-bonds = 2 times 88 + 3 times 44 = 308.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 342 g of stearic acid (C18H36O2) is about|260.11 g|520.23 g|261.11 g|130.06 g|0|Mass of C = 342 times 216/284 = 260.11 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 72 A-T pairs and 66 G-C pairs. The total number of hydrogen bonds is|684|342|171|343|1|H-bonds = 2 times 72 + 3 times 66 = 342.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 57 g of oleic acid (C18H34O2) is|0.2 mol|0.1 mol|1.2 mol|0.4 mol|0|Moles = 57/282 = 0.2 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 59 g of cholesterol (C27H46O) is about|50.52 g|49.52 g|99.05 g|24.76 g|1|Mass of C = 59 times 324/386 = 49.52 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 224 amino acids is|446|224|223|111.5|2|Peptide bonds = amino acids - 1 = 224 - 1 = 223.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in cholesterol (C27H46O) is about|5.96 percent|23.83 percent|12.92 percent|11.92 percent|3|Mass of H = 1 times 46 = 46; total = 386; percentage = 11.92 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 1 A-T pairs and 75 G-C pairs. The total number of hydrogen bonds is|227|113.5|454|228|0|H-bonds = 2 times 1 + 3 times 75 = 227.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 460 amino acids is|460|918|459|229.5|2|Peptide bonds = amino acids - 1 = 460 - 1 = 459.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 347 g of aspartic acid (C4H7NO4) is about|62.62 g|125.23 g|250.47 g|126.23 g|1|Mass of C = 347 times 48/133 = 125.23 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 456 g of protein is about|912 kcal|1825 kcal|1824 kcal|3648 kcal|2|Energy = 456 g times 4 kcal/g = 1824 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 141 g of fructose (C6H12O6) is|1.78 mol|0.39 mol|0.78 mol|1.57 mol|2|Moles = 141/180 = 0.78 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 363 g of glutamic acid (C5H9NO4) is about|158.04 g|79.02 g|316.08 g|159.04 g|0|Mass of O = 363 times 64/147 = 158.04 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 262 g of protein is about|524 kcal|2096 kcal|1049 kcal|1048 kcal|3|Energy = 262 g times 4 kcal/g = 1048 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 433 g of glucose (C6H12O6) is|2.41 mol|1.2 mol|3.41 mol|4.81 mol|0|Moles = 433/180 = 2.41 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 325 amino acids is|648|324|162|325|1|Peptide bonds = amino acids - 1 = 325 - 1 = 324.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 337 g of fat is about|3034 kcal|6066 kcal|3033 kcal|1516.5 kcal|2|Energy = 337 g times 9 kcal/g = 3033 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 469 g of protein is about|1876 kcal|1877 kcal|3752 kcal|938 kcal|0|Energy = 469 g times 4 kcal/g = 1876 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 466 amino acids is|466|232.5|465|930|2|Peptide bonds = amino acids - 1 = 466 - 1 = 465.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 228 g of carbohydrate is about|456 kcal|1824 kcal|913 kcal|912 kcal|3|Energy = 228 g times 4 kcal/g = 912 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 185 g of cholesterol (C27H46O) is|0.48 mol|0.96 mol|0.24 mol|1.48 mol|0|Moles = 185/386 = 0.48 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 202 g of oleic acid (C18H34O2) is about|22.92 g|23.92 g|11.46 g|45.84 g|0|Mass of O = 202 times 32/282 = 22.92 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 27 A-T pairs and 31 G-C pairs. The total number of hydrogen bonds is|73.5|294|147|148|2|H-bonds = 2 times 27 + 3 times 31 = 147.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 35 g of cholesterol (C27H46O) is about|29.38 g|14.69 g|30.38 g|58.76 g|0|Mass of C = 35 times 324/386 = 29.38 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 279 amino acids is|278|556|279|139|0|Peptide bonds = amino acids - 1 = 279 - 1 = 278.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 74 g of fat is about|333 kcal|667 kcal|1332 kcal|666 kcal|3|Energy = 74 g times 9 kcal/g = 666 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 53 A-T pairs and 34 G-C pairs. The total number of hydrogen bonds is|104|209|416|208|3|H-bonds = 2 times 53 + 3 times 34 = 208.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 498 g of protein is about|3984 kcal|1992 kcal|996 kcal|1993 kcal|1|Energy = 498 g times 4 kcal/g = 1992 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 94 A-T pairs and 74 G-C pairs. The total number of hydrogen bonds is|411|820|410|205|2|H-bonds = 2 times 94 + 3 times 74 = 410.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 400 g of cholesterol (C27H46O) is|1.04 mol|2.04 mol|2.07 mol|0.52 mol|0|Moles = 400/386 = 1.04 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 292 g of carbohydrate is about|2336 kcal|584 kcal|1169 kcal|1168 kcal|3|Energy = 292 g times 4 kcal/g = 1168 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 389 g of cholesterol (C27H46O) is about|163.26 g|653.04 g|327.52 g|326.52 g|3|Mass of C = 389 times 324/386 = 326.52 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 286 g of lysine (C6H14N2O2) is|0.98 mol|1.96 mol|3.92 mol|2.96 mol|1|Moles = 286/146 = 1.96 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 321 g of carbohydrate is about|1285 kcal|2568 kcal|642 kcal|1284 kcal|3|Energy = 321 g times 4 kcal/g = 1284 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 209 g of protein is about|836 kcal|837 kcal|418 kcal|1672 kcal|0|Energy = 209 g times 4 kcal/g = 836 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 280 g of glucose (C6H12O6) is|1.56 mol|2.56 mol|3.11 mol|0.78 mol|0|Moles = 280/180 = 1.56 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 87 A-T pairs and 45 G-C pairs. The total number of hydrogen bonds is|309|310|618|154.5|0|H-bonds = 2 times 87 + 3 times 45 = 309.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 185 amino acids is|184|368|185|92|0|Peptide bonds = amino acids - 1 = 185 - 1 = 184.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in maltose (C12H22O11) is about|102.92 percent|51.46 percent|52.46 percent|25.73 percent|1|Mass of O = 16 times 11 = 176; total = 342; percentage = 51.46 percent.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 181 amino acids is|90|181|180|360|2|Peptide bonds = amino acids - 1 = 181 - 1 = 180.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 30 A-T pairs and 40 G-C pairs. The total number of hydrogen bonds is|90|360|181|180|3|H-bonds = 2 times 30 + 3 times 40 = 180.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 106 g of stearic acid (C18H36O2) is|1.37 mol|0.75 mol|0.19 mol|0.37 mol|3|Moles = 106/284 = 0.37 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 32 A-T pairs and 100 G-C pairs. The total number of hydrogen bonds is|728|182|364|365|2|H-bonds = 2 times 32 + 3 times 100 = 364.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 273 g of cholesterol (C27H46O) is|0.35 mol|1.71 mol|1.41 mol|0.71 mol|3|Moles = 273/386 = 0.71 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 500 g of ATP (C10H16N5O13P3) is|1.97 mol|1.99 mol|0.49 mol|0.99 mol|3|Moles = 500/507 = 0.99 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 44 A-T pairs and 13 G-C pairs. The total number of hydrogen bonds is|63.5|127|128|254|1|H-bonds = 2 times 44 + 3 times 13 = 127.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 137 amino acids is|272|137|68|136|3|Peptide bonds = amino acids - 1 = 137 - 1 = 136.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 18 A-T pairs and 40 G-C pairs. The total number of hydrogen bonds is|156|157|312|78|0|H-bonds = 2 times 18 + 3 times 40 = 156.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 419 g of sucrose (C12H22O11) is|2.45 mol|0.61 mol|1.23 mol|2.23 mol|2|Moles = 419/342 = 1.23 mol.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 375 g of glucose (C6H12O6) is|3.08 mol|2.08 mol|1.04 mol|4.17 mol|1|Moles = 375/180 = 2.08 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 438 g of urea (CH4N2O) is about|204.4 g|102.2 g|408.8 g|205.4 g|0|Mass of N = 438 times 28/60 = 204.4 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 167 g of glucose (C6H12O6) is about|5.57 g|11.13 g|12.13 g|22.27 g|1|Mass of H = 167 times 12/180 = 11.13 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 55 A-T pairs and 49 G-C pairs. The total number of hydrogen bonds is|128.5|257|514|258|1|H-bonds = 2 times 55 + 3 times 49 = 257.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 205 g of fat is about|1845 kcal|3690 kcal|1846 kcal|922.5 kcal|0|Energy = 205 g times 9 kcal/g = 1845 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 344 g of linoleic acid (C18H32O2) is about|19.66 g|40.31 g|78.63 g|39.31 g|3|Mass of H = 344 times 32/280 = 39.31 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 38 g of fructose (C6H12O6) is about|10.13 g|21.27 g|40.53 g|20.27 g|3|Mass of O = 38 times 96/180 = 20.27 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 90 A-T pairs and 67 G-C pairs. The total number of hydrogen bonds is|382|381|762|190.5|1|H-bonds = 2 times 90 + 3 times 67 = 381.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 76 A-T pairs and 93 G-C pairs. The total number of hydrogen bonds is|215.5|432|431|862|2|H-bonds = 2 times 76 + 3 times 93 = 431.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 101 g of fat is about|910 kcal|1818 kcal|454.5 kcal|909 kcal|3|Energy = 101 g times 9 kcal/g = 909 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 22 g of fat is about|198 kcal|396 kcal|99 kcal|199 kcal|0|Energy = 22 g times 9 kcal/g = 198 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 73 A-T pairs and 3 G-C pairs. The total number of hydrogen bonds is|156|77.5|155|310|2|H-bonds = 2 times 73 + 3 times 3 = 155.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 442 g of fat is about|7956 kcal|3979 kcal|1989 kcal|3978 kcal|3|Energy = 442 g times 9 kcal/g = 3978 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 266 g of fat is about|2394 kcal|2395 kcal|1197 kcal|4788 kcal|0|Energy = 266 g times 9 kcal/g = 2394 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 101 g of glutamic acid (C5H9NO4) is|1.37 mol|0.69 mol|0.34 mol|1.69 mol|1|Moles = 101/147 = 0.69 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 69 g of protein is about|138 kcal|552 kcal|276 kcal|277 kcal|2|Energy = 69 g times 4 kcal/g = 276 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 348 amino acids is|347|173.5|348|694|0|Peptide bonds = amino acids - 1 = 348 - 1 = 347.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 82 A-T pairs and 67 G-C pairs. The total number of hydrogen bonds is|366|365|730|182.5|1|H-bonds = 2 times 82 + 3 times 67 = 365.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 306 g of oleic acid (C18H34O2) is about|69.45 g|35.72 g|34.72 g|17.36 g|2|Mass of O = 306 times 32/282 = 34.72 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 388 g of fat is about|3493 kcal|3492 kcal|6984 kcal|1746 kcal|1|Energy = 388 g times 9 kcal/g = 3492 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 367 g of protein is about|1469 kcal|2936 kcal|1468 kcal|734 kcal|2|Energy = 367 g times 4 kcal/g = 1468 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 472 g of carbohydrate is about|1889 kcal|944 kcal|3776 kcal|1888 kcal|3|Energy = 472 g times 4 kcal/g = 1888 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 42 A-T pairs and 69 G-C pairs. The total number of hydrogen bonds is|582|292|145.5|291|3|H-bonds = 2 times 42 + 3 times 69 = 291.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 42 A-T pairs and 86 G-C pairs. The total number of hydrogen bonds is|343|342|171|684|1|H-bonds = 2 times 42 + 3 times 86 = 342.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 94 A-T pairs and 70 G-C pairs. The total number of hydrogen bonds is|399|199|796|398|3|H-bonds = 2 times 94 + 3 times 70 = 398.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 177 g of ascorbic acid (C6H8O6) is|1.01 mol|0.5 mol|5.68 x 10^-3 mol|2.01 mol|0|Moles = 177/176 = 1.01 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 16 A-T pairs and 7 G-C pairs. The total number of hydrogen bonds is|26.5|106|53|54|2|H-bonds = 2 times 16 + 3 times 7 = 53.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 458 g of glycine (C2H5NO2) is|7.11 mol|3.05 mol|6.11 mol|12.21 mol|2|Moles = 458/75 = 6.11 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 224 g of carbohydrate is about|448 kcal|896 kcal|1792 kcal|897 kcal|1|Energy = 224 g times 4 kcal/g = 896 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 399 g of serine (C3H7NO3) is|1.9 mol|3.8 mol|7.6 mol|4.8 mol|1|Moles = 399/105 = 3.8 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 174 amino acids is|346|86.5|174|173|3|Peptide bonds = amino acids - 1 = 174 - 1 = 173.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 99 amino acids is|98|49|196|99|0|Peptide bonds = amino acids - 1 = 99 - 1 = 98.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 272 g of cholesterol (C27H46O) is|0.7 mol|0.35 mol|1.7 mol|1.41 mol|0|Moles = 272/386 = 0.7 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 485 g of sucrose (C12H22O11) is about|408.42 g|204.21 g|102.11 g|205.21 g|1|Mass of C = 485 times 144/342 = 204.21 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of P in 234 g of ATP (C10H16N5O13P3) is about|43.92 g|42.92 g|85.85 g|21.46 g|1|Mass of P = 234 times 93/507 = 42.92 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 365 g of sucrose (C12H22O11) is about|188.84 g|93.92 g|187.84 g|375.67 g|2|Mass of O = 365 times 176/342 = 187.84 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 285 g of lactose (C12H22O11) is about|147.67 g|146.67 g|73.33 g|293.33 g|1|Mass of O = 285 times 176/342 = 146.67 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 111 amino acids is|110|220|111|55|0|Peptide bonds = amino acids - 1 = 111 - 1 = 110.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 213 g of fat is about|958.5 kcal|3834 kcal|1917 kcal|1918 kcal|2|Energy = 213 g times 9 kcal/g = 1917 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 94 g of glucose (C6H12O6) is|0.52 mol|1.52 mol|1.04 mol|0.26 mol|0|Moles = 94/180 = 0.52 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 277 amino acids is|276|138|277|552|0|Peptide bonds = amino acids - 1 = 277 - 1 = 276.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 479 g of glutamic acid (C5H9NO4) is about|30.33 g|14.66 g|29.33 g|58.65 g|2|Mass of H = 479 times 9/147 = 29.33 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 261 g of cholesterol (C27H46O) is about|62.21 g|31.1 g|15.55 g|32.1 g|1|Mass of H = 261 times 46/386 = 31.1 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 244 g of cholesterol (C27H46O) is about|409.62 g|102.4 g|204.81 g|205.81 g|2|Mass of C = 244 times 324/386 = 204.81 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 341 g of glucose (C6H12O6) is|2.89 mol|3.79 mol|1.89 mol|0.95 mol|2|Moles = 341/180 = 1.89 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 40 g of retinol (C20H30O) is about|1.12 g|2.24 g|4.48 g|3.24 g|1|Mass of O = 40 times 16/286 = 2.24 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 103 g of fat is about|463.5 kcal|928 kcal|1854 kcal|927 kcal|3|Energy = 103 g times 9 kcal/g = 927 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 319 g of serine (C3H7NO3) is|3.04 mol|1.52 mol|6.08 mol|4.04 mol|0|Moles = 319/105 = 3.04 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of H in retinol (C20H30O) is about|11.49 percent|20.98 percent|5.24 percent|10.49 percent|3|Mass of H = 1 times 30 = 30; total = 286; percentage = 10.49 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 97 A-T pairs and 89 G-C pairs. The total number of hydrogen bonds is|230.5|461|922|462|1|H-bonds = 2 times 97 + 3 times 89 = 461.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 154 amino acids is|76.5|306|153|154|2|Peptide bonds = amino acids - 1 = 154 - 1 = 153.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 91 g of glutamic acid (C5H9NO4) is about|2.79 g|5.57 g|6.57 g|11.14 g|1|Mass of H = 91 times 9/147 = 5.57 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 67 A-T pairs and 4 G-C pairs. The total number of hydrogen bonds is|73|292|146|147|2|H-bonds = 2 times 67 + 3 times 4 = 146.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 363 g of ascorbic acid (C6H8O6) is|4.12 mol|1.03 mol|2.06 mol|3.06 mol|2|Moles = 363/176 = 2.06 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 291 g of urea (CH4N2O) is about|20.4 g|38.8 g|9.7 g|19.4 g|3|Mass of H = 291 times 4/60 = 19.4 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 396 g of maltose (C12H22O11) is about|167.74 g|333.47 g|166.74 g|83.37 g|2|Mass of C = 396 times 144/342 = 166.74 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 99 g of fructose (C6H12O6) is about|13.2 g|3.3 g|6.6 g|7.6 g|2|Mass of H = 99 times 12/180 = 6.6 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 255 g of carbohydrate is about|2040 kcal|1020 kcal|1021 kcal|510 kcal|1|Energy = 255 g times 4 kcal/g = 1020 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 153 g of aspartic acid (C4H7NO4) is|1.15 mol|2.3 mol|0.58 mol|2.15 mol|0|Moles = 153/133 = 1.15 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 366 g of aspartic acid (C4H7NO4) is about|20.26 g|38.53 g|19.26 g|9.63 g|2|Mass of H = 366 times 7/133 = 19.26 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 57 amino acids is|112|56|57|28|1|Peptide bonds = amino acids - 1 = 57 - 1 = 56.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 32 g of fructose (C6H12O6) is about|17.07 g|8.53 g|34.13 g|18.07 g|0|Mass of O = 32 times 96/180 = 17.07 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 49 g of glycine (C2H5NO2) is|0.65 mol|1.31 mol|0.33 mol|1.65 mol|0|Moles = 49/75 = 0.65 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 349 amino acids is|348|174|349|696|0|Peptide bonds = amino acids - 1 = 349 - 1 = 348.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 419 g of fructose (C6H12O6) is|4.66 mol|2.33 mol|3.33 mol|1.16 mol|1|Moles = 419/180 = 2.33 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 349 g of oleic acid (C18H34O2) is about|534.64 g|133.66 g|268.32 g|267.32 g|3|Mass of C = 349 times 216/282 = 267.32 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 266 g of glucose (C6H12O6) is about|212.8 g|107.4 g|106.4 g|53.2 g|2|Mass of C = 266 times 72/180 = 106.4 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 475 g of sucrose (C12H22O11) is|2.39 mol|1.39 mol|0.69 mol|2.78 mol|1|Moles = 475/342 = 1.39 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 343 amino acids is|343|684|342|171|2|Peptide bonds = amino acids - 1 = 343 - 1 = 342.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 22 A-T pairs and 9 G-C pairs. The total number of hydrogen bonds is|71|72|142|35.5|0|H-bonds = 2 times 22 + 3 times 9 = 71.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 43 A-T pairs and 34 G-C pairs. The total number of hydrogen bonds is|188|189|94|376|0|H-bonds = 2 times 43 + 3 times 34 = 188.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 99 A-T pairs and 73 G-C pairs. The total number of hydrogen bonds is|208.5|417|418|834|1|H-bonds = 2 times 99 + 3 times 73 = 417.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 310 g of ascorbic acid (C6H8O6) is about|15.09 g|14.09 g|7.05 g|28.18 g|1|Mass of H = 310 times 8/176 = 14.09 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 261 g of retinol (C20H30O) is|1.83 mol|0.91 mol|1.91 mol|0.46 mol|1|Moles = 261/286 = 0.91 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of S in 428 g of cysteine (C3H7NO2S) is about|226.38 g|114.19 g|113.19 g|56.6 g|2|Mass of S = 428 times 32/121 = 113.19 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 16 g of cholesterol (C27H46O) is about|1.91 g|0.95 g|2.91 g|3.81 g|0|Mass of H = 16 times 46/386 = 1.91 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 204 g of glutamic acid (C5H9NO4) is|0.69 mol|2.78 mol|1.39 mol|2.39 mol|2|Moles = 204/147 = 1.39 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 90 g of ascorbic acid (C6H8O6) is about|37.82 g|36.82 g|73.64 g|18.41 g|1|Mass of C = 90 times 72/176 = 36.82 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 133 amino acids is|133|264|66|132|3|Peptide bonds = amino acids - 1 = 133 - 1 = 132.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 400 g of ATP (C10H16N5O13P3) is about|27.61 g|56.23 g|55.23 g|110.45 g|2|Mass of N = 400 times 70/507 = 55.23 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 481 g of glycine (C2H5NO2) is about|102.61 g|206.23 g|410.45 g|205.23 g|3|Mass of O = 481 times 32/75 = 205.23 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 383 g of palmitic acid (C16H32O2) is about|47.88 g|95.75 g|23.94 g|48.88 g|0|Mass of H = 383 times 32/256 = 47.88 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 339 g of carbohydrate is about|1357 kcal|2712 kcal|1356 kcal|678 kcal|2|Energy = 339 g times 4 kcal/g = 1356 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 177 amino acids is|352|88|177|176|3|Peptide bonds = amino acids - 1 = 177 - 1 = 176.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 335 amino acids is|167|335|334|668|2|Peptide bonds = amino acids - 1 = 335 - 1 = 334.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 310 g of protein is about|2480 kcal|620 kcal|1241 kcal|1240 kcal|3|Energy = 310 g times 4 kcal/g = 1240 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 195 g of glucose (C6H12O6) is|0.54 mol|2.17 mol|2.08 mol|1.08 mol|3|Moles = 195/180 = 1.08 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of O in ascorbic acid (C6H8O6) is about|55.55 percent|27.27 percent|54.55 percent|109.09 percent|2|Mass of O = 16 times 6 = 96; total = 176; percentage = 54.55 percent.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 386 g of lysine (C6H14N2O2) is|2.64 mol|5.29 mol|3.64 mol|1.32 mol|0|Moles = 386/146 = 2.64 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 59 g of protein is about|472 kcal|236 kcal|118 kcal|237 kcal|1|Energy = 59 g times 4 kcal/g = 236 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 124 g of lactose (C12H22O11) is|0.73 mol|0.18 mol|1.36 mol|0.36 mol|3|Moles = 124/342 = 0.36 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 81 g of ATP (C10H16N5O13P3) is about|34.23 g|66.46 g|16.62 g|33.23 g|3|Mass of O = 81 times 208/507 = 33.23 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 232 g of fat is about|2088 kcal|1044 kcal|2089 kcal|4176 kcal|0|Energy = 232 g times 9 kcal/g = 2088 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 436 amino acids is|870|217.5|436|435|3|Peptide bonds = amino acids - 1 = 436 - 1 = 435.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 67 A-T pairs and 43 G-C pairs. The total number of hydrogen bonds is|131.5|264|263|526|2|H-bonds = 2 times 67 + 3 times 43 = 263.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 98 amino acids is|98|194|97|48.5|2|Peptide bonds = amino acids - 1 = 98 - 1 = 97.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 319 g of carbohydrate is about|2552 kcal|638 kcal|1276 kcal|1277 kcal|2|Energy = 319 g times 4 kcal/g = 1276 kcal.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 248 amino acids is|494|248|247|123.5|2|Peptide bonds = amino acids - 1 = 248 - 1 = 247.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 489 g of lactose (C12H22O11) is|2.43 mol|2.86 mol|1.43 mol|0.71 mol|2|Moles = 489/342 = 1.43 mol.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 185 g of fat is about|1665 kcal|3330 kcal|832.5 kcal|1666 kcal|0|Energy = 185 g times 9 kcal/g = 1665 kcal.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 323 g of alanine (C3H7NO2) is|3.63 mol|7.26 mol|1.81 mol|4.63 mol|0|Moles = 323/89 = 3.63 mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 36 amino acids is|70|35|17.5|36|1|Peptide bonds = amino acids - 1 = 36 - 1 = 35.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 496 amino acids is|495|990|247.5|496|0|Peptide bonds = amino acids - 1 = 496 - 1 = 495.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 17 A-T pairs and 27 G-C pairs. The total number of hydrogen bonds is|115|57.5|116|230|0|H-bonds = 2 times 17 + 3 times 27 = 115.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 14 A-T pairs and 81 G-C pairs. The total number of hydrogen bonds is|542|271|272|135.5|1|H-bonds = 2 times 14 + 3 times 81 = 271.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 52 A-T pairs and 81 G-C pairs. The total number of hydrogen bonds is|694|347|348|173.5|1|H-bonds = 2 times 52 + 3 times 81 = 347.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of O in 40 g of lysine (C6H14N2O2) is about|17.53 g|8.77 g|9.77 g|4.38 g|1|Mass of O = 40 times 32/146 = 8.77 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 86 A-T pairs and 20 G-C pairs. The total number of hydrogen bonds is|116|233|464|232|3|H-bonds = 2 times 86 + 3 times 20 = 232.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 201 g of carbohydrate is about|1608 kcal|804 kcal|805 kcal|402 kcal|1|Energy = 201 g times 4 kcal/g = 804 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 2 A-T pairs and 96 G-C pairs. The total number of hydrogen bonds is|293|584|146|292|3|H-bonds = 2 times 2 + 3 times 96 = 292.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 133 g of cholesterol (C27H46O) is about|55.82 g|223.27 g|111.64 g|112.64 g|2|Mass of C = 133 times 324/386 = 111.64 g.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 37 A-T pairs and 5 G-C pairs. The total number of hydrogen bonds is|44.5|89|178|90|1|H-bonds = 2 times 37 + 3 times 5 = 89.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 170 g of ATP (C10H16N5O13P3) is about|20.12 g|41.24 g|40.24 g|80.47 g|2|Mass of C = 170 times 120/507 = 40.24 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 12 g of protein is about|24 kcal|48 kcal|96 kcal|49 kcal|1|Energy = 12 g times 4 kcal/g = 48 kcal.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 286 g of ascorbic acid (C6H8O6) is about|117 g|234 g|118 g|58.5 g|0|Mass of C = 286 times 72/176 = 117 g.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 404 g of lysine (C6H14N2O2) is|5.53 mol|2.77 mol|1.38 mol|3.77 mol|1|Moles = 404/146 = 2.77 mol.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 11 A-T pairs and 92 G-C pairs. The total number of hydrogen bonds is|298|299|149|596|0|H-bonds = 2 times 11 + 3 times 92 = 298.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 96 A-T pairs and 43 G-C pairs. The total number of hydrogen bonds is|321|160.5|642|322|0|H-bonds = 2 times 96 + 3 times 43 = 321.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of H in 337 g of fructose (C6H12O6) is about|22.47 g|44.93 g|11.23 g|23.47 g|0|Mass of H = 337 times 12/180 = 22.47 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The percentage of C in serine (C3H7NO3) is about|35.29 percent|68.57 percent|17.14 percent|34.29 percent|3|Mass of C = 12 times 3 = 36; total = 105; percentage = 34.29 percent.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 46 A-T pairs and 99 G-C pairs. The total number of hydrogen bonds is|778|389|390|194.5|1|H-bonds = 2 times 46 + 3 times 99 = 389.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 68 A-T pairs and 68 G-C pairs. The total number of hydrogen bonds is|341|340|170|680|1|H-bonds = 2 times 68 + 3 times 68 = 340.
+Class 12 Chemistry|Biochemistry|Proteins|The number of peptide bonds in a protein of 426 amino acids is|425|426|212.5|850|0|Peptide bonds = amino acids - 1 = 426 - 1 = 425.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 192 g of alanine (C3H7NO2) is|4.31 mol|1.08 mol|2.16 mol|3.16 mol|2|Moles = 192/89 = 2.16 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 312 g of lactose (C12H22O11) is about|262.74 g|65.68 g|132.37 g|131.37 g|3|Mass of C = 312 times 144/342 = 131.37 g.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 102 g of fat is about|1836 kcal|919 kcal|459 kcal|918 kcal|3|Energy = 102 g times 9 kcal/g = 918 kcal.
+Class 12 Chemistry|Biochemistry|Food Energy|The energy provided by 177 g of carbohydrate is about|708 kcal|354 kcal|709 kcal|1416 kcal|0|Energy = 177 g times 4 kcal/g = 708 kcal.
+Class 12 Chemistry|Biochemistry|DNA|A DNA segment has 61 A-T pairs and 0 G-C pairs. The total number of hydrogen bonds is|61|244|123|122|3|H-bonds = 2 times 61 + 3 times 0 = 122.
+Class 12 Chemistry|Biochemistry|Moles|The number of moles in 476 g of stearic acid (C18H36O2) is|0.84 mol|1.68 mol|3.35 mol|2.68 mol|1|Moles = 476/284 = 1.68 mol.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of C in 423 g of glutamic acid (C5H9NO4) is about|86.33 g|345.31 g|173.65 g|172.65 g|3|Mass of C = 423 times 60/147 = 172.65 g.
+Class 12 Chemistry|Biochemistry|Percentage Composition|The mass of N in 239 g of alanine (C3H7NO2) is about|37.6 g|18.8 g|75.19 g|38.6 g|0|Mass of N = 239 times 14/89 = 37.6 g.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 3 moles of glucose completely is|9 mol|36 mol|18 mol|19 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 3 moles need 18 moles of O2.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 8 moles of oleic acid is|4064 g|2033 g|2032 g|1016 g|2|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 8 moles absorb 2032 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 5 moles of oleic acid is|1270 g|1271 g|2540 g|635 g|0|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 5 moles absorb 1270 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 1 moles of oleic acid is|127 g|254 g|255 g|508 g|1|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 1 moles absorb 254 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 10 moles of oleic acid is|2541 g|5080 g|1270 g|2540 g|3|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 10 moles absorb 2540 g.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 1.5 moles of glucose completely is|10 mol|9 mol|4.5 mol|18 mol|1|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 1.5 moles need 9 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 0.5 moles of glucose is about|36|19|18|9|2|One glucose gives 36 ATP (textbook figure), so 0.5 moles give 18 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 1.5 moles of glucose is about|55|54|27|108|1|One glucose gives 36 ATP (textbook figure), so 1.5 moles give 54 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 401 g of glucose completely is about|588.13 g|1176.27 g|589.13 g|294.07 g|0|180 g glucose gives 264 g CO2, so 401 g gives 588.13 g.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 1 moles of glucose is about|18|72|36|37|2|One glucose gives 36 ATP (textbook figure), so 1 moles give 36 ATP.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 443 glucose units is about|71766 g/mol|35883 g/mol|143532 g/mol|71767 g/mol|0|Each glucose unit contributes 162 g/mol, so 443 units give 71766 g/mol.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 6.5 moles of oleic acid is|825.5 g|3302 g|1651 g|1652 g|2|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 6.5 moles absorb 1651 g.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 6.5 moles of glucose completely is|40 mol|19.5 mol|78 mol|39 mol|3|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 6.5 moles need 39 moles of O2.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 0.5 moles of oleic acid is|63.5 g|254 g|127 g|128 g|2|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 0.5 moles absorb 127 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 327 glucose units is about|105948 g/mol|52975 g/mol|52974 g/mol|26487 g/mol|2|Each glucose unit contributes 162 g/mol, so 327 units give 52974 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 405 g of glucose completely is about|595 g|1188 g|297 g|594 g|3|180 g glucose gives 264 g CO2, so 405 g gives 594 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 255 amino acids is|255|254|508|127|1|Each peptide bond releases one water, and there are 255 - 1 = 254 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 159 g of glucose completely is about|234.2 g|116.6 g|466.4 g|233.2 g|3|180 g glucose gives 264 g CO2, so 159 g gives 233.2 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 406 amino acids is|405|810|202.5|406|0|Each peptide bond releases one water, and there are 406 - 1 = 405 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 10 moles of glucose completely is|30 mol|61 mol|60 mol|120 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 10 moles need 60 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 9 moles of glucose completely is|54 mol|108 mol|27 mol|55 mol|0|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 9 moles need 54 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 2 moles of glucose is about|144|73|36|72|3|One glucose gives 36 ATP (textbook figure), so 2 moles give 72 ATP.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 410 amino acids is|410|818|409|204.5|2|Each peptide bond releases one water, and there are 410 - 1 = 409 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 7 moles of glucose completely is|42 mol|43 mol|21 mol|84 mol|0|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 7 moles need 42 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 2 moles of glucose completely is|12 mol|6 mol|13 mol|24 mol|0|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 2 moles need 12 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 7 moles of glucose is about|253|252|126|504|1|One glucose gives 36 ATP (textbook figure), so 7 moles give 252 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 9 moles of glucose is about|648|162|325|324|3|One glucose gives 36 ATP (textbook figure), so 9 moles give 324 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 4.5 moles of glucose is about|163|162|81|324|1|One glucose gives 36 ATP (textbook figure), so 4.5 moles give 162 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 447 g of glucose completely is about|1311.2 g|655.6 g|656.6 g|327.8 g|1|180 g glucose gives 264 g CO2, so 447 g gives 655.6 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 282 glucose units is about|45685 g/mol|91368 g/mol|45684 g/mol|22842 g/mol|2|Each glucose unit contributes 162 g/mol, so 282 units give 45684 g/mol.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 367 glucose units is about|59455 g/mol|118908 g/mol|29727 g/mol|59454 g/mol|3|Each glucose unit contributes 162 g/mol, so 367 units give 59454 g/mol.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 351 glucose units is about|113724 g/mol|56863 g/mol|56862 g/mol|28431 g/mol|2|Each glucose unit contributes 162 g/mol, so 351 units give 56862 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 188 amino acids is|93.5|188|374|187|3|Each peptide bond releases one water, and there are 188 - 1 = 187 peptide bonds.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 492 amino acids is|982|492|245.5|491|3|Each peptide bond releases one water, and there are 492 - 1 = 491 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 385 glucose units is about|31185 g/mol|62370 g/mol|62371 g/mol|124740 g/mol|1|Each glucose unit contributes 162 g/mol, so 385 units give 62370 g/mol.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 361 glucose units is about|116964 g/mol|58483 g/mol|58482 g/mol|29241 g/mol|2|Each glucose unit contributes 162 g/mol, so 361 units give 58482 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 8 moles of glucose completely is|24 mol|49 mol|96 mol|48 mol|3|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 8 moles need 48 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 464 g of glucose completely is about|340.27 g|681.53 g|1361.07 g|680.53 g|3|180 g glucose gives 264 g CO2, so 464 g gives 680.53 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 149 amino acids is|149|74|148|296|2|Each peptide bond releases one water, and there are 149 - 1 = 148 peptide bonds.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 52 amino acids is|102|52|51|25.5|2|Each peptide bond releases one water, and there are 52 - 1 = 51 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 432 g of glucose completely is about|316.8 g|1267.2 g|634.6 g|633.6 g|3|180 g glucose gives 264 g CO2, so 432 g gives 633.6 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 213 glucose units is about|69012 g/mol|34506 g/mol|17253 g/mol|34507 g/mol|1|Each glucose unit contributes 162 g/mol, so 213 units give 34506 g/mol.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 22 glucose units is about|3565 g/mol|1782 g/mol|3564 g/mol|7128 g/mol|2|Each glucose unit contributes 162 g/mol, so 22 units give 3564 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 357 amino acids is|356|357|712|178|0|Each peptide bond releases one water, and there are 357 - 1 = 356 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 394 glucose units is about|63829 g/mol|127656 g/mol|31914 g/mol|63828 g/mol|3|Each glucose unit contributes 162 g/mol, so 394 units give 63828 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 9.5 moles of glucose completely is|28.5 mol|114 mol|57 mol|58 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 9.5 moles need 57 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 79 g of glucose completely is about|57.93 g|116.87 g|231.73 g|115.87 g|3|180 g glucose gives 264 g CO2, so 79 g gives 115.87 g.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 7.5 moles of glucose completely is|90 mol|22.5 mol|46 mol|45 mol|3|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 7.5 moles need 45 moles of O2.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 68 glucose units is about|5508 g/mol|11017 g/mol|11016 g/mol|22032 g/mol|2|Each glucose unit contributes 162 g/mol, so 68 units give 11016 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 8.5 moles of glucose completely is|102 mol|25.5 mol|51 mol|52 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 8.5 moles need 51 moles of O2.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 4 moles of oleic acid is|1017 g|508 g|2032 g|1016 g|3|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 4 moles absorb 1016 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 285 glucose units is about|46171 g/mol|92340 g/mol|46170 g/mol|23085 g/mol|2|Each glucose unit contributes 162 g/mol, so 285 units give 46170 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 3 moles of glucose is about|54|109|108|216|2|One glucose gives 36 ATP (textbook figure), so 3 moles give 108 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 62 g of glucose completely is about|90.93 g|45.47 g|91.93 g|181.87 g|0|180 g glucose gives 264 g CO2, so 62 g gives 90.93 g.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 495 g of glucose completely is about|1452 g|727 g|363 g|726 g|3|180 g glucose gives 264 g CO2, so 495 g gives 726 g.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 491 g of glucose completely is about|1440.27 g|721.13 g|720.13 g|360.07 g|2|180 g glucose gives 264 g CO2, so 491 g gives 720.13 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 3 moles of oleic acid is|763 g|762 g|1524 g|381 g|1|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 3 moles absorb 762 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 169 amino acids is|169|336|168|84|2|Each peptide bond releases one water, and there are 169 - 1 = 168 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 256 g of glucose completely is about|187.73 g|375.47 g|376.47 g|750.93 g|1|180 g glucose gives 264 g CO2, so 256 g gives 375.47 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 469 glucose units is about|75979 g/mol|151956 g/mol|37989 g/mol|75978 g/mol|3|Each glucose unit contributes 162 g/mol, so 469 units give 75978 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 5 moles of glucose completely is|31 mol|60 mol|30 mol|15 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 5 moles need 30 moles of O2.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 236 glucose units is about|38233 g/mol|38232 g/mol|76464 g/mol|19116 g/mol|1|Each glucose unit contributes 162 g/mol, so 236 units give 38232 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 369 g of glucose completely is about|1082.4 g|541.2 g|270.6 g|542.2 g|1|180 g glucose gives 264 g CO2, so 369 g gives 541.2 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 230 glucose units is about|74520 g/mol|37260 g/mol|37261 g/mol|18630 g/mol|1|Each glucose unit contributes 162 g/mol, so 230 units give 37260 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 1 moles of glucose completely is|12 mol|3 mol|7 mol|6 mol|3|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 1 moles need 6 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 4 moles of glucose is about|72|288|145|144|3|One glucose gives 36 ATP (textbook figure), so 4 moles give 144 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 6.5 moles of glucose is about|235|468|117|234|3|One glucose gives 36 ATP (textbook figure), so 6.5 moles give 234 ATP.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 7.5 moles of oleic acid is|3810 g|952.5 g|1906 g|1905 g|3|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 7.5 moles absorb 1905 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 113 glucose units is about|36612 g/mol|18306 g/mol|18307 g/mol|9153 g/mol|1|Each glucose unit contributes 162 g/mol, so 113 units give 18306 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 41 amino acids is|40|41|20|80|0|Each peptide bond releases one water, and there are 41 - 1 = 40 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 121 glucose units is about|9801 g/mol|39204 g/mol|19602 g/mol|19603 g/mol|2|Each glucose unit contributes 162 g/mol, so 121 units give 19602 g/mol.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 7 moles of oleic acid is|1778 g|889 g|1779 g|3556 g|0|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 7 moles absorb 1778 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 286 glucose units is about|46333 g/mol|23166 g/mol|46332 g/mol|92664 g/mol|2|Each glucose unit contributes 162 g/mol, so 286 units give 46332 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 318 g of glucose completely is about|466.4 g|233.2 g|932.8 g|467.4 g|0|180 g glucose gives 264 g CO2, so 318 g gives 466.4 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 1.5 moles of oleic acid is|381 g|382 g|762 g|190.5 g|0|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 1.5 moles absorb 381 g.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 5.5 moles of oleic acid is|2794 g|1398 g|1397 g|698.5 g|2|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 5.5 moles absorb 1397 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 238 glucose units is about|38557 g/mol|38556 g/mol|77112 g/mol|19278 g/mol|1|Each glucose unit contributes 162 g/mol, so 238 units give 38556 g/mol.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 2.5 moles of oleic acid is|317.5 g|635 g|1270 g|636 g|1|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 2.5 moles absorb 635 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 24 glucose units is about|3889 g/mol|7776 g/mol|1944 g/mol|3888 g/mol|3|Each glucose unit contributes 162 g/mol, so 24 units give 3888 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 218 amino acids is|434|217|108.5|218|1|Each peptide bond releases one water, and there are 218 - 1 = 217 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The number of ATP molecules formed by oxidising 5 moles of glucose is about|360|181|90|180|3|One glucose gives 36 ATP (textbook figure), so 5 moles give 180 ATP.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 2.5 moles of glucose completely is|7.5 mol|30 mol|15 mol|16 mol|2|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 2.5 moles need 15 moles of O2.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 72 g of glucose completely is about|105.6 g|211.2 g|52.8 g|106.6 g|0|180 g glucose gives 264 g CO2, so 72 g gives 105.6 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 26 glucose units is about|4213 g/mol|2106 g/mol|4212 g/mol|8424 g/mol|2|Each glucose unit contributes 162 g/mol, so 26 units give 4212 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The moles of oxygen needed to oxidise 3.5 moles of glucose completely is|21 mol|10.5 mol|22 mol|42 mol|0|C6H12O6 + 6O2 gives 6CO2 + 6H2O, so 3.5 moles need 21 moles of O2.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 6 glucose units is about|486 g/mol|973 g/mol|1944 g/mol|972 g/mol|3|Each glucose unit contributes 162 g/mol, so 6 units give 972 g/mol.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 225 glucose units is about|36451 g/mol|36450 g/mol|18225 g/mol|72900 g/mol|1|Each glucose unit contributes 162 g/mol, so 225 units give 36450 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 309 amino acids is|308|154|309|616|0|Each peptide bond releases one water, and there are 309 - 1 = 308 peptide bonds.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 497 amino acids is|497|248|992|496|3|Each peptide bond releases one water, and there are 497 - 1 = 496 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 34 glucose units is about|11016 g/mol|5509 g/mol|2754 g/mol|5508 g/mol|3|Each glucose unit contributes 162 g/mol, so 34 units give 5508 g/mol.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 2 moles of oleic acid is|254 g|508 g|1016 g|509 g|1|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 2 moles absorb 508 g.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 64 g of glucose completely is about|46.93 g|94.87 g|187.73 g|93.87 g|3|180 g glucose gives 264 g CO2, so 64 g gives 93.87 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 33 amino acids is|33|32|16|64|1|Each peptide bond releases one water, and there are 33 - 1 = 32 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 190 glucose units is about|30781 g/mol|61560 g/mol|30780 g/mol|15390 g/mol|2|Each glucose unit contributes 162 g/mol, so 190 units give 30780 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 266 amino acids is|132.5|266|265|530|2|Each peptide bond releases one water, and there are 266 - 1 = 265 peptide bonds.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 162 g of glucose completely is about|237.6 g|118.8 g|475.2 g|238.6 g|0|180 g glucose gives 264 g CO2, so 162 g gives 237.6 g.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 195 amino acids is|97|388|194|195|2|Each peptide bond releases one water, and there are 195 - 1 = 194 peptide bonds.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 374 amino acids is|373|374|746|186.5|0|Each peptide bond releases one water, and there are 374 - 1 = 373 peptide bonds.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 325 amino acids is|324|162|325|648|0|Each peptide bond releases one water, and there are 325 - 1 = 324 peptide bonds.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 324 glucose units is about|104976 g/mol|26244 g/mol|52488 g/mol|52489 g/mol|2|Each glucose unit contributes 162 g/mol, so 324 units give 52488 g/mol.
+Class 12 Chemistry|Biochemistry|Iodine Value|The mass of iodine absorbed by 9 moles of oleic acid is|1143 g|2286 g|4572 g|2287 g|1|Oleic acid has one double bond, so one mole absorbs 254 g of iodine; 9 moles absorb 2286 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 320 glucose units is about|25920 g/mol|51840 g/mol|51841 g/mol|103680 g/mol|1|Each glucose unit contributes 162 g/mol, so 320 units give 51840 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 110 g of glucose completely is about|322.67 g|80.67 g|161.33 g|162.33 g|2|180 g glucose gives 264 g CO2, so 110 g gives 161.33 g.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 245 g of glucose completely is about|179.67 g|718.67 g|360.33 g|359.33 g|3|180 g glucose gives 264 g CO2, so 245 g gives 359.33 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 406 glucose units is about|65772 g/mol|65773 g/mol|32886 g/mol|131544 g/mol|0|Each glucose unit contributes 162 g/mol, so 406 units give 65772 g/mol.
+Class 12 Chemistry|Biochemistry|Respiration|The mass of CO2 formed by oxidising 250 g of glucose completely is about|366.67 g|733.33 g|183.33 g|367.67 g|0|180 g glucose gives 264 g CO2, so 250 g gives 366.67 g.
+Class 12 Chemistry|Biochemistry|Polysaccharides|The molar mass of a starch chain of 255 glucose units is about|41311 g/mol|20655 g/mol|41310 g/mol|82620 g/mol|2|Each glucose unit contributes 162 g/mol, so 255 units give 41310 g/mol.
+Class 12 Chemistry|Biochemistry|Proteins|The number of water molecules released in forming a protein of 491 amino acids is|245|980|490|491|2|Each peptide bond releases one water, and there are 491 - 1 = 490 peptide bonds.

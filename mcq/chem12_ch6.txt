@@ -1,0 +1,1000 @@
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Alkyl halides are compounds in which a halogen atom is attached to a|oxygen atom|nitrogen atom|carbon atom|hydrogen atom|2|In alkyl halides, X is bonded directly to carbon.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: alkyl halides are compounds in which a halogen atom is attached to a|nitrogen atom|carbon atom|oxygen atom|hydrogen atom|1|In alkyl halides, X is bonded directly to carbon.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The general formula of alkyl halides is|CnH2n-1X|CnH2n+1X|CnH2nX|CnH2n+2X|1|Alkyl halides follow CnH2n+1X.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the general formula of alkyl halides is|CnH2n+2X|CnH2n+1X|CnH2nX|CnH2n-1X|1|Alkyl halides follow CnH2n+1X.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The reactivity order of alkyl halides towards nucleophiles is|RCl greater than RBr greater than RI greater than RF|RI greater than RBr greater than RCl greater than RF|RBr greater than RI greater than RCl greater than RF|RF greater than RCl greater than RBr greater than RI|1|C-I is the weakest bond, so iodides react fastest.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the reactivity order of alkyl halides towards nucleophiles is|RF greater than RCl greater than RBr greater than RI|RCl greater than RBr greater than RI greater than RF|RBr greater than RI greater than RCl greater than RF|RI greater than RBr greater than RCl greater than RF|3|C-I is the weakest bond, so iodides react fastest.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|In SN1 reactions, the reactivity order is|tertiary greater than secondary greater than primary|secondary greater than primary greater than tertiary|primary greater than secondary greater than tertiary|tertiary greater than primary greater than secondary|0|SN1 goes through a carbocation; tertiary carbocations are most stable.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: in SN1 reactions, the reactivity order is|secondary greater than primary greater than tertiary|tertiary greater than primary greater than secondary|primary greater than secondary greater than tertiary|tertiary greater than secondary greater than primary|3|SN1 goes through a carbocation; tertiary carbocations are most stable.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|In SN2 reactions, the reactivity order is|tertiary greater than secondary greater than primary|tertiary greater than primary greater than secondary|secondary greater than primary greater than tertiary|primary greater than secondary greater than tertiary|3|SN2 is fastest for primary halides (least steric hindrance).
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: in SN2 reactions, the reactivity order is|primary greater than secondary greater than tertiary|tertiary greater than primary greater than secondary|secondary greater than primary greater than tertiary|tertiary greater than secondary greater than primary|0|SN2 is fastest for primary halides (least steric hindrance).
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|SN1 stands for nucleophilic substitution|bimolecular|unimolecular|zero order|termolecular|1|SN1 is a two-step reaction whose rate depends on one molecule.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: sN1 stands for nucleophilic substitution|zero order|termolecular|unimolecular|bimolecular|2|SN1 is a two-step reaction whose rate depends on one molecule.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|SN2 stands for nucleophilic substitution|unimolecular|termolecular|bimolecular|zero order|2|SN2 is a one-step reaction whose rate depends on two molecules.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: sN2 stands for nucleophilic substitution|termolecular|zero order|bimolecular|unimolecular|2|SN2 is a one-step reaction whose rate depends on two molecules.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The intermediate in an SN1 reaction is a|carbonium ion|carbocation|carbanion|free radical|1|SN1 proceeds through a planar carbocation intermediate.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the intermediate in an SN1 reaction is a|carbanion|carbonium ion|free radical|carbocation|3|SN1 proceeds through a planar carbocation intermediate.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|SN2 reactions proceed with|no change|retention of configuration|racemisation|inversion of configuration|3|SN2 gives Walden inversion (backside attack).
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: sN2 reactions proceed with|inversion of configuration|racemisation|no change|retention of configuration|0|SN2 gives Walden inversion (backside attack).
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|SN1 reactions of optically active halides give a|racemic mixture|single enantiomer|cis product|meso compound|0|The planar carbocation is attacked from both sides, giving a racemic mixture.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: sN1 reactions of optically active halides give a|cis product|single enantiomer|meso compound|racemic mixture|3|The planar carbocation is attacked from both sides, giving a racemic mixture.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The stability order of carbocations is|tertiary greater than secondary greater than primary|primary greater than secondary greater than tertiary|secondary greater than tertiary greater than primary|methyl greater than primary|0|More alkyl groups stabilise the positive charge.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the stability order of carbocations is|secondary greater than tertiary greater than primary|tertiary greater than secondary greater than primary|primary greater than secondary greater than tertiary|methyl greater than primary|1|More alkyl groups stabilise the positive charge.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Saytzeff's rule states that in elimination, the more substituted alkene is|not formed|the only product|the minor product|the major product|3|Elimination gives mainly the more substituted (more stable) alkene.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: saytzeff's rule states that in elimination, the more substituted alkene is|the major product|the minor product|the only product|not formed|0|Elimination gives mainly the more substituted (more stable) alkene.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Dehydrohalogenation of alkyl halides is carried out with|aqueous KOH|concentrated H2SO4|alcoholic KOH|dilute HCl|2|Alcoholic KOH removes HX to give an alkene.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: dehydrohalogenation of alkyl halides is carried out with|dilute HCl|alcoholic KOH|aqueous KOH|concentrated H2SO4|1|Alcoholic KOH removes HX to give an alkene.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Hydrolysis of alkyl halides with aqueous KOH gives|alkynes|ethers|alkenes|alcohols|3|Aqueous KOH replaces the halogen with -OH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: hydrolysis of alkyl halides with aqueous KOH gives|alcohols|ethers|alkenes|alkynes|0|Aqueous KOH replaces the halogen with -OH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Wurtz reaction couples two alkyl halides with|potassium metal|sodium metal|zinc metal|magnesium|1|Wurtz reaction uses sodium in dry ether.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: wurtz reaction couples two alkyl halides with|sodium metal|magnesium|potassium metal|zinc metal|0|Wurtz reaction uses sodium in dry ether.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Grignard reagent is an alkyl magnesium halide with the formula|MgX2|RMgX|RMg|R2Mg|1|Grignard reagents are RMgX, made from RX + Mg in dry ether.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: grignard reagent is an alkyl magnesium halide with the formula|R2Mg|RMgX|MgX2|RMg|1|Grignard reagents are RMgX, made from RX + Mg in dry ether.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Grignard reagents react with water to give|alkanes|alkenes|acids|alcohols|0|RMgX + H2O gives RH + Mg(OH)X.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: grignard reagents react with water to give|alcohols|alkenes|alkanes|acids|2|RMgX + H2O gives RH + Mg(OH)X.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Grignard reagents react with carbon dioxide to give|aldehydes|ketones|alcohols|carboxylic acids|3|RMgX + CO2, then hydrolysis, gives RCOOH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: grignard reagents react with carbon dioxide to give|carboxylic acids|aldehydes|ketones|alcohols|0|RMgX + CO2, then hydrolysis, gives RCOOH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Grignard reagents react with formaldehyde to give|acids|secondary alcohols|primary alcohols|tertiary alcohols|2|RMgX + HCHO gives a primary alcohol.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: grignard reagents react with formaldehyde to give|primary alcohols|secondary alcohols|tertiary alcohols|acids|0|RMgX + HCHO gives a primary alcohol.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Grignard reagents react with ketones to give|acids|secondary alcohols|primary alcohols|tertiary alcohols|3|RMgX + ketone gives a tertiary alcohol.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: grignard reagents react with ketones to give|secondary alcohols|primary alcohols|tertiary alcohols|acids|2|RMgX + ketone gives a tertiary alcohol.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Amines are derivatives of|alcohol|methane|water|ammonia|3|Amines are ammonia with H replaced by alkyl or aryl groups.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: amines are derivatives of|alcohol|methane|ammonia|water|2|Amines are ammonia with H replaced by alkyl or aryl groups.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Methylamine is a|quaternary salt|tertiary amine|primary amine|secondary amine|2|CH3NH2 has one alkyl group on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: methylamine is a|secondary amine|quaternary salt|primary amine|tertiary amine|2|CH3NH2 has one alkyl group on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Dimethylamine is a|tertiary amine|secondary amine|quaternary salt|primary amine|1|(CH3)2NH has two alkyl groups on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: dimethylamine is a|primary amine|tertiary amine|quaternary salt|secondary amine|3|(CH3)2NH has two alkyl groups on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Trimethylamine is a|primary amine|secondary amine|quaternary salt|tertiary amine|3|(CH3)3N has three alkyl groups on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: trimethylamine is a|quaternary salt|tertiary amine|secondary amine|primary amine|1|(CH3)3N has three alkyl groups on nitrogen.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Amines are basic because nitrogen has a|lone pair of electrons|positive charge|double bond|free radical|0|The lone pair on nitrogen accepts a proton, making amines basic.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: amines are basic because nitrogen has a|double bond|free radical|positive charge|lone pair of electrons|3|The lone pair on nitrogen accepts a proton, making amines basic.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The basicity order of methylamines in aqueous solution is|tertiary greater than primary greater than secondary|tertiary greater than secondary greater than primary|secondary greater than primary greater than tertiary|primary greater than secondary greater than tertiary|2|In water, (CH3)2NH is the strongest base among the methylamines.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the basicity order of methylamines in aqueous solution is|tertiary greater than primary greater than secondary|secondary greater than primary greater than tertiary|tertiary greater than secondary greater than primary|primary greater than secondary greater than tertiary|1|In water, (CH3)2NH is the strongest base among the methylamines.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Aniline is|not basic|more basic than aliphatic amines|less basic than aliphatic amines|as basic as ammonia|2|The lone pair on aniline's nitrogen is delocalised into the ring, so it is less basic.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: aniline is|not basic|as basic as ammonia|less basic than aliphatic amines|more basic than aliphatic amines|2|The lone pair on aniline's nitrogen is delocalised into the ring, so it is less basic.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Aniline reacts with bromine water to give a|red solution|yellow precipitate|white precipitate of 2,4,6-tribromoaniline|blue solution|2|Aniline gives a white precipitate with bromine water.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: aniline reacts with bromine water to give a|blue solution|red solution|yellow precipitate|white precipitate of 2,4,6-tribromoaniline|3|Aniline gives a white precipitate with bromine water.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The carbylamine test is used to detect|primary amines|amides|tertiary amines|secondary amines|0|Primary amines give a foul-smelling isocyanide in the carbylamine test.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the carbylamine test is used to detect|primary amines|tertiary amines|secondary amines|amides|0|Primary amines give a foul-smelling isocyanide in the carbylamine test.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The carbylamine test gives a foul smell due to the formation of|isocyanide|amine|nitrile|cyanide|0|R-NH2 + CHCl3 + KOH gives R-NC, an isocyanide with a bad smell.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the carbylamine test gives a foul smell due to the formation of|nitrile|cyanide|amine|isocyanide|3|R-NH2 + CHCl3 + KOH gives R-NC, an isocyanide with a bad smell.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Hinsberg reagent is|benzenesulphonyl chloride|phosphorus trichloride|acetyl chloride|thionyl chloride|0|Hinsberg reagent (C6H5SO2Cl) distinguishes primary, secondary and tertiary amines.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: hinsberg reagent is|acetyl chloride|thionyl chloride|benzenesulphonyl chloride|phosphorus trichloride|2|Hinsberg reagent (C6H5SO2Cl) distinguishes primary, secondary and tertiary amines.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Diazotisation is carried out at|50 degrees C|0 to 5 degrees C|100 degrees C|room temperature|1|Diazonium salts are unstable above 5 degrees C, so the reaction is kept cold.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: diazotisation is carried out at|50 degrees C|100 degrees C|0 to 5 degrees C|room temperature|2|Diazonium salts are unstable above 5 degrees C, so the reaction is kept cold.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Benzene diazonium chloride is used to prepare|azo dyes|alcohols|alkanes|acids|0|Diazonium salts couple with phenols and amines to give azo dyes.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: benzene diazonium chloride is used to prepare|azo dyes|acids|alkanes|alcohols|0|Diazonium salts couple with phenols and amines to give azo dyes.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|The coupling of benzene diazonium chloride with phenol gives a|green dye|blue dye|colourless solution|red dye|3|Phenol couples with diazonium salt to give an orange-red azo dye.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: the coupling of benzene diazonium chloride with phenol gives a|colourless solution|red dye|green dye|blue dye|1|Phenol couples with diazonium salt to give an orange-red azo dye.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Chloroform on heating with alcoholic KOH gives|chloromethane|potassium chloride and water|carbon tetrachloride|formaldehyde|1|CHCl3 is hydrolysed by alcoholic KOH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: chloroform on heating with alcoholic KOH gives|potassium chloride and water|carbon tetrachloride|chloromethane|formaldehyde|0|CHCl3 is hydrolysed by alcoholic KOH.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Iodoform test is given by compounds containing the group|CH3CO-|-NH2|-CHO|-COOH|0|Compounds with CH3CO- or CH3CH(OH)- give yellow iodoform.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: iodoform test is given by compounds containing the group|CH3CO-|-COOH|-NH2|-CHO|0|Compounds with CH3CO- or CH3CH(OH)- give yellow iodoform.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Ethanol gives a positive iodoform test because it contains the group|CH3CO-|-COOH|CH3CH(OH)-|-CHO|2|Ethanol is oxidised to ethanal, which has the CH3CO- group.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: ethanol gives a positive iodoform test because it contains the group|CH3CO-|-COOH|-CHO|CH3CH(OH)-|3|Ethanol is oxidised to ethanal, which has the CH3CO- group.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Chlorobenzene is less reactive than chloromethane because the C-Cl bond has|no polarity|ionic character|partial double bond character|hydrogen bonding|2|Resonance gives the C-Cl bond in chlorobenzene partial double bond character.
+Class 12 Chemistry|Alkyl Halides and Amines|Alkyl Halides and Amines|Choose the correct answer: chlorobenzene is less reactive than chloromethane because the C-Cl bond has|no polarity|partial double bond character|hydrogen bonding|ionic character|1|Resonance gives the C-Cl bond in chlorobenzene partial double bond character.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 390 g of bromobenzene (C6H5Br) is|4.97 mol|1.24 mol|3.48 mol|2.48 mol|3|Moles = 390/157 = 2.48 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in 1-chloropropane (C3H7Cl) is about|90.45 percent|46.22 percent|22.61 percent|45.22 percent|3|Mass of Cl = 35.5; total = 78.5; percentage = 45.22 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 240 g of ethylamine (C2H7N) is|5.33 mol|6.33 mol|10.67 mol|2.67 mol|0|Moles = 240/45 = 5.33 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C4H9Br is|2|5|4|8|2|C4H9Br has 4 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of dimethylamine (C2H7N) is|45 g/mol|46 g/mol|90 g/mol|22.5 g/mol|0|Adding the atomic masses gives 45 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|416.25 g|1665 g|833.5 g|832.5 g|3|Mass = 9 times 92.5 = 832.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|274.75 g|1099 g|549.5 g|550.5 g|2|Mass = 7 times 78.5 = 549.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|258 g|129 g|64.5 g|130 g|1|Mass = 2 times 64.5 = 129 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 360 g of chloroethane (C2H5Cl) is|5.58 mol|6.58 mol|2.79 mol|11.16 mol|0|Moles = 360/64.5 = 5.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 290 g of chlorobenzene (C6H5Cl) is|5.16 mol|2.58 mol|3.58 mol|1.29 mol|1|Moles = 290/112.5 = 2.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of 1-bromopropane (C3H7Br) is|123 g/mol|124 g/mol|61.5 g/mol|246 g/mol|0|Adding the atomic masses gives 123 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|1110 g|556 g|555 g|277.5 g|2|Mass = 6 times 92.5 = 555 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 220 g of ethylamine (C2H7N) is|5.89 mol|9.78 mol|2.44 mol|4.89 mol|3|Moles = 220/45 = 4.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C3H7Cl is|2|3|4|1|0|C3H7Cl has 2 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of I in iodomethane (CH3I) is about|89.44 percent|44.72 percent|178.87 percent|90.44 percent|0|Mass of I = 127; total = 142; percentage = 89.44 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|185 g|370 g|371 g|740 g|1|Mass = 4 times 92.5 = 370 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 500 g of dimethylamine (C2H7N) is|22.22 mol|12.11 mol|11.11 mol|5.56 mol|2|Moles = 500/45 = 11.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in chlorobenzene (C6H5Cl) is about|31.56 percent|63.11 percent|32.56 percent|15.78 percent|0|Mass of Cl = 35.5; total = 112.5; percentage = 31.56 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 330 g of ethylamine (C2H7N) is|14.67 mol|3.67 mol|8.33 mol|7.33 mol|3|Moles = 330/45 = 7.33 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of chloroethane (C2H5Cl) is|65.5 g/mol|32.25 g/mol|129 g/mol|64.5 g/mol|3|Adding the atomic masses gives 64.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|925 g|926 g|1850 g|462.5 g|0|Mass = 10 times 92.5 = 925 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of bromobenzene (C6H5Br) is|0.32 mol|1.32 mol|0.64 mol|0.16 mol|0|Moles = 50/157 = 0.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in 2-chlorobutane (C4H9Cl) is about|38.38 percent|76.76 percent|19.19 percent|39.38 percent|0|Mass of Cl = 35.5; total = 92.5; percentage = 38.38 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of trimethylamine (C3H9N) is|29.5 g/mol|118 g/mol|60 g/mol|59 g/mol|3|Adding the atomic masses gives 59 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of bromobenzene (C6H5Br) is|158 g/mol|157 g/mol|78.5 g/mol|314 g/mol|1|Adding the atomic masses gives 157 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|648.5 g|647.5 g|1295 g|323.75 g|1|Mass = 7 times 92.5 = 647.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|645 g|161.25 g|323.5 g|322.5 g|3|Mass = 5 times 64.5 = 322.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|236.5 g|117.75 g|235.5 g|471 g|2|Mass = 3 times 78.5 = 235.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of 2-chloropropane (C3H7Cl) is|39.25 g/mol|79.5 g/mol|157 g/mol|78.5 g/mol|3|Adding the atomic masses gives 78.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C4H9Cl is|2|5|4|8|2|C4H9Cl has 4 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 240 g of 1-chloropropane (C3H7Cl) is|1.53 mol|6.11 mol|3.06 mol|4.06 mol|2|Moles = 240/78.5 = 3.06 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Br in 1-bromopropane (C3H7Br) is about|32.52 percent|65.04 percent|66.04 percent|130.08 percent|1|Mass of Br = 80; total = 123; percentage = 65.04 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of iodomethane (CH3I) is|143 g/mol|284 g/mol|71 g/mol|142 g/mol|3|Adding the atomic masses gives 142 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|129 g|32.25 g|65.5 g|64.5 g|3|Mass = 1 times 64.5 = 64.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C2H5Cl is|0.5|1|0|2|1|C2H5Cl has 1 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|1413 g|707.5 g|353.25 g|706.5 g|3|Mass = 9 times 78.5 = 706.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 190 g of 2-chlorobutane (C4H9Cl) is|2.05 mol|1.03 mol|4.11 mol|3.05 mol|0|Moles = 190/92.5 = 2.05 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 140 g of 1-bromopropane (C3H7Br) is|0.57 mol|2.14 mol|2.28 mol|1.14 mol|3|Moles = 140/123 = 1.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of aniline (C6H7N) is|2.31 mol|4.62 mol|5.62 mol|9.25 mol|1|Moles = 430/93 = 4.62 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in 2-chloropropane (C3H7Cl) is about|45.22 percent|22.61 percent|46.22 percent|90.45 percent|0|Mass of Cl = 35.5; total = 78.5; percentage = 45.22 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 190 g of chlorobenzene (C6H5Cl) is|1.69 mol|0.84 mol|2.69 mol|3.38 mol|0|Moles = 190/112.5 = 1.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 260 g of iodoethane (C2H5I) is|0.83 mol|2.67 mol|3.33 mol|1.67 mol|3|Moles = 260/156 = 1.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of ethylamine (C2H7N) is|10.67 mol|11.67 mol|21.33 mol|5.33 mol|0|Moles = 480/45 = 10.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|138.75 g|555 g|277.5 g|278.5 g|2|Mass = 3 times 92.5 = 277.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|369 g|370 g|738 g|184.5 g|0|Mass = 3 times 123 = 369 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Br in bromobenzene (C6H5Br) is about|51.96 percent|50.96 percent|101.91 percent|25.48 percent|1|Mass of Br = 80; total = 157; percentage = 50.96 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|380 g|761 g|760 g|1520 g|2|Mass = 8 times 95 = 760 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|471 g|236.5 g|117.75 g|235.5 g|3|Mass = 3 times 78.5 = 235.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C5H11Cl is|8|4|16|9|0|C5H11Cl has 8 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|416.25 g|833.5 g|1665 g|832.5 g|3|Mass = 9 times 92.5 = 832.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Br in bromomethane (CH3Br) is about|42.11 percent|85.21 percent|84.21 percent|168.42 percent|2|Mass of Br = 80; total = 95; percentage = 84.21 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in 1-chlorobutane (C4H9Cl) is about|38.38 percent|39.38 percent|19.19 percent|76.76 percent|0|Mass of Cl = 35.5; total = 92.5; percentage = 38.38 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 390 g of chloroethane (C2H5Cl) is|7.05 mol|6.05 mol|12.09 mol|3.02 mol|1|Moles = 390/64.5 = 6.05 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 160 g of chlorobenzene (C6H5Cl) is|0.71 mol|2.42 mol|2.84 mol|1.42 mol|3|Moles = 160/112.5 = 1.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|337.5 g|675 g|676 g|1350 g|1|Mass = 6 times 112.5 = 675 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|95 g|96 g|47.5 g|190 g|0|Mass = 1 times 95 = 95 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 200 g of methylamine (CH5N) is|6.45 mol|12.9 mol|3.23 mol|7.45 mol|0|Moles = 200/31 = 6.45 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C3H7Br is|2|3|4|1|0|C3H7Br has 2 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|78.5 g|39.25 g|79.5 g|157 g|0|Mass = 1 times 78.5 = 78.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|185 g|371 g|370 g|740 g|2|Mass = 4 times 92.5 = 370 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|516 g|258 g|129 g|259 g|1|Mass = 4 times 64.5 = 258 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|247 g|246 g|492 g|123 g|1|Mass = 2 times 123 = 246 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of 1-chloropropane (C3H7Cl) is|157 g/mol|79.5 g/mol|39.25 g/mol|78.5 g/mol|3|Adding the atomic masses gives 78.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 130 g of iodoethane (C2H5I) is|0.42 mol|1.83 mol|1.67 mol|0.83 mol|3|Moles = 130/156 = 0.83 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|505 g|1010 g|252.5 g|506 g|0|Mass = 10 times 50.5 = 505 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|138.75 g|278.5 g|277.5 g|555 g|2|Mass = 3 times 92.5 = 277.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in tert-butyl chloride (C4H9Cl) is about|19.19 percent|38.38 percent|76.76 percent|39.38 percent|1|Mass of Cl = 35.5; total = 92.5; percentage = 38.38 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of I in iodoethane (C2H5I) is about|162.82 percent|40.71 percent|81.41 percent|82.41 percent|2|Mass of I = 127; total = 156; percentage = 81.41 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of 2-chlorobutane (C4H9Cl) is|92.5 g/mol|93.5 g/mol|46.25 g/mol|185 g/mol|0|Adding the atomic masses gives 92.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 450 g of trimethylamine (C3H9N) is|8.63 mol|7.63 mol|15.25 mol|3.81 mol|1|Moles = 450/59 = 7.63 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 300 g of aniline (C6H7N) is|1.61 mol|3.23 mol|4.23 mol|6.45 mol|1|Moles = 300/93 = 3.23 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|101 g|51.5 g|50.5 g|25.25 g|2|Mass = 1 times 50.5 = 50.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 410 g of 1-chlorobutane (C4H9Cl) is|4.43 mol|5.43 mol|8.86 mol|2.22 mol|0|Moles = 410/92.5 = 4.43 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|286 g|570 g|142.5 g|285 g|3|Mass = 3 times 95 = 285 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 350 g of 2-chloropropane (C3H7Cl) is|2.23 mol|5.46 mol|4.46 mol|8.92 mol|2|Moles = 350/78.5 = 4.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of Cl in chloroethane (C2H5Cl) is about|110.08 percent|56.04 percent|27.52 percent|55.04 percent|3|Mass of Cl = 35.5; total = 64.5; percentage = 55.04 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of 2-chlorobutane (C4H9Cl) is|0.43 mol|1.73 mol|1.86 mol|0.86 mol|3|Moles = 80/92.5 = 0.86 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|628 g|1257 g|1256 g|2512 g|2|Mass = 8 times 157 = 1256 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|370 g|740 g|185 g|371 g|0|Mass = 4 times 92.5 = 370 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of 1-chloropropane (C3H7Cl) is|2.04 mol|4.08 mol|5.08 mol|8.15 mol|1|Moles = 320/78.5 = 4.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|151.5 g|303 g|152.5 g|75.75 g|0|Mass = 3 times 50.5 = 151.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|675 g|168.75 g|338.5 g|337.5 g|3|Mass = 3 times 112.5 = 337.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 60 g of dimethylamine (C2H7N) is|2.67 mol|2.33 mol|0.67 mol|1.33 mol|3|Moles = 60/45 = 1.33 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|985 g|492 g|984 g|1968 g|2|Mass = 8 times 123 = 984 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|388 g|193.5 g|387 g|774 g|2|Mass = 6 times 64.5 = 387 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|615 g|2460 g|1231 g|1230 g|3|Mass = 10 times 123 = 1230 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of methylamine (CH5N) is|1.61 mol|0.81 mol|2.61 mol|3.23 mol|0|Moles = 50/31 = 1.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of iodoethane (C2H5I) is|157 g/mol|156 g/mol|78 g/mol|312 g/mol|1|Adding the atomic masses gives 156 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 40 g of tert-butyl chloride (C4H9Cl) is|0.43 mol|0.86 mol|1.43 mol|0.22 mol|0|Moles = 40/92.5 = 0.43 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|381.5 g|763 g|1526 g|764 g|1|Mass = 7 times 109 = 763 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 400 g of 1-chlorobutane (C4H9Cl) is|5.32 mol|8.65 mol|2.16 mol|4.32 mol|3|Moles = 400/92.5 = 4.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 180 g of bromomethane (CH3Br) is|1.89 mol|3.79 mol|0.95 mol|2.89 mol|0|Moles = 180/95 = 1.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 350 g of methylamine (CH5N) is|5.65 mol|22.58 mol|11.29 mol|12.29 mol|2|Moles = 350/31 = 11.29 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|873 g|436 g|1744 g|872 g|3|Mass = 8 times 109 = 872 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 440 g of dimethylamine (C2H7N) is|19.56 mol|9.78 mol|4.89 mol|10.78 mol|1|Moles = 440/45 = 9.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 210 g of bromobenzene (C6H5Br) is|0.67 mol|2.34 mol|1.34 mol|2.68 mol|2|Moles = 210/157 = 1.34 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 250 g of 1-bromopropane (C3H7Br) is|2.03 mol|4.07 mol|1.02 mol|3.03 mol|0|Moles = 250/123 = 2.03 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of dimethylamine (C2H7N) is|3.56 mol|14.22 mol|8.11 mol|7.11 mol|3|Moles = 320/45 = 7.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 60 g of 1-chloropropane (C3H7Cl) is|1.76 mol|0.76 mol|1.53 mol|0.38 mol|1|Moles = 60/78.5 = 0.76 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of aniline (C6H7N) is|0.27 mol|1.54 mol|1.08 mol|0.54 mol|3|Moles = 50/93 = 0.54 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 300 g of chloromethane (CH3Cl) is|5.94 mol|11.88 mol|2.97 mol|6.94 mol|0|Moles = 300/50.5 = 5.94 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|218 g|110 g|109 g|54.5 g|2|Mass = 1 times 109 = 109 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|218 g|436 g|872 g|437 g|1|Mass = 4 times 109 = 436 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 380 g of chloromethane (CH3Cl) is|3.76 mol|7.52 mol|8.52 mol|15.05 mol|1|Moles = 380/50.5 = 7.52 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of tert-butyl chloride (C4H9Cl) is|0.16 mol|1.32 mol|0.65 mol|0.32 mol|3|Moles = 30/92.5 = 0.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 450 g of bromoethane (C2H5Br) is|8.26 mol|4.13 mol|5.13 mol|2.06 mol|1|Moles = 450/109 = 4.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|56.25 g|113.5 g|225 g|112.5 g|3|Mass = 1 times 112.5 = 112.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 270 g of 2-chlorobutane (C4H9Cl) is|1.46 mol|3.92 mol|2.92 mol|5.84 mol|2|Moles = 270/92.5 = 2.92 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 420 g of chlorobenzene (C6H5Cl) is|4.73 mol|1.87 mol|7.47 mol|3.73 mol|3|Moles = 420/112.5 = 3.73 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 300 g of trimethylamine (C3H9N) is|6.08 mol|2.54 mol|10.17 mol|5.08 mol|3|Moles = 300/59 = 5.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of bromomethane (CH3Br) is|0.16 mol|1.32 mol|0.32 mol|0.63 mol|2|Moles = 30/95 = 0.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 350 g of ethylamine (C2H7N) is|3.89 mol|7.78 mol|8.78 mol|15.56 mol|1|Moles = 350/45 = 7.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 140 g of aniline (C6H7N) is|0.75 mol|2.51 mol|3.01 mol|1.51 mol|3|Moles = 140/93 = 1.51 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 20 g of trimethylamine (C3H9N) is|0.34 mol|1.34 mol|0.68 mol|0.17 mol|0|Moles = 20/59 = 0.34 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|226 g|225 g|112.5 g|450 g|1|Mass = 2 times 112.5 = 225 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|550.5 g|274.75 g|549.5 g|1099 g|2|Mass = 7 times 78.5 = 549.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|628 g|157 g|314 g|315 g|2|Mass = 4 times 78.5 = 314 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of bromomethane (CH3Br) is|1.68 mol|3.37 mol|4.37 mol|6.74 mol|1|Moles = 320/95 = 3.37 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of tert-butyl chloride (C4H9Cl) is|92.5 g/mol|46.25 g/mol|93.5 g/mol|185 g/mol|0|Adding the atomic masses gives 92.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|101 g|203 g|202 g|404 g|2|Mass = 4 times 50.5 = 202 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of bromomethane (CH3Br) is|47.5 g/mol|96 g/mol|190 g/mol|95 g/mol|3|Adding the atomic masses gives 95 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|235.5 g|472 g|471 g|942 g|2|Mass = 6 times 78.5 = 471 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of 1-chloropropane (C3H7Cl) is|6.11 mol|3.06 mol|7.11 mol|12.23 mol|0|Moles = 480/78.5 = 6.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 450 g of chlorobenzene (C6H5Cl) is|2 mol|4 mol|5 mol|8 mol|1|Moles = 450/112.5 = 4 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|158 g|157 g|78.5 g|314 g|1|Mass = 2 times 78.5 = 157 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|190 g|191 g|95 g|380 g|0|Mass = 2 times 95 = 190 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 70 g of methylamine (CH5N) is|4.52 mol|2.26 mol|3.26 mol|1.13 mol|1|Moles = 70/31 = 2.26 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of 2-chloropropane (C3H7Cl) is|0.64 mol|1.27 mol|0.32 mol|1.64 mol|0|Moles = 50/78.5 = 0.64 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|246 g|124 g|123 g|61.5 g|2|Mass = 1 times 123 = 123 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|900 g|450 g|901 g|1800 g|0|Mass = 8 times 112.5 = 900 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 290 g of 2-chloropropane (C3H7Cl) is|4.69 mol|3.69 mol|7.39 mol|1.85 mol|1|Moles = 290/78.5 = 3.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of chloromethane (CH3Cl) is|0.3 mol|1.19 mol|0.59 mol|1.59 mol|2|Moles = 30/50.5 = 0.59 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|493 g|246 g|492 g|984 g|2|Mass = 4 times 123 = 492 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 310 g of chloroethane (C2H5Cl) is|5.81 mol|9.61 mol|2.4 mol|4.81 mol|3|Moles = 310/64.5 = 4.81 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|629 g|628 g|1256 g|314 g|1|Mass = 8 times 78.5 = 628 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of 2-chloropropane (C3H7Cl) is|0.38 mol|0.19 mol|0.76 mol|1.38 mol|0|Moles = 30/78.5 = 0.38 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|157 g|158 g|78.5 g|314 g|0|Mass = 1 times 157 = 157 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 270 g of 1-bromopropane (C3H7Br) is|1.1 mol|4.39 mol|3.2 mol|2.2 mol|3|Moles = 270/123 = 2.2 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Molar Mass|The molar mass of 1-chlorobutane (C4H9Cl) is|93.5 g/mol|92.5 g/mol|46.25 g/mol|185 g/mol|1|Adding the atomic masses gives 92.5 g/mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 280 g of tert-butyl chloride (C4H9Cl) is|3.03 mol|6.05 mol|1.51 mol|4.03 mol|0|Moles = 280/92.5 = 3.03 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|39.25 g|79.5 g|157 g|78.5 g|3|Mass = 1 times 78.5 = 78.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|451 g|225 g|900 g|450 g|3|Mass = 4 times 112.5 = 450 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of iodoethane (C2H5I) is|4.08 mol|1.54 mol|6.15 mol|3.08 mol|3|Moles = 480/156 = 3.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 160 g of methylamine (CH5N) is|10.32 mol|5.16 mol|6.16 mol|2.58 mol|1|Moles = 160/31 = 5.16 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|571 g|285 g|570 g|1140 g|2|Mass = 6 times 95 = 570 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 440 g of chloroethane (C2H5Cl) is|13.64 mol|7.82 mol|3.41 mol|6.82 mol|3|Moles = 440/64.5 = 6.82 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|1570 g|785 g|786 g|392.5 g|1|Mass = 10 times 78.5 = 785 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|645 g|1290 g|322.5 g|646 g|0|Mass = 10 times 64.5 = 645 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 140 g of iodomethane (CH3I) is|1.99 mol|0.49 mol|0.99 mol|1.97 mol|2|Moles = 140/142 = 0.99 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|92.5 g|46.25 g|185 g|93.5 g|0|Mass = 1 times 92.5 = 92.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 1 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|46.25 g|93.5 g|92.5 g|185 g|2|Mass = 1 times 92.5 = 92.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of 2-chlorobutane (C4H9Cl) is|9.3 mol|4.65 mol|2.32 mol|5.65 mol|1|Moles = 430/92.5 = 4.65 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|741 g|1480 g|740 g|370 g|2|Mass = 8 times 92.5 = 740 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of tert-butyl chloride (C4H9Cl) is|4.46 mol|6.92 mol|3.46 mol|1.73 mol|2|Moles = 320/92.5 = 3.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 4 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|628 g|157 g|315 g|314 g|3|Mass = 4 times 78.5 = 314 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 70 g of chloromethane (CH3Cl) is|2.39 mol|0.69 mol|2.77 mol|1.39 mol|3|Moles = 70/50.5 = 1.39 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 210 g of iodoethane (C2H5I) is|0.67 mol|1.35 mol|2.69 mol|2.35 mol|1|Moles = 210/156 = 1.35 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 230 g of bromomethane (CH3Br) is|4.84 mol|1.21 mol|3.42 mol|2.42 mol|3|Moles = 230/95 = 2.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|2180 g|1090 g|1091 g|545 g|1|Mass = 10 times 109 = 1090 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 410 g of trimethylamine (C3H9N) is|3.47 mol|7.95 mol|13.9 mol|6.95 mol|3|Moles = 410/59 = 6.95 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 380 g of 2-chloropropane (C3H7Cl) is|5.84 mol|9.68 mol|2.42 mol|4.84 mol|3|Moles = 380/78.5 = 4.84 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of dimethylamine (C2H7N) is|10.67 mol|21.33 mol|5.33 mol|11.67 mol|0|Moles = 480/45 = 10.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 390 g of dimethylamine (C2H7N) is|8.67 mol|9.67 mol|17.33 mol|4.33 mol|0|Moles = 390/45 = 8.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 120 g of chlorobenzene (C6H5Cl) is|2.07 mol|1.07 mol|0.53 mol|2.13 mol|1|Moles = 120/112.5 = 1.07 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 110 g of 2-chlorobutane (C4H9Cl) is|2.19 mol|1.19 mol|2.38 mol|0.59 mol|1|Moles = 110/92.5 = 1.19 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 20 g of chloroethane (C2H5Cl) is|0.16 mol|0.62 mol|0.31 mol|1.31 mol|2|Moles = 20/64.5 = 0.31 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|1108 g|553.5 g|2214 g|1107 g|3|Mass = 9 times 123 = 1107 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|1575 g|788.5 g|393.75 g|787.5 g|3|Mass = 7 times 112.5 = 787.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|78.5 g|157 g|158 g|314 g|1|Mass = 2 times 78.5 = 157 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 350 g of bromoethane (C2H5Br) is|4.21 mol|1.61 mol|6.42 mol|3.21 mol|3|Moles = 350/109 = 3.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|1476 g|369 g|738 g|739 g|2|Mass = 6 times 123 = 738 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 460 g of chlorobenzene (C6H5Cl) is|5.09 mol|4.09 mol|2.04 mol|8.18 mol|1|Moles = 460/112.5 = 4.09 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of bromobenzene (C6H5Br) is|3.04 mol|1.02 mol|2.04 mol|4.08 mol|2|Moles = 320/157 = 2.04 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 230 g of ethylamine (C2H7N) is|2.56 mol|6.11 mol|5.11 mol|10.22 mol|2|Moles = 230/45 = 5.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of aniline (C6H7N) is|1.86 mol|0.43 mol|1.72 mol|0.86 mol|3|Moles = 80/93 = 0.86 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 110 g of aniline (C6H7N) is|1.18 mol|2.37 mol|2.18 mol|0.59 mol|0|Moles = 110/93 = 1.18 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|549.5 g|1099 g|2198 g|1100 g|1|Mass = 7 times 157 = 1099 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|304 g|606 g|151.5 g|303 g|3|Mass = 6 times 50.5 = 303 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 10 g of trimethylamine (C3H9N) is|0.17 mol|0.34 mol|1.17 mol|0.08 mol|0|Moles = 10/59 = 0.17 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of chlorobenzene (C6H5Cl) used to prepare a Grignard reagent is|563.5 g|562.5 g|281.25 g|1125 g|1|Mass = 5 times 112.5 = 562.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 230 g of tert-butyl chloride (C4H9Cl) is|2.49 mol|1.24 mol|4.97 mol|3.49 mol|0|Moles = 230/92.5 = 2.49 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 420 g of bromobenzene (C6H5Br) is|1.34 mol|5.35 mol|3.68 mol|2.68 mol|3|Moles = 420/157 = 2.68 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of 1-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|472 g|235.5 g|471 g|942 g|2|Mass = 6 times 78.5 = 471 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 170 g of 2-chloropropane (C3H7Cl) is|1.08 mol|3.17 mol|4.33 mol|2.17 mol|3|Moles = 170/78.5 = 2.17 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 190 g of methylamine (CH5N) is|12.26 mol|3.06 mol|7.13 mol|6.13 mol|3|Moles = 190/31 = 6.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|861 g|430.5 g|862 g|1722 g|0|Mass = 7 times 123 = 861 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of ethylamine (C2H7N) is|9.56 mol|4.78 mol|10.56 mol|19.11 mol|0|Moles = 430/45 = 9.56 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 260 g of ethylamine (C2H7N) is|6.78 mol|5.78 mol|2.89 mol|11.56 mol|1|Moles = 260/45 = 5.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 150 g of iodomethane (CH3I) is|2.11 mol|2.06 mol|1.06 mol|0.53 mol|2|Moles = 150/142 = 1.06 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|370 g|1480 g|740 g|741 g|2|Mass = 8 times 92.5 = 740 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 500 g of chloromethane (CH3Cl) is|19.8 mol|9.9 mol|10.9 mol|4.95 mol|1|Moles = 500/50.5 = 9.9 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|942 g|235.5 g|472 g|471 g|3|Mass = 3 times 157 = 471 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|555 g|277.5 g|138.75 g|278.5 g|1|Mass = 3 times 92.5 = 277.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|909 g|455.5 g|227.25 g|454.5 g|3|Mass = 9 times 50.5 = 454.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 180 g of methylamine (CH5N) is|2.9 mol|6.81 mol|5.81 mol|11.61 mol|2|Moles = 180/31 = 5.81 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|786 g|392.5 g|785 g|1570 g|2|Mass = 5 times 157 = 785 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of iodomethane (CH3I) is|4.38 mol|3.38 mol|1.69 mol|6.76 mol|1|Moles = 480/142 = 3.38 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 200 g of chlorobenzene (C6H5Cl) is|3.56 mol|2.78 mol|1.78 mol|0.89 mol|2|Moles = 200/112.5 = 1.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 310 g of 1-chloropropane (C3H7Cl) is|3.95 mol|1.97 mol|7.9 mol|4.95 mol|0|Moles = 310/78.5 = 3.95 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 280 g of chloroethane (C2H5Cl) is|5.34 mol|4.34 mol|8.68 mol|2.17 mol|1|Moles = 280/64.5 = 4.34 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 380 g of chlorobenzene (C6H5Cl) is|6.76 mol|3.38 mol|1.69 mol|4.38 mol|1|Moles = 380/112.5 = 3.38 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of iodomethane (CH3I) is|6.06 mol|3.03 mol|1.51 mol|4.03 mol|1|Moles = 430/142 = 3.03 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 360 g of 1-chlorobutane (C4H9Cl) is|4.89 mol|3.89 mol|7.78 mol|1.95 mol|1|Moles = 360/92.5 = 3.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 280 g of ethylamine (C2H7N) is|6.22 mol|3.11 mol|12.44 mol|7.22 mol|0|Moles = 280/45 = 6.22 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|3140 g|785 g|1571 g|1570 g|3|Mass = 10 times 157 = 1570 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 60 g of chloromethane (CH3Cl) is|1.19 mol|2.19 mol|0.59 mol|2.38 mol|0|Moles = 60/50.5 = 1.19 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 400 g of bromoethane (C2H5Br) is|7.34 mol|4.67 mol|3.67 mol|1.83 mol|2|Moles = 400/109 = 3.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 120 g of iodomethane (CH3I) is|0.42 mol|0.85 mol|1.85 mol|1.69 mol|1|Moles = 120/142 = 0.85 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|463.5 g|231.25 g|925 g|462.5 g|3|Mass = 5 times 92.5 = 462.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 410 g of bromobenzene (C6H5Br) is|5.22 mol|2.61 mol|3.61 mol|1.31 mol|1|Moles = 410/157 = 2.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|176.75 g|354.5 g|707 g|353.5 g|3|Mass = 7 times 50.5 = 353.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 240 g of 1-chlorobutane (C4H9Cl) is|2.59 mol|1.3 mol|3.59 mol|5.19 mol|0|Moles = 240/92.5 = 2.59 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|392.5 g|785 g|196.25 g|393.5 g|0|Mass = 5 times 78.5 = 392.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|253.5 g|252.5 g|126.25 g|505 g|1|Mass = 5 times 50.5 = 252.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of iodomethane (CH3I) is|3.25 mol|1.13 mol|4.51 mol|2.25 mol|3|Moles = 320/142 = 2.25 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of 1-bromopropane (C3H7Br) used to prepare a Grignard reagent is|616 g|307.5 g|1230 g|615 g|3|Mass = 5 times 123 = 615 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 500 g of bromobenzene (C6H5Br) is|3.18 mol|1.59 mol|6.37 mol|4.18 mol|0|Moles = 500/157 = 3.18 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|926 g|462.5 g|1850 g|925 g|3|Mass = 10 times 92.5 = 925 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 310 g of 1-bromopropane (C3H7Br) is|5.04 mol|3.52 mol|1.26 mol|2.52 mol|3|Moles = 310/123 = 2.52 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 380 g of chloroethane (C2H5Cl) is|6.89 mol|5.89 mol|2.95 mol|11.78 mol|1|Moles = 380/64.5 = 5.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of chlorobenzene (C6H5Cl) is|0.36 mol|0.71 mol|1.42 mol|1.71 mol|1|Moles = 80/112.5 = 0.71 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 180 g of tert-butyl chloride (C4H9Cl) is|2.95 mol|1.95 mol|0.97 mol|3.89 mol|1|Moles = 180/92.5 = 1.95 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 270 g of 2-chloropropane (C3H7Cl) is|4.44 mol|6.88 mol|3.44 mol|1.72 mol|2|Moles = 270/78.5 = 3.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 8 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|516 g|517 g|258 g|1032 g|0|Mass = 8 times 64.5 = 516 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 190 g of tert-butyl chloride (C4H9Cl) is|2.05 mol|1.03 mol|3.05 mol|4.11 mol|0|Moles = 190/92.5 = 2.05 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 20 g of chlorobenzene (C6H5Cl) is|0.36 mol|0.18 mol|0.09 mol|1.18 mol|1|Moles = 20/112.5 = 0.18 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of iodomethane (CH3I) is|1.13 mol|0.56 mol|1.56 mol|0.28 mol|1|Moles = 80/142 = 0.56 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 500 g of 2-chlorobutane (C4H9Cl) is|2.7 mol|6.41 mol|10.81 mol|5.41 mol|3|Moles = 500/92.5 = 5.41 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of bromobenzene (C6H5Br) used to prepare a Grignard reagent is|1413 g|706.5 g|2826 g|1414 g|0|Mass = 9 times 157 = 1413 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 250 g of aniline (C6H7N) is|5.38 mol|2.69 mol|1.34 mol|3.69 mol|1|Moles = 250/93 = 2.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 240 g of bromomethane (CH3Br) is|2.53 mol|5.05 mol|3.53 mol|1.26 mol|0|Moles = 240/95 = 2.53 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 320 g of chloroethane (C2H5Cl) is|4.96 mol|5.96 mol|9.92 mol|2.48 mol|0|Moles = 320/64.5 = 4.96 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 70 g of 1-chloropropane (C3H7Cl) is|0.45 mol|0.89 mol|1.89 mol|1.78 mol|1|Moles = 70/78.5 = 0.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 350 g of bromobenzene (C6H5Br) is|3.23 mol|4.46 mol|2.23 mol|1.11 mol|2|Moles = 350/157 = 2.23 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of iodomethane (CH3I) is|1.21 mol|0.42 mol|0.11 mol|0.21 mol|3|Moles = 30/142 = 0.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 10 g of dimethylamine (C2H7N) is|1.22 mol|0.11 mol|0.22 mol|0.44 mol|2|Moles = 10/45 = 0.22 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 9 moles of 2-chloropropane (C3H7Cl) used to prepare a Grignard reagent is|1413 g|706.5 g|707.5 g|353.25 g|1|Mass = 9 times 78.5 = 706.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of dimethylamine (C2H7N) is|1.11 mol|0.56 mol|2.11 mol|2.22 mol|0|Moles = 50/45 = 1.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of chloromethane (CH3Cl) used to prepare a Grignard reagent is|202 g|102 g|101 g|50.5 g|2|Mass = 2 times 50.5 = 101 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 490 g of aniline (C6H7N) is|5.27 mol|6.27 mol|2.63 mol|10.54 mol|0|Moles = 490/93 = 5.27 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 250 g of iodomethane (CH3I) is|1.76 mol|2.76 mol|0.88 mol|3.52 mol|0|Moles = 250/142 = 1.76 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 6 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|556 g|555 g|277.5 g|1110 g|1|Mass = 6 times 92.5 = 555 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 230 g of iodoethane (C2H5I) is|1.47 mol|2.95 mol|0.74 mol|2.47 mol|0|Moles = 230/156 = 1.47 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of bromobenzene (C6H5Br) is|1.51 mol|1.02 mol|0.25 mol|0.51 mol|3|Moles = 80/157 = 0.51 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 30 g of ethylamine (C2H7N) is|0.33 mol|1.67 mol|0.67 mol|1.33 mol|2|Moles = 30/45 = 0.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 7 moles of chloroethane (C2H5Cl) used to prepare a Grignard reagent is|903 g|452.5 g|225.75 g|451.5 g|3|Mass = 7 times 64.5 = 451.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 200 g of 2-chloropropane (C3H7Cl) is|1.27 mol|3.55 mol|2.55 mol|5.1 mol|2|Moles = 200/78.5 = 2.55 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 400 g of bromobenzene (C6H5Br) is|1.27 mol|2.55 mol|5.1 mol|3.55 mol|1|Moles = 400/157 = 2.55 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 450 g of dimethylamine (C2H7N) is|20 mol|5 mol|10 mol|11 mol|2|Moles = 450/45 = 10 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 50 g of tert-butyl chloride (C4H9Cl) is|1.08 mol|1.54 mol|0.27 mol|0.54 mol|3|Moles = 50/92.5 = 0.54 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 390 g of ethylamine (C2H7N) is|4.33 mol|8.67 mol|17.33 mol|9.67 mol|1|Moles = 390/45 = 8.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 500 g of ethylamine (C2H7N) is|11.11 mol|22.22 mol|5.56 mol|12.11 mol|0|Moles = 500/45 = 11.11 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|185 g|186 g|370 g|92.5 g|0|Mass = 2 times 92.5 = 185 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 130 g of tert-butyl chloride (C4H9Cl) is|1.41 mol|2.41 mol|0.7 mol|2.81 mol|0|Moles = 130/92.5 = 1.41 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 280 g of aniline (C6H7N) is|4.01 mol|1.51 mol|3.01 mol|6.02 mol|2|Moles = 280/93 = 3.01 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 440 g of iodoethane (C2H5I) is|5.64 mol|3.82 mol|1.41 mol|2.82 mol|3|Moles = 440/156 = 2.82 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 260 g of iodomethane (CH3I) is|1.83 mol|3.66 mol|0.92 mol|2.83 mol|0|Moles = 260/142 = 1.83 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 340 g of 2-chlorobutane (C4H9Cl) is|7.35 mol|3.68 mol|4.68 mol|1.84 mol|1|Moles = 340/92.5 = 3.68 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 290 g of 2-chlorobutane (C4H9Cl) is|3.14 mol|4.14 mol|1.57 mol|6.27 mol|0|Moles = 290/92.5 = 3.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 490 g of 2-chloropropane (C3H7Cl) is|3.12 mol|12.48 mol|7.24 mol|6.24 mol|3|Moles = 490/78.5 = 6.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 90 g of aniline (C6H7N) is|0.48 mol|0.97 mol|1.97 mol|1.94 mol|1|Moles = 90/93 = 0.97 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of 2-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|462.5 g|925 g|463.5 g|231.25 g|0|Mass = 5 times 92.5 = 462.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 390 g of trimethylamine (C3H9N) is|7.61 mol|3.31 mol|6.61 mol|13.22 mol|2|Moles = 390/59 = 6.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 420 g of iodoethane (C2H5I) is|2.69 mol|1.35 mol|5.38 mol|3.69 mol|0|Moles = 420/156 = 2.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 340 g of aniline (C6H7N) is|4.66 mol|3.66 mol|1.83 mol|7.31 mol|1|Moles = 340/93 = 3.66 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|546 g|272.5 g|1090 g|545 g|3|Mass = 5 times 109 = 545 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|475 g|1900 g|950 g|951 g|2|Mass = 10 times 95 = 950 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 130 g of iodomethane (CH3I) is|0.46 mol|1.83 mol|1.92 mol|0.92 mol|3|Moles = 130/142 = 0.92 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 280 g of chlorobenzene (C6H5Cl) is|4.98 mol|1.24 mol|3.49 mol|2.49 mol|3|Moles = 280/112.5 = 2.49 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 480 g of chlorobenzene (C6H5Cl) is|2.13 mol|4.27 mol|8.53 mol|5.27 mol|1|Moles = 480/112.5 = 4.27 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 250 g of methylamine (CH5N) is|4.03 mol|8.06 mol|9.06 mol|16.13 mol|1|Moles = 250/31 = 8.06 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 300 g of chlorobenzene (C6H5Cl) is|3.67 mol|2.67 mol|5.33 mol|1.33 mol|1|Moles = 300/112.5 = 2.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 370 g of bromomethane (CH3Br) is|4.89 mol|7.79 mol|1.95 mol|3.89 mol|3|Moles = 370/95 = 3.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of 1-chloropropane (C3H7Cl) is|2.74 mol|5.48 mol|10.96 mol|6.48 mol|1|Moles = 430/78.5 = 5.48 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of chloroethane (C2H5Cl) is|1.24 mol|0.62 mol|2.24 mol|2.48 mol|0|Moles = 80/64.5 = 1.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 10 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|1850 g|925 g|926 g|462.5 g|1|Mass = 10 times 92.5 = 925 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 460 g of 1-bromopropane (C3H7Br) is|4.74 mol|7.48 mol|3.74 mol|1.87 mol|2|Moles = 460/123 = 3.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of tert-butyl chloride (C4H9Cl) used to prepare a Grignard reagent is|925 g|462.5 g|463.5 g|231.25 g|1|Mass = 5 times 92.5 = 462.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 40 g of methylamine (CH5N) is|1.29 mol|2.29 mol|0.65 mol|2.58 mol|0|Moles = 40/31 = 1.29 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 200 g of trimethylamine (C3H9N) is|6.78 mol|3.39 mol|1.69 mol|4.39 mol|1|Moles = 200/59 = 3.39 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 150 g of methylamine (CH5N) is|4.84 mol|9.68 mol|2.42 mol|5.84 mol|0|Moles = 150/31 = 4.84 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 5 moles of bromomethane (CH3Br) used to prepare a Grignard reagent is|237.5 g|476 g|950 g|475 g|3|Mass = 5 times 95 = 475 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 2 moles of 1-chlorobutane (C4H9Cl) used to prepare a Grignard reagent is|370 g|92.5 g|186 g|185 g|3|Mass = 2 times 92.5 = 185 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Grignard Reagent|The mass of 3 moles of bromoethane (C2H5Br) used to prepare a Grignard reagent is|327 g|163.5 g|654 g|328 g|0|Mass = 3 times 109 = 327 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 370 g of tert-butyl chloride (C4H9Cl) is|5 mol|2 mol|4 mol|8 mol|2|Moles = 370/92.5 = 4 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 360 g of methylamine (CH5N) is|23.23 mol|11.61 mol|12.61 mol|5.81 mol|1|Moles = 360/31 = 11.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 0.5 moles of aniline is|1 mol|0.5 mol|1.5 mol|0.25 mol|1|Diazotisation is 1:1, so 0.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 436 g of aniline (C6H7N) is|2.34 mol|9.38 mol|4.69 mol|5.69 mol|2|Moles = 436/93 = 4.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C4H11N (amines) is|16|9|8|4|2|C4H11N has 8 amine isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with aqueous KOH to give a|alkyl cyanide|alcohol|alkene|alkyl isocyanide|1|Alkyl halide + aqueous KOH gives alcohol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of nitrogen in trimethylamine (C3H9N) is about|47.46 percent|11.86 percent|23.73 percent|24.73 percent|2|Nitrogen mass = 14 times 1 = 14; total = 59; percentage = 23.73 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 472 g of 2-chloropropane (C3H7Cl) is|3.01 mol|6.01 mol|7.01 mol|12.03 mol|1|Moles = 472/78.5 = 6.01 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 338 g of bromobenzene (C6H5Br) is about|77.5 g|310.01 g|155.01 g|156.01 g|2|Mass of C = 338 times 72/157 = 155.01 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 198 g of trimethylamine (C3H9N) is about|121.81 g|60.41 g|241.63 g|120.81 g|3|Mass of C = 198 times 36/59 = 120.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 275 g of 1-chloropropane (C3H7Cl) is about|248.73 g|124.36 g|125.36 g|62.18 g|1|Mass of Cl = 275 times 35.5/78.5 = 124.36 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in iodoethane (C2H5I) is about|30.77 percent|7.69 percent|15.38 percent|16.38 percent|2|Mass of C = 12 times 2 = 24; total = 156; percentage = 15.38 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 404 g of 2-chlorobutane (C4H9Cl) is about|419.29 g|104.82 g|209.64 g|210.64 g|2|Mass of C = 404 times 48/92.5 = 209.64 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 472 g of iodomethane (CH3I) is about|19.94 g|4.99 g|9.97 g|10.97 g|2|Mass of H = 472 times 3/142 = 9.97 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 5 moles of aniline is|10 mol|6 mol|2.5 mol|5 mol|3|Diazotisation is 1:1, so 5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in chloroethane (C2H5Cl) is about|38.21 percent|74.42 percent|37.21 percent|18.6 percent|2|Mass of C = 12 times 2 = 24; total = 64.5; percentage = 37.21 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of aniline is about|18.76|9.38|4.69|10.38|1|The pKb of aniline is about 9.38.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C2H7N (amines) is|1|2|4|3|1|C2H7N has 2 amine isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 7.5 moles of aniline is|8.5 mol|15 mol|3.75 mol|7.5 mol|3|Diazotisation is 1:1, so 7.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 286 g of bromomethane (CH3Br) is about|481.68 g|241.84 g|120.42 g|240.84 g|3|Mass of Br = 286 times 80/95 = 240.84 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of nitrogen in ethylamine (C2H7N) is about|15.56 percent|62.22 percent|32.11 percent|31.11 percent|3|Nitrogen mass = 14 times 1 = 14; total = 45; percentage = 31.11 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of nitrogen in aniline (C6H7N) is about|7.53 percent|16.05 percent|30.11 percent|15.05 percent|3|Nitrogen mass = 14 times 1 = 14; total = 93; percentage = 15.05 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C3H9N (amines) is|8|2|5|4|3|C3H9N has 4 amine isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in trimethylamine (C3H9N) is about|15.25 percent|16.25 percent|7.63 percent|30.51 percent|0|Mass of H = 1 times 9 = 9; total = 59; percentage = 15.25 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 1.5 moles of aniline is|3 mol|1.5 mol|0.75 mol|2.5 mol|1|Diazotisation is 1:1, so 1.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of ethylamine is about|1.65|4.29|3.29|6.58|2|The pKb of ethylamine is about 3.29.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 1 moles of aniline is|2 mol|1 mol|0 mol|0.5 mol|1|Diazotisation is 1:1, so 1 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 9 moles of aniline is|4.5 mol|10 mol|18 mol|9 mol|3|Diazotisation is 1:1, so 9 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 240 g of chloromethane (CH3Cl) is about|168.71 g|169.71 g|84.36 g|337.43 g|0|Mass of Cl = 240 times 35.5/50.5 = 168.71 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 133 g of 2-chlorobutane (C4H9Cl) is|1.44 mol|2.44 mol|2.88 mol|0.72 mol|0|Moles = 133/92.5 = 1.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 5.5 moles of aniline is|11 mol|2.75 mol|6.5 mol|5.5 mol|3|Diazotisation is 1:1, so 5.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 348 g of iodomethane (CH3I) is about|58.82 g|30.41 g|29.41 g|14.7 g|2|Mass of C = 348 times 12/142 = 29.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 4.5 moles of aniline is|4.5 mol|5.5 mol|9 mol|2.25 mol|0|Diazotisation is 1:1, so 4.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of methylamine is about|4.36|6.72|1.68|3.36|3|The pKb of methylamine is about 3.36.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in dimethylamine (C2H7N) is about|7.78 percent|16.56 percent|15.56 percent|31.11 percent|2|Mass of H = 1 times 7 = 7; total = 45; percentage = 15.56 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 14 g of aniline (C6H7N) is about|2.05 g|0.53 g|2.11 g|1.05 g|3|Mass of H = 14 times 7/93 = 1.05 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 164 g of aniline (C6H7N) is about|127.97 g|253.94 g|126.97 g|63.48 g|2|Mass of C = 164 times 72/93 = 126.97 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of dimethylamine is about|4.27|1.64|3.27|6.54|2|The pKb of dimethylamine is about 3.27.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with alcoholic KOH to give a|alkyl cyanide|alkene|alcohol|alkyl isocyanide|1|Alkyl halide + alcoholic KOH gives alkene.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 421 g of aniline (C6H7N) is|9.05 mol|5.53 mol|4.53 mol|2.26 mol|2|Moles = 421/93 = 4.53 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 7 moles of aniline is|14 mol|7 mol|3.5 mol|8 mol|1|Diazotisation is 1:1, so 7 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of ammonia is about|2.38|5.75|9.5|4.75|3|The pKb of ammonia is about 4.75.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 494 g of tert-butyl chloride (C4H9Cl) is about|24.03 g|49.06 g|96.13 g|48.06 g|3|Mass of H = 494 times 9/92.5 = 48.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 8.5 moles of aniline is|17 mol|9.5 mol|4.25 mol|8.5 mol|3|Diazotisation is 1:1, so 8.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in chloromethane (CH3Cl) is about|24.76 percent|11.88 percent|23.76 percent|47.52 percent|2|Mass of C = 12 times 1 = 12; total = 50.5; percentage = 23.76 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 228 g of trimethylamine (C3H9N) is|4.86 mol|3.86 mol|1.93 mol|7.73 mol|1|Moles = 228/59 = 3.86 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in tert-butyl chloride (C4H9Cl) is about|25.95 percent|103.78 percent|51.89 percent|52.89 percent|2|Mass of C = 12 times 4 = 48; total = 92.5; percentage = 51.89 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of nitrogen in dimethylamine (C2H7N) is about|15.56 percent|31.11 percent|32.11 percent|62.22 percent|1|Nitrogen mass = 14 times 1 = 14; total = 45; percentage = 31.11 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 182 g of 1-chloropropane (C3H7Cl) is about|84.46 g|41.73 g|166.93 g|83.46 g|3|Mass of C = 182 times 36/78.5 = 83.46 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 45 g of iodomethane (CH3I) is|0.16 mol|1.32 mol|0.32 mol|0.63 mol|2|Moles = 45/142 = 0.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with AgCN to give a|alcohol|alkyl cyanide|alkyl isocyanide|alkene|2|Alkyl halide + AgCN gives alkyl isocyanide.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 203 g of methylamine (CH5N) is|13.1 mol|7.55 mol|6.55 mol|3.27 mol|2|Moles = 203/31 = 6.55 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 15 g of dimethylamine (C2H7N) is|0.67 mol|1.33 mol|0.33 mol|0.17 mol|2|Moles = 15/45 = 0.33 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 269 g of bromoethane (C2H5Br) is about|13.34 g|12.34 g|24.68 g|6.17 g|1|Mass of H = 269 times 5/109 = 12.34 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 78 g of chloroethane (C2H5Cl) is about|21.47 g|42.93 g|85.86 g|43.93 g|1|Mass of Cl = 78 times 35.5/64.5 = 42.93 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in 1-bromopropane (C3H7Br) is about|14.63 percent|30.27 percent|29.27 percent|58.54 percent|2|Mass of C = 12 times 3 = 36; total = 123; percentage = 29.27 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with AgNO2 to give a|alkyl cyanide|alkene|nitroalkane|alcohol|2|Alkyl halide + AgNO2 gives nitroalkane.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 6.5 moles of aniline is|7.5 mol|3.25 mol|13 mol|6.5 mol|3|Diazotisation is 1:1, so 6.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 304 g of chloromethane (CH3Cl) is about|213.7 g|214.7 g|427.41 g|106.85 g|0|Mass of Cl = 304 times 35.5/50.5 = 213.7 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of N in methylamine (CH5N) is about|45.16 percent|46.16 percent|22.58 percent|90.32 percent|0|Mass of N = 14 times 1 = 14; total = 31; percentage = 45.16 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 209 g of methylamine (CH5N) is about|161.81 g|80.9 g|40.45 g|81.9 g|1|Mass of C = 209 times 12/31 = 80.9 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with Mg in dry ether to give a|alkene|alcohol|Grignard reagent|alkyl cyanide|2|Alkyl halide + Mg in dry ether gives Grignard reagent.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 8 moles of aniline is|16 mol|4 mol|9 mol|8 mol|3|Diazotisation is 1:1, so 8 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 296 g of bromomethane (CH3Br) is|1.56 mol|6.23 mol|3.12 mol|4.12 mol|2|Moles = 296/95 = 3.12 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in bromoethane (C2H5Br) is about|11.01 percent|22.02 percent|23.02 percent|44.04 percent|1|Mass of C = 12 times 2 = 24; total = 109; percentage = 22.02 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 413 g of chlorobenzene (C6H5Cl) is|1.84 mol|7.34 mol|4.67 mol|3.67 mol|3|Moles = 413/112.5 = 3.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 107 g of 1-bromopropane (C3H7Br) is|0.43 mol|0.87 mol|1.87 mol|1.74 mol|1|Moles = 107/123 = 0.87 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of nitrogen in methylamine (CH5N) is about|46.16 percent|45.16 percent|90.32 percent|22.58 percent|1|Nitrogen mass = 14 times 1 = 14; total = 31; percentage = 45.16 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 355 g of chlorobenzene (C6H5Cl) is about|7.89 g|16.78 g|15.78 g|31.56 g|2|Mass of H = 355 times 5/112.5 = 15.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 351 g of chlorobenzene (C6H5Cl) is|1.56 mol|6.24 mol|4.12 mol|3.12 mol|3|Moles = 351/112.5 = 3.12 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 299 g of 2-chlorobutane (C4H9Cl) is about|29.09 g|58.18 g|30.09 g|14.55 g|0|Mass of H = 299 times 9/92.5 = 29.09 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Basicity of Amines|The pKb of trimethylamine is about|5.19|8.38|2.1|4.19|3|The pKb of trimethylamine is about 4.19.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 10 g of methylamine (CH5N) is|0.65 mol|0.32 mol|0.16 mol|1.32 mol|1|Moles = 10/31 = 0.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 9.5 moles of aniline is|4.75 mol|19 mol|9.5 mol|10.5 mol|2|Diazotisation is 1:1, so 9.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 3 moles of aniline is|6 mol|3 mol|1.5 mol|4 mol|1|Diazotisation is 1:1, so 3 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 224 g of bromobenzene (C6H5Br) is|2.85 mol|1.43 mol|0.71 mol|2.43 mol|1|Moles = 224/157 = 1.43 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 409 g of methylamine (CH5N) is|13.19 mol|6.6 mol|26.39 mol|14.19 mol|0|Moles = 409/31 = 13.19 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with NH3 to give a|alkyl cyanide|alkene|alcohol|primary amine|3|Alkyl halide + NH3 gives primary amine.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 490 g of bromoethane (C2H5Br) is|2.25 mol|8.99 mol|4.5 mol|5.5 mol|2|Moles = 490/109 = 4.5 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 51 g of chloroethane (C2H5Cl) is|0.4 mol|1.58 mol|1.79 mol|0.79 mol|3|Moles = 51/64.5 = 0.79 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 426 g of 1-chloropropane (C3H7Cl) is about|385.3 g|192.65 g|193.65 g|96.32 g|1|Mass of Cl = 426 times 35.5/78.5 = 192.65 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 409 g of iodoethane (C2H5I) is|3.62 mol|5.24 mol|2.62 mol|1.31 mol|2|Moles = 409/156 = 2.62 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in iodomethane (CH3I) is about|3.11 percent|1.06 percent|4.23 percent|2.11 percent|3|Mass of H = 1 times 3 = 3; total = 142; percentage = 2.11 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 330 g of bromomethane (CH3Br) is about|5.21 g|20.84 g|11.42 g|10.42 g|3|Mass of H = 330 times 3/95 = 10.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 284 g of 2-chlorobutane (C4H9Cl) is|6.14 mol|3.07 mol|1.54 mol|4.07 mol|1|Moles = 284/92.5 = 3.07 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 414 g of chloroethane (C2H5Cl) is|12.84 mol|3.21 mol|6.42 mol|7.42 mol|2|Moles = 414/64.5 = 6.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 37 g of chloromethane (CH3Cl) is about|1.1 g|3.2 g|2.2 g|4.4 g|2|Mass of H = 37 times 3/50.5 = 2.2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 382 g of trimethylamine (C3H9N) is about|29.14 g|59.27 g|116.54 g|58.27 g|3|Mass of H = 382 times 9/59 = 58.27 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in 2-chlorobutane (C4H9Cl) is about|25.95 percent|51.89 percent|52.89 percent|103.78 percent|1|Mass of C = 12 times 4 = 48; total = 92.5; percentage = 51.89 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 426 g of aniline (C6H7N) is about|329.81 g|330.81 g|164.9 g|659.61 g|0|Mass of C = 426 times 72/93 = 329.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 6 moles of aniline is|6 mol|12 mol|3 mol|7 mol|0|Diazotisation is 1:1, so 6 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 3.5 moles of aniline is|7 mol|4.5 mol|3.5 mol|1.75 mol|2|Diazotisation is 1:1, so 3.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with KCN to give a|alkyl isocyanide|alcohol|alkyl cyanide|alkene|2|Alkyl halide + KCN gives alkyl cyanide.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 326 g of aniline (C6H7N) is about|253.39 g|504.77 g|252.39 g|126.19 g|2|Mass of C = 326 times 72/93 = 252.39 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 164 g of tert-butyl chloride (C4H9Cl) is|3.55 mol|1.77 mol|2.77 mol|0.89 mol|1|Moles = 164/92.5 = 1.77 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in iodoethane (C2H5I) is about|3.21 percent|6.41 percent|4.21 percent|1.6 percent|0|Mass of H = 1 times 5 = 5; total = 156; percentage = 3.21 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 463 g of 2-chlorobutane (C4H9Cl) is|5.01 mol|10.01 mol|6.01 mol|2.5 mol|0|Moles = 463/92.5 = 5.01 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 340 g of bromobenzene (C6H5Br) is|4.33 mol|2.17 mol|3.17 mol|1.08 mol|1|Moles = 340/157 = 2.17 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 416 g of dimethylamine (C2H7N) is about|64.71 g|130.42 g|258.84 g|129.42 g|3|Mass of N = 416 times 14/45 = 129.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 458 g of trimethylamine (C3H9N) is about|108.68 g|54.34 g|109.68 g|217.36 g|0|Mass of N = 458 times 14/59 = 108.68 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in bromomethane (CH3Br) is about|6.32 percent|3.16 percent|4.16 percent|1.58 percent|1|Mass of H = 1 times 3 = 3; total = 95; percentage = 3.16 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 39 g of methylamine (CH5N) is|2.26 mol|1.26 mol|2.52 mol|0.63 mol|1|Moles = 39/31 = 1.26 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 185 g of chloromethane (CH3Cl) is about|65.02 g|260.1 g|131.05 g|130.05 g|3|Mass of Cl = 185 times 35.5/50.5 = 130.05 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Alkyl Halides|An alkyl halide reacts with Na to give a|alkyl cyanide|alcohol|alkene|alkane (Wurtz)|3|Alkyl halide + Na gives alkane (Wurtz).
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 4 moles of aniline is|4 mol|8 mol|2 mol|5 mol|0|Diazotisation is 1:1, so 4 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 482 g of 1-chlorobutane (C4H9Cl) is|5.21 mol|2.61 mol|6.21 mol|10.42 mol|0|Moles = 482/92.5 = 5.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 187 g of ethylamine (C2H7N) is about|99.73 g|100.73 g|49.87 g|199.47 g|0|Mass of C = 187 times 24/45 = 99.73 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 158 g of 2-chloropropane (C3H7Cl) is|3.01 mol|4.03 mol|1.01 mol|2.01 mol|3|Moles = 158/78.5 = 2.01 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 10 moles of aniline is|10 mol|11 mol|5 mol|20 mol|0|Diazotisation is 1:1, so 10 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 464 g of methylamine (CH5N) is about|359.23 g|179.61 g|89.81 g|180.61 g|1|Mass of C = 464 times 12/31 = 179.61 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 421 g of ethylamine (C2H7N) is about|66.49 g|32.74 g|65.49 g|130.98 g|2|Mass of H = 421 times 7/45 = 65.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 273 g of tert-butyl chloride (C4H9Cl) is|5.9 mol|1.48 mol|3.95 mol|2.95 mol|3|Moles = 273/92.5 = 2.95 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 356 g of 1-chlorobutane (C4H9Cl) is about|137.63 g|68.31 g|136.63 g|273.25 g|2|Mass of Cl = 356 times 35.5/92.5 = 136.63 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 323 g of methylamine (CH5N) is|11.42 mol|5.21 mol|20.84 mol|10.42 mol|3|Moles = 323/31 = 10.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 223 g of chlorobenzene (C6H5Cl) is|1.98 mol|2.98 mol|0.99 mol|3.96 mol|0|Moles = 223/112.5 = 1.98 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 349 g of 1-bromopropane (C3H7Br) is|5.67 mol|3.84 mol|2.84 mol|1.42 mol|2|Moles = 349/123 = 2.84 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 335 g of 1-bromopropane (C3H7Br) is about|108.94 g|435.77 g|217.89 g|218.89 g|2|Mass of Br = 335 times 80/123 = 217.89 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 441 g of iodoethane (C2H5I) is|5.65 mol|2.83 mol|3.83 mol|1.41 mol|1|Moles = 441/156 = 2.83 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 60 g of chloromethane (CH3Cl) is about|1.78 g|4.56 g|3.56 g|7.13 g|2|Mass of H = 60 times 3/50.5 = 3.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 374 g of iodomethane (CH3I) is about|668.99 g|334.49 g|335.49 g|167.25 g|1|Mass of I = 374 times 127/142 = 334.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 216 g of chlorobenzene (C6H5Cl) is|1.92 mol|2.92 mol|3.84 mol|0.96 mol|0|Moles = 216/112.5 = 1.92 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in 2-chlorobutane (C4H9Cl) is about|10.73 percent|9.73 percent|4.86 percent|19.46 percent|1|Mass of H = 1 times 9 = 9; total = 92.5; percentage = 9.73 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 153 g of bromoethane (C2H5Br) is|2.81 mol|2.4 mol|0.7 mol|1.4 mol|3|Moles = 153/109 = 1.4 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 497 g of aniline (C6H7N) is|5.34 mol|6.34 mol|2.67 mol|10.69 mol|0|Moles = 497/93 = 5.34 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 325 g of trimethylamine (C3H9N) is|11.02 mol|2.75 mol|6.51 mol|5.51 mol|3|Moles = 325/59 = 5.51 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 307 g of iodomethane (CH3I) is|3.16 mol|1.08 mol|4.32 mol|2.16 mol|3|Moles = 307/142 = 2.16 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 188 g of chloroethane (C2H5Cl) is|1.46 mol|3.91 mol|5.83 mol|2.91 mol|3|Moles = 188/64.5 = 2.91 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 245 g of 1-chloropropane (C3H7Cl) is|4.12 mol|1.56 mol|6.24 mol|3.12 mol|3|Moles = 245/78.5 = 3.12 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 383 g of dimethylamine (C2H7N) is about|238.31 g|119.16 g|59.58 g|120.16 g|1|Mass of N = 383 times 14/45 = 119.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 347 g of aniline (C6H7N) is|1.87 mol|3.73 mol|4.73 mol|7.46 mol|1|Moles = 347/93 = 3.73 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 377 g of bromomethane (CH3Br) is about|317.47 g|158.74 g|634.95 g|318.47 g|0|Mass of Br = 377 times 80/95 = 317.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 291 g of 2-chlorobutane (C4H9Cl) is|3.15 mol|1.57 mol|4.15 mol|6.29 mol|0|Moles = 291/92.5 = 3.15 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 311 g of 1-chloropropane (C3H7Cl) is about|140.64 g|70.32 g|141.64 g|281.29 g|0|Mass of Cl = 311 times 35.5/78.5 = 140.64 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in trimethylamine (C3H9N) is about|61.02 percent|30.51 percent|62.02 percent|122.03 percent|0|Mass of C = 12 times 3 = 36; total = 59; percentage = 61.02 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 143 g of methylamine (CH5N) is about|129.16 g|65.58 g|64.58 g|32.29 g|2|Mass of N = 143 times 14/31 = 64.58 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in 1-chloropropane (C3H7Cl) is about|17.83 percent|8.92 percent|9.92 percent|4.46 percent|1|Mass of H = 1 times 7 = 7; total = 78.5; percentage = 8.92 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 282 g of chloroethane (C2H5Cl) is|4.37 mol|8.74 mol|2.19 mol|5.37 mol|0|Moles = 282/64.5 = 4.37 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 245 g of bromomethane (CH3Br) is about|412.63 g|207.32 g|206.32 g|103.16 g|2|Mass of Br = 245 times 80/95 = 206.32 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 58 g of dimethylamine (C2H7N) is about|4.51 g|10.02 g|9.02 g|18.04 g|2|Mass of H = 58 times 7/45 = 9.02 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in 1-chloropropane (C3H7Cl) is about|45.86 percent|91.72 percent|22.93 percent|46.86 percent|0|Mass of C = 12 times 3 = 36; total = 78.5; percentage = 45.86 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 2 moles of aniline is|4 mol|1 mol|2 mol|3 mol|2|Diazotisation is 1:1, so 2 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 15 g of 1-chlorobutane (C4H9Cl) is about|6.76 g|2.88 g|11.51 g|5.76 g|3|Mass of Cl = 15 times 35.5/92.5 = 5.76 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 89 g of chloromethane (CH3Cl) is|3.52 mol|2.76 mol|0.88 mol|1.76 mol|3|Moles = 89/50.5 = 1.76 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 247 g of iodomethane (CH3I) is|3.48 mol|0.87 mol|1.74 mol|2.74 mol|2|Moles = 247/142 = 1.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 71 g of ethylamine (C2H7N) is|1.58 mol|3.16 mol|2.58 mol|0.79 mol|0|Moles = 71/45 = 1.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in bromomethane (CH3Br) is about|25.26 percent|13.63 percent|12.63 percent|6.32 percent|2|Mass of C = 12 times 1 = 12; total = 95; percentage = 12.63 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in 2-chloropropane (C3H7Cl) is about|9.92 percent|8.92 percent|17.83 percent|4.46 percent|1|Mass of H = 1 times 7 = 7; total = 78.5; percentage = 8.92 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 209 g of chlorobenzene (C6H5Cl) is about|133.76 g|66.88 g|134.76 g|267.52 g|0|Mass of C = 209 times 72/112.5 = 133.76 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 262 g of 2-chlorobutane (C4H9Cl) is about|100.55 g|101.55 g|201.1 g|50.28 g|0|Mass of Cl = 262 times 35.5/92.5 = 100.55 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 64 g of 2-chloropropane (C3H7Cl) is|1.63 mol|1.82 mol|0.82 mol|0.41 mol|2|Moles = 64/78.5 = 0.82 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 470 g of iodomethane (CH3I) is about|840.7 g|420.35 g|421.35 g|210.18 g|1|Mass of I = 470 times 127/142 = 420.35 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 76 g of iodoethane (C2H5I) is|1.49 mol|0.97 mol|0.24 mol|0.49 mol|3|Moles = 76/156 = 0.49 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 191 g of 1-chloropropane (C3H7Cl) is|1.22 mol|4.87 mol|2.43 mol|3.43 mol|2|Moles = 191/78.5 = 2.43 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 27 g of chlorobenzene (C6H5Cl) is about|8.52 g|4.26 g|9.52 g|17.04 g|0|Mass of Cl = 27 times 35.5/112.5 = 8.52 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 349 g of aniline (C6H7N) is about|26.27 g|53.54 g|52.54 g|105.08 g|2|Mass of N = 349 times 14/93 = 52.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 274 g of tert-butyl chloride (C4H9Cl) is about|71.09 g|143.18 g|284.37 g|142.18 g|3|Mass of C = 274 times 48/92.5 = 142.18 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 450 g of trimethylamine (C3H9N) is about|106.78 g|213.56 g|107.78 g|53.39 g|0|Mass of N = 450 times 14/59 = 106.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 49 g of bromoethane (C2H5Br) is|0.22 mol|0.9 mol|0.45 mol|1.45 mol|2|Moles = 49/109 = 0.45 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 67 g of aniline (C6H7N) is|0.72 mol|1.72 mol|0.36 mol|1.44 mol|0|Moles = 67/93 = 0.72 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 319 g of 2-chlorobutane (C4H9Cl) is about|166.54 g|331.07 g|82.77 g|165.54 g|3|Mass of C = 319 times 48/92.5 = 165.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 273 g of iodomethane (CH3I) is|1.92 mol|3.85 mol|0.96 mol|2.92 mol|0|Moles = 273/142 = 1.92 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 197 g of 1-chlorobutane (C4H9Cl) is|1.06 mol|2.13 mol|3.13 mol|4.26 mol|1|Moles = 197/92.5 = 2.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 334 g of chloroethane (C2H5Cl) is about|184.83 g|91.91 g|183.83 g|367.66 g|2|Mass of Cl = 334 times 35.5/64.5 = 183.83 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in 1-chlorobutane (C4H9Cl) is about|25.95 percent|103.78 percent|51.89 percent|52.89 percent|2|Mass of C = 12 times 4 = 48; total = 92.5; percentage = 51.89 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 473 g of aniline (C6H7N) is|2.54 mol|5.09 mol|6.09 mol|10.17 mol|1|Moles = 473/93 = 5.09 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 206 g of aniline (C6H7N) is about|16.51 g|15.51 g|7.75 g|31.01 g|1|Mass of H = 206 times 7/93 = 15.51 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 441 g of 1-chlorobutane (C4H9Cl) is|4.77 mol|5.77 mol|2.38 mol|9.54 mol|0|Moles = 441/92.5 = 4.77 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 416 g of 2-chloropropane (C3H7Cl) is about|189.13 g|188.13 g|94.06 g|376.25 g|1|Mass of Cl = 416 times 35.5/78.5 = 188.13 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 239 g of chloromethane (CH3Cl) is about|14.2 g|7.1 g|28.4 g|15.2 g|0|Mass of H = 239 times 3/50.5 = 14.2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 105 g of tert-butyl chloride (C4H9Cl) is about|54.49 g|27.24 g|55.49 g|108.97 g|0|Mass of C = 105 times 48/92.5 = 54.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 333 g of 2-chlorobutane (C4H9Cl) is|1.8 mol|7.2 mol|3.6 mol|4.6 mol|2|Moles = 333/92.5 = 3.6 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 296 g of iodoethane (C2H5I) is about|45.54 g|46.54 g|91.08 g|22.77 g|0|Mass of C = 296 times 24/156 = 45.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 402 g of 1-chloropropane (C3H7Cl) is|10.24 mol|6.12 mol|2.56 mol|5.12 mol|3|Moles = 402/78.5 = 5.12 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 354 g of 2-chloropropane (C3H7Cl) is|5.51 mol|9.02 mol|2.25 mol|4.51 mol|3|Moles = 354/78.5 = 4.51 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 52 g of bromoethane (C2H5Br) is|1.48 mol|0.48 mol|0.24 mol|0.95 mol|1|Moles = 52/109 = 0.48 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 104 g of chloromethane (CH3Cl) is about|146.22 g|36.55 g|74.11 g|73.11 g|3|Mass of Cl = 104 times 35.5/50.5 = 73.11 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 189 g of methylamine (CH5N) is|7.1 mol|6.1 mol|3.05 mol|12.19 mol|1|Moles = 189/31 = 6.1 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 280 g of methylamine (CH5N) is about|22.58 g|45.16 g|90.32 g|46.16 g|1|Mass of H = 280 times 5/31 = 45.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 50 g of chloroethane (C2H5Cl) is about|1.94 g|4.88 g|7.75 g|3.88 g|3|Mass of H = 50 times 5/64.5 = 3.88 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 139 g of trimethylamine (C3H9N) is about|33.98 g|65.97 g|32.98 g|16.49 g|2|Mass of N = 139 times 14/59 = 32.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 422 g of ethylamine (C2H7N) is|9.38 mol|10.38 mol|18.76 mol|4.69 mol|0|Moles = 422/45 = 9.38 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 448 g of dimethylamine (C2H7N) is|4.98 mol|10.96 mol|19.91 mol|9.96 mol|3|Moles = 448/45 = 9.96 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 68 g of trimethylamine (C3H9N) is about|20.75 g|82.98 g|41.49 g|42.49 g|2|Mass of C = 68 times 36/59 = 41.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 241 g of chlorobenzene (C6H5Cl) is about|38.02 g|152.1 g|76.05 g|77.05 g|2|Mass of Cl = 241 times 35.5/112.5 = 76.05 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 90 g of trimethylamine (C3H9N) is|2.53 mol|3.05 mol|0.76 mol|1.53 mol|3|Moles = 90/59 = 1.53 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in tert-butyl chloride (C4H9Cl) is about|4.86 percent|19.46 percent|10.73 percent|9.73 percent|3|Mass of H = 1 times 9 = 9; total = 92.5; percentage = 9.73 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 210 g of dimethylamine (C2H7N) is about|16.33 g|32.67 g|33.67 g|65.33 g|1|Mass of H = 210 times 7/45 = 32.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 211 g of 1-chlorobutane (C4H9Cl) is about|41.06 g|20.53 g|10.26 g|21.53 g|1|Mass of H = 211 times 9/92.5 = 20.53 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of N in trimethylamine (C3H9N) is about|47.46 percent|24.73 percent|23.73 percent|11.86 percent|2|Mass of N = 14 times 1 = 14; total = 59; percentage = 23.73 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 329 g of iodoethane (C2H5I) is about|5.27 g|21.09 g|11.54 g|10.54 g|3|Mass of H = 329 times 5/156 = 10.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 184 g of 2-chloropropane (C3H7Cl) is|4.69 mol|1.17 mol|2.34 mol|3.34 mol|2|Moles = 184/78.5 = 2.34 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 120 g of trimethylamine (C3H9N) is about|14.24 g|28.47 g|29.47 g|56.95 g|1|Mass of N = 120 times 14/59 = 28.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 202 g of aniline (C6H7N) is|4.34 mol|3.17 mol|2.17 mol|1.09 mol|2|Moles = 202/93 = 2.17 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 44 g of tert-butyl chloride (C4H9Cl) is about|8.56 g|4.28 g|5.28 g|2.14 g|1|Mass of H = 44 times 9/92.5 = 4.28 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 412 g of 1-bromopropane (C3H7Br) is about|11.72 g|24.45 g|46.89 g|23.45 g|3|Mass of H = 412 times 7/123 = 23.45 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 34 g of chlorobenzene (C6H5Cl) is about|10.88 g|22.76 g|21.76 g|43.52 g|2|Mass of C = 34 times 72/112.5 = 21.76 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 491 g of 2-chlorobutane (C4H9Cl) is|5.31 mol|2.65 mol|10.62 mol|6.31 mol|0|Moles = 491/92.5 = 5.31 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 255 g of 1-chloropropane (C3H7Cl) is|3.25 mol|6.5 mol|4.25 mol|1.62 mol|0|Moles = 255/78.5 = 3.25 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 26 g of chlorobenzene (C6H5Cl) is about|2.16 g|2.31 g|1.16 g|0.58 g|2|Mass of H = 26 times 5/112.5 = 1.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 337 g of chlorobenzene (C6H5Cl) is about|212.68 g|106.34 g|53.17 g|107.34 g|1|Mass of Cl = 337 times 35.5/112.5 = 106.34 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in chloroethane (C2H5Cl) is about|7.75 percent|15.5 percent|8.75 percent|3.88 percent|0|Mass of H = 1 times 5 = 5; total = 64.5; percentage = 7.75 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 31 g of bromoethane (C2H5Br) is about|0.71 g|2.42 g|2.84 g|1.42 g|3|Mass of H = 31 times 5/109 = 1.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 126 g of bromoethane (C2H5Br) is about|13.87 g|28.74 g|55.49 g|27.74 g|3|Mass of C = 126 times 24/109 = 27.74 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 391 g of chlorobenzene (C6H5Cl) is about|61.69 g|124.38 g|246.76 g|123.38 g|3|Mass of Cl = 391 times 35.5/112.5 = 123.38 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in 2-chloropropane (C3H7Cl) is about|45.86 percent|22.93 percent|91.72 percent|46.86 percent|0|Mass of C = 12 times 3 = 36; total = 78.5; percentage = 45.86 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 65 g of ethylamine (C2H7N) is|2.89 mol|1.44 mol|2.44 mol|0.72 mol|1|Moles = 65/45 = 1.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 277 g of ethylamine (C2H7N) is about|86.18 g|44.09 g|43.09 g|21.54 g|2|Mass of H = 277 times 7/45 = 43.09 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 378 g of 2-chloropropane (C3H7Cl) is about|34.71 g|67.41 g|16.85 g|33.71 g|3|Mass of H = 378 times 7/78.5 = 33.71 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 303 g of ethylamine (C2H7N) is about|161.6 g|323.2 g|80.8 g|162.6 g|0|Mass of C = 303 times 24/45 = 161.6 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 169 g of bromomethane (CH3Br) is|3.56 mol|0.89 mol|2.78 mol|1.78 mol|3|Moles = 169/95 = 1.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 309 g of chlorobenzene (C6H5Cl) is|5.49 mol|2.75 mol|1.37 mol|3.75 mol|1|Moles = 309/112.5 = 2.75 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 159 g of trimethylamine (C3H9N) is about|97.02 g|48.51 g|194.03 g|98.02 g|0|Mass of C = 159 times 36/59 = 97.02 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 43 g of tert-butyl chloride (C4H9Cl) is about|44.63 g|11.16 g|23.31 g|22.31 g|3|Mass of C = 43 times 48/92.5 = 22.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 215 g of bromomethane (CH3Br) is|2.26 mol|3.26 mol|1.13 mol|4.53 mol|0|Moles = 215/95 = 2.26 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in dimethylamine (C2H7N) is about|53.33 percent|26.67 percent|54.33 percent|106.67 percent|0|Mass of C = 12 times 2 = 24; total = 45; percentage = 53.33 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 436 g of 1-chlorobutane (C4H9Cl) is about|43.42 g|84.84 g|42.42 g|21.21 g|2|Mass of H = 436 times 9/92.5 = 42.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 129 g of chloromethane (CH3Cl) is about|90.68 g|91.68 g|181.37 g|45.34 g|0|Mass of Cl = 129 times 35.5/50.5 = 90.68 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 403 g of chloromethane (CH3Cl) is about|23.94 g|11.97 g|47.88 g|24.94 g|0|Mass of H = 403 times 3/50.5 = 23.94 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 129 g of bromoethane (C2H5Br) is|2.18 mol|1.18 mol|2.37 mol|0.59 mol|1|Moles = 129/109 = 1.18 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in iodomethane (CH3I) is about|9.45 percent|16.9 percent|4.23 percent|8.45 percent|3|Mass of C = 12 times 1 = 12; total = 142; percentage = 8.45 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 421 g of aniline (C6H7N) is about|63.38 g|31.69 g|15.84 g|32.69 g|1|Mass of H = 421 times 7/93 = 31.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 278 g of bromobenzene (C6H5Br) is about|8.85 g|17.71 g|9.85 g|4.43 g|0|Mass of H = 278 times 5/157 = 8.85 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 19 g of bromoethane (C2H5Br) is about|27.89 g|13.94 g|6.97 g|14.94 g|1|Mass of Br = 19 times 80/109 = 13.94 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 425 g of 2-chloropropane (C3H7Cl) is about|37.9 g|75.8 g|18.95 g|38.9 g|0|Mass of H = 425 times 7/78.5 = 37.9 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 80 g of bromoethane (C2H5Br) is about|3.67 g|7.34 g|1.83 g|4.67 g|0|Mass of H = 80 times 5/109 = 3.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 481 g of 1-bromopropane (C3H7Br) is|4.91 mol|7.82 mol|1.96 mol|3.91 mol|3|Moles = 481/123 = 3.91 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 64 g of ethylamine (C2H7N) is|0.71 mol|2.42 mol|1.42 mol|2.84 mol|2|Moles = 64/45 = 1.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 86 g of trimethylamine (C3H9N) is about|14.12 g|6.56 g|13.12 g|26.24 g|2|Mass of H = 86 times 9/59 = 13.12 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 240 g of 2-chlorobutane (C4H9Cl) is about|93.11 g|92.11 g|184.22 g|46.05 g|1|Mass of Cl = 240 times 35.5/92.5 = 92.11 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 59 g of methylamine (CH5N) is|2.9 mol|3.81 mol|0.95 mol|1.9 mol|3|Moles = 59/31 = 1.9 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in bromobenzene (C6H5Br) is about|91.72 percent|22.93 percent|45.86 percent|46.86 percent|2|Mass of C = 12 times 6 = 72; total = 157; percentage = 45.86 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 36 g of iodoethane (C2H5I) is about|11.08 g|5.54 g|6.54 g|2.77 g|1|Mass of C = 36 times 24/156 = 5.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 371 g of methylamine (CH5N) is about|60.84 g|119.68 g|59.84 g|29.92 g|2|Mass of H = 371 times 5/31 = 59.84 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 463 g of iodoethane (C2H5I) is|5.94 mol|1.48 mol|3.97 mol|2.97 mol|3|Moles = 463/156 = 2.97 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 457 g of bromoethane (C2H5Br) is|4.19 mol|2.1 mol|5.19 mol|8.39 mol|0|Moles = 457/109 = 4.19 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 168 g of bromomethane (CH3Br) is about|70.74 g|142.47 g|141.47 g|282.95 g|2|Mass of Br = 168 times 80/95 = 141.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 164 g of bromoethane (C2H5Br) is about|8.52 g|3.76 g|7.52 g|15.05 g|2|Mass of H = 164 times 5/109 = 7.52 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Diazonium Salts|The moles of NaNO2 needed to diazotise 2.5 moles of aniline is|5 mol|3.5 mol|2.5 mol|1.25 mol|2|Diazotisation is 1:1, so 2.5 moles of NaNO2 are needed.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 475 g of 2-chlorobutane (C4H9Cl) is|10.27 mol|5.14 mol|2.57 mol|6.14 mol|1|Moles = 475/92.5 = 5.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 401 g of chloromethane (CH3Cl) is|7.94 mol|8.94 mol|3.97 mol|15.88 mol|0|Moles = 401/50.5 = 7.94 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 271 g of iodoethane (C2H5I) is|0.87 mol|2.74 mol|1.74 mol|3.47 mol|2|Moles = 271/156 = 1.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 339 g of chloromethane (CH3Cl) is|7.71 mol|13.43 mol|3.36 mol|6.71 mol|3|Moles = 339/50.5 = 6.71 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 402 g of bromomethane (CH3Br) is about|12.69 g|6.35 g|25.39 g|13.69 g|0|Mass of H = 402 times 3/95 = 12.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in ethylamine (C2H7N) is about|106.67 percent|54.33 percent|53.33 percent|26.67 percent|2|Mass of C = 12 times 2 = 24; total = 45; percentage = 53.33 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 287 g of bromoethane (C2H5Br) is about|26.33 g|6.58 g|14.17 g|13.17 g|3|Mass of H = 287 times 5/109 = 13.17 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 419 g of methylamine (CH5N) is about|67.58 g|33.79 g|68.58 g|135.16 g|0|Mass of H = 419 times 5/31 = 67.58 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 319 g of ethylamine (C2H7N) is|3.54 mol|7.09 mol|14.18 mol|8.09 mol|1|Moles = 319/45 = 7.09 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 80 g of aniline (C6H7N) is about|13.04 g|12.04 g|24.09 g|6.02 g|1|Mass of N = 80 times 14/93 = 12.04 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 95 g of 2-chloropropane (C3H7Cl) is|2.42 mol|0.61 mol|2.21 mol|1.21 mol|3|Moles = 95/78.5 = 1.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 87 g of dimethylamine (C2H7N) is|0.97 mol|2.93 mol|3.87 mol|1.93 mol|3|Moles = 87/45 = 1.93 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 399 g of chloroethane (C2H5Cl) is about|74.23 g|148.47 g|296.93 g|149.47 g|1|Mass of C = 399 times 24/64.5 = 148.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 128 g of 2-chloropropane (C3H7Cl) is|2.63 mol|3.26 mol|0.82 mol|1.63 mol|3|Moles = 128/78.5 = 1.63 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 216 g of chloromethane (CH3Cl) is|5.28 mol|8.55 mol|4.28 mol|2.14 mol|2|Moles = 216/50.5 = 4.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 27 g of trimethylamine (C3H9N) is|1.46 mol|0.92 mol|0.23 mol|0.46 mol|3|Moles = 27/59 = 0.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 185 g of 1-chloropropane (C3H7Cl) is about|84.66 g|167.32 g|41.83 g|83.66 g|3|Mass of Cl = 185 times 35.5/78.5 = 83.66 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 145 g of 1-bromopropane (C3H7Br) is|0.59 mol|1.18 mol|2.36 mol|2.18 mol|1|Moles = 145/123 = 1.18 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 224 g of chlorobenzene (C6H5Cl) is|3.98 mol|1.99 mol|2.99 mol|1 mol|1|Moles = 224/112.5 = 1.99 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 336 g of 1-chloropropane (C3H7Cl) is about|155.09 g|154.09 g|77.04 g|308.18 g|1|Mass of C = 336 times 36/78.5 = 154.09 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 461 g of trimethylamine (C3H9N) is|7.81 mol|15.63 mol|8.81 mol|3.91 mol|0|Moles = 461/59 = 7.81 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 37 g of tert-butyl chloride (C4H9Cl) is about|19.2 g|20.2 g|9.6 g|38.4 g|0|Mass of C = 37 times 48/92.5 = 19.2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 303 g of iodomethane (CH3I) is|1.07 mol|3.13 mol|4.27 mol|2.13 mol|3|Moles = 303/142 = 2.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 73 g of chloromethane (CH3Cl) is about|8.67 g|18.35 g|34.69 g|17.35 g|3|Mass of C = 73 times 12/50.5 = 17.35 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 439 g of dimethylamine (C2H7N) is about|468.27 g|234.13 g|235.13 g|117.07 g|1|Mass of C = 439 times 24/45 = 234.13 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 348 g of ethylamine (C2H7N) is|8.73 mol|7.73 mol|3.87 mol|15.47 mol|1|Moles = 348/45 = 7.73 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 435 g of trimethylamine (C3H9N) is|7.37 mol|14.75 mol|3.69 mol|8.37 mol|0|Moles = 435/59 = 7.37 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 284 g of 1-bromopropane (C3H7Br) is about|369.43 g|185.72 g|92.36 g|184.72 g|3|Mass of Br = 284 times 80/123 = 184.72 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 368 g of iodomethane (CH3I) is about|3.89 g|8.77 g|7.77 g|15.55 g|2|Mass of H = 368 times 3/142 = 7.77 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 492 g of iodoethane (C2H5I) is|6.31 mol|1.58 mol|3.15 mol|4.15 mol|2|Moles = 492/156 = 3.15 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 239 g of bromomethane (CH3Br) is|2.52 mol|3.52 mol|1.26 mol|5.03 mol|0|Moles = 239/95 = 2.52 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 383 g of 2-chloropropane (C3H7Cl) is|4.88 mol|9.76 mol|2.44 mol|5.88 mol|0|Moles = 383/78.5 = 4.88 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 222 g of dimethylamine (C2H7N) is about|70.07 g|138.13 g|34.53 g|69.07 g|3|Mass of N = 222 times 14/45 = 69.07 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 147 g of iodoethane (C2H5I) is|0.94 mol|1.94 mol|1.88 mol|0.47 mol|0|Moles = 147/156 = 0.94 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 330 g of bromobenzene (C6H5Br) is|4.2 mol|2.1 mol|1.05 mol|3.1 mol|1|Moles = 330/157 = 2.1 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in chlorobenzene (C6H5Cl) is about|128 percent|65 percent|32 percent|64 percent|3|Mass of C = 12 times 6 = 72; total = 112.5; percentage = 64 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 137 g of 1-chloropropane (C3H7Cl) is|2.75 mol|3.49 mol|1.75 mol|0.87 mol|2|Moles = 137/78.5 = 1.75 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 463 g of bromoethane (C2H5Br) is|5.25 mol|4.25 mol|8.5 mol|2.12 mol|1|Moles = 463/109 = 4.25 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 274 g of chlorobenzene (C6H5Cl) is|4.87 mol|3.44 mol|2.44 mol|1.22 mol|2|Moles = 274/112.5 = 2.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 51 g of 1-chlorobutane (C4H9Cl) is|0.28 mol|1.55 mol|1.1 mol|0.55 mol|3|Moles = 51/92.5 = 0.55 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 306 g of dimethylamine (C2H7N) is about|190.4 g|95.2 g|96.2 g|47.6 g|1|Mass of N = 306 times 14/45 = 95.2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in 1-bromopropane (C3H7Br) is about|2.85 percent|11.38 percent|5.69 percent|6.69 percent|2|Mass of H = 1 times 7 = 7; total = 123; percentage = 5.69 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in 1-chlorobutane (C4H9Cl) is about|19.46 percent|10.73 percent|9.73 percent|4.86 percent|2|Mass of H = 1 times 9 = 9; total = 92.5; percentage = 9.73 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 181 g of bromomethane (CH3Br) is about|45.73 g|11.43 g|23.86 g|22.86 g|3|Mass of C = 181 times 12/95 = 22.86 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 25 g of aniline (C6H7N) is about|3.76 g|0.94 g|1.88 g|2.88 g|2|Mass of H = 25 times 7/93 = 1.88 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 418 g of 1-chloropropane (C3H7Cl) is about|37.27 g|74.55 g|38.27 g|18.64 g|0|Mass of H = 418 times 7/78.5 = 37.27 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 153 g of chlorobenzene (C6H5Cl) is about|98.92 g|48.96 g|195.84 g|97.92 g|3|Mass of C = 153 times 72/112.5 = 97.92 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 227 g of 1-bromopropane (C3H7Br) is|0.92 mol|3.69 mol|1.85 mol|2.85 mol|2|Moles = 227/123 = 1.85 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 198 g of chlorobenzene (C6H5Cl) is|1.76 mol|2.76 mol|0.88 mol|3.52 mol|0|Moles = 198/112.5 = 1.76 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 189 g of bromobenzene (C6H5Br) is about|192.61 g|48.15 g|97.31 g|96.31 g|3|Mass of Br = 189 times 80/157 = 96.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 51 g of 1-chloropropane (C3H7Cl) is about|23.06 g|46.13 g|11.53 g|24.06 g|0|Mass of Cl = 51 times 35.5/78.5 = 23.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 192 g of 1-chlorobutane (C4H9Cl) is|4.15 mol|3.08 mol|1.04 mol|2.08 mol|3|Moles = 192/92.5 = 2.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 184 g of chlorobenzene (C6H5Cl) is about|29.03 g|116.12 g|58.06 g|59.06 g|2|Mass of Cl = 184 times 35.5/112.5 = 58.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 25 g of ethylamine (C2H7N) is about|7.78 g|4.89 g|3.89 g|1.94 g|2|Mass of H = 25 times 7/45 = 3.89 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 188 g of chloroethane (C2H5Cl) is about|51.74 g|103.47 g|104.47 g|206.95 g|1|Mass of Cl = 188 times 35.5/64.5 = 103.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 233 g of bromoethane (C2H5Br) is|3.14 mol|2.14 mol|4.28 mol|1.07 mol|1|Moles = 233/109 = 2.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 276 g of 1-bromopropane (C3H7Br) is|3.24 mol|2.24 mol|1.12 mol|4.49 mol|1|Moles = 276/123 = 2.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 394 g of dimethylamine (C2H7N) is about|61.29 g|122.58 g|30.64 g|62.29 g|0|Mass of H = 394 times 7/45 = 61.29 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 395 g of methylamine (CH5N) is|25.48 mol|12.74 mol|13.74 mol|6.37 mol|1|Moles = 395/31 = 12.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 488 g of iodomethane (CH3I) is about|5.15 g|11.31 g|10.31 g|20.62 g|2|Mass of H = 488 times 3/142 = 10.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 312 g of ethylamine (C2H7N) is about|98.07 g|48.53 g|194.13 g|97.07 g|3|Mass of N = 312 times 14/45 = 97.07 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 328 g of methylamine (CH5N) is about|149.13 g|296.26 g|74.06 g|148.13 g|3|Mass of N = 328 times 14/31 = 148.13 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 91 g of chloroethane (C2H5Cl) is|0.71 mol|1.41 mol|2.41 mol|2.82 mol|1|Moles = 91/64.5 = 1.41 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 243 g of 1-chloropropane (C3H7Cl) is about|21.67 g|10.83 g|43.34 g|22.67 g|0|Mass of H = 243 times 7/78.5 = 21.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 424 g of 2-chlorobutane (C4H9Cl) is|2.29 mol|4.58 mol|9.17 mol|5.58 mol|1|Moles = 424/92.5 = 4.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 13 g of 2-chlorobutane (C4H9Cl) is|0.07 mol|1.14 mol|0.14 mol|0.28 mol|2|Moles = 13/92.5 = 0.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 128 g of chloroethane (C2H5Cl) is about|71.45 g|70.45 g|140.9 g|35.22 g|1|Mass of Cl = 128 times 35.5/64.5 = 70.45 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 178 g of bromobenzene (C6H5Br) is|2.27 mol|0.57 mol|2.13 mol|1.13 mol|3|Moles = 178/157 = 1.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of H in aniline (C6H7N) is about|3.76 percent|7.53 percent|15.05 percent|8.53 percent|1|Mass of H = 1 times 7 = 7; total = 93; percentage = 7.53 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 46 g of bromoethane (C2H5Br) is|0.84 mol|0.42 mol|0.21 mol|1.42 mol|1|Moles = 46/109 = 0.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 41 g of dimethylamine (C2H7N) is about|6.38 g|12.76 g|3.19 g|7.38 g|0|Mass of H = 41 times 7/45 = 6.38 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 368 g of iodoethane (C2H5I) is|4.72 mol|1.18 mol|3.36 mol|2.36 mol|3|Moles = 368/156 = 2.36 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 29 g of 2-chlorobutane (C4H9Cl) is|0.63 mol|0.31 mol|0.16 mol|1.31 mol|1|Moles = 29/92.5 = 0.31 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 439 g of 1-bromopropane (C3H7Br) is about|25.98 g|49.97 g|24.98 g|12.49 g|2|Mass of H = 439 times 7/123 = 24.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 257 g of bromomethane (CH3Br) is|1.35 mol|2.71 mol|3.71 mol|5.41 mol|1|Moles = 257/95 = 2.71 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 45 g of chlorobenzene (C6H5Cl) is about|2 g|3 g|4 g|1 g|0|Mass of H = 45 times 5/112.5 = 2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 367 g of 2-chlorobutane (C4H9Cl) is|7.94 mol|1.98 mol|4.97 mol|3.97 mol|3|Moles = 367/92.5 = 3.97 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 328 g of iodomethane (CH3I) is about|586.7 g|146.68 g|294.35 g|293.35 g|3|Mass of I = 328 times 127/142 = 293.35 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 256 g of chloroethane (C2H5Cl) is about|9.92 g|19.84 g|39.69 g|20.84 g|1|Mass of H = 256 times 5/64.5 = 19.84 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 388 g of 1-chlorobutane (C4H9Cl) is about|297.82 g|149.91 g|74.45 g|148.91 g|3|Mass of Cl = 388 times 35.5/92.5 = 148.91 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 351 g of chloroethane (C2H5Cl) is|10.88 mol|5.44 mol|6.44 mol|2.72 mol|1|Moles = 351/64.5 = 5.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 318 g of methylamine (CH5N) is about|52.29 g|102.58 g|25.65 g|51.29 g|3|Mass of H = 318 times 5/31 = 51.29 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 170 g of chloromethane (CH3Cl) is about|120.5 g|119.5 g|239.01 g|59.75 g|1|Mass of Cl = 170 times 35.5/50.5 = 119.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 231 g of 1-bromopropane (C3H7Br) is about|67.61 g|68.61 g|33.8 g|135.22 g|0|Mass of C = 231 times 36/123 = 67.61 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in aniline (C6H7N) is about|38.71 percent|154.84 percent|78.42 percent|77.42 percent|3|Mass of C = 12 times 6 = 72; total = 93; percentage = 77.42 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 220 g of trimethylamine (C3H9N) is about|53.2 g|52.2 g|104.41 g|26.1 g|1|Mass of N = 220 times 14/59 = 52.2 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of N in dimethylamine (C2H7N) is about|15.56 percent|62.22 percent|32.11 percent|31.11 percent|3|Mass of N = 14 times 1 = 14; total = 45; percentage = 31.11 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 156 g of chlorobenzene (C6H5Cl) is about|7.93 g|6.93 g|13.87 g|3.47 g|1|Mass of H = 156 times 5/112.5 = 6.93 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 438 g of 2-chlorobutane (C4H9Cl) is|4.74 mol|9.47 mol|5.74 mol|2.37 mol|0|Moles = 438/92.5 = 4.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 453 g of 2-chlorobutane (C4H9Cl) is about|347.71 g|174.85 g|173.85 g|86.93 g|2|Mass of Cl = 453 times 35.5/92.5 = 173.85 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 177 g of chloromethane (CH3Cl) is about|21.03 g|84.12 g|43.06 g|42.06 g|3|Mass of C = 177 times 12/50.5 = 42.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 413 g of 1-chlorobutane (C4H9Cl) is|5.46 mol|8.93 mol|2.23 mol|4.46 mol|3|Moles = 413/92.5 = 4.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 80 g of dimethylamine (C2H7N) is|3.56 mol|1.78 mol|2.78 mol|0.89 mol|1|Moles = 80/45 = 1.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 454 g of iodoethane (C2H5I) is|3.91 mol|5.82 mol|1.46 mol|2.91 mol|3|Moles = 454/156 = 2.91 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 168 g of tert-butyl chloride (C4H9Cl) is about|64.48 g|65.48 g|32.24 g|128.95 g|0|Mass of Cl = 168 times 35.5/92.5 = 64.48 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 498 g of 1-chlorobutane (C4H9Cl) is|10.77 mol|6.38 mol|5.38 mol|2.69 mol|2|Moles = 498/92.5 = 5.38 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 494 g of iodomethane (CH3I) is|6.96 mol|1.74 mol|4.48 mol|3.48 mol|3|Moles = 494/142 = 3.48 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 402 g of 1-bromopropane (C3H7Br) is|1.63 mol|4.27 mol|6.54 mol|3.27 mol|3|Moles = 402/123 = 3.27 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 152 g of chloromethane (CH3Cl) is|4.01 mol|3.01 mol|1.5 mol|6.02 mol|1|Moles = 152/50.5 = 3.01 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 56 g of methylamine (CH5N) is about|21.68 g|22.68 g|43.35 g|10.84 g|0|Mass of C = 56 times 12/31 = 21.68 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 276 g of trimethylamine (C3H9N) is|4.68 mol|9.36 mol|2.34 mol|5.68 mol|0|Moles = 276/59 = 4.68 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 133 g of tert-butyl chloride (C4H9Cl) is about|52.04 g|51.04 g|102.09 g|25.52 g|1|Mass of Cl = 133 times 35.5/92.5 = 51.04 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 88 g of aniline (C6H7N) is about|13.25 g|14.25 g|26.49 g|6.62 g|0|Mass of N = 88 times 14/93 = 13.25 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 33 g of 1-chlorobutane (C4H9Cl) is|0.18 mol|0.71 mol|0.36 mol|1.36 mol|2|Moles = 33/92.5 = 0.36 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 331 g of chloroethane (C2H5Cl) is about|61.58 g|246.33 g|123.16 g|124.16 g|2|Mass of C = 331 times 24/64.5 = 123.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 427 g of chloroethane (C2H5Cl) is|6.62 mol|13.24 mol|3.31 mol|7.62 mol|0|Moles = 427/64.5 = 6.62 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 62 g of tert-butyl chloride (C4H9Cl) is|1.67 mol|0.34 mol|1.34 mol|0.67 mol|3|Moles = 62/92.5 = 0.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 151 g of iodomethane (CH3I) is about|12.76 g|25.52 g|13.76 g|6.38 g|0|Mass of C = 151 times 12/142 = 12.76 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 398 g of methylamine (CH5N) is about|128.39 g|32.1 g|65.19 g|64.19 g|3|Mass of H = 398 times 5/31 = 64.19 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 176 g of chloroethane (C2H5Cl) is about|65.49 g|32.74 g|66.49 g|130.98 g|0|Mass of C = 176 times 24/64.5 = 65.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 116 g of iodomethane (CH3I) is|0.41 mol|1.63 mol|0.82 mol|1.82 mol|2|Moles = 116/142 = 0.82 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 438 g of 2-chloropropane (C3H7Cl) is about|396.15 g|99.04 g|198.08 g|199.08 g|2|Mass of Cl = 438 times 35.5/78.5 = 198.08 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The percentage of C in methylamine (CH5N) is about|38.71 percent|39.71 percent|77.42 percent|19.35 percent|0|Mass of C = 12 times 1 = 12; total = 31; percentage = 38.71 percent.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 261 g of methylamine (CH5N) is|8.42 mol|9.42 mol|4.21 mol|16.84 mol|0|Moles = 261/31 = 8.42 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 399 g of ethylamine (C2H7N) is|9.87 mol|4.43 mol|8.87 mol|17.73 mol|2|Moles = 399/45 = 8.87 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 266 g of aniline (C6H7N) is|3.86 mol|5.72 mol|1.43 mol|2.86 mol|3|Moles = 266/93 = 2.86 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 35 g of 1-bromopropane (C3H7Br) is|0.14 mol|0.28 mol|1.28 mol|0.57 mol|1|Moles = 35/123 = 0.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 351 g of 1-bromopropane (C3H7Br) is|5.71 mol|2.85 mol|3.85 mol|1.43 mol|1|Moles = 351/123 = 2.85 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 407 g of 1-chloropropane (C3H7Cl) is about|185.06 g|368.11 g|92.03 g|184.06 g|3|Mass of Cl = 407 times 35.5/78.5 = 184.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 360 g of 2-chlorobutane (C4H9Cl) is|4.89 mol|1.95 mol|3.89 mol|7.78 mol|2|Moles = 360/92.5 = 3.89 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 470 g of trimethylamine (C3H9N) is|7.97 mol|15.93 mol|8.97 mol|3.98 mol|0|Moles = 470/59 = 7.97 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 220 g of chlorobenzene (C6H5Cl) is about|9.78 g|4.89 g|10.78 g|19.56 g|0|Mass of H = 220 times 5/112.5 = 9.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 226 g of dimethylamine (C2H7N) is about|35.16 g|140.62 g|70.31 g|71.31 g|2|Mass of N = 226 times 14/45 = 70.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 212 g of chloromethane (CH3Cl) is about|149.03 g|150.03 g|74.51 g|298.06 g|0|Mass of Cl = 212 times 35.5/50.5 = 149.03 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 113 g of bromomethane (CH3Br) is about|96.16 g|190.32 g|47.58 g|95.16 g|3|Mass of Br = 113 times 80/95 = 95.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 285 g of iodomethane (CH3I) is about|25.08 g|48.17 g|12.04 g|24.08 g|3|Mass of C = 285 times 12/142 = 24.08 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 61 g of tert-butyl chloride (C4H9Cl) is|1.66 mol|0.66 mol|0.33 mol|1.32 mol|1|Moles = 61/92.5 = 0.66 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 178 g of bromobenzene (C6H5Br) is about|5.67 g|6.67 g|11.34 g|2.83 g|0|Mass of H = 178 times 5/157 = 5.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 52 g of 1-bromopropane (C3H7Br) is about|3.96 g|2.96 g|1.48 g|5.92 g|1|Mass of H = 52 times 7/123 = 2.96 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 404 g of chlorobenzene (C6H5Cl) is about|254.97 g|63.74 g|127.48 g|128.48 g|2|Mass of Cl = 404 times 35.5/112.5 = 127.48 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 114 g of 1-bromopropane (C3H7Br) is about|37.07 g|148.29 g|74.15 g|75.15 g|2|Mass of Br = 114 times 80/123 = 74.15 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 427 g of 2-chloropropane (C3H7Cl) is|2.72 mol|10.88 mol|6.44 mol|5.44 mol|3|Moles = 427/78.5 = 5.44 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 89 g of bromomethane (CH3Br) is|0.47 mol|1.87 mol|0.94 mol|1.94 mol|2|Moles = 89/95 = 0.94 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 445 g of methylamine (CH5N) is about|143.55 g|72.77 g|35.89 g|71.77 g|3|Mass of H = 445 times 5/31 = 71.77 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 493 g of chloroethane (C2H5Cl) is|8.64 mol|15.29 mol|3.82 mol|7.64 mol|3|Moles = 493/64.5 = 7.64 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 82 g of trimethylamine (C3H9N) is|2.78 mol|1.39 mol|2.39 mol|0.69 mol|1|Moles = 82/59 = 1.39 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 365 g of 2-chlorobutane (C4H9Cl) is|7.89 mol|1.97 mol|3.95 mol|4.95 mol|2|Moles = 365/92.5 = 3.95 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 426 g of 2-chlorobutane (C4H9Cl) is|2.3 mol|9.21 mol|4.61 mol|5.61 mol|2|Moles = 426/92.5 = 4.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 145 g of chloroethane (C2H5Cl) is|3.25 mol|1.12 mol|4.5 mol|2.25 mol|3|Moles = 145/64.5 = 2.25 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 329 g of chlorobenzene (C6H5Cl) is about|7.31 g|29.24 g|14.62 g|15.62 g|2|Mass of H = 329 times 5/112.5 = 14.62 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 461 g of 1-bromopropane (C3H7Br) is about|300.84 g|149.92 g|599.67 g|299.84 g|3|Mass of Br = 461 times 80/123 = 299.84 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 303 g of methylamine (CH5N) is about|49.87 g|24.44 g|48.87 g|97.74 g|2|Mass of H = 303 times 5/31 = 48.87 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 417 g of chlorobenzene (C6H5Cl) is|3.71 mol|1.85 mol|4.71 mol|7.41 mol|0|Moles = 417/112.5 = 3.71 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 397 g of bromomethane (CH3Br) is about|100.29 g|25.07 g|50.15 g|51.15 g|2|Mass of C = 397 times 12/95 = 50.15 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 450 g of bromomethane (CH3Br) is|5.74 mol|4.74 mol|2.37 mol|9.47 mol|1|Moles = 450/95 = 4.74 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 66 g of bromoethane (C2H5Br) is|0.61 mol|0.3 mol|1.61 mol|1.21 mol|0|Moles = 66/109 = 0.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 262 g of 1-chloropropane (C3H7Cl) is about|23.36 g|46.73 g|24.36 g|11.68 g|0|Mass of H = 262 times 7/78.5 = 23.36 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 218 g of 2-chlorobutane (C4H9Cl) is about|114.12 g|113.12 g|56.56 g|226.25 g|1|Mass of C = 218 times 48/92.5 = 113.12 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 430 g of chloroethane (C2H5Cl) is|7.67 mol|13.33 mol|3.33 mol|6.67 mol|3|Moles = 430/64.5 = 6.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 146 g of 1-chlorobutane (C4H9Cl) is|0.79 mol|1.58 mol|3.16 mol|2.58 mol|1|Moles = 146/92.5 = 1.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 89 g of chloroethane (C2H5Cl) is about|34.12 g|16.56 g|66.23 g|33.12 g|3|Mass of C = 89 times 24/64.5 = 33.12 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 125 g of 1-chlorobutane (C4H9Cl) is about|65.86 g|64.86 g|129.73 g|32.43 g|1|Mass of C = 125 times 48/92.5 = 64.86 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 99 g of 1-chloropropane (C3H7Cl) is|0.63 mol|1.26 mol|2.26 mol|2.52 mol|1|Moles = 99/78.5 = 1.26 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 115 g of chloromethane (CH3Cl) is|1.14 mol|4.55 mol|3.28 mol|2.28 mol|3|Moles = 115/50.5 = 2.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 107 g of bromomethane (CH3Br) is|0.56 mol|2.13 mol|2.25 mol|1.13 mol|3|Moles = 107/95 = 1.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 144 g of chloroethane (C2H5Cl) is about|22.33 g|5.58 g|12.16 g|11.16 g|3|Mass of H = 144 times 5/64.5 = 11.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 165 g of 2-chloropropane (C3H7Cl) is|2.1 mol|1.05 mol|3.1 mol|4.2 mol|0|Moles = 165/78.5 = 2.1 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 132 g of bromoethane (C2H5Br) is|1.21 mol|0.61 mol|2.21 mol|2.42 mol|0|Moles = 132/109 = 1.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 149 g of bromoethane (C2H5Br) is about|3.42 g|6.83 g|13.67 g|7.83 g|1|Mass of H = 149 times 5/109 = 6.83 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 211 g of chlorobenzene (C6H5Cl) is about|270.08 g|136.04 g|67.52 g|135.04 g|3|Mass of C = 211 times 72/112.5 = 135.04 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 74 g of iodomethane (CH3I) is|1.04 mol|0.26 mol|1.52 mol|0.52 mol|3|Moles = 74/142 = 0.52 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 228 g of 1-chloropropane (C3H7Cl) is|2.9 mol|3.9 mol|5.81 mol|1.45 mol|0|Moles = 228/78.5 = 2.9 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 126 g of bromomethane (CH3Br) is about|16.92 g|15.92 g|31.83 g|7.96 g|1|Mass of C = 126 times 12/95 = 15.92 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 71 g of iodomethane (CH3I) is about|127 g|31.75 g|64.5 g|63.5 g|3|Mass of I = 71 times 127/142 = 63.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 27 g of methylamine (CH5N) is about|5.23 g|11.45 g|10.45 g|20.9 g|2|Mass of C = 27 times 12/31 = 10.45 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 434 g of 2-chloropropane (C3H7Cl) is|5.53 mol|2.76 mol|6.53 mol|11.06 mol|0|Moles = 434/78.5 = 5.53 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 223 g of aniline (C6H7N) is about|173.65 g|172.65 g|345.29 g|86.32 g|1|Mass of C = 223 times 72/93 = 172.65 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 261 g of chloromethane (CH3Cl) is|10.34 mol|5.17 mol|6.17 mol|2.58 mol|1|Moles = 261/50.5 = 5.17 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 330 g of chlorobenzene (C6H5Cl) is|3.93 mol|5.87 mol|1.47 mol|2.93 mol|3|Moles = 330/112.5 = 2.93 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 354 g of bromomethane (CH3Br) is about|89.43 g|44.72 g|45.72 g|22.36 g|1|Mass of C = 354 times 12/95 = 44.72 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 86 g of 1-chlorobutane (C4H9Cl) is|1.86 mol|0.46 mol|1.93 mol|0.93 mol|3|Moles = 86/92.5 = 0.93 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 241 g of 1-chlorobutane (C4H9Cl) is|5.21 mol|3.61 mol|1.3 mol|2.61 mol|3|Moles = 241/92.5 = 2.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 458 g of 2-chlorobutane (C4H9Cl) is about|45.56 g|89.12 g|22.28 g|44.56 g|3|Mass of H = 458 times 9/92.5 = 44.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 277 g of bromoethane (C2H5Br) is about|204.3 g|406.61 g|203.3 g|101.65 g|2|Mass of Br = 277 times 80/109 = 203.3 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 473 g of iodoethane (C2H5I) is about|36.38 g|72.77 g|145.54 g|73.77 g|1|Mass of C = 473 times 24/156 = 72.77 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 329 g of trimethylamine (C3H9N) is|6.58 mol|2.79 mol|5.58 mol|11.15 mol|2|Moles = 329/59 = 5.58 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 121 g of chlorobenzene (C6H5Cl) is about|77.44 g|38.72 g|154.88 g|78.44 g|0|Mass of C = 121 times 72/112.5 = 77.44 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 421 g of trimethylamine (C3H9N) is about|513.76 g|256.88 g|128.44 g|257.88 g|1|Mass of C = 421 times 36/59 = 256.88 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 279 g of bromobenzene (C6H5Br) is|2.78 mol|3.55 mol|0.89 mol|1.78 mol|3|Moles = 279/157 = 1.78 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 97 g of 2-chlorobutane (C4H9Cl) is about|100.67 g|50.34 g|25.17 g|51.34 g|1|Mass of C = 97 times 48/92.5 = 50.34 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 19 g of 1-chloropropane (C3H7Cl) is|1.24 mol|0.12 mol|0.24 mol|0.48 mol|2|Moles = 19/78.5 = 0.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 20 g of bromobenzene (C6H5Br) is about|10.17 g|4.59 g|18.34 g|9.17 g|3|Mass of C = 20 times 72/157 = 9.17 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 245 g of chloroethane (C2H5Cl) is about|91.16 g|92.16 g|182.33 g|45.58 g|0|Mass of C = 245 times 24/64.5 = 91.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 121 g of chlorobenzene (C6H5Cl) is|0.54 mol|2.08 mol|2.15 mol|1.08 mol|3|Moles = 121/112.5 = 1.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 228 g of 2-chlorobutane (C4H9Cl) is|1.23 mol|4.93 mol|2.46 mol|3.46 mol|2|Moles = 228/92.5 = 2.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 309 g of chloroethane (C2H5Cl) is about|229.95 g|57.49 g|114.98 g|115.98 g|2|Mass of C = 309 times 24/64.5 = 114.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 242 g of chlorobenzene (C6H5Cl) is|4.3 mol|2.15 mol|3.15 mol|1.08 mol|1|Moles = 242/112.5 = 2.15 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 123 g of iodomethane (CH3I) is|1.73 mol|0.43 mol|0.87 mol|1.87 mol|2|Moles = 123/142 = 0.87 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 104 g of 1-chloropropane (C3H7Cl) is about|23.85 g|48.69 g|95.39 g|47.69 g|3|Mass of C = 104 times 36/78.5 = 47.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 390 g of bromobenzene (C6H5Br) is about|179.85 g|89.43 g|357.71 g|178.85 g|3|Mass of C = 390 times 72/157 = 178.85 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 199 g of ethylamine (C2H7N) is about|53.07 g|107.13 g|106.13 g|212.27 g|2|Mass of C = 199 times 24/45 = 106.13 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 241 g of trimethylamine (C3H9N) is|4.08 mol|5.08 mol|2.04 mol|8.17 mol|0|Moles = 241/59 = 4.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 493 g of bromobenzene (C6H5Br) is|4.14 mol|3.14 mol|6.28 mol|1.57 mol|1|Moles = 493/157 = 3.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 231 g of bromomethane (CH3Br) is|4.86 mol|3.43 mol|2.43 mol|1.22 mol|2|Moles = 231/95 = 2.43 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 446 g of 1-chloropropane (C3H7Cl) is|5.68 mol|6.68 mol|11.36 mol|2.84 mol|0|Moles = 446/78.5 = 5.68 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 393 g of bromomethane (CH3Br) is about|13.41 g|12.41 g|6.21 g|24.82 g|1|Mass of H = 393 times 3/95 = 12.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 233 g of 1-chlorobutane (C4H9Cl) is about|22.67 g|23.67 g|45.34 g|11.34 g|0|Mass of H = 233 times 9/92.5 = 22.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 316 g of 2-chlorobutane (C4H9Cl) is about|121.28 g|242.55 g|122.28 g|60.64 g|0|Mass of Cl = 316 times 35.5/92.5 = 121.28 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 493 g of 1-bromopropane (C3H7Br) is about|14.03 g|28.06 g|29.06 g|56.11 g|1|Mass of H = 493 times 7/123 = 28.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 273 g of chloroethane (C2H5Cl) is|4.23 mol|5.23 mol|2.12 mol|8.47 mol|0|Moles = 273/64.5 = 4.23 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 343 g of dimethylamine (C2H7N) is about|106.71 g|54.36 g|53.36 g|26.68 g|2|Mass of H = 343 times 7/45 = 53.36 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 260 g of chlorobenzene (C6H5Cl) is about|82.04 g|41.02 g|83.04 g|164.09 g|0|Mass of Cl = 260 times 35.5/112.5 = 82.04 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 119 g of dimethylamine (C2H7N) is about|31.73 g|63.47 g|126.93 g|64.47 g|1|Mass of C = 119 times 24/45 = 63.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 408 g of bromobenzene (C6H5Br) is about|415.8 g|208.9 g|103.95 g|207.9 g|3|Mass of Br = 408 times 80/157 = 207.9 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 444 g of bromoethane (C2H5Br) is|4.07 mol|5.07 mol|2.04 mol|8.15 mol|0|Moles = 444/109 = 4.07 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 284 g of iodoethane (C2H5I) is|0.91 mol|2.82 mol|3.64 mol|1.82 mol|3|Moles = 284/156 = 1.82 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 277 g of dimethylamine (C2H7N) is about|148.73 g|73.87 g|295.47 g|147.73 g|3|Mass of C = 277 times 24/45 = 147.73 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 91 g of ethylamine (C2H7N) is|3.02 mol|4.04 mol|2.02 mol|1.01 mol|2|Moles = 91/45 = 2.02 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 124 g of chloromethane (CH3Cl) is|2.46 mol|1.23 mol|4.91 mol|3.46 mol|0|Moles = 124/50.5 = 2.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 60 g of 1-bromopropane (C3H7Br) is about|8.78 g|35.12 g|17.56 g|18.56 g|2|Mass of C = 60 times 36/123 = 17.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 422 g of trimethylamine (C3H9N) is about|258.49 g|128.75 g|257.49 g|514.98 g|2|Mass of C = 422 times 36/59 = 257.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 116 g of 2-chloropropane (C3H7Cl) is about|11.34 g|5.17 g|10.34 g|20.69 g|2|Mass of H = 116 times 7/78.5 = 10.34 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 180 g of iodomethane (CH3I) is|1.27 mol|2.27 mol|2.54 mol|0.63 mol|0|Moles = 180/142 = 1.27 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 421 g of dimethylamine (C2H7N) is about|261.96 g|131.98 g|65.49 g|130.98 g|3|Mass of N = 421 times 14/45 = 130.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 70 g of 1-bromopropane (C3H7Br) is|1.14 mol|1.57 mol|0.28 mol|0.57 mol|3|Moles = 70/123 = 0.57 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 125 g of chlorobenzene (C6H5Cl) is about|19.72 g|40.44 g|39.44 g|78.89 g|2|Mass of Cl = 125 times 35.5/112.5 = 39.44 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 366 g of chloromethane (CH3Cl) is|7.25 mol|8.25 mol|3.62 mol|14.5 mol|0|Moles = 366/50.5 = 7.25 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 104 g of iodoethane (C2H5I) is|1.33 mol|0.67 mol|1.67 mol|0.33 mol|1|Moles = 104/156 = 0.67 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 394 g of 2-chloropropane (C3H7Cl) is|6.02 mol|10.04 mol|2.51 mol|5.02 mol|3|Moles = 394/78.5 = 5.02 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 342 g of 1-chloropropane (C3H7Cl) is about|30.5 g|60.99 g|31.5 g|15.25 g|0|Mass of H = 342 times 7/78.5 = 30.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 439 g of dimethylamine (C2H7N) is about|273.16 g|137.58 g|136.58 g|68.29 g|2|Mass of N = 439 times 14/45 = 136.58 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 297 g of 1-chloropropane (C3H7Cl) is about|268.62 g|134.31 g|135.31 g|67.16 g|1|Mass of Cl = 297 times 35.5/78.5 = 134.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 425 g of chloroethane (C2H5Cl) is|6.59 mol|7.59 mol|13.18 mol|3.29 mol|0|Moles = 425/64.5 = 6.59 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 359 g of 2-chloropropane (C3H7Cl) is about|81.18 g|324.7 g|163.35 g|162.35 g|3|Mass of Cl = 359 times 35.5/78.5 = 162.35 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 130 g of methylamine (CH5N) is about|59.71 g|117.42 g|58.71 g|29.35 g|2|Mass of N = 130 times 14/31 = 58.71 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 141 g of iodomethane (CH3I) is about|126.11 g|127.11 g|63.05 g|252.21 g|0|Mass of I = 141 times 127/142 = 126.11 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 84 g of bromoethane (C2H5Br) is about|7.71 g|1.93 g|4.85 g|3.85 g|3|Mass of H = 84 times 5/109 = 3.85 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 441 g of tert-butyl chloride (C4H9Cl) is|5.77 mol|9.54 mol|4.77 mol|2.38 mol|2|Moles = 441/92.5 = 4.77 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 96 g of iodomethane (CH3I) is about|4.06 g|1.01 g|2.03 g|3.03 g|2|Mass of H = 96 times 3/142 = 2.03 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 251 g of iodoethane (C2H5I) is|1.61 mol|0.8 mol|3.22 mol|2.61 mol|0|Moles = 251/156 = 1.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 340 g of 1-bromopropane (C3H7Br) is about|110.57 g|442.28 g|222.14 g|221.14 g|3|Mass of Br = 340 times 80/123 = 221.14 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 488 g of 1-chloropropane (C3H7Cl) is about|110.34 g|441.38 g|221.69 g|220.69 g|3|Mass of Cl = 488 times 35.5/78.5 = 220.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 260 g of chloroethane (C2H5Cl) is about|10.08 g|40.31 g|20.16 g|21.16 g|2|Mass of H = 260 times 5/64.5 = 20.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 499 g of 2-chlorobutane (C4H9Cl) is|2.7 mol|5.39 mol|10.79 mol|6.39 mol|1|Moles = 499/92.5 = 5.39 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 486 g of 1-bromopropane (C3H7Br) is about|55.32 g|27.66 g|13.83 g|28.66 g|1|Mass of H = 486 times 7/123 = 27.66 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 212 g of aniline (C6H7N) is|4.56 mol|2.28 mol|1.14 mol|3.28 mol|1|Moles = 212/93 = 2.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 399 g of bromoethane (C2H5Br) is|1.83 mol|3.66 mol|7.32 mol|4.66 mol|1|Moles = 399/109 = 3.66 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 362 g of tert-butyl chloride (C4H9Cl) is|4.91 mol|1.96 mol|3.91 mol|7.83 mol|2|Moles = 362/92.5 = 3.91 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 74 g of 1-bromopropane (C3H7Br) is|0.3 mol|1.2 mol|0.6 mol|1.6 mol|2|Moles = 74/123 = 0.6 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 64 g of chloromethane (CH3Cl) is about|44.99 g|89.98 g|45.99 g|22.5 g|0|Mass of Cl = 64 times 35.5/50.5 = 44.99 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 357 g of dimethylamine (C2H7N) is about|190.4 g|191.4 g|95.2 g|380.8 g|0|Mass of C = 357 times 24/45 = 190.4 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 474 g of 1-chloropropane (C3H7Cl) is about|84.54 g|43.27 g|21.13 g|42.27 g|3|Mass of H = 474 times 7/78.5 = 42.27 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 48 g of 2-chloropropane (C3H7Cl) is|0.61 mol|1.22 mol|0.31 mol|1.61 mol|0|Moles = 48/78.5 = 0.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 217 g of chloroethane (C2H5Cl) is about|59.72 g|120.43 g|238.87 g|119.43 g|3|Mass of Cl = 217 times 35.5/64.5 = 119.43 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 292 g of tert-butyl chloride (C4H9Cl) is|1.58 mol|4.16 mol|3.16 mol|6.31 mol|2|Moles = 292/92.5 = 3.16 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 19 g of 2-chloropropane (C3H7Cl) is|1.24 mol|0.24 mol|0.12 mol|0.48 mol|1|Moles = 19/78.5 = 0.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 170 g of trimethylamine (C3H9N) is|5.76 mol|1.44 mol|3.88 mol|2.88 mol|3|Moles = 170/59 = 2.88 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 186 g of chlorobenzene (C6H5Cl) is|0.83 mol|1.65 mol|2.65 mol|3.31 mol|1|Moles = 186/112.5 = 1.65 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 435 g of 1-bromopropane (C3H7Br) is|7.07 mol|1.77 mol|4.54 mol|3.54 mol|3|Moles = 435/123 = 3.54 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 405 g of 2-chloropropane (C3H7Cl) is|5.16 mol|10.32 mol|6.16 mol|2.58 mol|0|Moles = 405/78.5 = 5.16 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 48 g of ethylamine (C2H7N) is|2.13 mol|0.53 mol|1.07 mol|2.07 mol|2|Moles = 48/45 = 1.07 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 185 g of iodomethane (CH3I) is|2.61 mol|0.65 mol|2.3 mol|1.3 mol|3|Moles = 185/142 = 1.3 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 94 g of iodoethane (C2H5I) is about|15.46 g|7.23 g|28.92 g|14.46 g|3|Mass of C = 94 times 24/156 = 14.46 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 331 g of 1-bromopropane (C3H7Br) is|1.35 mol|3.69 mol|2.69 mol|5.38 mol|2|Moles = 331/123 = 2.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 211 g of 2-chlorobutane (C4H9Cl) is about|80.98 g|161.96 g|40.49 g|81.98 g|0|Mass of Cl = 211 times 35.5/92.5 = 80.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 341 g of tert-butyl chloride (C4H9Cl) is|4.69 mol|1.84 mol|7.37 mol|3.69 mol|3|Moles = 341/92.5 = 3.69 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 286 g of 2-chloropropane (C3H7Cl) is about|132.16 g|131.16 g|65.58 g|262.32 g|1|Mass of C = 286 times 36/78.5 = 131.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 253 g of 2-chloropropane (C3H7Cl) is about|58.01 g|117.03 g|116.03 g|232.05 g|2|Mass of C = 253 times 36/78.5 = 116.03 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 422 g of chloroethane (C2H5Cl) is|3.27 mol|7.54 mol|6.54 mol|13.09 mol|2|Moles = 422/64.5 = 6.54 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 436 g of tert-butyl chloride (C4H9Cl) is about|113.12 g|452.5 g|227.25 g|226.25 g|3|Mass of C = 436 times 48/92.5 = 226.25 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 476 g of chlorobenzene (C6H5Cl) is about|305.64 g|152.32 g|304.64 g|609.28 g|2|Mass of C = 476 times 72/112.5 = 304.64 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 387 g of trimethylamine (C3H9N) is about|29.52 g|118.07 g|59.03 g|60.03 g|2|Mass of H = 387 times 9/59 = 59.03 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 318 g of 2-chloropropane (C3H7Cl) is about|144.81 g|143.81 g|287.62 g|71.9 g|1|Mass of Cl = 318 times 35.5/78.5 = 143.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 360 g of trimethylamine (C3H9N) is about|220.66 g|439.32 g|219.66 g|109.83 g|2|Mass of C = 360 times 36/59 = 219.66 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 60 g of ethylamine (C2H7N) is about|9.33 g|37.33 g|18.67 g|19.67 g|2|Mass of N = 60 times 14/45 = 18.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 384 g of iodoethane (C2H5I) is about|6.15 g|12.31 g|24.62 g|13.31 g|1|Mass of H = 384 times 5/156 = 12.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 103 g of bromobenzene (C6H5Br) is about|1.64 g|4.28 g|6.56 g|3.28 g|3|Mass of H = 103 times 5/157 = 3.28 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 442 g of 1-chloropropane (C3H7Cl) is about|39.41 g|19.71 g|78.83 g|40.41 g|0|Mass of H = 442 times 7/78.5 = 39.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 411 g of ethylamine (C2H7N) is|10.13 mol|4.57 mol|9.13 mol|18.27 mol|2|Moles = 411/45 = 9.13 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 235 g of chloroethane (C2H5Cl) is about|174.88 g|43.72 g|87.44 g|88.44 g|2|Mass of C = 235 times 24/64.5 = 87.44 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 484 g of methylamine (CH5N) is|31.23 mol|16.61 mol|15.61 mol|7.81 mol|2|Moles = 484/31 = 15.61 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 262 g of 1-chlorobutane (C4H9Cl) is|1.42 mol|3.83 mol|5.66 mol|2.83 mol|3|Moles = 262/92.5 = 2.83 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 172 g of bromoethane (C2H5Br) is about|126.24 g|63.12 g|127.24 g|252.48 g|0|Mass of Br = 172 times 80/109 = 126.24 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of N in 223 g of aniline (C6H7N) is about|16.78 g|67.14 g|34.57 g|33.57 g|3|Mass of N = 223 times 14/93 = 33.57 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 43 g of bromoethane (C2H5Br) is about|10.47 g|4.73 g|18.94 g|9.47 g|3|Mass of C = 43 times 24/109 = 9.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 198 g of tert-butyl chloride (C4H9Cl) is|2.14 mol|4.28 mol|1.07 mol|3.14 mol|0|Moles = 198/92.5 = 2.14 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 434 g of chloroethane (C2H5Cl) is about|477.74 g|239.87 g|238.87 g|119.43 g|2|Mass of Cl = 434 times 35.5/64.5 = 238.87 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 159 g of bromoethane (C2H5Br) is|1.46 mol|0.73 mol|2.46 mol|2.92 mol|0|Moles = 159/109 = 1.46 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 237 g of methylamine (CH5N) is|3.82 mol|15.29 mol|7.65 mol|8.65 mol|2|Moles = 237/31 = 7.65 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 213 g of 2-chlorobutane (C4H9Cl) is about|40.87 g|163.49 g|81.75 g|82.75 g|2|Mass of Cl = 213 times 35.5/92.5 = 81.75 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 292 g of tert-butyl chloride (C4H9Cl) is about|28.41 g|56.82 g|29.41 g|14.21 g|0|Mass of H = 292 times 9/92.5 = 28.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 483 g of iodoethane (C2H5I) is|1.55 mol|3.1 mol|4.1 mol|6.19 mol|1|Moles = 483/156 = 3.1 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 248 g of tert-butyl chloride (C4H9Cl) is|3.68 mol|5.36 mol|2.68 mol|1.34 mol|2|Moles = 248/92.5 = 2.68 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 468 g of 1-chlorobutane (C4H9Cl) is|10.12 mol|6.06 mol|5.06 mol|2.53 mol|2|Moles = 468/92.5 = 5.06 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 282 g of bromomethane (CH3Br) is about|237.47 g|474.95 g|118.74 g|238.47 g|0|Mass of Br = 282 times 80/95 = 237.47 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 427 g of methylamine (CH5N) is|14.77 mol|13.77 mol|27.55 mol|6.89 mol|1|Moles = 427/31 = 13.77 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 440 g of 2-chlorobutane (C4H9Cl) is about|42.81 g|21.41 g|43.81 g|85.62 g|0|Mass of H = 440 times 9/92.5 = 42.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 467 g of bromoethane (C2H5Br) is|4.28 mol|2.14 mol|8.57 mol|5.28 mol|0|Moles = 467/109 = 4.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 182 g of 1-chloropropane (C3H7Cl) is|2.32 mol|1.16 mol|3.32 mol|4.64 mol|0|Moles = 182/78.5 = 2.32 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 72 g of bromoethane (C2H5Br) is|1.32 mol|0.66 mol|0.33 mol|1.66 mol|1|Moles = 72/109 = 0.66 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 155 g of bromomethane (CH3Br) is|3.26 mol|0.82 mol|2.63 mol|1.63 mol|3|Moles = 155/95 = 1.63 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 188 g of bromoethane (C2H5Br) is|2.72 mol|3.45 mol|0.86 mol|1.72 mol|3|Moles = 188/109 = 1.72 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 456 g of iodomethane (CH3I) is|1.61 mol|4.21 mol|6.42 mol|3.21 mol|3|Moles = 456/142 = 3.21 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 192 g of 2-chlorobutane (C4H9Cl) is|1.04 mol|3.08 mol|4.15 mol|2.08 mol|3|Moles = 192/92.5 = 2.08 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 301 g of 2-chloropropane (C3H7Cl) is about|136.12 g|137.12 g|68.06 g|272.24 g|0|Mass of Cl = 301 times 35.5/78.5 = 136.12 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 84 g of bromoethane (C2H5Br) is|0.39 mol|1.54 mol|1.77 mol|0.77 mol|3|Moles = 84/109 = 0.77 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 166 g of bromobenzene (C6H5Br) is about|6.29 g|5.29 g|10.57 g|2.64 g|1|Mass of H = 166 times 5/157 = 5.29 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of C in 120 g of iodomethane (CH3I) is about|5.07 g|11.14 g|10.14 g|20.28 g|2|Mass of C = 120 times 12/142 = 10.14 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 66 g of 2-chlorobutane (C4H9Cl) is|1.43 mol|0.36 mol|1.71 mol|0.71 mol|3|Moles = 66/92.5 = 0.71 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 97 g of 1-chloropropane (C3H7Cl) is|0.62 mol|2.24 mol|2.47 mol|1.24 mol|3|Moles = 97/78.5 = 1.24 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 101 g of methylamine (CH5N) is|4.26 mol|1.63 mol|6.52 mol|3.26 mol|3|Moles = 101/31 = 3.26 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 443 g of tert-butyl chloride (C4H9Cl) is about|44.1 g|86.21 g|21.55 g|43.1 g|3|Mass of H = 443 times 9/92.5 = 43.1 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 165 g of iodomethane (CH3I) is|0.58 mol|2.16 mol|2.32 mol|1.16 mol|3|Moles = 165/142 = 1.16 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 307 g of bromomethane (CH3Br) is|6.46 mol|4.23 mol|1.62 mol|3.23 mol|3|Moles = 307/95 = 3.23 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of H in 83 g of chlorobenzene (C6H5Cl) is about|4.69 g|3.69 g|7.38 g|1.84 g|1|Mass of H = 83 times 5/112.5 = 3.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Moles|The number of moles in 27 g of bromomethane (CH3Br) is|0.28 mol|1.28 mol|0.57 mol|0.14 mol|0|Moles = 27/95 = 0.28 mol.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 3.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|10.5 mol|11.5 mol|21 mol|5.25 mol|0|Each aniline takes 3 Br2, so 3.5 moles take 10.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 23 g of chlorobenzene (C6H5Cl) is about|3.63 g|14.52 g|8.26 g|7.26 g|3|Mass of Cl = 23 times 35.5/112.5 = 7.26 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 9 moles of aniline completely (to 2,4,6-tribromoaniline) is|27 mol|13.5 mol|28 mol|54 mol|0|Each aniline takes 3 Br2, so 9 moles take 27 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 61 g of iodomethane (CH3I) is about|54.56 g|55.56 g|109.11 g|27.28 g|0|Mass of I = 61 times 127/142 = 54.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of aniline is about|184 degrees C|92 degrees C|185 degrees C|368 degrees C|0|aniline boils at about 184 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C6H13N is|16|17|32|8|0|C6H13N has 16 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of dimethylamine is about|8 degrees C|7 degrees C|14 degrees C|3.5 degrees C|1|dimethylamine boils at about 7 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 284 g of 2-chlorobutane (C4H9Cl) is about|217.99 g|54.5 g|109.99 g|108.99 g|3|Mass of Cl = 284 times 35.5/92.5 = 108.99 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 7.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|22.5 mol|11.25 mol|45 mol|23.5 mol|0|Each aniline takes 3 Br2, so 7.5 moles take 22.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 867 g of chlorobenzene (C6H5Cl) is about|274.59 g|273.59 g|136.79 g|547.17 g|1|Mass of Cl = 867 times 35.5/112.5 = 273.59 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C5H11N is|16|8|4|9|1|C5H11N has 8 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 534 g of bromoethane (C2H5Br) is about|392.93 g|783.85 g|195.96 g|391.93 g|3|Mass of Br = 534 times 80/109 = 391.93 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of methylamine is about|-3 degrees C|-12 degrees C|-5 degrees C|-6 degrees C|3|methylamine boils at about -6 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 941 g of iodoethane (C2H5I) is about|766.07 g|383.04 g|767.07 g|1532.14 g|0|Mass of I = 941 times 127/156 = 766.07 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 8 moles of aniline completely (to 2,4,6-tribromoaniline) is|25 mol|48 mol|24 mol|12 mol|2|Each aniline takes 3 Br2, so 8 moles take 24 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 1.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|9 mol|5.5 mol|4.5 mol|2.25 mol|2|Each aniline takes 3 Br2, so 1.5 moles take 4.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 1 moles of aniline completely (to 2,4,6-tribromoaniline) is|6 mol|1.5 mol|4 mol|3 mol|3|Each aniline takes 3 Br2, so 1 moles take 3 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 2.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|8.5 mol|7.5 mol|3.75 mol|15 mol|1|Each aniline takes 3 Br2, so 2.5 moles take 7.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 2 moles of aniline completely (to 2,4,6-tribromoaniline) is|7 mol|6 mol|3 mol|12 mol|1|Each aniline takes 3 Br2, so 2 moles take 6 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 4.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|27 mol|14.5 mol|6.75 mol|13.5 mol|3|Each aniline takes 3 Br2, so 4.5 moles take 13.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of ethylamine is about|34 degrees C|17 degrees C|18 degrees C|8.5 degrees C|1|ethylamine boils at about 17 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 5.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|17.5 mol|16.5 mol|33 mol|8.25 mol|1|Each aniline takes 3 Br2, so 5.5 moles take 16.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 902 g of chloromethane (CH3Cl) is about|1268.16 g|317.04 g|634.08 g|635.08 g|2|Mass of Cl = 902 times 35.5/50.5 = 634.08 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 611 g of 1-chlorobutane (C4H9Cl) is about|235.49 g|234.49 g|468.98 g|117.25 g|1|Mass of Cl = 611 times 35.5/92.5 = 234.49 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 4 moles of aniline completely (to 2,4,6-tribromoaniline) is|24 mol|12 mol|13 mol|6 mol|1|Each aniline takes 3 Br2, so 4 moles take 12 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 182 g of 2-chloropropane (C3H7Cl) is about|164.61 g|83.31 g|82.31 g|41.15 g|2|Mass of Cl = 182 times 35.5/78.5 = 82.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Isomerism|The number of structural isomers of C5H11Br is|16|9|8|4|2|C5H11Br has 8 structural isomer(s).
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 45 g of 2-chlorobutane (C4H9Cl) is about|18.27 g|34.54 g|8.64 g|17.27 g|3|Mass of Cl = 45 times 35.5/92.5 = 17.27 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 119 g of 2-chloropropane (C3H7Cl) is about|107.63 g|26.91 g|54.82 g|53.82 g|3|Mass of Cl = 119 times 35.5/78.5 = 53.82 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 274 g of chloroethane (C2H5Cl) is about|151.81 g|150.81 g|75.4 g|301.61 g|1|Mass of Cl = 274 times 35.5/64.5 = 150.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 916 g of 2-chlorobutane (C4H9Cl) is about|352.55 g|175.77 g|703.09 g|351.55 g|3|Mass of Cl = 916 times 35.5/92.5 = 351.55 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of propylamine is about|96 degrees C|48 degrees C|49 degrees C|24 degrees C|1|propylamine boils at about 48 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 801 g of 2-chlorobutane (C4H9Cl) is about|153.71 g|308.41 g|307.41 g|614.82 g|2|Mass of Cl = 801 times 35.5/92.5 = 307.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 273 g of bromobenzene (C6H5Br) is about|140.11 g|139.11 g|278.22 g|69.55 g|1|Mass of Br = 273 times 80/157 = 139.11 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 695 g of chlorobenzene (C6H5Cl) is about|220.31 g|109.66 g|219.31 g|438.62 g|2|Mass of Cl = 695 times 35.5/112.5 = 219.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 750 g of chlorobenzene (C6H5Cl) is about|236.67 g|237.67 g|118.33 g|473.33 g|0|Mass of Cl = 750 times 35.5/112.5 = 236.67 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 246 g of 2-chlorobutane (C4H9Cl) is about|94.41 g|95.41 g|47.21 g|188.82 g|0|Mass of Cl = 246 times 35.5/92.5 = 94.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 608 g of bromoethane (C2H5Br) is about|447.24 g|446.24 g|892.48 g|223.12 g|1|Mass of Br = 608 times 80/109 = 446.24 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 967 g of 1-chlorobutane (C4H9Cl) is about|185.56 g|371.12 g|742.24 g|372.12 g|1|Mass of Cl = 967 times 35.5/92.5 = 371.12 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 66 g of chloroethane (C2H5Cl) is about|37.33 g|18.16 g|36.33 g|72.65 g|2|Mass of Cl = 66 times 35.5/64.5 = 36.33 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 30 g of 1-chloropropane (C3H7Cl) is about|14.57 g|27.13 g|6.78 g|13.57 g|3|Mass of Cl = 30 times 35.5/78.5 = 13.57 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 411 g of 1-chloropropane (C3H7Cl) is about|92.93 g|371.73 g|185.87 g|186.87 g|2|Mass of Cl = 411 times 35.5/78.5 = 185.87 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 371 g of chlorobenzene (C6H5Cl) is about|117.07 g|58.54 g|234.14 g|118.07 g|0|Mass of Cl = 371 times 35.5/112.5 = 117.07 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 21 g of iodomethane (CH3I) is about|19.78 g|37.56 g|9.39 g|18.78 g|3|Mass of I = 21 times 127/142 = 18.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Physical Properties|The boiling point of trimethylamine is about|4 degrees C|6 degrees C|1.5 degrees C|3 degrees C|3|trimethylamine boils at about 3 degrees C.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 235 g of bromomethane (CH3Br) is about|395.79 g|98.95 g|197.89 g|198.89 g|2|Mass of Br = 235 times 80/95 = 197.89 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 673 g of bromobenzene (C6H5Br) is about|171.46 g|685.86 g|342.93 g|343.93 g|2|Mass of Br = 673 times 80/157 = 342.93 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 10 moles of aniline completely (to 2,4,6-tribromoaniline) is|15 mol|30 mol|60 mol|31 mol|1|Each aniline takes 3 Br2, so 10 moles take 30 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 206 g of 1-chloropropane (C3H7Cl) is about|94.16 g|46.58 g|186.32 g|93.16 g|3|Mass of Cl = 206 times 35.5/78.5 = 93.16 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 25 g of 2-chloropropane (C3H7Cl) is about|12.31 g|5.65 g|22.61 g|11.31 g|3|Mass of Cl = 25 times 35.5/78.5 = 11.31 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 324 g of 1-bromopropane (C3H7Br) is about|105.37 g|211.73 g|421.46 g|210.73 g|3|Mass of Br = 324 times 80/123 = 210.73 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 833 g of 1-bromopropane (C3H7Br) is about|542.79 g|270.89 g|541.79 g|1083.58 g|2|Mass of Br = 833 times 80/123 = 541.79 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 853 g of bromoethane (C2H5Br) is about|626.06 g|1252.11 g|627.06 g|313.03 g|0|Mass of Br = 853 times 80/109 = 626.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 411 g of tert-butyl chloride (C4H9Cl) is about|157.74 g|158.74 g|78.87 g|315.47 g|0|Mass of Cl = 411 times 35.5/92.5 = 157.74 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 406 g of chloromethane (CH3Cl) is about|286.41 g|285.41 g|570.81 g|142.7 g|1|Mass of Cl = 406 times 35.5/50.5 = 285.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 7 moles of aniline completely (to 2,4,6-tribromoaniline) is|10.5 mol|42 mol|21 mol|22 mol|2|Each aniline takes 3 Br2, so 7 moles take 21 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 6.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|9.75 mol|39 mol|19.5 mol|20.5 mol|2|Each aniline takes 3 Br2, so 6.5 moles take 19.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 3 moles of aniline completely (to 2,4,6-tribromoaniline) is|18 mol|4.5 mol|10 mol|9 mol|3|Each aniline takes 3 Br2, so 3 moles take 9 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 764 g of chloromethane (CH3Cl) is about|268.53 g|538.07 g|1074.14 g|537.07 g|3|Mass of Cl = 764 times 35.5/50.5 = 537.07 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 604 g of 1-chloropropane (C3H7Cl) is about|273.15 g|546.29 g|274.15 g|136.57 g|0|Mass of Cl = 604 times 35.5/78.5 = 273.15 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 871 g of 1-bromopropane (C3H7Br) is about|566.5 g|1133.01 g|567.5 g|283.25 g|0|Mass of Br = 871 times 80/123 = 566.5 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 762 g of 1-chlorobutane (C4H9Cl) is about|584.89 g|293.44 g|146.22 g|292.44 g|3|Mass of Cl = 762 times 35.5/92.5 = 292.44 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 892 g of chloroethane (C2H5Cl) is about|245.47 g|490.95 g|491.95 g|981.89 g|1|Mass of Cl = 892 times 35.5/64.5 = 490.95 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 675 g of bromobenzene (C6H5Br) is about|171.97 g|687.9 g|343.95 g|344.95 g|2|Mass of Br = 675 times 80/157 = 343.95 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 9.5 moles of aniline completely (to 2,4,6-tribromoaniline) is|14.25 mol|57 mol|29.5 mol|28.5 mol|3|Each aniline takes 3 Br2, so 9.5 moles take 28.5 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 624 g of 1-chlorobutane (C4H9Cl) is about|478.96 g|119.74 g|240.48 g|239.48 g|3|Mass of Cl = 624 times 35.5/92.5 = 239.48 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 948 g of bromoethane (C2H5Br) is about|695.78 g|1391.56 g|347.89 g|696.78 g|0|Mass of Br = 948 times 80/109 = 695.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 228 g of chloromethane (CH3Cl) is about|160.28 g|80.14 g|320.55 g|161.28 g|0|Mass of Cl = 228 times 35.5/50.5 = 160.28 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 673 g of bromoethane (C2H5Br) is about|987.89 g|493.94 g|246.97 g|494.94 g|1|Mass of Br = 673 times 80/109 = 493.94 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 127 g of 1-bromopropane (C3H7Br) is about|82.6 g|165.2 g|41.3 g|83.6 g|0|Mass of Br = 127 times 80/123 = 82.6 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 937 g of 1-bromopropane (C3H7Br) is about|1218.86 g|610.43 g|304.72 g|609.43 g|3|Mass of Br = 937 times 80/123 = 609.43 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 621 g of chloromethane (CH3Cl) is about|873.09 g|437.54 g|436.54 g|218.27 g|2|Mass of Cl = 621 times 35.5/50.5 = 436.54 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 679 g of 1-chloropropane (C3H7Cl) is about|307.06 g|153.53 g|614.13 g|308.06 g|0|Mass of Cl = 679 times 35.5/78.5 = 307.06 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 914 g of chlorobenzene (C6H5Cl) is about|288.42 g|289.42 g|576.84 g|144.21 g|0|Mass of Cl = 914 times 35.5/112.5 = 288.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 639 g of chloroethane (C2H5Cl) is about|703.4 g|351.7 g|352.7 g|175.85 g|1|Mass of Cl = 639 times 35.5/64.5 = 351.7 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 253 g of bromoethane (C2H5Br) is about|185.69 g|371.38 g|186.69 g|92.84 g|0|Mass of Br = 253 times 80/109 = 185.69 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 814 g of bromobenzene (C6H5Br) is about|414.78 g|207.39 g|829.55 g|415.78 g|0|Mass of Br = 814 times 80/157 = 414.78 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 716 g of chloromethane (CH3Cl) is about|1006.65 g|251.66 g|504.33 g|503.33 g|3|Mass of Cl = 716 times 35.5/50.5 = 503.33 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 786 g of 1-chloropropane (C3H7Cl) is about|356.45 g|355.45 g|710.9 g|177.73 g|1|Mass of Cl = 786 times 35.5/78.5 = 355.45 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 6 moles of aniline completely (to 2,4,6-tribromoaniline) is|9 mol|18 mol|36 mol|19 mol|1|Each aniline takes 3 Br2, so 6 moles take 18 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 758 g of chlorobenzene (C6H5Cl) is about|119.6 g|478.38 g|239.19 g|240.19 g|2|Mass of Cl = 758 times 35.5/112.5 = 239.19 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 290 g of 2-chlorobutane (C4H9Cl) is about|222.59 g|55.65 g|111.3 g|112.3 g|2|Mass of Cl = 290 times 35.5/92.5 = 111.3 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 451 g of bromobenzene (C6H5Br) is about|230.81 g|229.81 g|459.62 g|114.9 g|1|Mass of Br = 451 times 80/157 = 229.81 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 960 g of bromomethane (CH3Br) is about|808.42 g|404.21 g|1616.84 g|809.42 g|0|Mass of Br = 960 times 80/95 = 808.42 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 903 g of tert-butyl chloride (C4H9Cl) is about|347.56 g|346.56 g|693.11 g|173.28 g|1|Mass of Cl = 903 times 35.5/92.5 = 346.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 215 g of iodoethane (C2H5I) is about|350.06 g|175.03 g|176.03 g|87.52 g|1|Mass of I = 215 times 127/156 = 175.03 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 619 g of tert-butyl chloride (C4H9Cl) is about|475.12 g|237.56 g|118.78 g|238.56 g|1|Mass of Cl = 619 times 35.5/92.5 = 237.56 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 396 g of tert-butyl chloride (C4H9Cl) is about|152.98 g|151.98 g|75.99 g|303.96 g|1|Mass of Cl = 396 times 35.5/92.5 = 151.98 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 241 g of 1-bromopropane (C3H7Br) is about|78.37 g|156.75 g|157.75 g|313.5 g|1|Mass of Br = 241 times 80/123 = 156.75 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 780 g of 1-chlorobutane (C4H9Cl) is about|598.7 g|299.35 g|300.35 g|149.68 g|1|Mass of Cl = 780 times 35.5/92.5 = 299.35 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 986 g of 1-chlorobutane (C4H9Cl) is about|756.82 g|189.21 g|379.41 g|378.41 g|3|Mass of Cl = 986 times 35.5/92.5 = 378.41 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Reactions of Aniline|The moles of bromine needed to brominate 5 moles of aniline completely (to 2,4,6-tribromoaniline) is|7.5 mol|15 mol|30 mol|16 mol|1|Each aniline takes 3 Br2, so 5 moles take 15 moles.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Cl in 618 g of 1-chloropropane (C3H7Cl) is about|139.74 g|558.96 g|279.48 g|280.48 g|2|Mass of Cl = 618 times 35.5/78.5 = 279.48 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 985 g of iodomethane (CH3I) is about|880.95 g|1761.9 g|881.95 g|440.48 g|0|Mass of I = 985 times 127/142 = 880.95 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of Br in 404 g of 1-bromopropane (C3H7Br) is about|263.76 g|262.76 g|131.38 g|525.53 g|1|Mass of Br = 404 times 80/123 = 262.76 g.
+Class 12 Chemistry|Alkyl Halides and Amines|Percentage Composition|The mass of I in 260 g of iodoethane (C2H5I) is about|212.67 g|211.67 g|105.83 g|423.33 g|1|Mass of I = 260 times 127/156 = 211.67 g.
