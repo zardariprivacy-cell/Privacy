@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1271,6 +1271,21 @@
    "status": "Open now",
    "url": "https://nusgs.nus.edu.sg/scholarships/memaster-of-economics-scholarship",
    "added": "2026-12-03"
+  },
+  {
+   "name": "HEC Undergraduate Semester Exchange Programme (USEP) — Allama Muhammad Iqbal Scholarships",
+   "scope": "International",
+   "country": "Several countries (global + Central Asia)",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Pakistani/AJK citizens — full-time undergraduate students, age 19–25, CGPA 2.5+, kam az kam 2 semesters complete; exchange sirf 3rd–6th semester mein ho sakta hai; host university se acceptance letter + apni university se NOC/Bonafide Certificate zaroori",
+   "coverage": "Full — one-time enrollment fee + monthly stipend & living allowance + economy-class return airfare; pehli batch mein 160 scholarships (100 Global + 60 Central Asian countries)",
+   "deadline": "31 December 2026 (HEC advertisement ke mutabiq)",
+   "deadlineDate": "2026-12-31",
+   "status": "Open now",
+   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
+   "added": "2026-12-04"
   }
  ]
 }
