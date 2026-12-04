@@ -1,0 +1,1000 @@
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: sleep, bread, oh, honest.|oh|bread|honest|sleep|0|Oh is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: while, certain, garden, honestly.|honestly|certain|garden|while|1|Certain is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: him, blue, although, over.|over|him|although|blue|0|Over is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: kindly, next, kindness, poor?|kindly|kindness|next|poor|1|Kindness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: per, and, bag, cold.|per|cold|and|bag|3|Bag is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: take, what, spring, think.|take|spring|think|what|1|Spring is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: late, behold, life, nobody.|late|behold|nobody|life|2|Nobody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: sadly, read, love, last.|read|love|last|sadly|2|Last is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: call, into, sad, these.|these|call|sad|into|2|Sad is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: rarely, other, from, stand.|stand|from|other|rarely|3|Rarely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: slow, weekly, road, beauty.|beauty|weekly|road|slow|3|Slow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: per, whom, so, behold.|whom|per|so|behold|3|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: therefore, much, beside, foolish.|therefore|much|foolish|beside|0|Therefore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: who, not only, computer, today.|who|not only|today|computer|1|Not only is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: both, work, same, before?|both|work|same|before|1|Work is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: fresh, against, faith, other?|faith|fresh|other|against|0|Faith is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: listen, in, loudly, new?|in|loudly|new|listen|0|In is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: small, this, alas, usually.|small|this|alas|usually|3|Usually is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: honestly, lose, hard, summer?|summer|honestly|hard|lose|0|Summer is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: onto, hurray, bravely, myself?|hurray|bravely|onto|myself|0|Hurray is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: music, all, sugar, fish.|sugar|music|all|fish|2|All is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: climb, yourself, run, about.|about|run|climb|yourself|0|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: sadly, build, for, father.|sadly|for|father|build|1|For is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: doctor, bread, we, fish.|bread|fish|doctor|we|3|We is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: smooth, smile, another, ours.|another|ours|smile|smooth|3|Smooth is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: oh no, tell, hospital, behind?|behind|tell|oh no|hospital|0|Behind is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: so, here, beyond, wow.|wow|beyond|here|so|3|So is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: clean, own, gold, downstairs.|downstairs|clean|own|gold|3|Gold is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: faith, poor, eagerly, knowledge.|knowledge|poor|eagerly|faith|2|Eagerly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: inside, shirt, send, ourselves?|ourselves|send|inside|shirt|3|Shirt is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: road, like, tomorrow, not only.|road|like|not only|tomorrow|1|Like is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: them, draw, beyond, moreover.|draw|them|beyond|moreover|1|Them is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: on, taste, doctor, rice.|on|taste|rice|doctor|0|On is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: lo, run, it, bread?|it|bread|run|lo|0|It is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: forget, winter, power, bravo?|power|winter|bravo|forget|2|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: wash, winter, love, via?|winter|via|wash|love|2|Wash is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: grow, cow, upstairs, beneath.|grow|beneath|cow|upstairs|1|Beneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: father, downstairs, deep, power.|power|deep|father|downstairs|1|Deep is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: rudely, above, hope, sugar.|rudely|sugar|above|hope|2|Above is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: gently, sit, daily, low.|low|sit|gently|daily|1|Sit is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: yesterday, rich, instead, doctor.|doctor|yesterday|rich|instead|1|Yesterday is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: whose, who, it, low.|it|whose|who|low|3|Low is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: hard, friend, freedom, smile?|freedom|friend|smile|hard|3|Hard is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: wow, strength, then, beneath.|beneath|wow|strength|then|0|Beneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: behold, anyone, until, many?|behold|until|many|anyone|0|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: paper, any, wisdom, onto?|onto|paper|wisdom|any|0|Onto is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: fresh, early, ourselves, instead.|instead|ourselves|early|fresh|3|Fresh is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: music, doctor, by, laugh.|music|laugh|doctor|by|1|Laugh is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: they, eagerly, hard, kindness?|they|kindness|eagerly|hard|0|They is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: what, wealth, horse, salt.|salt|wealth|horse|what|3|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: some, badly, little, water.|water|little|some|badly|3|Badly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: not only, faith, since, someone.|not only|someone|faith|since|2|Faith is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: slow, himself, not only, farewell?|farewell|himself|not only|slow|0|Farewell is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: per, because, wow, car.|car|wow|because|per|3|Per is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: little, daily, work, last?|little|daily|last|work|3|Work is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: take, look, garden, about.|garden|take|look|about|3|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: buy, early, girl, at.|buy|at|girl|early|0|Buy is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: some, between, bravery, remember.|bravery|between|some|remember|2|Some is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: watch, goodbye, though, wash.|wash|watch|though|goodbye|3|Goodbye is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: few, from, besides, today.|few|today|besides|from|1|Today is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: work, stone, hi, of?|stone|hi|of|work|2|Of is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: over, and, between, kind.|and|kind|over|between|0|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: keep, hi, book, theirs.|hi|theirs|book|keep|1|Theirs is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: hey, day, peace, ugly.|hey|day|ugly|peace|0|Hey is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: great, onto, few, road.|road|onto|great|few|2|Great is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: between, thick, I, loudly.|loudly|I|between|thick|1|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: big, green, gently, think.|big|think|gently|green|2|Gently is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: rough, wow, until, on?|until|rough|on|wow|1|Rough is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: open, bravo, black, each?|each|black|open|bravo|1|Black is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: same, great, school, find.|same|find|great|school|3|School is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: city, inside, always, give?|always|give|city|inside|1|Give is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: white, meet, underneath, or?|underneath|meet|white|or|3|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: hurrah, whom, whether, after?|hurrah|whether|whom|after|2|Whom is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: week, though, alas, carefully.|though|week|carefully|alas|3|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: clever, moreover, father, near.|moreover|clever|father|near|0|Moreover is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: I, teach, sadly, thin.|teach|thin|sadly|I|0|Teach is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: mango, like, into, behold?|into|like|behold|mango|2|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: always, too, friend, upstairs?|too|always|friend|upstairs|2|Friend is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: slow, quietly, wow, music?|wow|slow|music|quietly|1|Slow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: everybody, alone, before, silence.|silence|alone|everybody|before|1|Alone is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: amongst, live, behind, green.|green|behind|live|amongst|0|Green is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: both, however, therefore, ah?|therefore|ah|both|however|1|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: today, honest, into, door.|door|honest|into|today|3|Today is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: those, freedom, weak, besides.|weak|those|besides|freedom|1|Those is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: hers, young, that, hey?|hers|that|hey|young|0|Hers is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: themselves, sad, smooth, cook?|sad|cook|themselves|smooth|2|Themselves is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: bad, bravo, swim, stone.|bravo|stone|bad|swim|2|Bad is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: either, mango, everyone, underneath.|either|mango|underneath|everyone|1|Mango is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: farewell, some, me, clock.|farewell|me|clock|some|0|Farewell is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: bring, always, bravo, although?|bravo|always|although|bring|0|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: with, these, mother, book?|these|mother|with|book|0|These is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: him, wow, until, alone?|alone|wow|until|him|2|Until is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: love, he, paint, summer?|love|paint|summer|he|3|He is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: instead, shallow, power, beside?|instead|beside|power|shallow|0|Instead is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: loudly, strong, herself, if.|if|herself|strong|loudly|0|If is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: alone, itself, thin, fast.|thin|alone|fast|itself|0|Thin is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: together, sour, towards, these?|together|these|towards|sour|2|Towards is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: keep, between, new, power?|keep|new|between|power|2|Between is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: bring, fast, boy, during?|during|fast|boy|bring|3|Bring is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: though, hurrah, read, during?|hurrah|though|read|during|2|Read is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: look, each, bravely, courage.|look|bravely|courage|each|1|Bravely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: well, draw, bring, friend.|friend|bring|well|draw|2|Well is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: silver, high, to, this.|high|this|silver|to|2|Silver is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: behind, courage, help, behold.|behold|help|courage|behind|0|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: many, big, theirs, day?|theirs|many|big|day|2|Big is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: kindly, wood, black, above.|black|wood|kindly|above|3|Above is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: few, fear, spring, blue?|few|fear|spring|blue|0|Few is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: therefore, cold, write, unless.|write|cold|therefore|unless|1|Cold is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: study, same, bravo, power.|bravo|study|power|same|3|Same is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: each, silence, dance, than.|each|than|dance|silence|0|Each is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: below, himself, low, mine?|low|below|mine|himself|0|Low is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: outside, honestly, anger, if?|honestly|anger|outside|if|1|Anger is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: month, during, if, monthly.|month|if|during|monthly|2|During is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: many, slowly, find, them?|find|slowly|them|many|1|Slowly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: table, dog, walk, sweet?|sweet|dog|walk|table|0|Sweet is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: it, sit, music, for.|sit|for|music|it|2|Music is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: hers, early, than, rough.|early|rough|than|hers|2|Than is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: slow, work, hi, eat?|work|hi|eat|slow|3|Slow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: computer, sleep, ah, anybody?|computer|sleep|anybody|ah|3|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: bird, either, lo, clean.|clean|bird|either|lo|3|Lo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: his, new, sell, clever.|sell|clever|new|his|0|Sell is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: honest, before, because, fly.|before|honest|because|fly|0|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: love, laugh, some, cook?|some|cook|love|laugh|0|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: cry, wake, hope, behind.|wake|hope|behind|cry|1|Hope is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: different, school, win, cook.|different|cook|school|win|2|School is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: foolish, otherwise, everybody, politely.|everybody|foolish|otherwise|politely|1|Foolish is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: underneath, dance, honestly, time.|dance|underneath|time|honestly|1|Underneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: away, run, eagerly, wise?|wise|eagerly|run|away|2|Run is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: lo, open, love, fresh.|lo|love|fresh|open|2|Fresh is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: weekly, herself, great, already.|herself|already|great|weekly|0|Herself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: whether, answer, short, here?|here|short|answer|whether|0|Here is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: truth, look, week, into?|look|into|truth|week|0|Look is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: away, hello, instead, neither.|hello|away|instead|neither|0|Hello is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: rudely, light, before, himself.|light|himself|before|rudely|3|Rudely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: well, year, fresh, new?|fresh|well|year|new|1|Well is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: into, beyond, morning, politely.|politely|morning|beyond|into|0|Politely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: instead, at, fly, already.|instead|fly|at|already|0|Instead is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: listen, kind, stone, alone.|listen|kind|alone|stone|3|Stone is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: against, then, hi, and.|against|and|hi|then|1|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: outside, cold, oh, usually.|outside|oh|usually|cold|0|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: sadly, learn, her, last.|last|learn|sadly|her|0|Last is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: brave, them, about, iron?|about|iron|brave|them|0|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: flower, never, yourself, meanwhile?|yourself|never|flower|meanwhile|3|Meanwhile is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: evening, that, oh no, we?|oh no|that|evening|we|0|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: hope, someone, grow, carefully?|carefully|grow|someone|hope|2|Someone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: since, tomorrow, indeed, sleep.|indeed|sleep|since|tomorrow|0|Indeed is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: computer, think, boy, per?|boy|computer|think|per|3|Per is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: next, goodbye, one, cow.|cow|goodbye|next|one|3|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: amongst, meanwhile, he, call.|he|meanwhile|call|amongst|2|Call is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: hush, mountain, jump, feel?|feel|jump|hush|mountain|3|Mountain is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: like, spring, who, clever.|who|clever|spring|like|1|Clever is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: hurrah, among, teacher, she?|among|hurrah|she|teacher|2|She is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: fly, little, school, her.|fly|little|her|school|2|Her is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: eat, bring, some, taste.|taste|eat|bring|some|3|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: little, morning, indeed, sure.|morning|little|indeed|sure|0|Morning is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: farewell, feel, big, bitter.|feel|bitter|farewell|big|2|Farewell is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: because, happily, ugly, bravely.|ugly|because|bravely|happily|0|Ugly is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: with, he, car, against.|he|car|against|with|0|He is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: carefully, one, eagerly, drink?|drink|carefully|one|eagerly|2|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: fish, so, hi, slow?|hi|fish|slow|so|0|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: sadly, drink, for, year.|sadly|drink|year|for|2|Year is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: somebody, upstairs, tree, there.|somebody|upstairs|there|tree|3|Tree is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: cool, speak, pen, when.|when|speak|cool|pen|0|When is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: stone, eagerly, ask, me?|ask|eagerly|stone|me|2|Stone is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: onto, somebody, girl, bad.|somebody|onto|girl|bad|2|Girl is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: know, hardly, clean, cat.|clean|cat|hardly|know|1|Cat is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: before, however, road, herself.|herself|road|before|however|2|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: how, unless, beside, fresh?|unless|how|fresh|beside|3|Beside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: for, hey, kindness, faith.|hey|kindness|for|faith|2|For is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: myself, buy, alas, by.|myself|by|buy|alas|3|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: every, slowly, via, who.|every|who|slowly|via|1|Who is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: against, all, morning, freedom.|freedom|morning|against|all|2|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: none, night, year, beyond.|none|beyond|year|night|0|None is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: against, away, beyond, patience.|away|against|patience|beyond|2|Patience is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: much, slow, swim, sad?|sad|swim|much|slow|1|Swim is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: when, low, rarely, softly.|softly|when|low|rarely|1|When is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: them, help, somebody, together?|them|help|together|somebody|2|Together is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: bravo, either, per, taste.|bravo|taste|per|either|1|Taste is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: bag, those, beneath, hear.|hear|beneath|those|bag|1|Beneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: every, run, speak, against.|every|run|against|speak|0|Every is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: energy, inside, sad, daily?|inside|energy|sad|daily|2|Sad is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: me, before, ask, window?|before|me|ask|window|0|Before is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: him, via, like, teach.|him|teach|like|via|3|Via is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: under, rough, dance, summer.|summer|dance|rough|under|2|Rough is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: high, hurrah, take, market?|hurrah|market|take|high|2|Take is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: climb, wide, from, almost.|climb|almost|wide|from|2|Wide is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: kindness, herself, beyond, against?|kindness|herself|against|beyond|0|Kindness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: evening, besides, always, ugly.|evening|ugly|always|besides|3|Besides is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: black, love, draw, here.|draw|love|black|here|0|Draw is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: taste, deep, gently, before.|before|gently|taste|deep|1|Gently is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: long, however, love, cry.|cry|long|love|however|3|However is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: somebody, loudly, but, touch?|loudly|but|somebody|touch|2|Somebody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: beauty, otherwise, gladly, car.|gladly|otherwise|car|beauty|1|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: call, since, horse, indeed.|indeed|call|horse|since|0|Indeed is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: among, gently, whether, at?|at|whether|gently|among|1|Whether is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: wisely, that, brave, die?|brave|die|wisely|that|0|Brave is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: listen, hurray, hospital, rice?|hurray|rice|listen|hospital|0|Hurray is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: give, then, oh no, thin.|give|then|oh no|thin|1|Then is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: underneath, via, already, silver?|silver|via|already|underneath|0|Silver is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: otherwise, win, behind, this?|this|win|otherwise|behind|2|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: either, really, long, tree.|really|either|long|tree|0|Really is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: someone, rich, very, smell?|smell|someone|rich|very|3|Very is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: weekly, rarely, too, evening.|evening|weekly|too|rarely|0|Evening is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: flower, well, anger, they.|well|flower|they|anger|2|They is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: help, although, mother, under.|under|although|mother|help|3|Help is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: beauty, weak, teach, often.|beauty|often|weak|teach|2|Weak is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: road, jump, smell, all.|smell|all|jump|road|1|All is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: horse, write, away, near.|near|write|horse|away|3|Away is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: yourself, alas, lose, honestly?|yourself|alas|honestly|lose|0|Yourself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: iron, softly, fresh, I?|fresh|softly|I|iron|1|Softly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: sleep, since, clock, either.|since|either|clock|sleep|2|Clock is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: truth, gently, we, tomorrow.|truth|we|tomorrow|gently|1|We is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: hello, together, still, that.|hello|that|together|still|0|Hello is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: forget, foolish, energy, time.|forget|energy|foolish|time|2|Foolish is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: fresh, and, him, wise.|fresh|him|wise|and|3|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: they, some, per, usually.|per|usually|some|they|2|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: sometimes, horse, everyone, them.|horse|everyone|them|sometimes|0|Horse is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: indeed, cow, therefore, between.|cow|therefore|between|indeed|2|Between is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: slow, theirs, touch, stand.|theirs|slow|stand|touch|0|Theirs is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: in, quite, wise, both.|wise|both|in|quite|2|In is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: strength, small, beauty, clock.|small|beauty|strength|clock|0|Small is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: below, hardly, that, neither?|neither|below|that|hardly|2|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: behold, stone, somebody, for.|for|stone|somebody|behold|3|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: ours, hardly, low, work.|low|work|ours|hardly|1|Work is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: bring, bitter, and, year?|and|bitter|year|bring|0|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: his, so, she, taste?|taste|his|so|she|2|So is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: young, happy, many, oh.|many|young|oh|happy|2|Oh is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: quite, itself, since, than.|itself|quite|than|since|1|Quite is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: computer, make, as, often.|make|often|computer|as|3|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: then, same, week, himself?|same|himself|week|then|1|Himself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: faith, sure, another, low.|sure|low|another|faith|2|Another is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: mango, softly, strong, herself?|herself|strong|mango|softly|2|Mango is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: per, how, quickly, make.|per|make|quickly|how|1|Make is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: what, phone, read, along.|read|what|along|phone|1|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: furthermore, happily, honest, alas.|happily|alas|honest|furthermore|2|Honest is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: everyone, smile, music, you.|everyone|music|you|smile|3|Smile is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: bravely, onto, loudly, mother.|onto|mother|bravely|loudly|1|Mother is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: hope, too, moreover, hers?|too|hope|moreover|hers|0|Too is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: them, weekly, themselves, bright?|them|weekly|themselves|bright|1|Weekly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: because, wow, either, since.|since|because|either|wow|3|Wow is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: remember, at, therefore, chair?|remember|at|chair|therefore|0|Remember is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: behold, some, anybody, early.|early|anybody|behold|some|2|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: close, however, instead, to.|instead|however|close|to|3|To is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: same, beyond, early, proudly?|beyond|proudly|same|early|2|Same is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: good, rarely, either, now.|either|rarely|good|now|2|Good is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: into, kindly, build, happily?|happily|kindly|build|into|3|Into is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: wash, nearly, against, book.|nearly|wash|book|against|3|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: farewell, wood, by, late.|late|by|farewell|wood|0|Late is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: rich, car, tree, however.|however|tree|rich|car|2|Rich is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: on, like, never, water.|like|never|on|water|1|Never is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: gold, eat, few, yours?|gold|yours|few|eat|0|Gold is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: alas, not only, play, computer.|not only|computer|alas|play|1|Computer is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: today, tomorrow, some, few.|few|tomorrow|today|some|3|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: evening, different, understand, light.|understand|light|evening|different|0|Understand is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: like, student, light, soon.|student|like|soon|light|0|Student is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: although, above, each, room.|room|above|although|each|2|Although is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: loudly, green, draw, hurrah.|draw|green|loudly|hurrah|3|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: proudly, someone, ah, whether?|proudly|whether|ah|someone|2|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: just, together, market, great.|market|great|just|together|0|Market is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: wealth, until, many, evening?|evening|many|wealth|until|1|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: great, clean, few, per.|few|great|clean|per|3|Per is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: night, cow, stone, big.|big|cow|stone|night|0|Big is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: ours, badly, own, student.|badly|student|ours|own|0|Badly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: honestly, wisdom, learn, and.|learn|honestly|wisdom|and|2|Wisdom is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: oh, love, beyond, own?|own|oh|beyond|love|0|Own is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: buy, paper, dark, beyond.|beyond|dark|paper|buy|0|Beyond is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: anyone, indeed, very, she.|very|she|indeed|anyone|2|Indeed is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: smile, other, unless, month?|other|unless|smile|month|2|Smile is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: darkness, next, of, otherwise?|otherwise|of|darkness|next|1|Of is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: today, remember, heavy, ouch.|heavy|ouch|today|remember|0|Heavy is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: great, touch, which, over.|great|which|over|touch|2|Over is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: quickly, jump, whose, open?|whose|quickly|open|jump|1|Quickly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: hard, hope, understand, student.|student|understand|hope|hard|3|Hard is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: hi, draw, mother, at.|draw|at|hi|mother|1|At is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: sadly, ah, alas, health?|ah|alas|health|sadly|3|Sadly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: tree, remember, ugly, book.|tree|remember|book|ugly|1|Remember is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: truth, eat, hate, what?|eat|what|truth|hate|1|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: happiness, and, white, below.|happiness|and|below|white|3|White is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: after, give, here, bravo.|bravo|here|give|after|3|After is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: I, sad, mountain, ouch.|mountain|sad|I|ouch|2|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: like, beyond, early, if.|if|early|beyond|like|1|Early is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: win, than, hard, often?|hard|often|win|than|3|Than is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: garden, strong, fresh, below?|garden|fresh|below|strong|2|Below is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: salt, long, behind, other?|salt|other|long|behind|0|Salt is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: write, neither, draw, honesty?|write|neither|draw|honesty|1|Neither is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: for, energy, hurray, flower.|for|hurray|flower|energy|1|Hurray is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: peace, above, there, ask?|there|peace|above|ask|1|Peace is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: eat, between, what, warm?|warm|what|eat|between|3|Between is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: bright, themselves, hate, freedom.|bright|themselves|hate|freedom|3|Freedom is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: now, oh no, you, see.|see|oh no|now|you|1|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: as, cold, sell, beauty.|as|sell|cold|beauty|2|Cold is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: than, hurrah, rice, cold.|rice|cold|hurrah|than|2|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: across, own, who, politely.|own|politely|who|across|3|Across is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: by, we, monthly, walk.|walk|by|monthly|we|3|We is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: bright, everyone, life, carefully.|bright|life|everyone|carefully|0|Bright is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: nearly, goodbye, hate, furthermore.|hate|nearly|goodbye|furthermore|0|Hate is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: house, smell, beside, whose.|whose|smell|beside|house|0|Whose is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: what, sit, play, above?|sit|play|above|what|2|Above is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: hard, wisdom, yet, and?|hard|yet|wisdom|and|3|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: into, although, school, room.|room|into|although|school|1|Into is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: bitter, farewell, after, tomorrow.|bitter|after|farewell|tomorrow|1|After is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: amongst, many, sour, yours.|yours|many|amongst|sour|2|Amongst is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: about, doctor, tell, win.|tell|win|doctor|about|3|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: he, carefully, clock, her.|her|carefully|clock|he|2|Clock is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: badly, instead, hospital, sit.|badly|instead|sit|hospital|2|Sit is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: how, spring, young, meanwhile.|how|young|meanwhile|spring|0|How is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: what, if, eagerly, alas?|what|if|eagerly|alas|1|If is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: either, eat, tomorrow, already.|either|tomorrow|eat|already|2|Eat is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: there, goodbye, this, pen.|goodbye|there|pen|this|3|This is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: learn, upstairs, I, while.|learn|upstairs|while|I|0|Learn is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: outside, yet, clock, hurrah.|hurrah|yet|clock|outside|0|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: lose, iron, weekly, beautiful.|lose|iron|weekly|beautiful|1|Iron is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: stand, we, meanwhile, call.|call|stand|we|meanwhile|3|Meanwhile is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: hate, badly, hello, love.|badly|love|hello|hate|3|Hate is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: theirs, quickly, taste, water.|water|taste|theirs|quickly|3|Quickly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: love, indeed, different, clever.|indeed|clever|love|different|0|Indeed is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: besides, take, everyone, rice?|take|rice|besides|everyone|3|Everyone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: courage, remember, many, amongst?|amongst|many|remember|courage|2|Remember is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: pen, student, soft, wisely.|student|pen|wisely|soft|2|Wisely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: call, and, within, apple.|call|and|within|apple|2|Within is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: strength, slowly, meet, in.|in|meet|slowly|strength|1|Meet is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: little, though, bravo, below.|little|though|bravo|below|2|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: bird, close, they, much?|much|close|bird|they|2|Bird is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: her, before, win, neither?|before|her|win|neither|0|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: quite, see, themselves, bird.|see|quite|bird|themselves|2|Bird is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: none, besides, sell, father.|none|besides|father|sell|3|Sell is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: proudly, jump, amongst, oh?|oh|jump|proudly|amongst|3|Amongst is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: fly, against, forward, someone.|forward|against|someone|fly|0|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: cool, nearly, quietly, freedom?|quietly|cool|nearly|freedom|3|Freedom is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: old, honesty, during, whom.|whom|old|during|honesty|0|Whom is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: its, courage, inside, help.|help|inside|courage|its|3|Its is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: feel, what, brave, already.|already|what|feel|brave|0|Already is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: father, wash, happily, power.|power|happily|wash|father|2|Wash is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: light, anger, backward, upstairs.|backward|anger|light|upstairs|2|Light is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: together, fast, truth, wealth.|together|wealth|fast|truth|0|Together is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: neither, garden, but, know.|garden|neither|know|but|2|Know is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: really, young, someone, night?|night|young|someone|really|2|Someone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: send, either, yours, clever?|either|clever|yours|send|2|Yours is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: bread, deep, with, blue.|deep|blue|with|bread|3|Bread is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: sit, rarely, narrow, last.|rarely|last|sit|narrow|2|Sit is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: wow, few, some, play?|some|few|wow|play|3|Play is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: build, while, herself, within?|herself|while|build|within|0|Herself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: drink, teach, rice, before?|drink|rice|before|teach|2|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: room, sadly, narrow, either.|either|narrow|room|sadly|1|Narrow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: alas, somebody, winter, touch?|winter|touch|somebody|alas|3|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: ouch, teach, himself, fly.|teach|ouch|himself|fly|1|Ouch is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: horse, daily, when, gold?|when|horse|daily|gold|0|When is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: hello, touch, river, clever.|clever|river|hello|touch|3|Touch is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: school, fast, sad, in.|in|fast|school|sad|2|School is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: late, about, teacher, fly.|teacher|fly|about|late|1|Fly is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: win, think, until, late.|think|win|until|late|3|Late is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: die, open, beyond, another.|open|another|die|beyond|3|Beyond is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: think, some, grow, always?|grow|think|some|always|2|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: river, since, neither, patience.|patience|river|neither|since|3|Since is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: usually, touch, mango, hurray?|touch|hurray|mango|usually|0|Touch is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: farewell, run, phone, upstairs.|run|phone|upstairs|farewell|1|Phone is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: how, faith, chair, paint.|chair|how|paint|faith|1|How is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: power, morning, today, after.|after|morning|today|power|2|Today is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: silence, understand, many, life?|many|silence|understand|life|0|Many is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: since, spring, towards, sing?|since|spring|towards|sing|0|Since is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: between, honestly, ugly, buy.|between|buy|honestly|ugly|2|Honestly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: than, alone, wise, but.|than|alone|wise|but|1|Alone is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: yet, horse, downstairs, some?|downstairs|some|horse|yet|2|Horse is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: stone, honesty, take, via.|via|honesty|stone|take|3|Take is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: winter, before, rough, away.|before|away|winter|rough|1|Away is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: near, wood, sometimes, hot?|hot|wood|near|sometimes|1|Wood is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: and, across, heavy, along.|across|and|heavy|along|1|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: us, road, still, sometimes.|us|still|road|sometimes|0|Us is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: walk, hello, little, good.|walk|hello|little|good|0|Walk is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: draw, justice, smile, different.|different|smile|draw|justice|0|Different is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: yesterday, both, us, book?|yesterday|us|book|both|0|Yesterday is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: downstairs, darkness, neither, write.|darkness|downstairs|write|neither|3|Neither is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: hurray, bitter, another, so.|hurray|another|bitter|so|1|Another is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: very, as, shallow, bag.|very|as|shallow|bag|1|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: listen, much, what, beyond?|listen|what|much|beyond|0|Listen is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: many, dog, to, green.|to|dog|many|green|2|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: walk, neither, long, therefore.|neither|long|walk|therefore|3|Therefore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: near, late, forget, those.|late|forget|near|those|2|Near is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: sugar, below, and, oh?|below|sugar|and|oh|0|Below is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: as, deep, day, each.|deep|day|each|as|3|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: give, sing, during, whom.|whom|during|give|sing|0|Whom is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: see, kindness, road, every.|kindness|every|see|road|1|Every is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: stand, cold, between, doctor.|between|stand|doctor|cold|0|Between is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: high, sleep, her, among.|among|her|high|sleep|0|Among is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: thin, neither, downstairs, eat.|thin|downstairs|neither|eat|1|Downstairs is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: different, forward, yourself, fast.|yourself|fast|different|forward|3|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: jump, listen, honest, oh no.|jump|listen|honest|oh no|3|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: within, new, buy, who.|buy|within|who|new|3|New is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: always, many, hush, if.|always|if|hush|many|3|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: that, tree, boy, light.|that|light|boy|tree|0|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: hurrah, cat, smell, himself.|cat|himself|hurrah|smell|2|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: remember, outside, oh, otherwise.|remember|outside|otherwise|oh|0|Remember is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: warm, before, this, them.|warm|them|before|this|0|Warm is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: by, meanwhile, call, thin.|by|call|meanwhile|thin|1|Call is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: before, peace, dance, this.|before|dance|this|peace|0|Before is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: bravo, live, behind, thin?|live|bravo|thin|behind|3|Behind is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: instead, wise, now, I.|I|now|instead|wise|3|Wise is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: that, room, jump, health.|health|room|jump|that|3|That is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: remember, first, apple, myself.|apple|remember|myself|first|3|First is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: low, smell, gladly, they?|smell|they|low|gladly|0|Smell is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: before, herself, bright, look.|before|look|bright|herself|3|Herself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: cry, shallow, through, wide.|shallow|through|cry|wide|1|Through is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: none, wise, paint, through.|wise|none|paint|through|3|Through is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: he, strength, fast, shallow.|strength|he|shallow|fast|3|Fast is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: little, iron, almost, work.|iron|little|almost|work|0|Iron is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: or, glass, to, gladly?|glass|gladly|or|to|1|Gladly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: not only, time, cool, he.|not only|cool|time|he|0|Not only is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: dark, hi, young, yours?|hi|young|yours|dark|2|Yours is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: speak, strong, school, ah?|school|ah|strong|speak|0|School is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: drive, mountain, hard, thin?|mountain|drive|thin|hard|0|Mountain is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: hot, backward, moreover, another?|hot|backward|another|moreover|0|Hot is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: forward, speak, for, smooth.|speak|forward|for|smooth|1|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: bag, few, fly, about.|fly|bag|few|about|1|Bag is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: well, ugly, mine, together?|ugly|together|well|mine|3|Mine is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: find, girl, drink, clean.|clean|drink|girl|find|2|Girl is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: neither, tomorrow, to, know.|tomorrow|neither|know|to|2|Know is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: all, open, inside, father.|open|all|father|inside|3|Inside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: wake, week, tall, they.|they|tall|week|wake|0|They is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: music, sad, cool, very.|sad|music|cool|very|3|Very is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: hard, between, doctor, alone?|alone|between|hard|doctor|0|Alone is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: forward, many, dance, early.|forward|early|dance|many|3|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: upstairs, stone, music, so.|upstairs|music|stone|so|0|Upstairs is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: both, find, love, some?|love|find|some|both|3|Both is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: wood, white, eagerly, alone.|eagerly|wood|alone|white|1|Wood is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: other, window, hear, that?|that|window|hear|other|1|Window is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: swim, neither, dog, small.|small|dog|swim|neither|1|Dog is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: time, write, as, bad.|bad|write|as|time|0|Bad is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: one, hers, clever, glass.|glass|one|hers|clever|3|Clever is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: patience, upon, great, besides.|upon|great|patience|besides|3|Besides is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: everyone, play, teacher, spring.|teacher|play|everyone|spring|1|Play is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: lo, everyone, poor, yourself.|poor|lo|yourself|everyone|1|Lo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: her, rough, swim, ouch.|rough|ouch|swim|her|0|Rough is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: music, draw, beneath, any.|music|any|draw|beneath|2|Draw is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: moreover, deep, knowledge, these.|these|knowledge|deep|moreover|0|These is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: him, chair, slowly, girl?|girl|chair|slowly|him|3|Him is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: dark, wake, monthly, what?|wake|monthly|dark|what|2|Dark is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: teach, same, by, rough.|same|by|rough|teach|3|Teach is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: salt, early, via, door.|salt|early|door|via|3|Via is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: one, computer, jump, too.|computer|too|jump|one|3|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: monthly, week, before, slowly.|slowly|before|monthly|week|1|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: rough, from, hurray, other.|rough|hurray|other|from|1|Hurray is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: yours, climb, already, outside?|climb|outside|yours|already|0|Climb is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: some, very, find, cold.|very|some|find|cold|0|Very is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: as, love, anybody, very?|love|very|as|anybody|1|Very is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: early, help, tall, instead.|help|early|tall|instead|1|Early is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: proudly, under, look, otherwise?|under|look|proudly|otherwise|2|Proudly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: hey, whether, and, other.|whether|hey|and|other|1|Hey is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: that, peace, sadly, read.|read|peace|sadly|that|3|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: white, close, kindly, above.|kindly|white|close|above|2|Close is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: wake, whether, some, above?|whether|wake|some|above|0|Whether is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: hello, salt, keep, against.|salt|against|hello|keep|1|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: find, table, and, forward.|table|find|and|forward|1|Find is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: upon, hush, watch, still.|watch|still|hush|upon|0|Watch is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: month, when, yesterday, honesty.|honesty|yesterday|when|month|1|Yesterday is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: lose, truth, tall, taste.|tall|truth|lose|taste|0|Tall is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: though, play, itself, across.|across|itself|though|play|1|Itself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: alone, yet, smile, first.|yet|first|smile|alone|2|Smile is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: computer, give, if, slow.|give|slow|if|computer|3|Computer is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: of, hear, apple, mountain?|of|apple|hear|mountain|0|Of is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: then, by, very, fear.|by|very|then|fear|0|By is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: bravery, almost, after, among?|after|among|almost|bravery|0|After is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: tomorrow, across, politely, either?|either|politely|tomorrow|across|0|Either is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: learn, hope, away, well.|well|hope|away|learn|2|Away is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: much, monthly, garden, understand.|monthly|understand|much|garden|1|Understand is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: dark, onto, though, darkness?|darkness|dark|though|onto|0|Darkness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: politely, hear, sleep, cool.|hear|sleep|cool|politely|2|Cool is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: stand, clean, feel, from.|clean|from|stand|feel|1|From is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: that, gently, alas, neither.|that|alas|gently|neither|1|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: yourself, salt, listen, through.|through|yourself|salt|listen|0|Through is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: fast, hope, moreover, bravo.|hope|moreover|fast|bravo|2|Fast is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: who, call, hospital, draw?|call|who|hospital|draw|2|Hospital is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: cool, close, darkness, with.|darkness|close|cool|with|1|Close is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: what, honest, last, sour.|last|honest|sour|what|3|What is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: certain, never, well, speak?|never|certain|speak|well|1|Certain is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: life, either, through, below?|below|life|either|through|1|Life is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: keep, than, fish, yourself.|than|yourself|keep|fish|3|Fish is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: very, garden, anyone, sour?|garden|sour|very|anyone|0|Garden is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: bravo, dark, wisely, sit.|wisely|dark|bravo|sit|2|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: this, bread, furthermore, from?|bread|from|this|furthermore|1|From is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: ask, peace, then, window.|then|peace|ask|window|0|Then is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: salt, above, lose, but.|above|but|lose|salt|1|But is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: yet, tall, wow, wake?|yet|tall|wake|wow|0|Yet is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: close, alas, poor, theirs?|theirs|alas|close|poor|1|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: rudely, heavy, water, above?|water|rudely|heavy|above|3|Above is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: school, already, somebody, because.|school|already|because|somebody|2|Because is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: however, mountain, same, sleep?|sleep|however|same|mountain|0|Sleep is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: honestly, bravo, good, health.|honestly|health|good|bravo|2|Good is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: inside, write, her, patience?|patience|write|inside|her|1|Write is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: understand, kind, what, until.|what|kind|understand|until|1|Kind is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: how, evening, some, late.|late|how|evening|some|3|Some is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: last, dark, alas, before.|dark|alas|last|before|3|Before is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: themselves, so, until, bravo?|bravo|themselves|until|so|0|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: goodbye, as, hers, loudly.|as|goodbye|hers|loudly|1|Goodbye is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: that, build, doctor, kindly.|kindly|that|build|doctor|1|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: shirt, towards, make, last.|last|make|towards|shirt|2|Towards is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: hurrah, few, laugh, speak?|laugh|speak|hurrah|few|2|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: daily, laugh, foolish, outside.|foolish|laugh|outside|daily|1|Laugh is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: behold, meet, iron, bravely.|meet|bravely|behold|iron|2|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: bright, wide, hot, garden.|garden|bright|hot|wide|0|Garden is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: behind, how, peace, during.|during|how|behind|peace|3|Peace is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: alas, some, health, table.|some|table|alas|health|2|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: doctor, sure, yet, often.|doctor|often|sure|yet|2|Sure is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: happily, bag, meanwhile, rough?|happily|bag|rough|meanwhile|1|Bag is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: evening, fly, away, die.|die|away|fly|evening|3|Evening is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: always, himself, across, either?|himself|always|either|across|1|Always is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: dog, great, softly, theirs.|great|softly|theirs|dog|1|Softly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: ours, yet, silence, sweet?|yet|sweet|ours|silence|1|Sweet is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: write, behold, to, honestly.|behold|honestly|write|to|1|Honestly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: what, him, draw, alas?|him|alas|what|draw|3|Draw is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: swim, they, find, or.|or|swim|they|find|0|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: us, door, some, oh.|us|oh|door|some|1|Oh is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: cow, rarely, fish, run?|cow|rarely|run|fish|1|Rarely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: amongst, smooth, that, send.|smooth|send|that|amongst|2|That is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: against, love, alone, call?|against|alone|call|love|0|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: besides, teach, ask, almost?|ask|teach|besides|almost|3|Almost is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: its, shirt, inside, sell.|inside|shirt|its|sell|3|Sell is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: in, rudely, first, send.|send|in|first|rudely|3|Rudely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: each, mine, answer, than.|each|mine|answer|than|2|Answer is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: bravely, oh no, courage, its.|oh no|bravely|courage|its|0|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: draw, deep, well, forget.|draw|forget|deep|well|3|Well is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: above, send, own, loudly.|above|loudly|send|own|3|Own is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: any, honesty, because, those.|any|because|those|honesty|0|Any is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: whether, than, forward, behold?|than|forward|behold|whether|2|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: blue, about, therefore, sleep.|sleep|therefore|blue|about|3|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: by, alas, touch, thin.|by|alas|thin|touch|0|By is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: dog, smile, flower, now.|dog|now|smile|flower|2|Smile is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: green, beneath, within, truth.|within|truth|beneath|green|1|Truth is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: bravery, carefully, anybody, monthly.|bravery|monthly|anybody|carefully|0|Bravery is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: mine, cry, to, wood?|cry|mine|to|wood|0|Cry is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: forward, among, above, market.|among|forward|market|above|1|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: gently, while, yours, hey.|yours|gently|hey|while|2|Hey is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: road, goodbye, meanwhile, beneath?|goodbye|beneath|meanwhile|road|0|Goodbye is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: bring, at, bravely, both.|both|at|bravely|bring|3|Bring is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: hurray, when, after, hush.|when|hurray|hush|after|3|After is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: forward, another, laugh, instead?|another|forward|laugh|instead|0|Another is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: thick, watch, mother, cool?|watch|mother|thick|cool|0|Watch is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: hard, outside, daily, for.|for|outside|daily|hard|3|Hard is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: through, clean, evening, teach.|through|clean|evening|teach|0|Through is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: we, moreover, market, about?|market|moreover|we|about|1|Moreover is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: truth, for, hard, other.|other|truth|hard|for|0|Other is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: theirs, inside, during, paper.|inside|theirs|paper|during|1|Theirs is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: courage, rich, hate, into.|hate|into|courage|rich|2|Courage is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: hospital, silence, read, iron.|iron|silence|read|hospital|2|Read is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: foolish, how, music, sadly.|music|how|foolish|sadly|3|Sadly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: hope, wow, otherwise, justice.|wow|otherwise|hope|justice|1|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: many, dance, week, upstairs.|dance|upstairs|week|many|2|Week is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: window, each, justice, ugly.|each|justice|window|ugly|0|Each is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: everyone, same, early, heavy.|same|heavy|early|everyone|2|Early is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: grow, many, lo, watch?|lo|watch|grow|many|3|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: here, kindly, whether, itself.|whether|itself|here|kindly|1|Itself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: brave, yet, sing, sweet.|yet|sing|brave|sweet|1|Sing is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: too, slow, now, buy.|buy|too|now|slow|0|Buy is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: carefully, big, write, oh.|oh|write|big|carefully|0|Oh is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: green, backward, close, market?|market|close|green|backward|2|Green is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: bitter, either, her, everybody?|everybody|bitter|her|either|1|Bitter is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: energy, behold, until, grow?|until|behold|grow|energy|3|Energy is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: tomorrow, someone, big, teach.|big|teach|tomorrow|someone|2|Tomorrow is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: alas, eat, glass, door.|alas|door|eat|glass|0|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: almost, backward, hear, its.|its|hear|almost|backward|1|Hear is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: proudly, bravely, near, hospital.|proudly|near|bravely|hospital|1|Near is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: narrow, above, garden, otherwise?|otherwise|above|garden|narrow|0|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: drink, therefore, anyone, inside?|inside|drink|anyone|therefore|0|Inside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: hers, sour, yet, then.|hers|sour|yet|then|0|Hers is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: lose, month, hard, beauty?|lose|hard|month|beauty|1|Hard is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: nobody, usually, carefully, after?|carefully|usually|nobody|after|3|After is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: for, honestly, me, flower?|flower|me|honestly|for|0|Flower is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: ours, at, themselves, never.|ours|at|themselves|never|1|At is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: what, sadly, for, somebody?|what|sadly|somebody|for|2|Somebody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: any, paper, via, walk?|via|any|paper|walk|0|Via is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: ah, forward, herself, new.|new|forward|ah|herself|1|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: quickly, die, hard, against.|quickly|die|against|hard|2|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: learn, much, honestly, quickly.|learn|much|honestly|quickly|1|Much is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: long, after, backward, just?|after|backward|just|long|0|After is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: inside, so, big, those?|inside|big|so|those|3|Those is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: nobody, still, freedom, always.|always|still|nobody|freedom|2|Nobody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: ah, not only, backward, dance.|dance|not only|ah|backward|2|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: wake, cry, weekly, water?|cry|weekly|water|wake|1|Weekly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: silence, dance, hate, quietly.|hate|dance|silence|quietly|3|Quietly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: few, fast, before, clock?|before|fast|clock|few|3|Few is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: draw, gently, spring, none.|spring|gently|none|draw|0|Spring is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: lo, theirs, as, yours.|lo|theirs|as|yours|0|Lo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: anybody, rudely, bright, teacher?|teacher|bright|anybody|rudely|1|Bright is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: beyond, knowledge, us, beside.|us|knowledge|beyond|beside|1|Knowledge is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: help, there, upon, hot.|upon|help|hot|there|3|There is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: teacher, per, anyone, of.|of|teacher|anyone|per|1|Teacher is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: darkness, like, ouch, answer.|answer|darkness|ouch|like|2|Ouch is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: love, upstairs, ours, still.|ours|upstairs|still|love|3|Love is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: salt, mango, hi, road.|hi|salt|mango|road|0|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: I, few, there, mountain.|mountain|I|there|few|1|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: early, poor, whether, smell.|smell|whether|poor|early|1|Whether is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: close, between, new, other.|close|between|other|new|2|Other is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: boy, as, already, long?|already|long|as|boy|2|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: alas, rarely, make, wealth.|make|rarely|alas|wealth|1|Rarely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: everyone, until, silver, whom?|silver|until|everyone|whom|0|Silver is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: kindness, either, nearly, paint.|paint|kindness|nearly|either|1|Kindness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: towards, deep, forget, forward?|towards|deep|forget|forward|3|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: laugh, against, just, slowly.|against|laugh|just|slowly|0|Against is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: clever, well, other, never?|never|well|other|clever|3|Clever is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: beneath, courage, study, sell.|study|sell|courage|beneath|2|Courage is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: poor, many, below, work.|work|poor|many|below|3|Below is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: politely, cruel, monthly, though.|cruel|though|monthly|politely|1|Though is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: herself, so, keep, old.|so|herself|keep|old|3|Old is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: house, hurrah, grow, dark.|hurrah|grow|house|dark|0|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: brave, honesty, softly, year?|honesty|brave|year|softly|1|Brave is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: cold, along, apple, love?|along|love|apple|cold|3|Cold is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: monthly, hey, make, hard.|hey|monthly|hard|make|0|Hey is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: just, itself, wash, peace.|peace|just|itself|wash|2|Itself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: flower, nearly, anybody, work?|anybody|nearly|work|flower|0|Anybody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: monthly, beautiful, window, really.|really|monthly|beautiful|window|2|Beautiful is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: behold, deep, dark, tell.|behold|deep|dark|tell|0|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: market, one, faith, forget?|forget|market|faith|one|3|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: young, then, grow, its.|grow|then|young|its|3|Its is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: meanwhile, brave, honestly, ah?|brave|ah|honestly|meanwhile|1|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: that, daily, red, kind?|kind|that|daily|red|1|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: monthly, for, deep, somebody.|somebody|deep|monthly|for|0|Somebody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: winter, about, hurray, almost?|winter|hurray|about|almost|2|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: drink, ah, many, sadly.|sadly|many|drink|ah|3|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: hospital, cool, smile, whether?|whether|hospital|smile|cool|0|Whether is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: what, otherwise, strong, shallow.|shallow|strong|what|otherwise|3|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: smell, book, after, door.|door|after|smell|book|1|After is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: anyone, whether, proudly, day.|anyone|day|whether|proudly|0|Anyone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: at, wash, them, still?|at|still|them|wash|1|Still is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: close, bring, together, young.|young|bring|together|close|2|Together is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: goodbye, horse, city, car.|car|horse|city|goodbye|3|Goodbye is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: onto, ugly, power, during?|onto|during|power|ugly|2|Power is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: good, and, me, amongst?|good|amongst|me|and|1|Amongst is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: him, great, touch, wake?|great|touch|wake|him|0|Great is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: politely, fresh, here, its.|politely|fresh|its|here|1|Fresh is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: build, salt, himself, monthly.|build|salt|monthly|himself|1|Salt is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: old, different, but, quite.|but|old|quite|different|2|Quite is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: feel, with, hi, knowledge.|knowledge|hi|with|feel|1|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: wisdom, paint, flower, either.|either|paint|wisdom|flower|0|Either is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: they, look, window, never.|look|they|never|window|3|Window is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: bitter, sadly, someone, yet.|bitter|someone|yet|sadly|1|Someone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: weekly, sadly, salt, keep.|salt|sadly|weekly|keep|3|Keep is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: answer, politely, and, ugly.|and|answer|politely|ugly|0|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: quite, chair, within, late.|within|late|chair|quite|0|Within is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: or, above, whose, phone?|above|whose|or|phone|2|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: little, both, near, summer.|summer|both|little|near|1|Both is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: hardly, yet, paper, chair?|yet|paper|chair|hardly|0|Yet is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: phone, behind, great, hush.|behind|phone|great|hush|3|Hush is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: long, jump, hurray, much?|much|hurray|long|jump|1|Hurray is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: theirs, learn, along, touch?|touch|along|learn|theirs|3|Theirs is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: taste, evening, thick, small.|evening|taste|thick|small|0|Evening is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: whose, love, high, otherwise.|love|high|whose|otherwise|3|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: now, that, glass, downstairs?|now|that|downstairs|glass|3|Glass is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: laugh, meanwhile, hardly, backward.|backward|laugh|meanwhile|hardly|1|Laugh is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: really, honest, what, if.|really|if|honest|what|3|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: take, via, brave, underneath.|take|brave|underneath|via|0|Take is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: school, sadly, slowly, small.|school|small|slowly|sadly|0|School is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: since, you, bravo, outside.|bravo|outside|since|you|2|Since is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: honesty, gently, that, meanwhile.|meanwhile|honesty|that|gently|1|Honesty is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: darkness, whom, shallow, fresh.|darkness|fresh|whom|shallow|0|Darkness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: thick, here, meanwhile, his?|meanwhile|here|thick|his|1|Here is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: ouch, before, whom, with.|before|with|ouch|whom|3|Whom is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: see, smooth, although, towards?|although|see|towards|smooth|0|Although is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: lo, drive, between, by?|lo|between|drive|by|2|Drive is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: paper, how, gladly, certain.|paper|how|gladly|certain|0|Paper is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: live, yet, friend, still.|live|yet|still|friend|3|Friend is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: behold, in, these, mine.|behold|in|mine|these|1|In is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: boy, see, win, oh no?|see|boy|oh no|win|2|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: how, since, sure, find?|find|since|sure|how|3|How is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: horse, through, make, hope.|hope|through|make|horse|1|Through is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: below, market, some, against?|market|against|some|below|0|Market is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: computer, honest, darkness, close.|close|darkness|honest|computer|0|Close is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: cat, about, play, just.|play|cat|just|about|2|Just is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: black, keep, her, life.|life|black|her|keep|3|Keep is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: truth, smooth, yet, there?|yet|smooth|there|truth|1|Smooth is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: new, either, phone, road.|new|either|road|phone|1|Either is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: above, swim, often, silver.|swim|often|above|silver|3|Silver is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: music, old, too, one.|one|music|too|old|0|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: behind, hi, dance, bag.|bag|dance|hi|behind|3|Behind is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: alas, soft, never, underneath.|soft|underneath|never|alas|3|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: until, pen, bravery, great.|bravery|pen|great|until|2|Great is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: today, before, from, and.|and|from|today|before|0|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: shallow, girl, meet, table.|shallow|girl|meet|table|0|Shallow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: theirs, long, them, already.|already|long|theirs|them|0|Already is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: wake, somebody, early, over.|early|somebody|over|wake|2|Over is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: certain, beautiful, sweet, underneath.|certain|beautiful|underneath|sweet|2|Underneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: hope, father, therefore, over.|father|over|therefore|hope|2|Therefore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: room, his, lo, next.|next|room|lo|his|3|His is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: one, black, both, beyond?|beyond|both|black|one|3|One is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: phone, whether, understand, then?|whether|phone|then|understand|2|Then is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: brave, girl, lo, long.|girl|long|lo|brave|2|Lo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: ask, politely, milk, nearly?|politely|milk|nearly|ask|1|Milk is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: inside, often, winter, it?|winter|it|inside|often|3|Often is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: beyond, if, lose, us?|if|us|beyond|lose|1|Us is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: during, therefore, rough, low?|low|therefore|during|rough|2|During is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: during, bravery, road, ah.|bravery|road|during|ah|2|During is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: cry, eagerly, fear, cruel?|eagerly|cry|cruel|fear|0|Eagerly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: fast, wide, unless, us.|fast|unless|wide|us|3|Us is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: lose, win, alone, it.|lose|it|alone|win|2|Alone is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: from, bad, themselves, month.|month|bad|from|themselves|2|From is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: quite, answer, wisdom, sweet?|answer|quite|wisdom|sweet|1|Quite is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: behold, open, book, alone.|book|alone|open|behold|0|Book is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: anger, that, what, cry?|anger|that|cry|what|3|What is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: to, meet, fly, both.|meet|to|both|fly|2|Both is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: few, window, hush, study.|hush|few|window|study|2|Window is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: before, other, shirt, certain?|certain|other|shirt|before|0|Certain is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: myself, beside, window, tomorrow.|window|tomorrow|myself|beside|2|Myself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: watch, clean, kindness, these.|kindness|clean|watch|these|0|Kindness is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: in, too, them, or.|them|too|or|in|3|In is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: eagerly, sad, send, bag.|send|bag|sad|eagerly|3|Eagerly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: onto, win, honesty, carefully.|win|onto|honesty|carefully|0|Win is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: over, strength, wisdom, downstairs?|wisdom|over|strength|downstairs|1|Over is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: alone, into, upon, honesty?|alone|honesty|into|upon|1|Honesty is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: sometimes, clever, hello, keep.|clever|sometimes|hello|keep|0|Clever is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: gold, answer, whose, bitter?|gold|answer|whose|bitter|0|Gold is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: below, heavy, bravo, quickly.|quickly|below|heavy|bravo|1|Below is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: happy, until, not only, clock.|happy|not only|until|clock|2|Until is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: within, ugly, run, wide.|run|wide|within|ugly|2|Within is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: wise, write, clock, between.|wise|between|clock|write|3|Write is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: swim, long, never, summer?|swim|long|summer|never|2|Summer is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: always, too, house, towards?|towards|always|too|house|3|House is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: light, play, learn, each?|each|play|learn|light|0|Each is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: same, after, theirs, what.|theirs|what|same|after|3|After is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: smile, see, paper, instead?|instead|smile|paper|see|0|Instead is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: quickly, for, patience, underneath?|for|patience|quickly|underneath|3|Underneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: hi, soon, rarely, warm?|rarely|warm|hi|soon|2|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: forward, nearly, behind, neither?|behind|forward|neither|nearly|2|Neither is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: green, bread, from, quite?|quite|bread|from|green|2|From is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: those, mother, every, so?|those|so|every|mother|1|So is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: away, late, both, school.|both|school|away|late|0|Both is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: myself, instead, ouch, brave?|ouch|instead|myself|brave|1|Instead is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: sugar, though, I, low.|low|I|though|sugar|0|Low is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: love, fish, among, touch.|touch|fish|among|love|2|Among is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: ask, slow, instead, touch.|instead|ask|slow|touch|0|Instead is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: so, either, computer, quickly.|so|computer|either|quickly|1|Computer is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: ugly, stone, it, too.|it|ugly|too|stone|2|Too is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: per, both, time, they.|time|both|per|they|2|Per is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: wow, honesty, really, yourself.|honesty|yourself|really|wow|0|Honesty is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: dog, anybody, computer, already?|dog|anybody|computer|already|1|Anybody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: across, look, mango, poor?|mango|across|poor|look|1|Across is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: hush, either, light, onto.|light|hush|onto|either|3|Either is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: him, now, tell, wow?|wow|him|tell|now|0|Wow is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: play, neither, sit, bring?|neither|bring|sit|play|0|Neither is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: many, about, deep, beside.|beside|deep|about|many|1|Deep is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: blue, well, other, himself.|blue|himself|other|well|3|Well is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: together, who, chair, jump.|chair|who|together|jump|2|Together is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: for, oh no, everybody, listen?|listen|oh no|for|everybody|1|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: hear, loudly, sweet, him.|loudly|hear|him|sweet|0|Loudly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: alone, all, bravo, yet.|alone|bravo|yet|all|1|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: run, freedom, inside, forward?|forward|run|freedom|inside|2|Freedom is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: sad, table, shallow, ouch?|sad|table|ouch|shallow|1|Table is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: behold, instead, swim, weekly?|weekly|behold|instead|swim|1|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: than, jump, whether, life.|jump|life|whether|than|0|Jump is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: taste, sad, well, long?|taste|long|sad|well|3|Well is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: rice, while, wise, hush?|wise|hush|while|rice|0|Wise is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the verb from: light, bring, soft, between.|soft|light|bring|between|2|Bring is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: green, himself, live, behind.|behind|live|green|himself|2|Green is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: ours, too, oh, he?|oh|too|he|ours|1|Too is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: behold, everybody, slowly, wake?|slowly|behold|wake|everybody|3|Everybody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: behind, deep, remember, I?|I|deep|remember|behind|1|Deep is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: learn, some, bravo, computer.|bravo|learn|computer|some|0|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: badly, until, however, know?|badly|however|until|know|1|However is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: after, hi, everybody, sit.|sit|hi|after|everybody|1|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: clock, bravely, door, itself.|bravely|itself|door|clock|1|Itself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: eagerly, his, anybody, dance?|eagerly|anybody|his|dance|0|Eagerly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: darkness, indeed, outside, take.|indeed|take|darkness|outside|1|Take is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: quickly, girl, small, open.|quickly|small|girl|open|3|Open is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: some, his, narrow, build?|his|some|build|narrow|3|Narrow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: badly, in, everybody, study.|everybody|badly|in|study|0|Everybody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: himself, summer, towards, hate?|hate|towards|himself|summer|1|Towards is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: few, anger, knowledge, to?|few|anger|to|knowledge|2|To is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: soft, oh, outside, few.|few|oh|soft|outside|3|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: somebody, wide, chair, well?|chair|somebody|wide|well|2|Wide is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: bread, oh no, along, thick.|along|bread|oh no|thick|0|Along is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: every, always, little, meanwhile?|always|every|little|meanwhile|3|Meanwhile is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: health, sometimes, morning, week.|week|morning|health|sometimes|3|Sometimes is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: outside, winter, now, her?|winter|outside|her|now|0|Winter is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: phone, bird, nearly, rich.|rich|phone|nearly|bird|0|Rich is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: chair, wake, loudly, but?|loudly|but|chair|wake|1|But is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: hear, they, herself, moreover.|hear|they|moreover|herself|0|Hear is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: daily, water, good, either?|daily|either|water|good|1|Either is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: mine, smooth, doctor, clean?|smooth|doctor|clean|mine|3|Mine is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: lose, peace, behold, hard?|peace|hard|lose|behold|2|Lose is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: which, softly, road, gold?|which|softly|road|gold|1|Softly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: on, happiness, anyone, thick.|on|happiness|anyone|thick|3|Thick is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: dark, learn, these, silence.|dark|these|silence|learn|1|These is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: neither, cool, grow, before.|grow|neither|cool|before|2|Cool is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: outside, never, before, own.|before|never|own|outside|3|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: outside, everyone, tell, evening.|evening|outside|tell|everyone|1|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: bravo, lose, clever, flower.|flower|bravo|clever|lose|2|Clever is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: well, I, climb, drink?|well|I|climb|drink|1|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: still, horse, and, wisdom.|wisdom|and|horse|still|1|And is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: car, as, hard, quite.|as|car|quite|hard|0|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: beauty, under, bravo, upon?|beauty|under|upon|bravo|0|Beauty is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: here, quite, that, weak.|here|weak|quite|that|3|That is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: brave, teacher, none, outside.|none|teacher|brave|outside|3|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: laugh, big, these, bravely.|these|laugh|bravely|big|1|Laugh is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a noun: slow, some, ourselves, freedom?|slow|ourselves|some|freedom|3|Freedom is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: it, door, see, fish?|see|fish|it|door|2|It is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: beautiful, when, us, kind?|kind|beautiful|when|us|2|When is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: cold, new, cook, weekly.|cook|weekly|cold|new|1|Weekly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: there, hers, well, for.|for|well|there|hers|0|For is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: fear, table, after, jump.|after|jump|fear|table|0|After is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: dark, drive, happy, indeed.|indeed|happy|drive|dark|2|Drive is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: pen, see, rudely, beside.|rudely|beside|see|pen|2|See is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: cool, wow, her, among.|wow|cool|among|her|3|Her is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: dance, power, well, find?|power|dance|well|find|2|Well is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: indeed, clever, answer, backward.|indeed|answer|backward|clever|2|Backward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: alas, behold, this, soon.|behold|this|alas|soon|3|Soon is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: power, not only, keep, mountain.|not only|mountain|power|keep|3|Keep is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: high, over, or, strength.|strength|high|or|over|2|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: over, before, bravo, night.|night|before|bravo|over|0|Night is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: it, alas, iron, nobody.|alas|it|nobody|iron|0|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: kind, study, quickly, them.|quickly|kind|them|study|2|Them is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: before, evening, bitter, sugar?|bitter|sugar|before|evening|0|Bitter is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: loudly, city, sometimes, before.|loudly|before|sometimes|city|1|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: underneath, sour, what, room?|underneath|what|sour|room|1|What is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: still, grow, doctor, eat.|still|eat|doctor|grow|2|Doctor is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: they, otherwise, salt, power.|power|they|otherwise|salt|2|Otherwise is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: backward, near, wood, study?|study|near|wood|backward|2|Wood is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: peace, city, own, climb?|climb|peace|own|city|0|Climb is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: wealth, very, there, few?|there|few|wealth|very|1|Few is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: yet, read, know, amongst?|amongst|yet|know|read|0|Amongst is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: knowledge, answer, fast, goodbye?|fast|knowledge|answer|goodbye|2|Answer is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: girl, kind, politely, who?|who|kind|politely|girl|0|Who is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: themselves, flower, green, silver?|themselves|green|silver|flower|0|Themselves is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: mother, grow, against, or.|mother|or|grow|against|1|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: good, what, herself, downstairs?|downstairs|herself|what|good|2|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: all, amongst, rice, besides?|amongst|rice|besides|all|2|Besides is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: horse, kindly, what, play?|play|horse|kindly|what|3|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: behind, him, myself, answer.|behind|answer|myself|him|1|Answer is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: she, write, fear, doctor.|doctor|write|fear|she|3|She is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: take, proudly, anger, itself.|proudly|take|anger|itself|1|Take is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: next, silver, however, theirs.|theirs|silver|next|however|2|Next is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: swim, hurrah, evening, sadly.|evening|hurrah|swim|sadly|1|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: every, while, hear, power.|while|every|power|hear|2|Power is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: swim, he, for, make?|for|he|make|swim|0|For is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: make, weak, health, certain.|weak|certain|make|health|3|Health is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: life, poor, ugly, kind.|poor|kind|life|ugly|2|Life is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: peace, itself, early, send?|send|itself|peace|early|0|Send is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: happily, spring, therefore, doctor.|happily|therefore|spring|doctor|1|Therefore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: swim, without, there, of.|there|of|swim|without|2|Swim is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: beauty, fear, I, sweet.|beauty|fear|I|sweet|2|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: clock, outside, chair, furthermore.|chair|clock|outside|furthermore|2|Outside is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: under, see, any, gently.|gently|any|under|see|2|Under is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: book, herself, very, since.|herself|since|very|book|2|Very is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: fly, clock, different, I.|clock|I|different|fly|1|I is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: under, behind, work, narrow.|under|behind|work|narrow|3|Narrow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: near, time, furthermore, stand?|near|furthermore|time|stand|0|Near is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: energy, soft, hurrah, life.|life|energy|soft|hurrah|2|Soft is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: bravery, when, cruel, dance?|when|cruel|dance|bravery|3|Bravery is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the pronoun among: on, whose, alone, oh no.|whose|on|alone|oh no|0|Whose is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: oh no, hospital, behind, therefore.|oh no|therefore|hospital|behind|3|Behind is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: to, long, father, sometimes.|long|father|sometimes|to|0|Long is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: it, not only, bitter, boy.|boy|not only|bitter|it|1|Not only is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: yet, wash, at, cruel.|yet|at|wash|cruel|2|Wash is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: make, all, old, beyond.|old|make|beyond|all|0|Old is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: his, towards, weekly, ugly?|towards|weekly|ugly|his|1|Weekly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: happy, that, beneath, rice.|beneath|rice|happy|that|0|Beneath is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: hate, great, year, horse?|horse|hate|great|year|2|Great is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: like, over, to, for.|to|over|for|like|2|For is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an interjection: die, theirs, happy, hurrah?|hurrah|theirs|happy|die|0|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the noun from: forward, taste, window, hush.|window|taste|forward|hush|0|Window is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: same, speak, own, hi.|hi|own|speak|same|0|Hi is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: foolish, school, milk, remember.|milk|remember|school|foolish|3|Foolish is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: girl, long, farewell, sit.|girl|long|sit|farewell|0|Girl is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: daily, them, some, ouch.|ouch|some|daily|them|2|Daily is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: all, never, forget, same.|all|forget|same|never|2|Same is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: morning, last, write, well.|write|last|morning|well|3|Well is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: wisely, loudly, bread, what.|bread|wisely|loudly|what|3|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: and, strength, know, hurrah.|and|know|hurrah|strength|2|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: everyone, myself, week, still.|still|everyone|myself|week|0|Still is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: jump, really, him, sadly?|jump|him|sadly|really|1|Him is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: these, until, often, hurrah.|hurrah|these|often|until|0|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: many, think, hate, blue?|think|hate|many|blue|2|Many is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the conjunction from: weekly, mine, honestly, so.|weekly|mine|so|honestly|2|So is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: instead, nobody, near, away?|near|nobody|instead|away|1|Nobody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: indeed, bravery, for, nearly.|for|bravery|nearly|indeed|1|Bravery is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: how, quite, usually, across.|how|quite|usually|across|3|Across is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: just, proudly, yet, bravo?|proudly|bravo|just|yet|3|Yet is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: or, ask, study, indeed?|indeed|or|study|ask|1|Or is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: swim, small, gently, alas.|swim|gently|alas|small|3|Small is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: computer, which, hush, every?|every|which|computer|hush|0|Every is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: against, therefore, itself, swim?|itself|swim|therefore|against|1|Swim is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: those, about, hate, then.|about|those|then|hate|0|About is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: power, them, downstairs, onto.|them|downstairs|power|onto|3|Onto is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: however, kind, underneath, ah.|ah|underneath|however|kind|0|Ah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: that, sure, herself, smile.|that|sure|smile|herself|1|Sure is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: grow, early, cool, nobody.|nobody|grow|cool|early|0|Nobody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: tomorrow, whose, his, smile?|whose|smile|his|tomorrow|3|Tomorrow is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a conjunction: these, everyone, justice, not only?|these|justice|everyone|not only|3|Not only is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: father, politely, certain, him.|father|him|certain|politely|3|Politely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: always, cold, she, since.|she|always|cold|since|0|She is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: if, week, quietly, after.|if|week|quietly|after|2|Quietly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: yourself, wealth, walk, late?|wealth|late|yourself|walk|1|Late is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: if, sad, walk, take.|take|walk|if|sad|3|Sad is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: this, then, since, bravo.|this|then|since|bravo|2|Since is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: mountain, hey, few, doctor?|doctor|few|mountain|hey|1|Few is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: anyone, flower, together, towards.|towards|flower|anyone|together|0|Towards is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: onto, besides, sit, white?|sit|onto|besides|white|0|Sit is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: flower, across, myself, fear?|fear|across|flower|myself|1|Across is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: upstairs, of, yours, thin.|upstairs|of|thin|yours|2|Thin is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: night, anyone, garden, spring.|garden|spring|night|anyone|3|Anyone is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: every, car, that, from.|from|that|every|car|1|That is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: table, tomorrow, among, while.|among|table|while|tomorrow|2|While is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: hard, near, before, table.|hard|table|before|near|1|Table is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: cruel, buy, besides, some.|besides|some|buy|cruel|3|Cruel is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: answer, goodbye, table, glass.|glass|goodbye|table|answer|1|Goodbye is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: rudely, cat, another, oh no.|another|oh no|cat|rudely|0|Another is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: make, politely, as, winter.|make|winter|politely|as|2|Politely is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: oh, old, upstairs, foolish.|upstairs|oh|foolish|old|0|Upstairs is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: usually, oh no, milk, during.|during|oh no|usually|milk|1|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: weak, theirs, here, at.|weak|theirs|here|at|3|At is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: find, usually, some, theirs.|some|theirs|find|usually|3|Usually is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: you, play, forward, otherwise.|otherwise|you|play|forward|1|You is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a verb: ugly, teach, cool, none?|teach|ugly|none|cool|0|Teach is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: per, brave, call, sad.|call|sad|per|brave|2|Per is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: until, narrow, hospital, like.|until|narrow|like|hospital|0|Until is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: sad, bravo, those, mountain?|mountain|sad|those|bravo|3|Bravo is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: near, tree, win, foolish.|foolish|tree|win|near|3|Near is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: flower, inside, on, himself.|himself|flower|inside|on|0|Himself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: after, late, winter, ours?|after|late|ours|winter|1|Late is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: listen, smooth, deep, really.|smooth|really|deep|listen|3|Listen is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: lose, big, me, hush?|big|me|hush|lose|0|Big is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: grow, until, yet, time.|yet|until|time|grow|2|Time is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: dog, know, fear, who?|know|dog|fear|who|3|Who is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: otherwise, indeed, paint, on?|otherwise|indeed|on|paint|2|On is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the pronoun from: bad, feel, each, eat.|each|eat|feel|bad|0|Each is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: yesterday, farewell, low, wisdom.|low|farewell|wisdom|yesterday|1|Farewell is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: either, student, over, happy.|student|over|happy|either|3|Either is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: mother, over, different, furthermore.|furthermore|mother|different|over|3|Over is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adverb in: teacher, blue, foolish, forward.|blue|forward|foolish|teacher|1|Forward is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: from, cold, proudly, them?|them|proudly|from|cold|0|Them is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: beautiful, bread, with, herself.|bread|with|herself|beautiful|1|With is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: which, energy, fast, now.|now|which|energy|fast|3|Fast is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the conjunction from: teach, car, winter, furthermore.|car|winter|furthermore|teach|2|Furthermore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: at, great, last, friend?|at|friend|last|great|0|At is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adverb from: outside, taste, slow, big.|outside|taste|big|slow|0|Outside is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: what, strength, bitter, mother?|what|bitter|mother|strength|1|Bitter is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: speak, besides, remember, car.|speak|besides|remember|car|3|Car is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the preposition in: milk, via, either, not only.|via|either|not only|milk|0|Via is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: in, hush, hope, market.|hush|in|hope|market|0|Hush is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: time, sadly, quickly, young?|quickly|young|sadly|time|1|Young is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: grow, when, farewell, health.|farewell|health|when|grow|0|Farewell is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the verb in: open, how, cruel, so.|how|cruel|so|open|3|Open is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: city, near, forget, market.|forget|city|market|near|3|Near is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adjective from: happiness, politely, new, yet.|politely|new|happiness|yet|1|New is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: hello, us, knowledge, mango.|mango|us|hello|knowledge|2|Hello is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: bird, work, some, few.|work|bird|some|few|1|Bird is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: he, between, during, hard.|during|he|hard|between|2|Hard is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: amongst, him, as, summer.|summer|amongst|as|him|2|As is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: under, which, sleep, both.|both|which|sleep|under|0|Both is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: since, door, inside, bravery.|door|since|bravery|inside|1|Since is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: win, often, yet, spring.|spring|yet|often|win|3|Win is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the adjective from: softly, yourself, study, thin.|yourself|thin|softly|study|1|Thin is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: against, car, moreover, stand?|car|stand|against|moreover|0|Car is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adverb among: courage, yesterday, smell, certain.|certain|courage|smell|yesterday|3|Yesterday is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: computer, give, river, amongst?|give|river|computer|amongst|0|Give is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: beauty, after, never, this.|never|this|after|beauty|1|This is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the noun among: lo, rich, wash, bread.|bread|lo|rich|wash|0|Bread is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: listen, glass, late, fear?|fear|glass|late|listen|2|Late is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a preposition: loudly, between, because, cold?|because|cold|loudly|between|3|Between is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the pronoun in: me, life, fast, yet.|yet|life|fast|me|3|Me is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adjective: but, both, smooth, them?|both|them|but|smooth|3|Smooth is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the interjection from: cool, those, what, life.|cool|what|those|life|1|What is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the adjective in: but, fear, fast, usually.|fear|but|usually|fast|3|Fast is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: day, alas, die, dark.|day|alas|dark|die|1|Alas is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: they, sell, onto, us.|they|us|onto|sell|2|Onto is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: outside, furthermore, walk, wealth.|walk|furthermore|outside|wealth|1|Furthermore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: cook, honest, red, tree.|red|cook|honest|tree|3|Tree is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: buy, eat, speak, eagerly?|buy|speak|eagerly|eat|2|Eagerly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: doctor, green, shallow, teach.|teach|doctor|shallow|green|0|Teach is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is a pronoun: with, not only, young, anybody?|not only|anybody|young|with|1|Anybody is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: knowledge, since, wisely, salt.|wisely|salt|knowledge|since|3|Since is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the verb from: ugly, forget, under, yesterday.|under|ugly|yesterday|forget|3|Forget is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: car, honesty, before, yourself.|honesty|before|car|yourself|3|Yourself is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a preposition: life, in, beautiful, sour?|life|sour|in|beautiful|2|In is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: just, nearly, hospital, tall.|just|nearly|hospital|tall|2|Hospital is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: month, monthly, evening, sweet?|evening|monthly|sweet|month|1|Monthly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is an adverb: cook, quietly, smell, cat?|cat|smell|cook|quietly|3|Quietly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the conjunction among: mountain, therefore, first, wise.|first|therefore|wise|mountain|1|Therefore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: justice, pen, send, loudly?|pen|loudly|send|justice|1|Loudly is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the preposition from: tall, listen, since, before.|before|since|tall|listen|0|Before is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: behold, house, heavy, under.|house|under|heavy|behold|3|Behold is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: faith, yet, wealth, smooth?|yet|smooth|faith|wealth|0|Yet is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the verb among: shirt, kind, stand, indeed.|indeed|shirt|stand|kind|2|Stand is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the adjective among: none, shallow, each, against.|against|shallow|each|none|1|Shallow is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: really, hospital, taste, sour.|sour|taste|really|hospital|3|Hospital is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: hardly, neither, among, oh?|neither|hardly|oh|among|0|Neither is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an interjection: father, tree, hurrah, usually?|hurrah|usually|father|tree|0|Hurrah is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the noun in: monthly, ourselves, certain, evening.|certain|evening|ourselves|monthly|1|Evening is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the preposition from: many, myself, during, what.|many|during|what|myself|1|During is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adjective: cow, moreover, evening, different?|cow|evening|moreover|different|3|Different is an adjective.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the preposition among: help, salt, after, foolish.|foolish|salt|help|after|3|After is a preposition.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the interjection from: very, fast, room, oh no.|oh no|fast|room|very|0|Oh no is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the conjunction in: sadly, furthermore, we, fast.|we|furthermore|fast|sadly|1|Furthermore is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the pronoun from: gently, tell, dark, all.|tell|gently|all|dark|2|All is a pronoun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: with, now, instead, hush.|instead|with|now|hush|3|Hush is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a noun: how, then, which, pen?|which|how|then|pen|3|Pen is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Pick the noun from: lo, although, either, clock.|clock|although|lo|either|0|Clock is a noun.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Find the interjection among: wow, sugar, beauty, teacher.|wow|teacher|beauty|sugar|0|Wow is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Choose the adverb from: flower, kindness, well, whose.|flower|kindness|whose|well|3|Well is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a conjunction: bravery, understand, life, both?|bravery|both|life|understand|1|Both is a conjunction.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Identify the interjection in: salt, hush, soon, rice.|rice|hush|salt|soon|1|Hush is an interjection.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a verb: shirt, buy, beside, through?|buy|shirt|through|beside|0|Buy is a verb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which word is an adverb: fast, before, apple, across?|apple|across|before|fast|3|Fast is an adverb.
+Class 12 English|Parts of Speech|Identifying Parts of Speech|Which of the following is a pronoun: they, per, eat, window?|window|per|eat|they|3|They is a pronoun.

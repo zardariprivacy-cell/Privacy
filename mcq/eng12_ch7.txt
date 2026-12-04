@@ -1,0 +1,1000 @@
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'happy'.|sad|tired|angry|joyful|3|'joyful' is nearest in meaning to 'happy'.
+Class 12 English|Vocabulary|Synonyms|The word 'happy' means:|angry|joyful|tired|sad|1|'happy' means 'joyful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sad'.|brave|proud|glad|unhappy|3|'unhappy' is nearest in meaning to 'sad'.
+Class 12 English|Vocabulary|Synonyms|The word 'sad' means:|glad|proud|unhappy|brave|2|'sad' means 'unhappy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'big'.|narrow|large|short|tiny|1|'large' is nearest in meaning to 'big'.
+Class 12 English|Vocabulary|Synonyms|The word 'big' means:|narrow|short|large|tiny|2|'big' means 'large'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'small'.|vast|great|little|huge|2|'little' is nearest in meaning to 'small'.
+Class 12 English|Vocabulary|Synonyms|The word 'small' means:|great|vast|huge|little|3|'small' means 'little'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'fast'.|quick|slow|lazy|late|0|'quick' is nearest in meaning to 'fast'.
+Class 12 English|Vocabulary|Synonyms|The word 'fast' means:|late|quick|slow|lazy|1|'fast' means 'quick'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'slow'.|sudden|rapid|swift|gradual|3|'gradual' is nearest in meaning to 'slow'.
+Class 12 English|Vocabulary|Synonyms|The word 'slow' means:|gradual|rapid|sudden|swift|0|'slow' means 'gradual'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'brave'.|afraid|courageous|weak|timid|1|'courageous' is nearest in meaning to 'brave'.
+Class 12 English|Vocabulary|Synonyms|The word 'brave' means:|courageous|weak|timid|afraid|0|'brave' means 'courageous'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'kind'.|harsh|cruel|rude|gentle|3|'gentle' is nearest in meaning to 'kind'.
+Class 12 English|Vocabulary|Synonyms|The word 'kind' means:|rude|harsh|gentle|cruel|2|'kind' means 'gentle'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cruel'.|soft|mild|kind|merciless|3|'merciless' is nearest in meaning to 'cruel'.
+Class 12 English|Vocabulary|Synonyms|The word 'cruel' means:|kind|soft|mild|merciless|3|'cruel' means 'merciless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'honest'.|truthful|cunning|dishonest|false|0|'truthful' is nearest in meaning to 'honest'.
+Class 12 English|Vocabulary|Synonyms|The word 'honest' means:|truthful|cunning|dishonest|false|0|'honest' means 'truthful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'clever'.|slow|intelligent|dull|foolish|1|'intelligent' is nearest in meaning to 'clever'.
+Class 12 English|Vocabulary|Synonyms|The word 'clever' means:|foolish|slow|intelligent|dull|2|'clever' means 'intelligent'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wise'.|silly|foolish|sagacious|ignorant|2|'sagacious' is nearest in meaning to 'wise'.
+Class 12 English|Vocabulary|Synonyms|The word 'wise' means:|foolish|sagacious|ignorant|silly|1|'wise' means 'sagacious'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'rich'.|poor|needy|humble|wealthy|3|'wealthy' is nearest in meaning to 'rich'.
+Class 12 English|Vocabulary|Synonyms|The word 'rich' means:|poor|wealthy|needy|humble|1|'rich' means 'wealthy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'poor'.|rich|proud|wealthy|needy|3|'needy' is nearest in meaning to 'poor'.
+Class 12 English|Vocabulary|Synonyms|The word 'poor' means:|wealthy|proud|needy|rich|2|'poor' means 'needy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'strong'.|frail|feeble|powerful|weak|2|'powerful' is nearest in meaning to 'strong'.
+Class 12 English|Vocabulary|Synonyms|The word 'strong' means:|frail|powerful|feeble|weak|1|'strong' means 'powerful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'weak'.|strong|firm|feeble|mighty|2|'feeble' is nearest in meaning to 'weak'.
+Class 12 English|Vocabulary|Synonyms|The word 'weak' means:|feeble|mighty|strong|firm|0|'weak' means 'feeble'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'beautiful'.|dull|lovely|ugly|plain|1|'lovely' is nearest in meaning to 'beautiful'.
+Class 12 English|Vocabulary|Synonyms|The word 'beautiful' means:|ugly|lovely|plain|dull|1|'beautiful' means 'lovely'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'ugly'.|pretty|hideous|fair|fine|1|'hideous' is nearest in meaning to 'ugly'.
+Class 12 English|Vocabulary|Synonyms|The word 'ugly' means:|fine|hideous|pretty|fair|1|'ugly' means 'hideous'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'good'?|fine|evil|bad|poor|0|The synonym of 'good' is 'fine'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'good'.|bad|evil|poor|fine|3|'fine' is nearest in meaning to 'good'.
+Class 12 English|Vocabulary|Synonyms|The word 'good' means:|fine|poor|evil|bad|0|'good' means 'fine'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'bad'?|good|pure|evil|noble|2|The synonym of 'bad' is 'evil'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'bad'.|noble|evil|pure|good|1|'evil' is nearest in meaning to 'bad'.
+Class 12 English|Vocabulary|Synonyms|The word 'bad' means:|pure|noble|good|evil|3|'bad' means 'evil'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'hot'.|cold|warm|chilly|cool|1|'warm' is nearest in meaning to 'hot'.
+Class 12 English|Vocabulary|Synonyms|The word 'hot' means:|cool|chilly|cold|warm|3|'hot' means 'warm'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cold'.|chilly|warm|boiling|hot|0|'chilly' is nearest in meaning to 'cold'.
+Class 12 English|Vocabulary|Synonyms|The word 'cold' means:|chilly|hot|warm|boiling|0|'cold' means 'chilly'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'love'.|fear|affection|anger|hatred|1|'affection' is nearest in meaning to 'love'.
+Class 12 English|Vocabulary|Synonyms|The word 'love' means:|fear|anger|hatred|affection|3|'love' means 'affection'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'hate'.|admire|like|love|dislike|3|'dislike' is nearest in meaning to 'hate'.
+Class 12 English|Vocabulary|Synonyms|The word 'hate' means:|dislike|like|love|admire|0|'hate' means 'dislike'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'success'?|defeat|loss|failure|achievement|3|The synonym of 'success' is 'achievement'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'success'.|failure|defeat|loss|achievement|3|'achievement' is nearest in meaning to 'success'.
+Class 12 English|Vocabulary|Synonyms|The word 'success' means:|defeat|achievement|loss|failure|1|'success' means 'achievement'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'failure'?|victory|defeat|success|triumph|1|The synonym of 'failure' is 'defeat'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'failure'.|triumph|defeat|victory|success|1|'defeat' is nearest in meaning to 'failure'.
+Class 12 English|Vocabulary|Synonyms|The word 'failure' means:|triumph|success|defeat|victory|2|'failure' means 'defeat'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'ancient'.|old|recent|new|modern|0|'old' is nearest in meaning to 'ancient'.
+Class 12 English|Vocabulary|Synonyms|The word 'ancient' means:|old|new|recent|modern|0|'ancient' means 'old'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'modern'.|ancient|new|old|outdated|1|'new' is nearest in meaning to 'modern'.
+Class 12 English|Vocabulary|Synonyms|The word 'modern' means:|ancient|new|outdated|old|1|'modern' means 'new'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'cheap'?|costly|precious|dear|inexpensive|3|The synonym of 'cheap' is 'inexpensive'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cheap'.|inexpensive|costly|dear|precious|0|'inexpensive' is nearest in meaning to 'cheap'.
+Class 12 English|Vocabulary|Synonyms|The word 'cheap' means:|dear|inexpensive|costly|precious|1|'cheap' means 'inexpensive'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dark'.|gloomy|bright|shining|clear|0|'gloomy' is nearest in meaning to 'dark'.
+Class 12 English|Vocabulary|Synonyms|The word 'dark' means:|gloomy|shining|bright|clear|0|'dark' means 'gloomy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'deep'?|flat|profound|surface|shallow|1|The synonym of 'deep' is 'profound'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'deep'.|surface|shallow|profound|flat|2|'profound' is nearest in meaning to 'deep'.
+Class 12 English|Vocabulary|Synonyms|The word 'deep' means:|surface|shallow|flat|profound|3|'deep' means 'profound'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'early'?|slow|delayed|timely|late|2|The synonym of 'early' is 'timely'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'early'.|late|timely|slow|delayed|1|'timely' is nearest in meaning to 'early'.
+Class 12 English|Vocabulary|Synonyms|The word 'early' means:|timely|delayed|slow|late|0|'early' means 'timely'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'easy'.|difficult|complex|simple|hard|2|'simple' is nearest in meaning to 'easy'.
+Class 12 English|Vocabulary|Synonyms|The word 'easy' means:|simple|complex|hard|difficult|0|'easy' means 'simple'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'difficult'.|hard|plain|simple|easy|0|'hard' is nearest in meaning to 'difficult'.
+Class 12 English|Vocabulary|Synonyms|The word 'difficult' means:|plain|hard|simple|easy|1|'difficult' means 'hard'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'full'.|complete|empty|vacant|bare|0|'complete' is nearest in meaning to 'full'.
+Class 12 English|Vocabulary|Synonyms|The word 'full' means:|bare|empty|vacant|complete|3|'full' means 'complete'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'empty'.|occupied|crowded|vacant|full|2|'vacant' is nearest in meaning to 'empty'.
+Class 12 English|Vocabulary|Synonyms|The word 'empty' means:|full|crowded|occupied|vacant|3|'empty' means 'vacant'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'hard'.|easy|gentle|tough|soft|2|'tough' is nearest in meaning to 'hard'.
+Class 12 English|Vocabulary|Synonyms|The word 'hard' means:|easy|tough|soft|gentle|1|'hard' means 'tough'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'soft'.|hard|rough|tender|harsh|2|'tender' is nearest in meaning to 'soft'.
+Class 12 English|Vocabulary|Synonyms|The word 'soft' means:|hard|harsh|rough|tender|3|'soft' means 'tender'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'high'?|short|tall|low|deep|1|The synonym of 'high' is 'tall'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'high'.|tall|low|short|deep|0|'tall' is nearest in meaning to 'high'.
+Class 12 English|Vocabulary|Synonyms|The word 'high' means:|tall|deep|low|short|0|'high' means 'tall'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'low'?|short|great|tall|high|0|The synonym of 'low' is 'short'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'low'.|great|tall|short|high|2|'short' is nearest in meaning to 'low'.
+Class 12 English|Vocabulary|Synonyms|The word 'low' means:|high|great|tall|short|3|'low' means 'short'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'long'?|lengthy|short|brief|small|0|The synonym of 'long' is 'lengthy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'long'.|short|lengthy|small|brief|1|'lengthy' is nearest in meaning to 'long'.
+Class 12 English|Vocabulary|Synonyms|The word 'long' means:|lengthy|small|brief|short|0|'long' means 'lengthy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'short'?|lengthy|long|tall|brief|3|The synonym of 'short' is 'brief'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'short'.|lengthy|brief|tall|long|1|'brief' is nearest in meaning to 'short'.
+Class 12 English|Vocabulary|Synonyms|The word 'short' means:|brief|long|tall|lengthy|0|'short' means 'brief'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'narrow'?|vast|broad|slim|wide|2|The synonym of 'narrow' is 'slim'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'narrow'.|slim|broad|wide|vast|0|'slim' is nearest in meaning to 'narrow'.
+Class 12 English|Vocabulary|Synonyms|The word 'narrow' means:|vast|slim|broad|wide|1|'narrow' means 'slim'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'wide'?|thin|slim|narrow|broad|3|The synonym of 'wide' is 'broad'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wide'.|slim|narrow|broad|thin|2|'broad' is nearest in meaning to 'wide'.
+Class 12 English|Vocabulary|Synonyms|The word 'wide' means:|slim|narrow|thin|broad|3|'wide' means 'broad'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'old'?|young|new|fresh|aged|3|The synonym of 'old' is 'aged'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'old'.|new|aged|young|fresh|1|'aged' is nearest in meaning to 'old'.
+Class 12 English|Vocabulary|Synonyms|The word 'old' means:|new|aged|fresh|young|1|'old' means 'aged'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'young'?|ancient|youthful|old|aged|1|The synonym of 'young' is 'youthful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'young'.|ancient|old|aged|youthful|3|'youthful' is nearest in meaning to 'young'.
+Class 12 English|Vocabulary|Synonyms|The word 'young' means:|aged|youthful|old|ancient|1|'young' means 'youthful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'true'.|correct|wrong|untrue|false|0|'correct' is nearest in meaning to 'true'.
+Class 12 English|Vocabulary|Synonyms|The word 'true' means:|false|correct|untrue|wrong|1|'true' means 'correct'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'false'.|right|true|untrue|correct|2|'untrue' is nearest in meaning to 'false'.
+Class 12 English|Vocabulary|Synonyms|The word 'false' means:|true|untrue|right|correct|1|'false' means 'untrue'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'war'?|battle|truce|calm|peace|0|The synonym of 'war' is 'battle'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'war'.|peace|battle|calm|truce|1|'battle' is nearest in meaning to 'war'.
+Class 12 English|Vocabulary|Synonyms|The word 'war' means:|battle|peace|calm|truce|0|'war' means 'battle'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'peace'?|fight|strife|war|calm|3|The synonym of 'peace' is 'calm'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'peace'.|war|fight|strife|calm|3|'calm' is nearest in meaning to 'peace'.
+Class 12 English|Vocabulary|Synonyms|The word 'peace' means:|calm|fight|war|strife|0|'peace' means 'calm'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'win'?|fall|fail|triumph|lose|2|The synonym of 'win' is 'triumph'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'win'.|lose|triumph|fall|fail|1|'triumph' is nearest in meaning to 'win'.
+Class 12 English|Vocabulary|Synonyms|The word 'win' means:|lose|triumph|fall|fail|1|'win' means 'triumph'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'lose'?|gain|win|fail|succeed|2|The synonym of 'lose' is 'fail'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'lose'.|win|succeed|fail|gain|2|'fail' is nearest in meaning to 'lose'.
+Class 12 English|Vocabulary|Synonyms|The word 'lose' means:|gain|fail|win|succeed|1|'lose' means 'fail'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'alive'?|dead|lifeless|living|gone|2|The synonym of 'alive' is 'living'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'alive'.|lifeless|living|gone|dead|1|'living' is nearest in meaning to 'alive'.
+Class 12 English|Vocabulary|Synonyms|The word 'alive' means:|lifeless|dead|living|gone|2|'alive' means 'living'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'dead'?|awake|living|alive|lifeless|3|The synonym of 'dead' is 'lifeless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dead'.|alive|lifeless|awake|living|1|'lifeless' is nearest in meaning to 'dead'.
+Class 12 English|Vocabulary|Synonyms|The word 'dead' means:|alive|living|lifeless|awake|2|'dead' means 'lifeless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'begin'.|end|finish|start|stop|2|'start' is nearest in meaning to 'begin'.
+Class 12 English|Vocabulary|Synonyms|The word 'begin' means:|end|finish|start|stop|2|'begin' means 'start'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'end'.|begin|open|start|finish|3|'finish' is nearest in meaning to 'end'.
+Class 12 English|Vocabulary|Synonyms|The word 'end' means:|open|begin|finish|start|2|'end' means 'finish'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'careful'.|careless|cautious|rash|hasty|1|'cautious' is nearest in meaning to 'careful'.
+Class 12 English|Vocabulary|Synonyms|The word 'careful' means:|rash|cautious|careless|hasty|1|'careful' means 'cautious'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'careless'?|alert|careful|cautious|negligent|3|The synonym of 'careless' is 'negligent'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'careless'.|careful|alert|cautious|negligent|3|'negligent' is nearest in meaning to 'careless'.
+Class 12 English|Vocabulary|Synonyms|The word 'careless' means:|cautious|careful|alert|negligent|3|'careless' means 'negligent'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'clean'.|filthy|messy|dirty|neat|3|'neat' is nearest in meaning to 'clean'.
+Class 12 English|Vocabulary|Synonyms|The word 'clean' means:|dirty|filthy|messy|neat|3|'clean' means 'neat'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dirty'.|filthy|pure|neat|clean|0|'filthy' is nearest in meaning to 'dirty'.
+Class 12 English|Vocabulary|Synonyms|The word 'dirty' means:|clean|filthy|neat|pure|1|'dirty' means 'filthy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'clear'?|vague|dim|plain|cloudy|2|The synonym of 'clear' is 'plain'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'clear'.|cloudy|plain|dim|vague|1|'plain' is nearest in meaning to 'clear'.
+Class 12 English|Vocabulary|Synonyms|The word 'clear' means:|vague|dim|cloudy|plain|3|'clear' means 'plain'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'common'.|usual|unusual|strange|rare|0|'usual' is nearest in meaning to 'common'.
+Class 12 English|Vocabulary|Synonyms|The word 'common' means:|usual|unusual|rare|strange|0|'common' means 'usual'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'rare'.|common|usual|frequent|uncommon|3|'uncommon' is nearest in meaning to 'rare'.
+Class 12 English|Vocabulary|Synonyms|The word 'rare' means:|common|frequent|uncommon|usual|2|'rare' means 'uncommon'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'correct'.|right|incorrect|wrong|false|0|'right' is nearest in meaning to 'correct'.
+Class 12 English|Vocabulary|Synonyms|The word 'correct' means:|incorrect|wrong|false|right|3|'correct' means 'right'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'wrong'?|correct|true|incorrect|right|2|The synonym of 'wrong' is 'incorrect'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wrong'.|true|correct|right|incorrect|3|'incorrect' is nearest in meaning to 'wrong'.
+Class 12 English|Vocabulary|Synonyms|The word 'wrong' means:|true|right|incorrect|correct|2|'wrong' means 'incorrect'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'day'?|evening|dark|daytime|night|2|The synonym of 'day' is 'daytime'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'day'.|dark|daytime|night|evening|1|'daytime' is nearest in meaning to 'day'.
+Class 12 English|Vocabulary|Synonyms|The word 'day' means:|night|evening|daytime|dark|2|'day' means 'daytime'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'night'?|day|darkness|light|morning|1|The synonym of 'night' is 'darkness'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'night'.|light|morning|day|darkness|3|'darkness' is nearest in meaning to 'night'.
+Class 12 English|Vocabulary|Synonyms|The word 'night' means:|light|morning|day|darkness|3|'night' means 'darkness'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'dry'?|wet|damp|moist|arid|3|The synonym of 'dry' is 'arid'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dry'.|damp|moist|arid|wet|2|'arid' is nearest in meaning to 'dry'.
+Class 12 English|Vocabulary|Synonyms|The word 'dry' means:|damp|arid|moist|wet|1|'dry' means 'arid'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'wet'?|arid|dry|moist|parched|2|The synonym of 'wet' is 'moist'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wet'.|arid|moist|parched|dry|1|'moist' is nearest in meaning to 'wet'.
+Class 12 English|Vocabulary|Synonyms|The word 'wet' means:|parched|arid|dry|moist|3|'wet' means 'moist'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'dull'?|lively|sharp|boring|bright|2|The synonym of 'dull' is 'boring'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dull'.|bright|sharp|boring|lively|2|'boring' is nearest in meaning to 'dull'.
+Class 12 English|Vocabulary|Synonyms|The word 'dull' means:|bright|sharp|boring|lively|2|'dull' means 'boring'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'bright'.|dull|dark|shining|dim|2|'shining' is nearest in meaning to 'bright'.
+Class 12 English|Vocabulary|Synonyms|The word 'bright' means:|dark|shining|dull|dim|1|'bright' means 'shining'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'enemy'?|ally|foe|friend|mate|1|The synonym of 'enemy' is 'foe'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'enemy'.|ally|mate|foe|friend|2|'foe' is nearest in meaning to 'enemy'.
+Class 12 English|Vocabulary|Synonyms|The word 'enemy' means:|mate|ally|foe|friend|2|'enemy' means 'foe'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'friend'?|rival|foe|enemy|companion|3|The synonym of 'friend' is 'companion'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'friend'.|companion|rival|enemy|foe|0|'companion' is nearest in meaning to 'friend'.
+Class 12 English|Vocabulary|Synonyms|The word 'friend' means:|companion|rival|foe|enemy|0|'friend' means 'companion'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'evening'?|morning|dusk|dawn|noon|1|The synonym of 'evening' is 'dusk'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'evening'.|dawn|morning|dusk|noon|2|'dusk' is nearest in meaning to 'evening'.
+Class 12 English|Vocabulary|Synonyms|The word 'evening' means:|morning|dawn|noon|dusk|3|'evening' means 'dusk'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'morning'?|dusk|evening|dawn|night|2|The synonym of 'morning' is 'dawn'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'morning'.|dusk|dawn|night|evening|1|'dawn' is nearest in meaning to 'morning'.
+Class 12 English|Vocabulary|Synonyms|The word 'morning' means:|dusk|evening|night|dawn|3|'morning' means 'dawn'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'fat'?|slim|plump|lean|thin|1|The synonym of 'fat' is 'plump'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'fat'.|lean|plump|thin|slim|1|'plump' is nearest in meaning to 'fat'.
+Class 12 English|Vocabulary|Synonyms|The word 'fat' means:|slim|lean|plump|thin|2|'fat' means 'plump'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'thin'?|plump|fat|thick|slim|3|The synonym of 'thin' is 'slim'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'thin'.|slim|fat|thick|plump|0|'slim' is nearest in meaning to 'thin'.
+Class 12 English|Vocabulary|Synonyms|The word 'thin' means:|thick|fat|plump|slim|3|'thin' means 'slim'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'few'?|many|scant|numerous|plenty|1|The synonym of 'few' is 'scant'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'few'.|numerous|many|scant|plenty|2|'scant' is nearest in meaning to 'few'.
+Class 12 English|Vocabulary|Synonyms|The word 'few' means:|many|scant|numerous|plenty|1|'few' means 'scant'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'many'?|few|numerous|scant|rare|1|The synonym of 'many' is 'numerous'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'many'.|numerous|scant|few|rare|0|'numerous' is nearest in meaning to 'many'.
+Class 12 English|Vocabulary|Synonyms|The word 'many' means:|rare|scant|few|numerous|3|'many' means 'numerous'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'first'?|final|last|initial|latest|2|The synonym of 'first' is 'initial'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'first'.|final|last|latest|initial|3|'initial' is nearest in meaning to 'first'.
+Class 12 English|Vocabulary|Synonyms|The word 'first' means:|last|initial|latest|final|1|'first' means 'initial'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'last'?|early|first|final|initial|2|The synonym of 'last' is 'final'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'last'.|early|initial|first|final|3|'final' is nearest in meaning to 'last'.
+Class 12 English|Vocabulary|Synonyms|The word 'last' means:|initial|first|early|final|3|'last' means 'final'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'generous'.|stingy|liberal|mean|selfish|1|'liberal' is nearest in meaning to 'generous'.
+Class 12 English|Vocabulary|Synonyms|The word 'generous' means:|stingy|mean|liberal|selfish|2|'generous' means 'liberal'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'stingy'?|liberal|kind|miserly|generous|2|The synonym of 'stingy' is 'miserly'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'stingy'.|liberal|kind|generous|miserly|3|'miserly' is nearest in meaning to 'stingy'.
+Class 12 English|Vocabulary|Synonyms|The word 'stingy' means:|liberal|miserly|kind|generous|1|'stingy' means 'miserly'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'gentle'.|mild|cruel|harsh|rough|0|'mild' is nearest in meaning to 'gentle'.
+Class 12 English|Vocabulary|Synonyms|The word 'gentle' means:|mild|rough|harsh|cruel|0|'gentle' means 'mild'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'rough'?|gentle|smooth|harsh|mild|2|The synonym of 'rough' is 'harsh'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'rough'.|smooth|gentle|harsh|mild|2|'harsh' is nearest in meaning to 'rough'.
+Class 12 English|Vocabulary|Synonyms|The word 'rough' means:|smooth|gentle|harsh|mild|2|'rough' means 'harsh'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'guilty'?|innocent|culpable|clean|pure|1|The synonym of 'guilty' is 'culpable'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'guilty'.|culpable|innocent|clean|pure|0|'culpable' is nearest in meaning to 'guilty'.
+Class 12 English|Vocabulary|Synonyms|The word 'guilty' means:|culpable|innocent|clean|pure|0|'guilty' means 'culpable'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'innocent'?|guilty|guiltless|sinful|culpable|1|The synonym of 'innocent' is 'guiltless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'innocent'.|culpable|sinful|guilty|guiltless|3|'guiltless' is nearest in meaning to 'innocent'.
+Class 12 English|Vocabulary|Synonyms|The word 'innocent' means:|guiltless|culpable|sinful|guilty|0|'innocent' means 'guiltless'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'healthy'?|sick|sound|weak|ill|1|The synonym of 'healthy' is 'sound'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'healthy'.|weak|sound|sick|ill|1|'sound' is nearest in meaning to 'healthy'.
+Class 12 English|Vocabulary|Synonyms|The word 'healthy' means:|ill|sick|weak|sound|3|'healthy' means 'sound'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'sick'?|well|healthy|sound|ill|3|The synonym of 'sick' is 'ill'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sick'.|ill|healthy|sound|well|0|'ill' is nearest in meaning to 'sick'.
+Class 12 English|Vocabulary|Synonyms|The word 'sick' means:|ill|sound|well|healthy|0|'sick' means 'ill'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'heavy'?|weighty|thin|feeble|light|0|The synonym of 'heavy' is 'weighty'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'heavy'.|thin|light|feeble|weighty|3|'weighty' is nearest in meaning to 'heavy'.
+Class 12 English|Vocabulary|Synonyms|The word 'heavy' means:|weighty|thin|feeble|light|0|'heavy' means 'weighty'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'light'?|heavy|feeble|weighty|thick|1|The synonym of 'light' is 'feeble'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'light'.|thick|weighty|feeble|heavy|2|'feeble' is nearest in meaning to 'light'.
+Class 12 English|Vocabulary|Synonyms|The word 'light' means:|heavy|weighty|thick|feeble|3|'light' means 'feeble'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'humble'.|vain|haughty|modest|proud|2|'modest' is nearest in meaning to 'humble'.
+Class 12 English|Vocabulary|Synonyms|The word 'humble' means:|vain|haughty|proud|modest|3|'humble' means 'modest'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'proud'.|haughty|meek|modest|humble|0|'haughty' is nearest in meaning to 'proud'.
+Class 12 English|Vocabulary|Synonyms|The word 'proud' means:|humble|meek|haughty|modest|2|'proud' means 'haughty'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'joy'?|grief|sorrow|delight|pain|2|The synonym of 'joy' is 'delight'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'joy'.|sorrow|delight|pain|grief|1|'delight' is nearest in meaning to 'joy'.
+Class 12 English|Vocabulary|Synonyms|The word 'joy' means:|grief|pain|delight|sorrow|2|'joy' means 'delight'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'sorrow'?|joy|grief|pleasure|delight|1|The synonym of 'sorrow' is 'grief'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sorrow'.|grief|pleasure|joy|delight|0|'grief' is nearest in meaning to 'sorrow'.
+Class 12 English|Vocabulary|Synonyms|The word 'sorrow' means:|pleasure|grief|delight|joy|1|'sorrow' means 'grief'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'just'?|unjust|wrong|unfair|fair|3|The synonym of 'just' is 'fair'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'just'.|fair|wrong|unfair|unjust|0|'fair' is nearest in meaning to 'just'.
+Class 12 English|Vocabulary|Synonyms|The word 'just' means:|unjust|unfair|wrong|fair|3|'just' means 'fair'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'unjust'?|right|fair|just|unfair|3|The synonym of 'unjust' is 'unfair'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'unjust'.|fair|right|just|unfair|3|'unfair' is nearest in meaning to 'unjust'.
+Class 12 English|Vocabulary|Synonyms|The word 'unjust' means:|right|fair|just|unfair|3|'unjust' means 'unfair'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'knowledge'?|ignorance|learning|darkness|folly|1|The synonym of 'knowledge' is 'learning'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'knowledge'.|darkness|learning|folly|ignorance|1|'learning' is nearest in meaning to 'knowledge'.
+Class 12 English|Vocabulary|Synonyms|The word 'knowledge' means:|learning|darkness|ignorance|folly|0|'knowledge' means 'learning'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'ignorance'?|darkness|learning|wisdom|knowledge|0|The synonym of 'ignorance' is 'darkness'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'ignorance'.|darkness|learning|wisdom|knowledge|0|'darkness' is nearest in meaning to 'ignorance'.
+Class 12 English|Vocabulary|Synonyms|The word 'ignorance' means:|darkness|learning|wisdom|knowledge|0|'ignorance' means 'darkness'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'laugh'?|cry|sob|giggle|weep|2|The synonym of 'laugh' is 'giggle'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'laugh'.|cry|giggle|sob|weep|1|'giggle' is nearest in meaning to 'laugh'.
+Class 12 English|Vocabulary|Synonyms|The word 'laugh' means:|giggle|cry|weep|sob|0|'laugh' means 'giggle'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'cry'?|laugh|giggle|weep|smile|2|The synonym of 'cry' is 'weep'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cry'.|smile|giggle|weep|laugh|2|'weep' is nearest in meaning to 'cry'.
+Class 12 English|Vocabulary|Synonyms|The word 'cry' means:|weep|laugh|smile|giggle|0|'cry' means 'weep'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'lazy'.|active|busy|idle|diligent|2|'idle' is nearest in meaning to 'lazy'.
+Class 12 English|Vocabulary|Synonyms|The word 'lazy' means:|diligent|busy|active|idle|3|'lazy' means 'idle'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'active'.|lazy|slow|idle|busy|3|'busy' is nearest in meaning to 'active'.
+Class 12 English|Vocabulary|Synonyms|The word 'active' means:|lazy|idle|busy|slow|2|'active' means 'busy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'legal'?|lawful|illegal|banned|unlawful|0|The synonym of 'legal' is 'lawful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'legal'.|illegal|banned|lawful|unlawful|2|'lawful' is nearest in meaning to 'legal'.
+Class 12 English|Vocabulary|Synonyms|The word 'legal' means:|banned|lawful|illegal|unlawful|1|'legal' means 'lawful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'illegal'?|unlawful|lawful|allowed|legal|0|The synonym of 'illegal' is 'unlawful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'illegal'.|unlawful|allowed|legal|lawful|0|'unlawful' is nearest in meaning to 'illegal'.
+Class 12 English|Vocabulary|Synonyms|The word 'illegal' means:|legal|allowed|unlawful|lawful|2|'illegal' means 'unlawful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'likely'?|unlikely|probable|doubtful|improbable|1|The synonym of 'likely' is 'probable'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'likely'.|doubtful|unlikely|improbable|probable|3|'probable' is nearest in meaning to 'likely'.
+Class 12 English|Vocabulary|Synonyms|The word 'likely' means:|improbable|unlikely|probable|doubtful|2|'likely' means 'probable'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'unlikely'?|improbable|probable|certain|likely|0|The synonym of 'unlikely' is 'improbable'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'unlikely'.|probable|certain|improbable|likely|2|'improbable' is nearest in meaning to 'unlikely'.
+Class 12 English|Vocabulary|Synonyms|The word 'unlikely' means:|probable|certain|likely|improbable|3|'unlikely' means 'improbable'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'loose'?|slack|tight|fast|firm|0|The synonym of 'loose' is 'slack'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'loose'.|firm|tight|slack|fast|2|'slack' is nearest in meaning to 'loose'.
+Class 12 English|Vocabulary|Synonyms|The word 'loose' means:|slack|fast|firm|tight|0|'loose' means 'slack'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'tight'?|free|loose|slack|firm|3|The synonym of 'tight' is 'firm'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'tight'.|firm|loose|slack|free|0|'firm' is nearest in meaning to 'tight'.
+Class 12 English|Vocabulary|Synonyms|The word 'tight' means:|slack|firm|free|loose|1|'tight' means 'firm'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'loud'?|soft|silent|noisy|quiet|2|The synonym of 'loud' is 'noisy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'loud'.|silent|quiet|noisy|soft|2|'noisy' is nearest in meaning to 'loud'.
+Class 12 English|Vocabulary|Synonyms|The word 'loud' means:|silent|noisy|soft|quiet|1|'loud' means 'noisy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'quiet'.|harsh|silent|noisy|loud|1|'silent' is nearest in meaning to 'quiet'.
+Class 12 English|Vocabulary|Synonyms|The word 'quiet' means:|silent|harsh|noisy|loud|0|'quiet' means 'silent'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'loyal'.|treacherous|faithful|false|disloyal|1|'faithful' is nearest in meaning to 'loyal'.
+Class 12 English|Vocabulary|Synonyms|The word 'loyal' means:|faithful|false|disloyal|treacherous|0|'loyal' means 'faithful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'disloyal'?|faithless|faithful|true|loyal|0|The synonym of 'disloyal' is 'faithless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'disloyal'.|faithful|loyal|faithless|true|2|'faithless' is nearest in meaning to 'disloyal'.
+Class 12 English|Vocabulary|Synonyms|The word 'disloyal' means:|faithless|true|loyal|faithful|0|'disloyal' means 'faithless'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'lucky'?|unlucky|cursed|unfortunate|fortunate|3|The synonym of 'lucky' is 'fortunate'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'lucky'.|cursed|unlucky|unfortunate|fortunate|3|'fortunate' is nearest in meaning to 'lucky'.
+Class 12 English|Vocabulary|Synonyms|The word 'lucky' means:|cursed|fortunate|unfortunate|unlucky|1|'lucky' means 'fortunate'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'unlucky'?|lucky|fortunate|blessed|unfortunate|3|The synonym of 'unlucky' is 'unfortunate'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'unlucky'.|blessed|unfortunate|fortunate|lucky|1|'unfortunate' is nearest in meaning to 'unlucky'.
+Class 12 English|Vocabulary|Synonyms|The word 'unlucky' means:|fortunate|unfortunate|lucky|blessed|1|'unlucky' means 'unfortunate'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'merry'?|gloomy|dull|sad|cheerful|3|The synonym of 'merry' is 'cheerful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'merry'.|dull|sad|cheerful|gloomy|2|'cheerful' is nearest in meaning to 'merry'.
+Class 12 English|Vocabulary|Synonyms|The word 'merry' means:|cheerful|dull|sad|gloomy|0|'merry' means 'cheerful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'cheerful'?|gloomy|dull|sad|happy|3|The synonym of 'cheerful' is 'happy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cheerful'.|gloomy|sad|happy|dull|2|'happy' is nearest in meaning to 'cheerful'.
+Class 12 English|Vocabulary|Synonyms|The word 'cheerful' means:|gloomy|sad|happy|dull|2|'cheerful' means 'happy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'neat'?|dirty|untidy|messy|tidy|3|The synonym of 'neat' is 'tidy'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'neat'.|messy|untidy|dirty|tidy|3|'tidy' is nearest in meaning to 'neat'.
+Class 12 English|Vocabulary|Synonyms|The word 'neat' means:|messy|tidy|dirty|untidy|1|'neat' means 'tidy'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'tidy'?|untidy|neat|messy|dirty|1|The synonym of 'tidy' is 'neat'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'tidy'.|untidy|dirty|neat|messy|2|'neat' is nearest in meaning to 'tidy'.
+Class 12 English|Vocabulary|Synonyms|The word 'tidy' means:|messy|untidy|dirty|neat|3|'tidy' means 'neat'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'noble'?|mean|base|honourable|low|2|The synonym of 'noble' is 'honourable'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'noble'.|base|honourable|low|mean|1|'honourable' is nearest in meaning to 'noble'.
+Class 12 English|Vocabulary|Synonyms|The word 'noble' means:|mean|low|honourable|base|2|'noble' means 'honourable'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'mean'?|noble|base|high|honourable|1|The synonym of 'mean' is 'base'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'mean'.|honourable|high|noble|base|3|'base' is nearest in meaning to 'mean'.
+Class 12 English|Vocabulary|Synonyms|The word 'mean' means:|honourable|high|base|noble|2|'mean' means 'base'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'noisy'.|loud|quiet|silent|calm|0|'loud' is nearest in meaning to 'noisy'.
+Class 12 English|Vocabulary|Synonyms|The word 'noisy' means:|loud|silent|calm|quiet|0|'noisy' means 'loud'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'silent'?|talkative|noisy|quiet|loud|2|The synonym of 'silent' is 'quiet'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'silent'.|noisy|quiet|loud|talkative|1|'quiet' is nearest in meaning to 'silent'.
+Class 12 English|Vocabulary|Synonyms|The word 'silent' means:|quiet|noisy|talkative|loud|0|'silent' means 'quiet'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'obedient'?|rebellious|rude|disobedient|dutiful|3|The synonym of 'obedient' is 'dutiful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'obedient'.|rebellious|rude|disobedient|dutiful|3|'dutiful' is nearest in meaning to 'obedient'.
+Class 12 English|Vocabulary|Synonyms|The word 'obedient' means:|rebellious|rude|disobedient|dutiful|3|'obedient' means 'dutiful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'disobedient'?|rebellious|dutiful|obedient|meek|0|The synonym of 'disobedient' is 'rebellious'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'disobedient'.|obedient|rebellious|meek|dutiful|1|'rebellious' is nearest in meaning to 'disobedient'.
+Class 12 English|Vocabulary|Synonyms|The word 'disobedient' means:|obedient|meek|rebellious|dutiful|2|'disobedient' means 'rebellious'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'open'?|locked|shut|closed|unfastened|3|The synonym of 'open' is 'unfastened'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'open'.|unfastened|shut|closed|locked|0|'unfastened' is nearest in meaning to 'open'.
+Class 12 English|Vocabulary|Synonyms|The word 'open' means:|shut|closed|locked|unfastened|3|'open' means 'unfastened'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'shut'?|open|closed|unfastened|free|1|The synonym of 'shut' is 'closed'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'shut'.|closed|unfastened|open|free|0|'closed' is nearest in meaning to 'shut'.
+Class 12 English|Vocabulary|Synonyms|The word 'shut' means:|open|unfastened|free|closed|3|'shut' means 'closed'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'patient'?|enduring|restless|hasty|impatient|0|The synonym of 'patient' is 'enduring'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'patient'.|enduring|hasty|restless|impatient|0|'enduring' is nearest in meaning to 'patient'.
+Class 12 English|Vocabulary|Synonyms|The word 'patient' means:|restless|impatient|enduring|hasty|2|'patient' means 'enduring'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'impatient'?|restless|calm|patient|enduring|0|The synonym of 'impatient' is 'restless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'impatient'.|restless|enduring|patient|calm|0|'restless' is nearest in meaning to 'impatient'.
+Class 12 English|Vocabulary|Synonyms|The word 'impatient' means:|calm|restless|patient|enduring|1|'impatient' means 'restless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'polite'.|rough|rude|impolite|courteous|3|'courteous' is nearest in meaning to 'polite'.
+Class 12 English|Vocabulary|Synonyms|The word 'polite' means:|rude|courteous|impolite|rough|1|'polite' means 'courteous'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'rude'.|impolite|polite|gentle|courteous|0|'impolite' is nearest in meaning to 'rude'.
+Class 12 English|Vocabulary|Synonyms|The word 'rude' means:|polite|impolite|courteous|gentle|1|'rude' means 'impolite'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'possible'.|feasible|impossible|hopeless|vain|0|'feasible' is nearest in meaning to 'possible'.
+Class 12 English|Vocabulary|Synonyms|The word 'possible' means:|feasible|impossible|hopeless|vain|0|'possible' means 'feasible'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'impossible'?|easy|possible|feasible|hopeless|3|The synonym of 'impossible' is 'hopeless'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'impossible'.|feasible|easy|hopeless|possible|2|'hopeless' is nearest in meaning to 'impossible'.
+Class 12 English|Vocabulary|Synonyms|The word 'impossible' means:|easy|feasible|hopeless|possible|2|'impossible' means 'hopeless'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'poverty'?|plenty|want|wealth|riches|1|The synonym of 'poverty' is 'want'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'poverty'.|plenty|wealth|riches|want|3|'want' is nearest in meaning to 'poverty'.
+Class 12 English|Vocabulary|Synonyms|The word 'poverty' means:|wealth|riches|want|plenty|2|'poverty' means 'want'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'wealth'?|poverty|riches|need|want|1|The synonym of 'wealth' is 'riches'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wealth'.|need|poverty|riches|want|2|'riches' is nearest in meaning to 'wealth'.
+Class 12 English|Vocabulary|Synonyms|The word 'wealth' means:|poverty|want|need|riches|3|'wealth' means 'riches'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'present'?|here|away|gone|absent|0|The synonym of 'present' is 'here'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'present'.|away|gone|here|absent|2|'here' is nearest in meaning to 'present'.
+Class 12 English|Vocabulary|Synonyms|The word 'present' means:|gone|away|here|absent|2|'present' means 'here'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'absent'?|present|near|away|here|2|The synonym of 'absent' is 'away'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'absent'.|present|away|here|near|1|'away' is nearest in meaning to 'absent'.
+Class 12 English|Vocabulary|Synonyms|The word 'absent' means:|away|near|here|present|0|'absent' means 'away'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'private'?|open|common|personal|public|2|The synonym of 'private' is 'personal'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'private'.|common|public|open|personal|3|'personal' is nearest in meaning to 'private'.
+Class 12 English|Vocabulary|Synonyms|The word 'private' means:|personal|open|public|common|0|'private' means 'personal'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'public'?|private|secret|open|personal|2|The synonym of 'public' is 'open'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'public'.|private|personal|secret|open|3|'open' is nearest in meaning to 'public'.
+Class 12 English|Vocabulary|Synonyms|The word 'public' means:|open|personal|secret|private|0|'public' means 'open'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'quick'?|gradual|rapid|slow|late|1|The synonym of 'quick' is 'rapid'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'quick'.|late|rapid|slow|gradual|1|'rapid' is nearest in meaning to 'quick'.
+Class 12 English|Vocabulary|Synonyms|The word 'quick' means:|slow|gradual|late|rapid|3|'quick' means 'rapid'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'rapid'.|gradual|late|slow|swift|3|'swift' is nearest in meaning to 'rapid'.
+Class 12 English|Vocabulary|Synonyms|The word 'rapid' means:|gradual|swift|slow|late|1|'rapid' means 'swift'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'regular'?|odd|irregular|unusual|usual|3|The synonym of 'regular' is 'usual'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'regular'.|odd|irregular|usual|unusual|2|'usual' is nearest in meaning to 'regular'.
+Class 12 English|Vocabulary|Synonyms|The word 'regular' means:|odd|irregular|unusual|usual|3|'regular' means 'usual'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'irregular'?|even|regular|usual|unusual|3|The synonym of 'irregular' is 'unusual'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'irregular'.|usual|unusual|regular|even|1|'unusual' is nearest in meaning to 'irregular'.
+Class 12 English|Vocabulary|Synonyms|The word 'irregular' means:|regular|unusual|even|usual|1|'irregular' means 'unusual'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'remember'?|miss|recall|ignore|forget|1|The synonym of 'remember' is 'recall'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'remember'.|recall|forget|miss|ignore|0|'recall' is nearest in meaning to 'remember'.
+Class 12 English|Vocabulary|Synonyms|The word 'remember' means:|recall|miss|ignore|forget|0|'remember' means 'recall'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'forget'?|recall|keep|remember|ignore|3|The synonym of 'forget' is 'ignore'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'forget'.|recall|keep|remember|ignore|3|'ignore' is nearest in meaning to 'forget'.
+Class 12 English|Vocabulary|Synonyms|The word 'forget' means:|remember|ignore|keep|recall|1|'forget' means 'ignore'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'right'?|left|correct|false|wrong|1|The synonym of 'right' is 'correct'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'right'.|correct|wrong|false|left|0|'correct' is nearest in meaning to 'right'.
+Class 12 English|Vocabulary|Synonyms|The word 'right' means:|wrong|left|false|correct|3|'right' means 'correct'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'smooth'?|uneven|harsh|even|rough|2|The synonym of 'smooth' is 'even'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'smooth'.|rough|uneven|even|harsh|2|'even' is nearest in meaning to 'smooth'.
+Class 12 English|Vocabulary|Synonyms|The word 'smooth' means:|even|harsh|uneven|rough|0|'smooth' means 'even'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'safe'.|secure|dangerous|risky|unsafe|0|'secure' is nearest in meaning to 'safe'.
+Class 12 English|Vocabulary|Synonyms|The word 'safe' means:|unsafe|dangerous|risky|secure|3|'safe' means 'secure'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'dangerous'.|risky|calm|safe|secure|0|'risky' is nearest in meaning to 'dangerous'.
+Class 12 English|Vocabulary|Synonyms|The word 'dangerous' means:|safe|risky|secure|calm|1|'dangerous' means 'risky'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'same'?|different|varied|unlike|identical|3|The synonym of 'same' is 'identical'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'same'.|varied|different|identical|unlike|2|'identical' is nearest in meaning to 'same'.
+Class 12 English|Vocabulary|Synonyms|The word 'same' means:|varied|identical|different|unlike|1|'same' means 'identical'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'different'?|same|alike|unlike|identical|2|The synonym of 'different' is 'unlike'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'different'.|identical|alike|same|unlike|3|'unlike' is nearest in meaning to 'different'.
+Class 12 English|Vocabulary|Synonyms|The word 'different' means:|same|unlike|alike|identical|1|'different' means 'unlike'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'save'?|waste|spend|rescue|lose|2|The synonym of 'save' is 'rescue'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'save'.|spend|lose|rescue|waste|2|'rescue' is nearest in meaning to 'save'.
+Class 12 English|Vocabulary|Synonyms|The word 'save' means:|spend|waste|lose|rescue|3|'save' means 'rescue'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'spend'?|save|rescue|waste|keep|2|The synonym of 'spend' is 'waste'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'spend'.|waste|save|keep|rescue|0|'waste' is nearest in meaning to 'spend'.
+Class 12 English|Vocabulary|Synonyms|The word 'spend' means:|keep|rescue|save|waste|3|'spend' means 'waste'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sharp'.|dull|blunt|pointed|flat|2|'pointed' is nearest in meaning to 'sharp'.
+Class 12 English|Vocabulary|Synonyms|The word 'sharp' means:|pointed|flat|dull|blunt|0|'sharp' means 'pointed'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'blunt'?|sharp|pointed|keen|dull|3|The synonym of 'blunt' is 'dull'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'blunt'.|dull|sharp|pointed|keen|0|'dull' is nearest in meaning to 'blunt'.
+Class 12 English|Vocabulary|Synonyms|The word 'blunt' means:|sharp|keen|pointed|dull|3|'blunt' means 'dull'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'simple'?|hard|complex|plain|mixed|2|The synonym of 'simple' is 'plain'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'simple'.|complex|mixed|plain|hard|2|'plain' is nearest in meaning to 'simple'.
+Class 12 English|Vocabulary|Synonyms|The word 'simple' means:|hard|plain|mixed|complex|1|'simple' means 'plain'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'complex'?|easy|complicated|simple|plain|1|The synonym of 'complex' is 'complicated'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'complex'.|easy|complicated|plain|simple|1|'complicated' is nearest in meaning to 'complex'.
+Class 12 English|Vocabulary|Synonyms|The word 'complex' means:|complicated|simple|plain|easy|0|'complex' means 'complicated'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'sober'?|drunk|serious|gay|wild|1|The synonym of 'sober' is 'serious'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sober'.|wild|gay|serious|drunk|2|'serious' is nearest in meaning to 'sober'.
+Class 12 English|Vocabulary|Synonyms|The word 'sober' means:|gay|wild|drunk|serious|3|'sober' means 'serious'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'sorry'?|pleased|glad|happy|regretful|3|The synonym of 'sorry' is 'regretful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sorry'.|happy|regretful|pleased|glad|1|'regretful' is nearest in meaning to 'sorry'.
+Class 12 English|Vocabulary|Synonyms|The word 'sorry' means:|regretful|happy|glad|pleased|0|'sorry' means 'regretful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'glad'.|sad|pleased|sorry|unhappy|1|'pleased' is nearest in meaning to 'glad'.
+Class 12 English|Vocabulary|Synonyms|The word 'glad' means:|sad|unhappy|pleased|sorry|2|'glad' means 'pleased'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'sour'?|mild|acid|sweet|pleasant|1|The synonym of 'sour' is 'acid'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sour'.|sweet|pleasant|mild|acid|3|'acid' is nearest in meaning to 'sour'.
+Class 12 English|Vocabulary|Synonyms|The word 'sour' means:|pleasant|acid|sweet|mild|1|'sour' means 'acid'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'sweet'.|sour|pleasant|bitter|harsh|1|'pleasant' is nearest in meaning to 'sweet'.
+Class 12 English|Vocabulary|Synonyms|The word 'sweet' means:|pleasant|sour|bitter|harsh|0|'sweet' means 'pleasant'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'bitter'.|sweet|pleasant|mild|harsh|3|'harsh' is nearest in meaning to 'bitter'.
+Class 12 English|Vocabulary|Synonyms|The word 'bitter' means:|sweet|harsh|pleasant|mild|1|'bitter' means 'harsh'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'strange'.|usual|familiar|odd|known|2|'odd' is nearest in meaning to 'strange'.
+Class 12 English|Vocabulary|Synonyms|The word 'strange' means:|known|odd|usual|familiar|1|'strange' means 'odd'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'familiar'?|known|new|strange|odd|0|The synonym of 'familiar' is 'known'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'familiar'.|strange|odd|new|known|3|'known' is nearest in meaning to 'familiar'.
+Class 12 English|Vocabulary|Synonyms|The word 'familiar' means:|strange|odd|new|known|3|'familiar' means 'known'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'tall'?|low|high|short|small|1|The synonym of 'tall' is 'high'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'tall'.|short|small|low|high|3|'high' is nearest in meaning to 'tall'.
+Class 12 English|Vocabulary|Synonyms|The word 'tall' means:|short|high|small|low|1|'tall' means 'high'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'thick'?|fine|thin|slim|dense|3|The synonym of 'thick' is 'dense'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'thick'.|fine|dense|thin|slim|1|'dense' is nearest in meaning to 'thick'.
+Class 12 English|Vocabulary|Synonyms|The word 'thick' means:|dense|fine|slim|thin|0|'thick' means 'dense'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'useful'?|vain|useless|harmful|helpful|3|The synonym of 'useful' is 'helpful'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'useful'.|harmful|helpful|useless|vain|1|'helpful' is nearest in meaning to 'useful'.
+Class 12 English|Vocabulary|Synonyms|The word 'useful' means:|vain|useless|harmful|helpful|3|'useful' means 'helpful'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'useless'?|good|vain|useful|helpful|1|The synonym of 'useless' is 'vain'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'useless'.|vain|useful|good|helpful|0|'vain' is nearest in meaning to 'useless'.
+Class 12 English|Vocabulary|Synonyms|The word 'useless' means:|useful|good|vain|helpful|2|'useless' means 'vain'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'victory'?|loss|defeat|fall|triumph|3|The synonym of 'victory' is 'triumph'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'victory'.|fall|defeat|loss|triumph|3|'triumph' is nearest in meaning to 'victory'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'defeat'.|victory|loss|win|triumph|1|'loss' is nearest in meaning to 'defeat'.
+Class 12 English|Vocabulary|Synonyms|The word 'defeat' means:|win|victory|triumph|loss|3|'defeat' means 'loss'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'virtue'?|goodness|sin|evil|vice|0|The synonym of 'virtue' is 'goodness'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'virtue'.|vice|sin|goodness|evil|2|'goodness' is nearest in meaning to 'virtue'.
+Class 12 English|Vocabulary|Synonyms|The word 'virtue' means:|vice|evil|sin|goodness|3|'virtue' means 'goodness'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'vice'?|goodness|merit|virtue|evil|3|The synonym of 'vice' is 'evil'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'vice'.|merit|evil|goodness|virtue|1|'evil' is nearest in meaning to 'vice'.
+Class 12 English|Vocabulary|Synonyms|The word 'vice' means:|evil|merit|virtue|goodness|0|'vice' means 'evil'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'visible'?|seen|invisible|hidden|unseen|0|The synonym of 'visible' is 'seen'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'visible'.|unseen|seen|invisible|hidden|1|'seen' is nearest in meaning to 'visible'.
+Class 12 English|Vocabulary|Synonyms|The word 'visible' means:|seen|unseen|invisible|hidden|0|'visible' means 'seen'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'invisible'?|seen|visible|unseen|clear|2|The synonym of 'invisible' is 'unseen'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'invisible'.|seen|visible|unseen|clear|2|'unseen' is nearest in meaning to 'invisible'.
+Class 12 English|Vocabulary|Synonyms|The word 'invisible' means:|unseen|visible|seen|clear|0|'invisible' means 'unseen'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'warm'?|cool|chilly|cold|lukewarm|3|The synonym of 'warm' is 'lukewarm'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'warm'.|lukewarm|cold|cool|chilly|0|'lukewarm' is nearest in meaning to 'warm'.
+Class 12 English|Vocabulary|Synonyms|The word 'warm' means:|cold|chilly|cool|lukewarm|3|'warm' means 'lukewarm'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'cool'?|chilly|hot|boiling|warm|0|The synonym of 'cool' is 'chilly'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'cool'.|hot|warm|chilly|boiling|2|'chilly' is nearest in meaning to 'cool'.
+Class 12 English|Vocabulary|Synonyms|The word 'cool' means:|warm|hot|chilly|boiling|2|'cool' means 'chilly'.
+Class 12 English|Vocabulary|Synonyms|What is the synonym of 'wealthy'?|rich|humble|poor|needy|0|The synonym of 'wealthy' is 'rich'.
+Class 12 English|Vocabulary|Synonyms|Choose the word nearest in meaning to 'wealthy'.|rich|humble|needy|poor|0|'rich' is nearest in meaning to 'wealthy'.
+Class 12 English|Vocabulary|Synonyms|The word 'wealthy' means:|humble|needy|rich|poor|2|'wealthy' means 'rich'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'happy'.|merry|glad|joyful|sad|3|'sad' is opposite in meaning to 'happy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'happy' is:|joyful|sad|merry|glad|1|The opposite of 'happy' is 'sad'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'big'.|large|small|great|huge|1|'small' is opposite in meaning to 'big'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'big' is:|great|large|huge|small|3|The opposite of 'big' is 'small'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'fast'.|swift|rapid|slow|quick|2|'slow' is opposite in meaning to 'fast'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'fast' is:|slow|quick|swift|rapid|0|The opposite of 'fast' is 'slow'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'brave' is:|cowardly|daring|heroic|bold|0|The opposite of 'brave' is 'cowardly'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'kind'.|mild|gentle|cruel|soft|2|'cruel' is opposite in meaning to 'kind'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'kind' is:|cruel|soft|mild|gentle|0|The opposite of 'kind' is 'cruel'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'honest'.|frank|truthful|sincere|dishonest|3|'dishonest' is opposite in meaning to 'honest'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'honest' is:|frank|truthful|sincere|dishonest|3|The opposite of 'honest' is 'dishonest'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'rich'.|prosperous|poor|affluent|wealthy|1|'poor' is opposite in meaning to 'rich'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'rich' is:|poor|prosperous|wealthy|affluent|0|The opposite of 'rich' is 'poor'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'strong'.|sturdy|weak|mighty|powerful|1|'weak' is opposite in meaning to 'strong'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'strong' is:|powerful|mighty|weak|sturdy|2|The opposite of 'strong' is 'weak'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'beautiful'.|pretty|lovely|ugly|fair|2|'ugly' is opposite in meaning to 'beautiful'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'beautiful' is:|pretty|lovely|fair|ugly|3|The opposite of 'beautiful' is 'ugly'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'good'?|noble|fine|bad|excellent|2|The antonym of 'good' is 'bad'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'good'.|fine|excellent|noble|bad|3|'bad' is opposite in meaning to 'good'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'good' is:|excellent|fine|noble|bad|3|The opposite of 'good' is 'bad'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'hot'.|warm|cold|heated|boiling|1|'cold' is opposite in meaning to 'hot'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'hot' is:|warm|boiling|cold|heated|2|The opposite of 'hot' is 'cold'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'love'.|adore|like|hate|admire|2|'hate' is opposite in meaning to 'love'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'love' is:|admire|adore|like|hate|3|The opposite of 'love' is 'hate'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'success'.|victory|triumph|failure|achievement|2|'failure' is opposite in meaning to 'success'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'success' is:|achievement|victory|triumph|failure|3|The opposite of 'success' is 'failure'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'ancient'.|aged|antique|modern|old|2|'modern' is opposite in meaning to 'ancient'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'ancient' is:|modern|antique|aged|old|0|The opposite of 'ancient' is 'modern'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'cheap'?|inexpensive|low|dear|reasonable|2|The antonym of 'cheap' is 'dear'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'cheap' is:|reasonable|dear|low|inexpensive|1|The opposite of 'cheap' is 'dear'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'dark'?|light|dim|black|gloomy|0|The antonym of 'dark' is 'light'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'dark' is:|light|gloomy|black|dim|0|The opposite of 'dark' is 'light'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'deep' is:|low|shallow|vast|profound|1|The opposite of 'deep' is 'shallow'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'early' is:|quick|timely|prompt|late|3|The opposite of 'early' is 'late'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'easy' is:|plain|difficult|simple|smooth|1|The opposite of 'easy' is 'difficult'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'full'.|brimful|filled|complete|empty|3|'empty' is opposite in meaning to 'full'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'full' is:|brimful|empty|complete|filled|1|The opposite of 'full' is 'empty'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'hard'.|firm|soft|solid|tough|1|'soft' is opposite in meaning to 'hard'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'hard' is:|firm|tough|solid|soft|3|The opposite of 'hard' is 'soft'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'high'.|lofty|great|tall|low|3|'low' is opposite in meaning to 'high'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'high' is:|tall|lofty|great|low|3|The opposite of 'high' is 'low'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'long'.|short|extended|prolonged|lengthy|0|'short' is opposite in meaning to 'long'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'long' is:|short|extended|prolonged|lengthy|0|The opposite of 'long' is 'short'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'narrow'?|thin|wide|slim|cramped|1|The antonym of 'narrow' is 'wide'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'narrow'.|slim|cramped|thin|wide|3|'wide' is opposite in meaning to 'narrow'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'narrow' is:|slim|thin|cramped|wide|3|The opposite of 'narrow' is 'wide'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'old'.|young|elderly|aged|ancient|0|'young' is opposite in meaning to 'old'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'old' is:|elderly|young|aged|ancient|1|The opposite of 'old' is 'young'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'true'.|correct|right|genuine|false|3|'false' is opposite in meaning to 'true'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'true' is:|right|genuine|false|correct|2|The opposite of 'true' is 'false'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'war'.|peace|fight|strife|battle|0|'peace' is opposite in meaning to 'war'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'war' is:|strife|peace|battle|fight|1|The opposite of 'war' is 'peace'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'win'.|triumph|lose|gain|conquer|1|'lose' is opposite in meaning to 'win'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'win' is:|gain|triumph|conquer|lose|3|The opposite of 'win' is 'lose'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'alive' is:|living|dead|active|awake|1|The opposite of 'alive' is 'dead'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'begin' is:|start|commence|open|end|3|The opposite of 'begin' is 'end'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'careful' is:|cautious|watchful|alert|careless|3|The opposite of 'careful' is 'careless'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'clean' is:|tidy|neat|pure|dirty|3|The opposite of 'clean' is 'dirty'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'clear'?|distinct|plain|cloudy|bright|2|The antonym of 'clear' is 'cloudy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'clear' is:|bright|cloudy|plain|distinct|1|The opposite of 'clear' is 'cloudy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'clever'?|sharp|wise|foolish|intelligent|2|The antonym of 'clever' is 'foolish'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'clever' is:|foolish|wise|intelligent|sharp|0|The opposite of 'clever' is 'foolish'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'common'?|usual|rare|ordinary|frequent|1|The antonym of 'common' is 'rare'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'common'.|frequent|usual|ordinary|rare|3|'rare' is opposite in meaning to 'common'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'common' is:|usual|rare|ordinary|frequent|1|The opposite of 'common' is 'rare'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'correct'?|accurate|true|wrong|right|2|The antonym of 'correct' is 'wrong'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'correct' is:|accurate|true|right|wrong|3|The opposite of 'correct' is 'wrong'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'day' is:|night|dawn|morning|noon|0|The opposite of 'day' is 'night'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'dry'?|parched|thirsty|arid|wet|3|The antonym of 'dry' is 'wet'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'dry'.|parched|arid|wet|thirsty|2|'wet' is opposite in meaning to 'dry'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'dry' is:|arid|parched|wet|thirsty|2|The opposite of 'dry' is 'wet'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'dull'?|boring|bright|dim|blunt|1|The antonym of 'dull' is 'bright'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'dull' is:|boring|blunt|bright|dim|2|The opposite of 'dull' is 'bright'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'east'?|south|eastward|north|west|3|The antonym of 'east' is 'west'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'east' is:|eastward|south|north|west|3|The opposite of 'east' is 'west'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'empty' is:|bare|void|full|vacant|2|The opposite of 'empty' is 'full'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'enemy'?|friend|opponent|rival|foe|0|The antonym of 'enemy' is 'friend'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'enemy'.|opponent|friend|foe|rival|1|'friend' is opposite in meaning to 'enemy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'enemy' is:|foe|opponent|friend|rival|2|The opposite of 'enemy' is 'friend'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'evening'?|morning|nightfall|dusk|sunset|0|The antonym of 'evening' is 'morning'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'evening' is:|nightfall|morning|sunset|dusk|1|The opposite of 'evening' is 'morning'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'fat'?|thin|heavy|plump|stout|0|The antonym of 'fat' is 'thin'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'fat'.|thin|plump|heavy|stout|0|'thin' is opposite in meaning to 'fat'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'fat' is:|stout|thin|heavy|plump|1|The opposite of 'fat' is 'thin'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'few'?|many|little|rare|scant|0|The antonym of 'few' is 'many'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'few'.|scant|little|many|rare|2|'many' is opposite in meaning to 'few'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'few' is:|many|rare|little|scant|0|The opposite of 'few' is 'many'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'first'.|early|last|initial|prime|1|'last' is opposite in meaning to 'first'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'first' is:|initial|prime|early|last|3|The opposite of 'first' is 'last'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'generous'.|stingy|noble|kind|liberal|0|'stingy' is opposite in meaning to 'generous'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'generous' is:|kind|noble|liberal|stingy|3|The opposite of 'generous' is 'stingy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'gentle'?|tender|soft|mild|rough|3|The antonym of 'gentle' is 'rough'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'gentle'.|tender|mild|rough|soft|2|'rough' is opposite in meaning to 'gentle'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'gentle' is:|rough|soft|mild|tender|0|The opposite of 'gentle' is 'rough'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'guilty'?|sinful|culpable|innocent|blameworthy|2|The antonym of 'guilty' is 'innocent'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'guilty'.|blameworthy|sinful|innocent|culpable|2|'innocent' is opposite in meaning to 'guilty'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'guilty' is:|blameworthy|sinful|innocent|culpable|2|The opposite of 'guilty' is 'innocent'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'hate'?|love|detest|dislike|despise|0|The antonym of 'hate' is 'love'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'hate'.|dislike|detest|despise|love|3|'love' is opposite in meaning to 'hate'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'hate' is:|dislike|detest|despise|love|3|The opposite of 'hate' is 'love'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'healthy'?|hale|strong|sick|sound|2|The antonym of 'healthy' is 'sick'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'healthy'.|sick|strong|hale|sound|0|'sick' is opposite in meaning to 'healthy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'healthy' is:|sound|sick|strong|hale|1|The opposite of 'healthy' is 'sick'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'heavy'.|bulky|weighty|massive|light|3|'light' is opposite in meaning to 'heavy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'heavy' is:|light|weighty|bulky|massive|0|The opposite of 'heavy' is 'light'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'here'?|near|present|there|hither|2|The antonym of 'here' is 'there'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'here'.|near|there|present|hither|1|'there' is opposite in meaning to 'here'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'here' is:|there|present|near|hither|0|The opposite of 'here' is 'there'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'humble'?|meek|modest|lowly|proud|3|The antonym of 'humble' is 'proud'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'humble'.|lowly|modest|proud|meek|2|'proud' is opposite in meaning to 'humble'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'humble' is:|proud|lowly|meek|modest|0|The opposite of 'humble' is 'proud'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'innocent'?|pure|guiltless|harmless|guilty|3|The antonym of 'innocent' is 'guilty'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'innocent'.|harmless|pure|guilty|guiltless|2|'guilty' is opposite in meaning to 'innocent'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'innocent' is:|pure|guiltless|guilty|harmless|2|The opposite of 'innocent' is 'guilty'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'joy'?|sorrow|pleasure|delight|bliss|0|The antonym of 'joy' is 'sorrow'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'joy'.|pleasure|delight|bliss|sorrow|3|'sorrow' is opposite in meaning to 'joy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'joy' is:|pleasure|delight|bliss|sorrow|3|The opposite of 'joy' is 'sorrow'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'just'?|right|fair|unjust|honest|2|The antonym of 'just' is 'unjust'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'just'.|right|unjust|fair|honest|1|'unjust' is opposite in meaning to 'just'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'just' is:|fair|unjust|right|honest|1|The opposite of 'just' is 'unjust'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'knowledge'.|learning|ignorance|wisdom|lore|1|'ignorance' is opposite in meaning to 'knowledge'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'knowledge' is:|wisdom|ignorance|learning|lore|1|The opposite of 'knowledge' is 'ignorance'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'laugh'.|chuckle|smile|cry|giggle|2|'cry' is opposite in meaning to 'laugh'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'laugh' is:|smile|giggle|cry|chuckle|2|The opposite of 'laugh' is 'cry'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'lazy'.|active|idle|slow|slothful|0|'active' is opposite in meaning to 'lazy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'lazy' is:|active|slow|slothful|idle|0|The opposite of 'lazy' is 'active'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'left'?|west|sinister|port|right|3|The antonym of 'left' is 'right'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'left'.|right|west|port|sinister|0|'right' is opposite in meaning to 'left'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'left' is:|port|sinister|west|right|3|The opposite of 'left' is 'right'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'legal'.|valid|permitted|illegal|lawful|2|'illegal' is opposite in meaning to 'legal'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'legal' is:|permitted|illegal|valid|lawful|1|The opposite of 'legal' is 'illegal'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'light'.|bright|pale|fair|heavy|3|'heavy' is opposite in meaning to 'light'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'light' is:|pale|heavy|fair|bright|1|The opposite of 'light' is 'heavy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'likely'?|probable|possible|expected|unlikely|3|The antonym of 'likely' is 'unlikely'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'likely'.|unlikely|probable|expected|possible|0|'unlikely' is opposite in meaning to 'likely'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'likely' is:|probable|possible|unlikely|expected|2|The opposite of 'likely' is 'unlikely'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'little'?|small|tiny|scant|much|3|The antonym of 'little' is 'much'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'little'.|scant|tiny|small|much|3|'much' is opposite in meaning to 'little'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'little' is:|tiny|scant|much|small|2|The opposite of 'little' is 'much'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'loose'?|tight|slack|free|open|0|The antonym of 'loose' is 'tight'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'loose'.|open|free|slack|tight|3|'tight' is opposite in meaning to 'loose'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'loose' is:|open|tight|free|slack|1|The opposite of 'loose' is 'tight'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'loud'?|harsh|deafening|quiet|noisy|2|The antonym of 'loud' is 'quiet'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'loud'.|harsh|deafening|quiet|noisy|2|'quiet' is opposite in meaning to 'loud'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'loud' is:|harsh|noisy|deafening|quiet|3|The opposite of 'loud' is 'quiet'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'loyal'.|devoted|true|disloyal|faithful|2|'disloyal' is opposite in meaning to 'loyal'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'loyal' is:|true|faithful|disloyal|devoted|2|The opposite of 'loyal' is 'disloyal'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'lucky'?|favoured|unlucky|fortunate|blessed|1|The antonym of 'lucky' is 'unlucky'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'lucky'.|favoured|fortunate|unlucky|blessed|2|'unlucky' is opposite in meaning to 'lucky'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'lucky' is:|blessed|fortunate|unlucky|favoured|2|The opposite of 'lucky' is 'unlucky'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'major'.|chief|minor|great|main|1|'minor' is opposite in meaning to 'major'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'major' is:|chief|main|great|minor|3|The opposite of 'major' is 'minor'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'merry'?|sad|gay|cheerful|jolly|0|The antonym of 'merry' is 'sad'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'merry'.|jolly|gay|sad|cheerful|2|'sad' is opposite in meaning to 'merry'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'merry' is:|cheerful|gay|sad|jolly|2|The opposite of 'merry' is 'sad'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'neat'?|tidy|smart|untidy|clean|2|The antonym of 'neat' is 'untidy'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'neat'.|clean|smart|tidy|untidy|3|'untidy' is opposite in meaning to 'neat'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'neat' is:|untidy|clean|smart|tidy|0|The opposite of 'neat' is 'untidy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'never'?|rarely|seldom|hardly|always|3|The antonym of 'never' is 'always'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'never'.|hardly|rarely|seldom|always|3|'always' is opposite in meaning to 'never'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'never' is:|always|seldom|rarely|hardly|0|The opposite of 'never' is 'always'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'noble'?|honourable|lofty|mean|grand|2|The antonym of 'noble' is 'mean'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'noble'.|mean|grand|lofty|honourable|0|'mean' is opposite in meaning to 'noble'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'noble' is:|grand|honourable|mean|lofty|2|The opposite of 'noble' is 'mean'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'noisy'?|clamorous|loud|silent|rowdy|2|The antonym of 'noisy' is 'silent'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'noisy'.|silent|loud|rowdy|clamorous|0|'silent' is opposite in meaning to 'noisy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'noisy' is:|clamorous|silent|rowdy|loud|1|The opposite of 'noisy' is 'silent'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'north'?|boreal|up|south|arctic|2|The antonym of 'north' is 'south'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'north'.|up|boreal|south|arctic|2|'south' is opposite in meaning to 'north'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'north' is:|south|up|arctic|boreal|0|The opposite of 'north' is 'south'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'obedient'?|meek|disobedient|dutiful|submissive|1|The antonym of 'obedient' is 'disobedient'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'obedient'.|disobedient|submissive|meek|dutiful|0|'disobedient' is opposite in meaning to 'obedient'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'obedient' is:|disobedient|submissive|dutiful|meek|0|The opposite of 'obedient' is 'disobedient'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'open'.|shut|free|ajar|unfastened|0|'shut' is opposite in meaning to 'open'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'open' is:|unfastened|shut|free|ajar|1|The opposite of 'open' is 'shut'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'ordinary'?|usual|common|plain|special|3|The antonym of 'ordinary' is 'special'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'ordinary'.|plain|usual|common|special|3|'special' is opposite in meaning to 'ordinary'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'ordinary' is:|common|plain|usual|special|3|The opposite of 'ordinary' is 'special'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'patient'?|calm|tolerant|enduring|impatient|3|The antonym of 'patient' is 'impatient'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'patient'.|impatient|tolerant|calm|enduring|0|'impatient' is opposite in meaning to 'patient'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'patient' is:|calm|enduring|tolerant|impatient|3|The opposite of 'patient' is 'impatient'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'permanent'.|fixed|temporary|lasting|eternal|1|'temporary' is opposite in meaning to 'permanent'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'permanent' is:|eternal|fixed|temporary|lasting|2|The opposite of 'permanent' is 'temporary'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'polite'.|courteous|civil|gracious|rude|3|'rude' is opposite in meaning to 'polite'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'polite' is:|civil|gracious|courteous|rude|3|The opposite of 'polite' is 'rude'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'possible'.|probable|likely|feasible|impossible|3|'impossible' is opposite in meaning to 'possible'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'possible' is:|probable|feasible|likely|impossible|3|The opposite of 'possible' is 'impossible'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'poverty'?|need|destitution|want|wealth|3|The antonym of 'poverty' is 'wealth'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'poverty'.|want|destitution|need|wealth|3|'wealth' is opposite in meaning to 'poverty'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'poverty' is:|destitution|wealth|want|need|1|The opposite of 'poverty' is 'wealth'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'present'.|absent|current|here|near|0|'absent' is opposite in meaning to 'present'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'present' is:|absent|current|here|near|0|The opposite of 'present' is 'absent'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'private'?|secret|personal|secluded|public|3|The antonym of 'private' is 'public'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'private'.|public|secret|secluded|personal|0|'public' is opposite in meaning to 'private'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'private' is:|public|secluded|personal|secret|0|The opposite of 'private' is 'public'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'quick'?|slow|swift|speedy|rapid|0|The antonym of 'quick' is 'slow'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'quick'.|slow|speedy|rapid|swift|0|'slow' is opposite in meaning to 'quick'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'quick' is:|speedy|slow|rapid|swift|1|The opposite of 'quick' is 'slow'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'quiet'?|silent|calm|still|noisy|3|The antonym of 'quiet' is 'noisy'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'quiet'.|noisy|calm|silent|still|0|'noisy' is opposite in meaning to 'quiet'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'quiet' is:|still|noisy|calm|silent|1|The opposite of 'quiet' is 'noisy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'rare'?|uncommon|common|scarce|strange|1|The antonym of 'rare' is 'common'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'rare'.|strange|uncommon|scarce|common|3|'common' is opposite in meaning to 'rare'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'rare' is:|scarce|uncommon|strange|common|3|The opposite of 'rare' is 'common'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'regular'.|irregular|even|steady|usual|0|'irregular' is opposite in meaning to 'regular'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'regular' is:|steady|usual|irregular|even|2|The opposite of 'regular' is 'irregular'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'remember'.|recall|recollect|forget|retain|2|'forget' is opposite in meaning to 'remember'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'remember' is:|recall|retain|recollect|forget|3|The opposite of 'remember' is 'forget'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'right'.|true|wrong|just|correct|1|'wrong' is opposite in meaning to 'right'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'right' is:|true|wrong|just|correct|1|The opposite of 'right' is 'wrong'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'rough'.|uneven|coarse|harsh|smooth|3|'smooth' is opposite in meaning to 'rough'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'rough' is:|uneven|smooth|coarse|harsh|1|The opposite of 'rough' is 'smooth'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'rude'?|insolent|polite|impolite|rough|1|The antonym of 'rude' is 'polite'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'rude'.|impolite|rough|polite|insolent|2|'polite' is opposite in meaning to 'rude'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'rude' is:|insolent|polite|impolite|rough|1|The opposite of 'rude' is 'polite'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'safe'.|secure|dangerous|sound|protected|1|'dangerous' is opposite in meaning to 'safe'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'safe' is:|secure|sound|dangerous|protected|2|The opposite of 'safe' is 'dangerous'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'same'?|identical|equal|different|alike|2|The antonym of 'same' is 'different'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'same'.|equal|identical|alike|different|3|'different' is opposite in meaning to 'same'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'same' is:|identical|alike|equal|different|3|The opposite of 'same' is 'different'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'save'?|keep|spend|preserve|rescue|1|The antonym of 'save' is 'spend'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'save'.|keep|preserve|rescue|spend|3|'spend' is opposite in meaning to 'save'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'save' is:|rescue|spend|keep|preserve|1|The opposite of 'save' is 'spend'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'sharp'.|keen|acute|blunt|pointed|2|'blunt' is opposite in meaning to 'sharp'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'sharp' is:|acute|blunt|pointed|keen|1|The opposite of 'sharp' is 'blunt'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'short'?|small|low|tall|brief|2|The antonym of 'short' is 'tall'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'short'.|tall|small|low|brief|0|'tall' is opposite in meaning to 'short'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'short' is:|tall|small|low|brief|0|The opposite of 'short' is 'tall'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'silent'?|dumb|talkative|quiet|mute|1|The antonym of 'silent' is 'talkative'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'silent'.|mute|talkative|quiet|dumb|1|'talkative' is opposite in meaning to 'silent'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'silent' is:|dumb|mute|talkative|quiet|2|The opposite of 'silent' is 'talkative'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'simple'?|pure|plain|easy|complex|3|The antonym of 'simple' is 'complex'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'simple'.|easy|plain|complex|pure|2|'complex' is opposite in meaning to 'simple'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'simple' is:|complex|easy|plain|pure|0|The opposite of 'simple' is 'complex'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'smooth'?|sleek|even|plain|rough|3|The antonym of 'smooth' is 'rough'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'smooth'.|sleek|even|plain|rough|3|'rough' is opposite in meaning to 'smooth'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'smooth' is:|even|plain|rough|sleek|2|The opposite of 'smooth' is 'rough'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'sober'?|grave|serious|drunk|steady|2|The antonym of 'sober' is 'drunk'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'sober'.|grave|drunk|serious|steady|1|'drunk' is opposite in meaning to 'sober'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'sober' is:|steady|grave|serious|drunk|3|The opposite of 'sober' is 'drunk'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'soft'.|gentle|mild|tender|hard|3|'hard' is opposite in meaning to 'soft'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'soft' is:|mild|gentle|tender|hard|3|The opposite of 'soft' is 'hard'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'sorry'?|apologetic|sad|glad|regretful|2|The antonym of 'sorry' is 'glad'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'sorry'.|glad|regretful|apologetic|sad|0|'glad' is opposite in meaning to 'sorry'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'sorry' is:|glad|apologetic|sad|regretful|0|The opposite of 'sorry' is 'glad'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'sour'?|bitter|sweet|acid|tart|1|The antonym of 'sour' is 'sweet'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'sour'.|tart|acid|sweet|bitter|2|'sweet' is opposite in meaning to 'sour'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'sour' is:|tart|acid|sweet|bitter|2|The opposite of 'sour' is 'sweet'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'stable'?|firm|steady|fixed|unstable|3|The antonym of 'stable' is 'unstable'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'stable'.|steady|fixed|firm|unstable|3|'unstable' is opposite in meaning to 'stable'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'stable' is:|unstable|firm|fixed|steady|0|The opposite of 'stable' is 'unstable'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'strange'?|familiar|odd|foreign|queer|0|The antonym of 'strange' is 'familiar'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'strange'.|odd|foreign|queer|familiar|3|'familiar' is opposite in meaning to 'strange'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'strange' is:|queer|familiar|foreign|odd|1|The opposite of 'strange' is 'familiar'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'sweet'.|sugary|pleasant|bitter|melodious|2|'bitter' is opposite in meaning to 'sweet'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'sweet' is:|sugary|pleasant|melodious|bitter|3|The opposite of 'sweet' is 'bitter'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'tall'?|high|lofty|great|short|3|The antonym of 'tall' is 'short'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'tall'.|short|high|lofty|great|0|'short' is opposite in meaning to 'tall'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'tall' is:|short|lofty|high|great|0|The opposite of 'tall' is 'short'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'thick'.|dense|thin|coarse|heavy|1|'thin' is opposite in meaning to 'thick'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'thick' is:|thin|dense|coarse|heavy|0|The opposite of 'thick' is 'thin'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'tidy'?|neat|orderly|clean|messy|3|The antonym of 'tidy' is 'messy'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'tidy'.|neat|orderly|messy|clean|2|'messy' is opposite in meaning to 'tidy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'tidy' is:|messy|clean|neat|orderly|0|The opposite of 'tidy' is 'messy'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'useful'?|useless|handy|helpful|valuable|0|The antonym of 'useful' is 'useless'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'useful'.|helpful|useless|handy|valuable|1|'useless' is opposite in meaning to 'useful'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'useful' is:|useless|helpful|handy|valuable|0|The opposite of 'useful' is 'useless'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'victory'.|loss|conquest|triumph|win|0|'loss' is opposite in meaning to 'victory'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'victory' is:|triumph|conquest|win|loss|3|The opposite of 'victory' is 'loss'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'virtue'?|morality|vice|goodness|merit|1|The antonym of 'virtue' is 'vice'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'virtue'.|merit|vice|goodness|morality|1|'vice' is opposite in meaning to 'virtue'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'virtue' is:|merit|goodness|vice|morality|2|The opposite of 'virtue' is 'vice'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'visible'?|seen|clear|invisible|apparent|2|The antonym of 'visible' is 'invisible'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'visible'.|apparent|invisible|seen|clear|1|'invisible' is opposite in meaning to 'visible'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'visible' is:|invisible|clear|seen|apparent|0|The opposite of 'visible' is 'invisible'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'warm'?|genial|cold|lukewarm|heated|1|The antonym of 'warm' is 'cold'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'warm'.|lukewarm|cold|genial|heated|1|'cold' is opposite in meaning to 'warm'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'warm' is:|lukewarm|cold|heated|genial|1|The opposite of 'warm' is 'cold'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'weak'?|faint|strong|frail|feeble|1|The antonym of 'weak' is 'strong'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'weak'.|frail|strong|faint|feeble|1|'strong' is opposite in meaning to 'weak'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'weak' is:|feeble|strong|faint|frail|1|The opposite of 'weak' is 'strong'.
+Class 12 English|Vocabulary|Antonyms|What is the antonym of 'wealthy'?|rich|affluent|opulent|poor|3|The antonym of 'wealthy' is 'poor'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'wealthy'.|affluent|poor|rich|opulent|1|'poor' is opposite in meaning to 'wealthy'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'wealthy' is:|affluent|rich|poor|opulent|2|The opposite of 'wealthy' is 'poor'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'wise'.|foolish|sagacious|learned|prudent|0|'foolish' is opposite in meaning to 'wise'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'wise' is:|learned|foolish|prudent|sagacious|1|The opposite of 'wise' is 'foolish'.
+Class 12 English|Vocabulary|Antonyms|Choose the word opposite in meaning to 'young'.|juvenile|old|fresh|youthful|1|'old' is opposite in meaning to 'young'.
+Class 12 English|Vocabulary|Antonyms|The opposite of 'young' is:|juvenile|fresh|old|youthful|2|The opposite of 'young' is 'old'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who loves his country.|foreigner|traitor|soldier|patriot|3|'a person who loves his country' is 'patriot'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who loves his country?|traitor|patriot|foreigner|soldier|1|'patriot' means 'a person who loves his country'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who loves his country.|foreigner|traitor|soldier|patriot|3|The one-word substitute for 'a person who loves his country' is 'patriot'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who hates mankind.|misanthrope|optimist|philanthropist|patriot|0|'a person who hates mankind' is 'misanthrope'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who hates mankind?|optimist|philanthropist|patriot|misanthrope|3|'misanthrope' means 'a person who hates mankind'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who hates mankind.|patriot|optimist|philanthropist|misanthrope|3|The one-word substitute for 'a person who hates mankind' is 'misanthrope'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: one who can use both hands equally well?|ambidextrous|versatile|dexterous|skilful|0|'ambidextrous' means 'one who can use both hands equally well'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where birds are kept?|aviary|stable|apiary|aquarium|0|'aviary' means 'a place where birds are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where bees are kept?|apiary|aquarium|aviary|hive|0|'apiary' means 'a place where bees are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where fish are kept?|aviary|apiary|zoo|aquarium|3|'aquarium' means 'a place where fish are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a child born after the death of his father.|famous|posthumous|orphan|illegitimate|1|'a child born after the death of his father' is 'posthumous'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a child born after the death of his father?|orphan|posthumous|illegitimate|famous|1|'posthumous' means 'a child born after the death of his father'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a child born after the death of his father.|orphan|posthumous|famous|illegitimate|1|The one-word substitute for 'a child born after the death of his father' is 'posthumous'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a government by the people.|democracy|autocracy|monarchy|plutocracy|0|'a government by the people' is 'democracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a government by the people?|monarchy|democracy|plutocracy|autocracy|1|'democracy' means 'a government by the people'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a government by the people.|monarchy|plutocracy|autocracy|democracy|3|The one-word substitute for 'a government by the people' is 'democracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a government by one person.|plutocracy|democracy|monarchy|bureaucracy|2|'a government by one person' is 'monarchy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a government by one person?|monarchy|democracy|bureaucracy|plutocracy|0|'monarchy' means 'a government by one person'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a government by one person.|plutocracy|democracy|monarchy|bureaucracy|2|The one-word substitute for 'a government by one person' is 'monarchy'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a government by the rich.|democracy|monarchy|plutocracy|oligarchy|2|'a government by the rich' is 'plutocracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a government by the rich?|plutocracy|oligarchy|monarchy|democracy|0|'plutocracy' means 'a government by the rich'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a government by the rich.|democracy|plutocracy|oligarchy|monarchy|1|The one-word substitute for 'a government by the rich' is 'plutocracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a government by officials.|democracy|monarchy|bureaucracy|autocracy|2|'a government by officials' is 'bureaucracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a government by officials?|autocracy|democracy|monarchy|bureaucracy|3|'bureaucracy' means 'a government by officials'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a government by officials.|monarchy|bureaucracy|democracy|autocracy|1|The one-word substitute for 'a government by officials' is 'bureaucracy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a disease that spreads by touch?|infectious|contagious|fatal|chronic|1|'contagious' means 'a disease that spreads by touch'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a medicine that kills germs?|antiseptic|sedative|tonic|antibiotic|0|'antiseptic' means 'a medicine that kills germs'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: one who writes books?|poet|editor|reader|author|3|'author' means 'one who writes books'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: one who studies the stars.|geologist|astrologer|astronomer|biologist|2|'one who studies the stars' is 'astronomer'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: one who studies the stars?|astrologer|astronomer|biologist|geologist|1|'astronomer' means 'one who studies the stars'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: one who studies the stars.|astrologer|geologist|astronomer|biologist|2|The one-word substitute for 'one who studies the stars' is 'astronomer'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: one who studies the earth.|geologist|astronomer|botanist|biologist|0|'one who studies the earth' is 'geologist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: one who studies the earth?|botanist|astronomer|biologist|geologist|3|'geologist' means 'one who studies the earth'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: one who studies the earth.|geologist|astronomer|biologist|botanist|0|The one-word substitute for 'one who studies the earth' is 'geologist'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the science of the stars.|biology|astronomy|astrology|geology|1|'the science of the stars' is 'astronomy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the science of the stars?|geology|biology|astrology|astronomy|3|'astronomy' means 'the science of the stars'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the science of the stars.|astronomy|geology|biology|astrology|0|The one-word substitute for 'the science of the stars' is 'astronomy'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the study of living things.|geology|zoology|biology|botany|2|'the study of living things' is 'biology'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the study of living things?|biology|zoology|botany|geology|0|'biology' means 'the study of living things'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the study of living things.|biology|zoology|geology|botany|0|The one-word substitute for 'the study of living things' is 'biology'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the study of languages.|linguistics|literature|philology|grammar|0|'the study of languages' is 'linguistics'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the study of languages?|literature|linguistics|grammar|philology|1|'linguistics' means 'the study of languages'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the study of languages.|philology|linguistics|literature|grammar|1|The one-word substitute for 'the study of languages' is 'linguistics'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who does not believe in God.|saint|atheist|theist|agnostic|1|'a person who does not believe in God' is 'atheist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who does not believe in God?|theist|saint|atheist|agnostic|2|'atheist' means 'a person who does not believe in God'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who does not believe in God.|theist|atheist|agnostic|saint|1|The one-word substitute for 'a person who does not believe in God' is 'atheist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: one who believes in God?|agnostic|theist|atheist|priest|1|'theist' means 'one who believes in God'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who speaks many languages.|polyglot|linguist|orator|scholar|0|'a person who speaks many languages' is 'polyglot'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who speaks many languages?|orator|scholar|polyglot|linguist|2|'polyglot' means 'a person who speaks many languages'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who speaks many languages.|linguist|polyglot|orator|scholar|1|The one-word substitute for 'a person who speaks many languages' is 'polyglot'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a speech delivered without preparation.|oration|lecture|debate|extempore|3|'a speech delivered without preparation' is 'extempore'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a speech delivered without preparation?|extempore|lecture|debate|oration|0|'extempore' means 'a speech delivered without preparation'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a speech delivered without preparation.|lecture|debate|oration|extempore|3|The one-word substitute for 'a speech delivered without preparation' is 'extempore'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a story that is not true.|biography|drama|fiction|history|2|'a story that is not true' is 'fiction'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a story that is not true?|biography|history|fiction|drama|2|'fiction' means 'a story that is not true'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a story that is not true.|history|biography|fiction|drama|2|The one-word substitute for 'a story that is not true' is 'fiction'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a story of a person's life written by himself.|memoir|autobiography|fiction|biography|1|'a story of a person's life written by himself' is 'autobiography'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a story of a person's life written by himself?|fiction|autobiography|memoir|biography|1|'autobiography' means 'a story of a person's life written by himself'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a story of a person's life written by himself.|memoir|autobiography|fiction|biography|1|The one-word substitute for 'a story of a person's life written by himself' is 'autobiography'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a story of a person's life written by another.|novel|fiction|biography|autobiography|2|'a story of a person's life written by another' is 'biography'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a story of a person's life written by another?|biography|autobiography|fiction|novel|0|'biography' means 'a story of a person's life written by another'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a story of a person's life written by another.|biography|fiction|novel|autobiography|0|The one-word substitute for 'a story of a person's life written by another' is 'biography'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a book of maps.|catalogue|almanac|dictionary|atlas|3|'a book of maps' is 'atlas'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a book of maps?|dictionary|catalogue|atlas|almanac|2|'atlas' means 'a book of maps'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a book of maps.|dictionary|atlas|catalogue|almanac|1|The one-word substitute for 'a book of maps' is 'atlas'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a list of books.|register|catalogue|index|atlas|1|'a list of books' is 'catalogue'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a list of books?|index|catalogue|atlas|register|1|'catalogue' means 'a list of books'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a list of books.|catalogue|index|register|atlas|0|The one-word substitute for 'a list of books' is 'catalogue'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where dead bodies are kept?|hospital|cemetery|mortuary|museum|2|'mortuary' means 'a place where dead bodies are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where dead bodies are buried.|cemetery|garden|church|mortuary|0|'a place where dead bodies are buried' is 'cemetery'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where dead bodies are buried?|cemetery|garden|mortuary|church|0|'cemetery' means 'a place where dead bodies are buried'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where dead bodies are buried.|church|cemetery|garden|mortuary|1|The one-word substitute for 'a place where dead bodies are buried' is 'cemetery'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who sells medicines.|chemist|doctor|nurse|surgeon|0|'a person who sells medicines' is 'chemist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who sells medicines?|nurse|doctor|chemist|surgeon|2|'chemist' means 'a person who sells medicines'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who sells medicines.|doctor|chemist|nurse|surgeon|1|The one-word substitute for 'a person who sells medicines' is 'chemist'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who makes bread.|butcher|baker|miller|cook|1|'a person who makes bread' is 'baker'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who makes bread?|baker|cook|butcher|miller|0|'baker' means 'a person who makes bread'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who makes bread.|butcher|miller|cook|baker|3|The one-word substitute for 'a person who makes bread' is 'baker'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who makes shoes.|tailor|cobbler|carpenter|blacksmith|1|'a person who makes shoes' is 'cobbler'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who makes shoes?|carpenter|cobbler|tailor|blacksmith|1|'cobbler' means 'a person who makes shoes'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who makes shoes.|carpenter|blacksmith|cobbler|tailor|2|The one-word substitute for 'a person who makes shoes' is 'cobbler'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who makes clothes.|draper|tailor|cobbler|weaver|1|'a person who makes clothes' is 'tailor'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who makes clothes?|tailor|cobbler|draper|weaver|0|'tailor' means 'a person who makes clothes'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who makes clothes.|tailor|weaver|cobbler|draper|0|The one-word substitute for 'a person who makes clothes' is 'tailor'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who flies an aeroplane.|driver|pilot|captain|sailor|1|'a person who flies an aeroplane' is 'pilot'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who flies an aeroplane?|pilot|captain|driver|sailor|0|'pilot' means 'a person who flies an aeroplane'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who flies an aeroplane.|pilot|driver|captain|sailor|0|The one-word substitute for 'a person who flies an aeroplane' is 'pilot'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who treats the sick.|nurse|chemist|patient|doctor|3|'a person who treats the sick' is 'doctor'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who treats the sick?|doctor|nurse|chemist|patient|0|'doctor' means 'a person who treats the sick'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who treats the sick.|doctor|patient|chemist|nurse|0|The one-word substitute for 'a person who treats the sick' is 'doctor'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who writes poems.|author|critic|poet|novelist|2|'a person who writes poems' is 'poet'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who writes poems?|critic|novelist|author|poet|3|'poet' means 'a person who writes poems'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who writes poems.|poet|critic|novelist|author|0|The one-word substitute for 'a person who writes poems' is 'poet'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who paints pictures.|poet|artist|painter|sculptor|2|'a person who paints pictures' is 'painter'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who paints pictures?|poet|artist|sculptor|painter|3|'painter' means 'a person who paints pictures'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who paints pictures.|poet|sculptor|painter|artist|2|The one-word substitute for 'a person who paints pictures' is 'painter'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who acts in plays.|dancer|singer|actor|poet|2|'a person who acts in plays' is 'actor'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who acts in plays?|actor|poet|singer|dancer|0|'actor' means 'a person who acts in plays'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who acts in plays.|singer|poet|dancer|actor|3|The one-word substitute for 'a person who acts in plays' is 'actor'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who steals.|liar|cheat|thief|robber|2|'a person who steals' is 'thief'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who steals?|liar|cheat|thief|robber|2|'thief' means 'a person who steals'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who steals.|robber|thief|liar|cheat|1|The one-word substitute for 'a person who steals' is 'thief'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who tells lies.|cheat|thief|liar|hypocrite|2|'a person who tells lies' is 'liar'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who tells lies?|cheat|thief|liar|hypocrite|2|'liar' means 'a person who tells lies'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who tells lies.|thief|cheat|liar|hypocrite|2|The one-word substitute for 'a person who tells lies' is 'liar'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who is always hopeful.|realist|idealist|pessimist|optimist|3|'a person who is always hopeful' is 'optimist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who is always hopeful?|pessimist|idealist|realist|optimist|3|'optimist' means 'a person who is always hopeful'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who is always hopeful.|optimist|idealist|realist|pessimist|0|The one-word substitute for 'a person who is always hopeful' is 'optimist'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who always expects the worst.|optimist|realist|fatalist|pessimist|3|'a person who always expects the worst' is 'pessimist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who always expects the worst?|optimist|pessimist|fatalist|realist|1|'pessimist' means 'a person who always expects the worst'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who always expects the worst.|fatalist|optimist|realist|pessimist|3|The one-word substitute for 'a person who always expects the worst' is 'pessimist'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who lives alone?|monk|pilgrim|recluse|hermit|2|'recluse' means 'a person who lives alone'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who has no money.|pauper|beggar|bankrupt|debtor|0|'a person who has no money' is 'pauper'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who has no money?|debtor|beggar|bankrupt|pauper|3|'pauper' means 'a person who has no money'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who has no money.|bankrupt|beggar|pauper|debtor|2|The one-word substitute for 'a person who has no money' is 'pauper'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a person who is new to a job.|master|expert|novice|veteran|2|'a person who is new to a job' is 'novice'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a person who is new to a job?|expert|novice|veteran|master|1|'novice' means 'a person who is new to a job'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a person who is new to a job.|master|expert|novice|veteran|2|The one-word substitute for 'a person who is new to a job' is 'novice'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be seen?|visible|transparent|opaque|invisible|3|'invisible' means 'that which cannot be seen'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be heard?|inaudible|audible|loud|silent|0|'inaudible' means 'that which cannot be heard'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be believed?|likely|credible|possible|incredible|3|'incredible' means 'that which cannot be believed'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be read?|plain|clear|legible|illegible|3|'illegible' means 'that which cannot be read'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be cured?|chronic|fatal|curable|incurable|3|'incurable' means 'that which cannot be cured'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be avoided?|possible|certain|avoidable|inevitable|3|'inevitable' means 'that which cannot be avoided'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: that which cannot be defeated.|invincible|mortal|vincible|weak|0|'that which cannot be defeated' is 'invincible'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be defeated?|invincible|mortal|weak|vincible|0|'invincible' means 'that which cannot be defeated'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: that which cannot be defeated.|mortal|weak|invincible|vincible|2|The one-word substitute for 'that which cannot be defeated' is 'invincible'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: that which cannot be destroyed.|fragile|perishable|indestructible|mortal|2|'that which cannot be destroyed' is 'indestructible'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be destroyed?|mortal|perishable|indestructible|fragile|2|'indestructible' means 'that which cannot be destroyed'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: that which cannot be destroyed.|mortal|fragile|perishable|indestructible|3|The one-word substitute for 'that which cannot be destroyed' is 'indestructible'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: that which cannot be expressed in words.|expressible|simple|plain|inexpressible|3|'that which cannot be expressed in words' is 'inexpressible'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be expressed in words?|plain|expressible|simple|inexpressible|3|'inexpressible' means 'that which cannot be expressed in words'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: that which cannot be expressed in words.|simple|plain|inexpressible|expressible|2|The one-word substitute for 'that which cannot be expressed in words' is 'inexpressible'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: that which cannot be seen through.|glassy|transparent|opaque|clear|2|'that which cannot be seen through' is 'opaque'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which cannot be seen through?|clear|opaque|transparent|glassy|1|'opaque' means 'that which cannot be seen through'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: that which cannot be seen through.|transparent|glassy|clear|opaque|3|The one-word substitute for 'that which cannot be seen through' is 'opaque'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: that which can be seen through.|opaque|dark|cloudy|transparent|3|'that which can be seen through' is 'transparent'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: that which can be seen through?|dark|opaque|transparent|cloudy|2|'transparent' means 'that which can be seen through'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: that which can be seen through.|opaque|cloudy|dark|transparent|3|The one-word substitute for 'that which can be seen through' is 'transparent'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the act of killing oneself.|murder|sacrifice|suicide|homicide|2|'the act of killing oneself' is 'suicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the act of killing oneself?|murder|sacrifice|suicide|homicide|2|'suicide' means 'the act of killing oneself'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the act of killing oneself.|suicide|sacrifice|murder|homicide|0|The one-word substitute for 'the act of killing oneself' is 'suicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the act of killing a king.|regicide|patricide|homicide|suicide|0|'the act of killing a king' is 'regicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the act of killing a king?|patricide|regicide|homicide|suicide|1|'regicide' means 'the act of killing a king'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the act of killing a king.|regicide|patricide|suicide|homicide|0|The one-word substitute for 'the act of killing a king' is 'regicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the act of killing one's brother.|regicide|homicide|fratricide|patricide|2|'the act of killing one's brother' is 'fratricide'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the act of killing one's brother?|fratricide|regicide|homicide|patricide|0|'fratricide' means 'the act of killing one's brother'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the act of killing one's brother.|fratricide|patricide|regicide|homicide|0|The one-word substitute for 'the act of killing one's brother' is 'fratricide'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: the act of killing one's father.|matricide|patricide|homicide|fratricide|1|'the act of killing one's father' is 'patricide'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: the act of killing one's father?|matricide|patricide|homicide|fratricide|1|'patricide' means 'the act of killing one's father'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: the act of killing one's father.|matricide|homicide|patricide|fratricide|2|The one-word substitute for 'the act of killing one's father' is 'patricide'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: murder of a human being.|genocide|suicide|homicide|murder|2|'murder of a human being' is 'homicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: murder of a human being?|homicide|suicide|murder|genocide|0|'homicide' means 'murder of a human being'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: murder of a human being.|murder|suicide|homicide|genocide|2|The one-word substitute for 'murder of a human being' is 'homicide'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where animals are kept.|farm|museum|zoo|park|2|'a place where animals are kept' is 'zoo'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where animals are kept?|farm|park|zoo|museum|2|'zoo' means 'a place where animals are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where animals are kept.|farm|park|zoo|museum|2|The one-word substitute for 'a place where animals are kept' is 'zoo'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where books are kept.|library|museum|office|school|0|'a place where books are kept' is 'library'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where books are kept?|museum|library|office|school|1|'library' means 'a place where books are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where books are kept.|museum|library|school|office|1|The one-word substitute for 'a place where books are kept' is 'library'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where money is kept.|treasury|bank|shop|vault|1|'a place where money is kept' is 'bank'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where money is kept?|treasury|shop|vault|bank|3|'bank' means 'a place where money is kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where money is kept.|bank|vault|shop|treasury|0|The one-word substitute for 'a place where money is kept' is 'bank'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where weapons are kept?|barrack|armoury|museum|factory|1|'armoury' means 'a place where weapons are kept'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where grain is stored.|barn|granary|cellar|godown|1|'a place where grain is stored' is 'granary'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where grain is stored?|granary|godown|barn|cellar|0|'granary' means 'a place where grain is stored'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where grain is stored.|cellar|granary|godown|barn|1|The one-word substitute for 'a place where grain is stored' is 'granary'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where birds live.|nest|hive|stable|den|0|'a place where birds live' is 'nest'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where birds live?|hive|stable|den|nest|3|'nest' means 'a place where birds live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where birds live.|hive|stable|den|nest|3|The one-word substitute for 'a place where birds live' is 'nest'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where bees live.|hive|stable|den|nest|0|'a place where bees live' is 'hive'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where bees live?|nest|hive|stable|den|1|'hive' means 'a place where bees live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where bees live.|stable|den|nest|hive|3|The one-word substitute for 'a place where bees live' is 'hive'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where lions live.|stable|den|nest|hive|1|'a place where lions live' is 'den'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where lions live?|stable|hive|den|nest|2|'den' means 'a place where lions live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where lions live.|nest|stable|den|hive|2|The one-word substitute for 'a place where lions live' is 'den'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where horses live.|shed|den|stable|nest|2|'a place where horses live' is 'stable'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where horses live?|shed|den|stable|nest|2|'stable' means 'a place where horses live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where horses live.|nest|shed|stable|den|2|The one-word substitute for 'a place where horses live' is 'stable'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where dogs live.|den|sty|stable|kennel|3|'a place where dogs live' is 'kennel'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where dogs live?|sty|kennel|stable|den|1|'kennel' means 'a place where dogs live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where dogs live.|kennel|stable|den|sty|0|The one-word substitute for 'a place where dogs live' is 'kennel'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where pigs live.|fold|kennel|sty|stable|2|'a place where pigs live' is 'sty'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where pigs live?|stable|sty|fold|kennel|1|'sty' means 'a place where pigs live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where pigs live.|sty|fold|kennel|stable|0|The one-word substitute for 'a place where pigs live' is 'sty'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a place where sheep live.|stable|kennel|fold|sty|2|'a place where sheep live' is 'fold'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a place where sheep live?|kennel|stable|fold|sty|2|'fold' means 'a place where sheep live'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a place where sheep live.|sty|kennel|stable|fold|3|The one-word substitute for 'a place where sheep live' is 'fold'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of sheep.|swarm|flock|pack|herd|1|'a group of sheep' is 'flock'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of sheep?|pack|herd|swarm|flock|3|'flock' means 'a group of sheep'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of sheep.|swarm|herd|flock|pack|2|The one-word substitute for 'a group of sheep' is 'flock'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of wolves.|pack|herd|shoal|flock|0|'a group of wolves' is 'pack'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of wolves?|flock|pack|herd|shoal|1|'pack' means 'a group of wolves'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of wolves.|shoal|pack|flock|herd|1|The one-word substitute for 'a group of wolves' is 'pack'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of bees.|swarm|pack|herd|flock|0|'a group of bees' is 'swarm'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of bees?|swarm|pack|flock|herd|0|'swarm' means 'a group of bees'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of bees.|flock|herd|swarm|pack|2|The one-word substitute for 'a group of bees' is 'swarm'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of fish.|shoal|swarm|flock|pack|0|'a group of fish' is 'shoal'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of fish?|pack|shoal|swarm|flock|1|'shoal' means 'a group of fish'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of fish.|shoal|swarm|pack|flock|0|The one-word substitute for 'a group of fish' is 'shoal'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of cattle.|crowd|pack|flock|herd|3|'a group of cattle' is 'herd'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of cattle?|crowd|pack|herd|flock|2|'herd' means 'a group of cattle'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of cattle.|crowd|pack|herd|flock|2|The one-word substitute for 'a group of cattle' is 'herd'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a group of people.|pack|crowd|flock|herd|1|'a group of people' is 'crowd'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a group of people?|pack|crowd|flock|herd|1|'crowd' means 'a group of people'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a group of people.|flock|pack|crowd|herd|2|The one-word substitute for 'a group of people' is 'crowd'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young dog.|kitten|cub|calf|puppy|3|'a young dog' is 'puppy'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young dog?|cub|puppy|calf|kitten|1|'puppy' means 'a young dog'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young dog.|puppy|calf|cub|kitten|0|The one-word substitute for 'a young dog' is 'puppy'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young cat.|kitten|calf|cub|puppy|0|'a young cat' is 'kitten'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young cat?|kitten|calf|cub|puppy|0|'kitten' means 'a young cat'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young cat.|kitten|puppy|cub|calf|0|The one-word substitute for 'a young cat' is 'kitten'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young cow.|foal|kitten|calf|puppy|2|'a young cow' is 'calf'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young cow?|puppy|calf|foal|kitten|1|'calf' means 'a young cow'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young cow.|puppy|foal|calf|kitten|2|The one-word substitute for 'a young cow' is 'calf'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young horse.|foal|cub|kid|calf|0|'a young horse' is 'foal'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young horse?|cub|foal|kid|calf|1|'foal' means 'a young horse'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young horse.|calf|cub|foal|kid|2|The one-word substitute for 'a young horse' is 'foal'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young goat.|kid|lamb|cub|calf|0|'a young goat' is 'kid'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young goat?|calf|kid|lamb|cub|1|'kid' means 'a young goat'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young goat.|lamb|cub|kid|calf|2|The one-word substitute for 'a young goat' is 'kid'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young sheep.|lamb|cub|calf|kid|0|'a young sheep' is 'lamb'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young sheep?|kid|calf|lamb|cub|2|'lamb' means 'a young sheep'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young sheep.|calf|lamb|cub|kid|1|The one-word substitute for 'a young sheep' is 'lamb'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young lion.|kitten|chick|cub|puppy|2|'a young lion' is 'cub'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young lion?|puppy|chick|kitten|cub|3|'cub' means 'a young lion'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young lion.|chick|cub|kitten|puppy|1|The one-word substitute for 'a young lion' is 'cub'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young bird.|cub|chick|kitten|puppy|1|'a young bird' is 'chick'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young bird?|chick|kitten|cub|puppy|0|'chick' means 'a young bird'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young bird.|cub|chick|puppy|kitten|1|The one-word substitute for 'a young bird' is 'chick'.
+Class 12 English|Vocabulary|One-Word Substitution|Give one word for: a young frog.|cub|chick|tadpole|larva|2|'a young frog' is 'tadpole'.
+Class 12 English|Vocabulary|One-Word Substitution|Which word means: a young frog?|cub|tadpole|larva|chick|1|'tadpole' means 'a young frog'.
+Class 12 English|Vocabulary|One-Word Substitution|Choose the one-word substitute for: a young frog.|chick|larva|cub|tadpole|3|The one-word substitute for 'a young frog' is 'tadpole'.
+Class 12 English|Vocabulary|Idioms|What does the idiom 'to bite the dust' mean?|to be defeated|to run away|to win a battle|to eat dust|0|The idiom 'to bite the dust' means 'to be defeated'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to bite the dust'.|to win a battle|to be defeated|to eat dust|to run away|1|'to bite the dust' means 'to be defeated'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to break the ice'.|to break a promise|to make a beginning|to feel cold|to stop talking|1|'to break the ice' means 'to make a beginning'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to burn the midnight oil'.|to light a lamp|to sleep early|to waste oil|to work late at night|3|'to burn the midnight oil' means 'to work late at night'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to call a spade a spade'.|to keep silent|to speak plainly|to tell a lie|to dig a grave|1|'to call a spade a spade' means 'to speak plainly'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to cry over spilt milk'.|to clean the floor|to regret what cannot be undone|to waste milk|to weep for joy|1|'to cry over spilt milk' means 'to regret what cannot be undone'.
+Class 12 English|Vocabulary|Idioms|What does the idiom 'to face the music' mean?|to run away|to enjoy music|to sing a song|to face the consequences|3|The idiom 'to face the music' means 'to face the consequences'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to face the music'.|to run away|to enjoy music|to sing a song|to face the consequences|3|'to face the music' means 'to face the consequences'.
+Class 12 English|Vocabulary|Idioms|Choose the correct meaning of 'to hit the nail on the head'.|to hurt oneself|to miss the point|to say the exact thing|to build a house|2|'to hit the nail on the head' means 'to say the exact thing'.
