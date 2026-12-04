@@ -1,0 +1,1000 @@
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 165 natural numbers?|27391/2|13698|13695|13695/2|2|Sum = n(n + 1)/2 = 165 x 166/2 = 13695.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 181 natural numbers?|1/16471|16471|16472|16473|1|Sum = n(n + 1)/2 = 181 x 182/2 = 16471.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 155 natural numbers?|24181/2|12090|12092|24180|1|Sum = n(n + 1)/2 = 155 x 156/2 = 12090.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 108 natural numbers?|5886|-5886|5888|11773/2|0|Sum = n(n + 1)/2 = 108 x 109/2 = 5886.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 111 natural numbers?|6216|-6216|18649/3|6213|0|Sum = n(n + 1)/2 = 111 x 112/2 = 6216.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 21 natural numbers?|231|-231|229|694/3|0|Sum = n(n + 1)/2 = 21 x 22/2 = 231.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 44 natural numbers?|990|2972/3|1980|2969/3|0|Sum = n(n + 1)/2 = 44 x 45/2 = 990.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 8 natural numbers?|34|36|106/3|1/36|1|Sum = n(n + 1)/2 = 8 x 9/2 = 36.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 59 natural numbers?|3541/2|1769|1768|1770|3|Sum = n(n + 1)/2 = 59 x 60/2 = 1770.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 126 natural numbers?|24004/3|8003|8001|8004|2|Sum = n(n + 1)/2 = 126 x 127/2 = 8001.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 88 natural numbers?|11749/3|3915|3917|3916|3|Sum = n(n + 1)/2 = 88 x 89/2 = 3916.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 179 natural numbers?|16113|48332/3|16109|16110|3|Sum = n(n + 1)/2 = 179 x 180/2 = 16110.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 86 natural numbers?|11224/3|3739|3741|3741/2|2|Sum = n(n + 1)/2 = 86 x 87/2 = 3741.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 144 natural numbers?|20881/2|31321/3|10440|10439|2|Sum = n(n + 1)/2 = 144 x 145/2 = 10440.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 91 natural numbers?|4186|4187|12559/3|12556/3|0|Sum = n(n + 1)/2 = 91 x 92/2 = 4186.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 98 natural numbers?|9702|4851|4850|4854|1|Sum = n(n + 1)/2 = 98 x 99/2 = 4851.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 75 natural numbers?|2852|2850|2853|1/2850|1|Sum = n(n + 1)/2 = 75 x 76/2 = 2850.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 70 natural numbers?|2482|7457/3|2485|2487|2|Sum = n(n + 1)/2 = 70 x 71/2 = 2485.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 89 natural numbers?|4005|4004|8009/2|-4005|0|Sum = n(n + 1)/2 = 89 x 90/2 = 4005.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 192 natural numbers?|55585/3|18526|37056|18528|3|Sum = n(n + 1)/2 = 192 x 193/2 = 18528.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 185 natural numbers?|51614/3|17205/2|17205|34411/2|2|Sum = n(n + 1)/2 = 185 x 186/2 = 17205.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 39 natural numbers?|-780|780|390|2339/3|1|Sum = n(n + 1)/2 = 39 x 40/2 = 780.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 97 natural numbers?|4753/2|4753|14258/3|1/4753|1|Sum = n(n + 1)/2 = 97 x 98/2 = 4753.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 150 natural numbers?|22649/2|11325/2|33976/3|11325|3|Sum = n(n + 1)/2 = 150 x 151/2 = 11325.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 76 natural numbers?|2926|2927|5853/2|5852|0|Sum = n(n + 1)/2 = 76 x 77/2 = 2926.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 172 natural numbers?|44635/3|29755/2|14876|14878|3|Sum = n(n + 1)/2 = 172 x 173/2 = 14878.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 51 natural numbers?|1326|3976/3|663|1323|0|Sum = n(n + 1)/2 = 51 x 52/2 = 1326.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 74 natural numbers?|5549/2|2775/2|2775|8327/3|2|Sum = n(n + 1)/2 = 74 x 75/2 = 2775.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 25 natural numbers?|-325|650|325|1/325|2|Sum = n(n + 1)/2 = 25 x 26/2 = 325.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 101 natural numbers?|15454/3|5154|10303/2|5151|3|Sum = n(n + 1)/2 = 101 x 102/2 = 5151.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 90 natural numbers?|12287/3|1/4095|4095|8190|2|Sum = n(n + 1)/2 = 90 x 91/2 = 4095.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 96 natural numbers?|9312|4656|9311/2|13967/3|1|Sum = n(n + 1)/2 = 96 x 97/2 = 4656.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 40 natural numbers?|2459/3|2458/3|1641/2|820|3|Sum = n(n + 1)/2 = 40 x 41/2 = 820.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 162 natural numbers?|26407/2|39611/3|13203|39610/3|2|Sum = n(n + 1)/2 = 162 x 163/2 = 13203.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 141 natural numbers?|-10011|10011|30034/3|10012|1|Sum = n(n + 1)/2 = 141 x 142/2 = 10011.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 138 natural numbers?|9591|9591/2|9590|28774/3|0|Sum = n(n + 1)/2 = 138 x 139/2 = 9591.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 197 natural numbers?|58507/3|19506|19504|19503|3|Sum = n(n + 1)/2 = 197 x 198/2 = 19503.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 85 natural numbers?|10964/3|10967/3|3655/2|3655|3|Sum = n(n + 1)/2 = 85 x 86/2 = 3655.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 57 natural numbers?|4960/3|4958/3|1653|1653/2|2|Sum = n(n + 1)/2 = 57 x 58/2 = 1653.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 18 natural numbers?|515/3|341/2|171|168|2|Sum = n(n + 1)/2 = 18 x 19/2 = 171.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 77 natural numbers?|3003|3005|3002|6006|0|Sum = n(n + 1)/2 = 77 x 78/2 = 3003.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 22 natural numbers?|1/253|506|256|253|3|Sum = n(n + 1)/2 = 22 x 23/2 = 253.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 183 natural numbers?|16838|33672|16837|16836|3|Sum = n(n + 1)/2 = 183 x 184/2 = 16836.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 119 natural numbers?|21421/3|7140|7137|7139|1|Sum = n(n + 1)/2 = 119 x 120/2 = 7140.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 23 natural numbers?|276|827/3|278|830/3|0|Sum = n(n + 1)/2 = 23 x 24/2 = 276.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 112 natural numbers?|6326|1/6328|6329|6328|3|Sum = n(n + 1)/2 = 112 x 113/2 = 6328.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 107 natural numbers?|11557/2|1/5778|5778|11555/2|2|Sum = n(n + 1)/2 = 107 x 108/2 = 5778.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 47 natural numbers?|3382/3|1128|1131|2255/2|1|Sum = n(n + 1)/2 = 47 x 48/2 = 1128.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 139 natural numbers?|-9730|9730|19461/2|29189/3|1|Sum = n(n + 1)/2 = 139 x 140/2 = 9730.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 125 natural numbers?|15751/2|7876|7875|7872|2|Sum = n(n + 1)/2 = 125 x 126/2 = 7875.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 71 natural numbers?|2556|2553|5112|2554|0|Sum = n(n + 1)/2 = 71 x 72/2 = 2556.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 130 natural numbers?|8515|1/8515|25546/3|8518|0|Sum = n(n + 1)/2 = 130 x 131/2 = 8515.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 188 natural numbers?|17766|53297/3|35533/2|17767|0|Sum = n(n + 1)/2 = 188 x 189/2 = 17766.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 31 natural numbers?|496|993/2|497|498|0|Sum = n(n + 1)/2 = 31 x 32/2 = 496.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 186 natural numbers?|-17391|17391/2|17391|17394|2|Sum = n(n + 1)/2 = 186 x 187/2 = 17391.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 199 natural numbers?|9950|19900|19897|19899|1|Sum = n(n + 1)/2 = 199 x 200/2 = 19900.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 56 natural numbers?|4790/3|1596|4787/3|1597|1|Sum = n(n + 1)/2 = 56 x 57/2 = 1596.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 35 natural numbers?|1889/3|630|315|1260|1|Sum = n(n + 1)/2 = 35 x 36/2 = 630.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 193 natural numbers?|18723|-18721|18721|56162/3|2|Sum = n(n + 1)/2 = 193 x 194/2 = 18721.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 37 natural numbers?|703|2111/3|1407/2|2108/3|0|Sum = n(n + 1)/2 = 37 x 38/2 = 703.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 30 natural numbers?|464|1394/3|465|467|2|Sum = n(n + 1)/2 = 30 x 31/2 = 465.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 29 natural numbers?|-435|1304/3|435|436|2|Sum = n(n + 1)/2 = 29 x 30/2 = 435.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 163 natural numbers?|13363|1/13366|13366|26733/2|2|Sum = n(n + 1)/2 = 163 x 164/2 = 13366.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 24 natural numbers?|150|300|901/3|301|1|Sum = n(n + 1)/2 = 24 x 25/2 = 300.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 116 natural numbers?|6785|1/6786|6786|6788|2|Sum = n(n + 1)/2 = 116 x 117/2 = 6786.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 166 natural numbers?|27722|13861|13859|-13861|1|Sum = n(n + 1)/2 = 166 x 167/2 = 13861.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 184 natural numbers?|17022|34040|17020|17017|2|Sum = n(n + 1)/2 = 184 x 185/2 = 17020.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 106 natural numbers?|17012/3|5670|5674|5671|3|Sum = n(n + 1)/2 = 106 x 107/2 = 5671.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 154 natural numbers?|35806/3|11937|11935|11932|2|Sum = n(n + 1)/2 = 154 x 155/2 = 11935.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 13 natural numbers?|91|88|94|-91|0|Sum = n(n + 1)/2 = 13 x 14/2 = 91.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 68 natural numbers?|2343|1/2346|2346|2348|2|Sum = n(n + 1)/2 = 68 x 69/2 = 2346.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 82 natural numbers?|3401|3403|6806|1/3403|1|Sum = n(n + 1)/2 = 82 x 83/2 = 3403.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 196 natural numbers?|19303|19305|1/19306|19306|3|Sum = n(n + 1)/2 = 196 x 197/2 = 19306.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 15 natural numbers?|120|240|122|362/3|0|Sum = n(n + 1)/2 = 15 x 16/2 = 120.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 118 natural numbers?|21061/3|21065/3|7021|7024|2|Sum = n(n + 1)/2 = 118 x 119/2 = 7021.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 121 natural numbers?|22144/3|7381|7384|-7381|1|Sum = n(n + 1)/2 = 121 x 122/2 = 7381.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 167 natural numbers?|42083/3|14028|28056|42085/3|1|Sum = n(n + 1)/2 = 167 x 168/2 = 14028.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 60 natural numbers?|1/1830|5491/3|1827|1830|3|Sum = n(n + 1)/2 = 60 x 61/2 = 1830.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 102 natural numbers?|5253|15760/3|15761/3|5253/2|0|Sum = n(n + 1)/2 = 102 x 103/2 = 5253.
+Class 11 Mathematics|Miscellaneous Series|Sum of natural numbers|What is the sum of the first 180 natural numbers?|16292|16287|16290|1/16290|2|Sum = n(n + 1)/2 = 180 x 181/2 = 16290.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 21^2?|3311|9932/3|9935/3|9931/3|0|Sum = n(n + 1)(2n + 1)/6 = 21 x 22 x 43/6 = 3311.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 42^2?|25585|-25585|76753/3|25585/2|0|Sum = n(n + 1)(2n + 1)/6 = 42 x 43 x 85/6 = 25585.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 6^2?|274/3|-91|90|91|3|Sum = n(n + 1)(2n + 1)/6 = 6 x 7 x 13/6 = 91.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 38^2?|19019|19017|57059/3|38039/2|0|Sum = n(n + 1)(2n + 1)/6 = 38 x 39 x 77/6 = 19019.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 50^2?|85850|42925|42922|128777/3|1|Sum = n(n + 1)(2n + 1)/6 = 50 x 51 x 101/6 = 42925.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 97^2?|308943|617890|308942|308945|3|Sum = n(n + 1)(2n + 1)/6 = 97 x 98 x 195/6 = 308945.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 35^2?|14910|1/14910|44732/3|7455|0|Sum = n(n + 1)(2n + 1)/6 = 35 x 36 x 71/6 = 14910.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 91^2?|255346|255345|766037/3|255347|0|Sum = n(n + 1)(2n + 1)/6 = 91 x 92 x 183/6 = 255346.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 73^2?|264697/2|264698|132347|132349|3|Sum = n(n + 1)(2n + 1)/6 = 73 x 74 x 147/6 = 132349.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 55^2?|56983|170942/3|56980|170941/3|2|Sum = n(n + 1)(2n + 1)/6 = 55 x 56 x 111/6 = 56980.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 41^2?|23821|71464/3|-23821|47641/2|0|Sum = n(n + 1)(2n + 1)/6 = 41 x 42 x 83/6 = 23821.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 98^2?|637099/2|-318549|318552|318549|3|Sum = n(n + 1)(2n + 1)/6 = 98 x 99 x 197/6 = 318549.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 82^2?|187163|187165|-187165|374331/2|1|Sum = n(n + 1)(2n + 1)/6 = 82 x 83 x 165/6 = 187165.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 23^2?|12973/3|4327|2162|4324|3|Sum = n(n + 1)(2n + 1)/6 = 23 x 24 x 47/6 = 4324.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 49^2?|40426|40425/2|40425|40428|2|Sum = n(n + 1)(2n + 1)/6 = 49 x 50 x 99/6 = 40425.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 11^2?|253|507|-506|506|3|Sum = n(n + 1)(2n + 1)/6 = 11 x 12 x 23/6 = 506.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 30^2?|9452|28366/3|9458|9455|3|Sum = n(n + 1)(2n + 1)/6 = 30 x 31 x 61/6 = 9455.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 88^2?|231044|231047|231041|693134/3|0|Sum = n(n + 1)(2n + 1)/6 = 88 x 89 x 177/6 = 231044.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 71^2?|121835|243673/2|121836|60918|2|Sum = n(n + 1)(2n + 1)/6 = 71 x 72 x 143/6 = 121836.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 95^2?|580641/2|290319|290318|290320|3|Sum = n(n + 1)(2n + 1)/6 = 95 x 96 x 191/6 = 290320.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 24^2?|14701/3|-4900|4900|4897|2|Sum = n(n + 1)(2n + 1)/6 = 24 x 25 x 49/6 = 4900.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 18^2?|2107|2106|2109|6326/3|2|Sum = n(n + 1)(2n + 1)/6 = 18 x 19 x 37/6 = 2109.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 40^2?|22140|44280|22143|22139|0|Sum = n(n + 1)(2n + 1)/6 = 40 x 41 x 81/6 = 22140.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 70^2?|116798|116793|116795|233590|2|Sum = n(n + 1)(2n + 1)/6 = 70 x 71 x 141/6 = 116795.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 76^2?|149225|149226|447677/3|447679/3|1|Sum = n(n + 1)(2n + 1)/6 = 76 x 77 x 153/6 = 149226.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 51^2?|45527|136577/3|45529|45526|3|Sum = n(n + 1)(2n + 1)/6 = 51 x 52 x 103/6 = 45526.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 36^2?|16204|1/16206|16206|48619/3|2|Sum = n(n + 1)(2n + 1)/6 = 36 x 37 x 73/6 = 16206.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 10^2?|386|388|384|385|3|Sum = n(n + 1)(2n + 1)/6 = 10 x 11 x 21/6 = 385.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 39^2?|20540|-20540|20541|10270|0|Sum = n(n + 1)(2n + 1)/6 = 39 x 40 x 79/6 = 20540.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 93^2?|272462|-272459|817378/3|272459|3|Sum = n(n + 1)(2n + 1)/6 = 93 x 94 x 187/6 = 272459.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 63^2?|170689/2|85342|256034/3|85344|3|Sum = n(n + 1)(2n + 1)/6 = 63 x 64 x 127/6 = 85344.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 66^2?|98020|98021|294061/3|98023|1|Sum = n(n + 1)(2n + 1)/6 = 66 x 67 x 133/6 = 98021.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 45^2?|-31395|62790|31398|31395|3|Sum = n(n + 1)(2n + 1)/6 = 45 x 46 x 91/6 = 31395.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 52^2?|144691/3|48230|48227|48229|1|Sum = n(n + 1)(2n + 1)/6 = 52 x 53 x 105/6 = 48230.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 100^2?|338352|338353|1015049/3|338350|3|Sum = n(n + 1)(2n + 1)/6 = 100 x 101 x 201/6 = 338350.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 58^2?|66728|66729|200186/3|133458|1|Sum = n(n + 1)(2n + 1)/6 = 58 x 59 x 117/6 = 66729.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 7^2?|1/140|140|421/3|-140|1|Sum = n(n + 1)(2n + 1)/6 = 7 x 8 x 15/6 = 140.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 62^2?|81375|81376|81373|81374|0|Sum = n(n + 1)(2n + 1)/6 = 62 x 63 x 125/6 = 81375.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 60^2?|221431/3|73810|1/73810|147619/2|1|Sum = n(n + 1)(2n + 1)/6 = 60 x 61 x 121/6 = 73810.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 80^2?|173880|347761/2|521642/3|521639/3|0|Sum = n(n + 1)(2n + 1)/6 = 80 x 81 x 161/6 = 173880.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 13^2?|819|822|818|-819|0|Sum = n(n + 1)(2n + 1)/6 = 13 x 14 x 27/6 = 819.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 89^2?|716894/3|238967|238965|1/238965|2|Sum = n(n + 1)(2n + 1)/6 = 89 x 90 x 179/6 = 238965.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 44^2?|88108/3|29370|1/29370|29369|1|Sum = n(n + 1)(2n + 1)/6 = 44 x 45 x 89/6 = 29370.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 72^2?|381062/3|254040|127020|381061/3|2|Sum = n(n + 1)(2n + 1)/6 = 72 x 73 x 145/6 = 127020.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 26^2?|12402|6201|18602/3|6204|1|Sum = n(n + 1)(2n + 1)/6 = 26 x 27 x 53/6 = 6201.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 65^2?|93665|280994/3|93665/2|187330|0|Sum = n(n + 1)(2n + 1)/6 = 65 x 66 x 131/6 = 93665.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 16^2?|1497|2991/2|1496|1495|2|Sum = n(n + 1)(2n + 1)/6 = 16 x 17 x 33/6 = 1496.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 14^2?|1014|1015|-1015|3044/3|1|Sum = n(n + 1)(2n + 1)/6 = 14 x 15 x 29/6 = 1015.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 87^2?|223302|223300|223298|223297|1|Sum = n(n + 1)(2n + 1)/6 = 87 x 88 x 175/6 = 223300.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 31^2?|20833/2|10419|10418|10416|3|Sum = n(n + 1)(2n + 1)/6 = 31 x 32 x 63/6 = 10416.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 22^2?|1/3795|11387/3|3795|11386/3|2|Sum = n(n + 1)(2n + 1)/6 = 22 x 23 x 45/6 = 3795.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 86^2?|215732|215729|647195/3|215731|3|Sum = n(n + 1)(2n + 1)/6 = 86 x 87 x 173/6 = 215731.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 61^2?|232595/3|77531|155061/2|77531/2|1|Sum = n(n + 1)(2n + 1)/6 = 61 x 62 x 123/6 = 77531.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 8^2?|611/3|-204|201|204|3|Sum = n(n + 1)(2n + 1)/6 = 8 x 9 x 17/6 = 204.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 34^2?|27370|13683|13685|41054/3|2|Sum = n(n + 1)(2n + 1)/6 = 34 x 35 x 69/6 = 13685.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 69^2?|111895|111892|111897|-111895|0|Sum = n(n + 1)(2n + 1)/6 = 69 x 70 x 139/6 = 111895.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 75^2?|143451|143452|143450|286899/2|2|Sum = n(n + 1)(2n + 1)/6 = 75 x 76 x 151/6 = 143450.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 99^2?|328352|328347|656699/2|328350|3|Sum = n(n + 1)(2n + 1)/6 = 99 x 100 x 199/6 = 328350.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 47^2?|35720|1/35720|107162/3|71441/2|0|Sum = n(n + 1)(2n + 1)/6 = 47 x 48 x 95/6 = 35720.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 28^2?|7714|23144/3|7716|7713|0|Sum = n(n + 1)(2n + 1)/6 = 28 x 29 x 57/6 = 7714.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 32^2?|1/11440|11437|34318/3|11440|3|Sum = n(n + 1)(2n + 1)/6 = 32 x 33 x 65/6 = 11440.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 43^2?|27434|-27434|27433|27436|0|Sum = n(n + 1)(2n + 1)/6 = 43 x 44 x 87/6 = 27434.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 25^2?|5525|5526|16574/3|5525/2|0|Sum = n(n + 1)(2n + 1)/6 = 25 x 26 x 51/6 = 5525.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 33^2?|12527|1/12529|12526|12529|3|Sum = n(n + 1)(2n + 1)/6 = 33 x 34 x 67/6 = 12529.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 74^2?|137827|413476/3|137825|1/137825|2|Sum = n(n + 1)(2n + 1)/6 = 74 x 75 x 149/6 = 137825.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 54^2?|53952|53954|161867/3|53955|3|Sum = n(n + 1)(2n + 1)/6 = 54 x 55 x 109/6 = 53955.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 77^2?|465463/3|-155155|155156|155155|3|Sum = n(n + 1)(2n + 1)/6 = 77 x 78 x 155/6 = 155155.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 48^2?|114070/3|114074/3|38024|76047/2|2|Sum = n(n + 1)(2n + 1)/6 = 48 x 49 x 97/6 = 38024.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 12^2?|1948/3|652|650|1301/2|2|Sum = n(n + 1)(2n + 1)/6 = 12 x 13 x 25/6 = 650.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 81^2?|180442|180441|360883/2|541325/3|1|Sum = n(n + 1)(2n + 1)/6 = 81 x 82 x 163/6 = 180441.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 67^2?|102511|102510|307529/3|1/102510|1|Sum = n(n + 1)(2n + 1)/6 = 67 x 68 x 135/6 = 102510.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 64^2?|178880|89439|89440|44720|2|Sum = n(n + 1)(2n + 1)/6 = 64 x 65 x 129/6 = 89440.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 9^2?|569/2|857/3|856/3|285|3|Sum = n(n + 1)(2n + 1)/6 = 9 x 10 x 19/6 = 285.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 5^2?|53|55|111/2|1/55|1|Sum = n(n + 1)(2n + 1)/6 = 5 x 6 x 11/6 = 55.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 94^2?|281295|843886/3|843884/3|562589/2|0|Sum = n(n + 1)(2n + 1)/6 = 94 x 95 x 189/6 = 281295.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 68^2?|321401/3|107134|107135|107137|1|Sum = n(n + 1)(2n + 1)/6 = 68 x 69 x 137/6 = 107134.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 27^2?|3465|6932|20792/3|6930|3|Sum = n(n + 1)(2n + 1)/6 = 27 x 28 x 55/6 = 6930.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 78^2?|483715/3|161238|322478|161239|3|Sum = n(n + 1)(2n + 1)/6 = 78 x 79 x 157/6 = 161239.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 57^2?|126729/2|190096/3|190093/3|63365|3|Sum = n(n + 1)(2n + 1)/6 = 57 x 58 x 115/6 = 63365.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares|What is 1^2 + 2^2 + 3^2 + ... + 84^2?|603328/3|201110|603331/3|201111|1|Sum = n(n + 1)(2n + 1)/6 = 84 x 85 x 169/6 = 201110.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 24^3?|180000|270001/3|90000|90002|2|Sum = [n(n + 1)/2]^2 = [300]^2 = 90000.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 42^3?|815409|815411|815408|815409/2|0|Sum = [n(n + 1)/2]^2 = [903]^2 = 815409.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 82^3?|11580409/2|11580411|11580407|11580409|3|Sum = [n(n + 1)/2]^2 = [3403]^2 = 11580409.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 15^3?|28800|14400|1/14400|43201/3|1|Sum = [n(n + 1)/2]^2 = [120]^2 = 14400.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 50^3?|4876877/3|1625623|1625626|1625625|3|Sum = [n(n + 1)/2]^2 = [1275]^2 = 1625625.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 41^3?|741323|741321|1/741321|741319|1|Sum = [n(n + 1)/2]^2 = [861]^2 = 741321.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 23^3?|76178|76176|152351/2|76175|1|Sum = [n(n + 1)/2]^2 = [276]^2 = 76176.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 96^3?|65035007/3|43356671/2|10839168|21678336|3|Sum = [n(n + 1)/2]^2 = [4656]^2 = 21678336.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 54^3?|6615676/3|2205225|2205225/2|6615677/3|1|Sum = [n(n + 1)/2]^2 = [1485]^2 = 2205225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 19^3?|72200|108301/3|-36100|36100|3|Sum = [n(n + 1)/2]^2 = [190]^2 = 36100.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 74^3?|23101877/3|7700625|15401249/2|7700625/2|1|Sum = [n(n + 1)/2]^2 = [2775]^2 = 7700625.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 98^3?|23532201/2|47064401/2|47064403/2|23532201|3|Sum = [n(n + 1)/2]^2 = [4851]^2 = 23532201.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 97^3?|22591011|22591009/2|67773026/3|22591009|3|Sum = [n(n + 1)/2]^2 = [4753]^2 = 22591009.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 83^3?|36456590/3|12152196|1/12152196|12152194|1|Sum = [n(n + 1)/2]^2 = [3486]^2 = 12152196.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 78^3?|28477684/3|9492558|9492561|9492559|2|Sum = [n(n + 1)/2]^2 = [3081]^2 = 9492561.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 99^3?|24502497|24502500|49005001/2|73507498/3|1|Sum = [n(n + 1)/2]^2 = [4950]^2 = 24502500.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 20^3?|44097|44098|44103|44100|3|Sum = [n(n + 1)/2]^2 = [210]^2 = 44100.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 46^3?|1168561|3505684/3|2337122|3505681/3|0|Sum = [n(n + 1)/2]^2 = [1081]^2 = 1168561.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 4^3?|301/3|-100|97|100|3|Sum = [n(n + 1)/2]^2 = [10]^2 = 100.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 26^3?|123202|123203|123201|123201/2|2|Sum = [n(n + 1)/2]^2 = [351]^2 = 123201.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 55^3?|2371600|1185800|4743199/2|2371602|0|Sum = [n(n + 1)/2]^2 = [1540]^2 = 2371600.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 76^3?|25684426/3|8561476|8561478|8561479|1|Sum = [n(n + 1)/2]^2 = [2926]^2 = 8561476.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 9^3?|2027|2025|4051/2|4050|1|Sum = [n(n + 1)/2]^2 = [45]^2 = 2025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 35^3?|396900|396899|1190702/3|793799/2|0|Sum = [n(n + 1)/2]^2 = [630]^2 = 396900.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 89^3?|16040024|16040025/2|48120073/3|16040025|3|Sum = [n(n + 1)/2]^2 = [4005]^2 = 16040025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 80^3?|10497597|31492799/3|10497599|10497600|3|Sum = [n(n + 1)/2]^2 = [3240]^2 = 10497600.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 25^3?|1/105625|211249/2|105625|105623|2|Sum = [n(n + 1)/2]^2 = [325]^2 = 105625.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 28^3?|164834|164839|164835|164836|3|Sum = [n(n + 1)/2]^2 = [406]^2 = 164836.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 13^3?|-8281|24845/3|8281|8280|2|Sum = [n(n + 1)/2]^2 = [91]^2 = 8281.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 77^3?|9018009/2|18036017/2|9018008|9018009|3|Sum = [n(n + 1)/2]^2 = [3003]^2 = 9018009.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 16^3?|36992|18499|18496|18498|2|Sum = [n(n + 1)/2]^2 = [136]^2 = 18496.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 3^3?|36|-36|109/3|73/2|0|Sum = [n(n + 1)/2]^2 = [6]^2 = 36.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 36^3?|1330670/3|443558|443557|443556|3|Sum = [n(n + 1)/2]^2 = [666]^2 = 443556.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 65^3?|4601025|4601028|9202049/2|9202050|0|Sum = [n(n + 1)/2]^2 = [2145]^2 = 4601025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 61^3?|3575879|3575882|10727641/3|3575881|3|Sum = [n(n + 1)/2]^2 = [1891]^2 = 3575881.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 44^3?|1960200|980100|2940298/3|980103|1|Sum = [n(n + 1)/2]^2 = [990]^2 = 980100.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 88^3?|15335056|30670113/2|-15335056|30670111/2|0|Sum = [n(n + 1)/2]^2 = [3916]^2 = 15335056.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 7^3?|784|1569/2|2351/3|786|0|Sum = [n(n + 1)/2]^2 = [28]^2 = 784.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 57^3?|2732409/2|2732409|2732406|2732412|1|Sum = [n(n + 1)/2]^2 = [1653]^2 = 2732409.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 63^3?|4064254|4064256|4064259|4064258|1|Sum = [n(n + 1)/2]^2 = [2016]^2 = 4064256.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 95^3?|62380802/3|1/20793600|20793600|20793602|2|Sum = [n(n + 1)/2]^2 = [4560]^2 = 20793600.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 31^3?|246017|738046/3|246013|246016|3|Sum = [n(n + 1)/2]^2 = [496]^2 = 246016.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 92^3?|9150642|18301286|18301284|1/18301284|2|Sum = [n(n + 1)/2]^2 = [4278]^2 = 18301284.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 12^3?|6084|6086|12169/2|18251/3|0|Sum = [n(n + 1)/2]^2 = [78]^2 = 6084.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 30^3?|216225|1/216225|216228|648674/3|0|Sum = [n(n + 1)/2]^2 = [465]^2 = 216225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 33^3?|944164/3|944161/3|314720|314721|3|Sum = [n(n + 1)/2]^2 = [561]^2 = 314721.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 85^3?|1/13359025|13359024|40077073/3|13359025|3|Sum = [n(n + 1)/2]^2 = [3655]^2 = 13359025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 38^3?|549081/2|549084|1098163/2|549081|3|Sum = [n(n + 1)/2]^2 = [741]^2 = 549081.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 2^3?|11|9/2|9|25/3|2|Sum = [n(n + 1)/2]^2 = [3]^2 = 9.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 64^3?|1/4326400|4326402|4326400|4326399|2|Sum = [n(n + 1)/2]^2 = [2080]^2 = 4326400.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 75^3?|16245000|16245001/2|8122500|-8122500|2|Sum = [n(n + 1)/2]^2 = [2850]^2 = 8122500.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 94^3?|39872449/2|59808677/3|19936225|19936228|2|Sum = [n(n + 1)/2]^2 = [4465]^2 = 19936225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 40^3?|1344799/2|672400|672401|2017199/3|1|Sum = [n(n + 1)/2]^2 = [820]^2 = 672400.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 17^3?|-23409|70228/3|23409/2|23409|3|Sum = [n(n + 1)/2]^2 = [153]^2 = 23409.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 62^3?|3814212|3814209|11442625/3|3814208|1|Sum = [n(n + 1)/2]^2 = [1953]^2 = 3814209.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 70^3?|12350449/2|18525673/3|18525676/3|6175225|3|Sum = [n(n + 1)/2]^2 = [2485]^2 = 6175225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 49^3?|3001251/2|-1500625|1500625|1500623|2|Sum = [n(n + 1)/2]^2 = [1225]^2 = 1500625.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 32^3?|836354/3|278782|557567/2|278784|3|Sum = [n(n + 1)/2]^2 = [528]^2 = 278784.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 91^3?|17522598|8761298|17522599|17522596|3|Sum = [n(n + 1)/2]^2 = [4186]^2 = 17522596.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 5^3?|450|225|-225|223|1|Sum = [n(n + 1)/2]^2 = [15]^2 = 225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 48^3?|1382976|1382977|1382979|-1382976|0|Sum = [n(n + 1)/2]^2 = [1176]^2 = 1382976.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 52^3?|1898881|1898886|5696651/3|1898884|3|Sum = [n(n + 1)/2]^2 = [1378]^2 = 1898884.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 11^3?|4356|4359|4353|-4356|0|Sum = [n(n + 1)/2]^2 = [66]^2 = 4356.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 100^3?|25502503|51005000|25502500|25502502|2|Sum = [n(n + 1)/2]^2 = [5050]^2 = 25502500.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 66^3?|9777041/2|1/4888521|-4888521|4888521|3|Sum = [n(n + 1)/2]^2 = [2211]^2 = 4888521.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 22^3?|192026/3|64008|64009|128018|2|Sum = [n(n + 1)/2]^2 = [253]^2 = 64009.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 21^3?|-53361|53361|53360|106722|1|Sum = [n(n + 1)/2]^2 = [231]^2 = 53361.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 90^3?|16769025|16769022|33538049/2|16769028|0|Sum = [n(n + 1)/2]^2 = [4095]^2 = 16769025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 14^3?|11025|33076/3|11027|11026|0|Sum = [n(n + 1)/2]^2 = [105]^2 = 11025.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 93^3?|19105642|19105638|19105641|19105639|2|Sum = [n(n + 1)/2]^2 = [4371]^2 = 19105641.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 39^3?|608403|1/608400|608400|608399|2|Sum = [n(n + 1)/2]^2 = [780]^2 = 608400.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 56^3?|2547216|7641650/3|2547214|2547219|0|Sum = [n(n + 1)/2]^2 = [1596]^2 = 2547216.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 37^3?|494209|494206|1482625/3|988419/2|0|Sum = [n(n + 1)/2]^2 = [703]^2 = 494209.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 29^3?|378449/2|189227|189225|189222|2|Sum = [n(n + 1)/2]^2 = [435]^2 = 189225.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 87^3?|14653584|14653582|43960750/3|14653585|0|Sum = [n(n + 1)/2]^2 = [3828]^2 = 14653584.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 51^3?|1758279|5274830/3|1758276|-1758276|2|Sum = [n(n + 1)/2]^2 = [1326]^2 = 1758276.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 58^3?|8782565/3|2927522|2927521|2927521/2|2|Sum = [n(n + 1)/2]^2 = [1711]^2 = 2927521.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 68^3?|1/5503716|5503715|16511146/3|5503716|3|Sum = [n(n + 1)/2]^2 = [2346]^2 = 5503716.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 73^3?|7295404|7295401|-7295401|1/7295401|1|Sum = [n(n + 1)/2]^2 = [2701]^2 = 7295401.
+Class 11 Mathematics|Miscellaneous Series|Sum of cubes|What is 1^3 + 2^3 + 3^3 + ... + 71^3?|19599407/3|19599409/3|6533136|13066271/2|2|Sum = [n(n + 1)/2]^2 = [2556]^2 = 6533136.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 95 odd numbers?|9028|27074/3|9025|9023|2|Sum of the first n odd numbers = n^2 = 95^2 = 9025.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 32 odd numbers?|2049/2|1/1024|1024|1023|2|Sum of the first n odd numbers = n^2 = 32^2 = 1024.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 75 odd numbers?|5623|16877/3|16873/3|5625|3|Sum of the first n odd numbers = n^2 = 75^2 = 5625.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 99 odd numbers?|19603/2|9801|29402/3|29405/3|1|Sum of the first n odd numbers = n^2 = 99^2 = 9801.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 98 odd numbers?|9604|28814/3|9602|28810/3|0|Sum of the first n odd numbers = n^2 = 98^2 = 9604.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 49 odd numbers?|2398|2401|4802|4803/2|1|Sum of the first n odd numbers = n^2 = 49^2 = 2401.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 85 odd numbers?|7222|7225/2|21676/3|7225|3|Sum of the first n odd numbers = n^2 = 85^2 = 7225.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 15 odd numbers?|677/3|676/3|225|451/2|2|Sum of the first n odd numbers = n^2 = 15^2 = 225.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 94 odd numbers?|8839|8837|8836|8838|2|Sum of the first n odd numbers = n^2 = 94^2 = 8836.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 40 odd numbers?|1600|4799/3|3201/2|1599|0|Sum of the first n odd numbers = n^2 = 40^2 = 1600.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 43 odd numbers?|1852|5545/3|1849|5548/3|2|Sum of the first n odd numbers = n^2 = 43^2 = 1849.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 61 odd numbers?|3718|3721|-3721|7443/2|1|Sum of the first n odd numbers = n^2 = 61^2 = 3721.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 76 odd numbers?|17330/3|5776|1/5776|5779|1|Sum of the first n odd numbers = n^2 = 76^2 = 5776.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 13 odd numbers?|338|506/3|169|170|2|Sum of the first n odd numbers = n^2 = 13^2 = 169.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 36 odd numbers?|1293|648|1296|1294|2|Sum of the first n odd numbers = n^2 = 36^2 = 1296.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 81 odd numbers?|6561/2|6563|6561|13123/2|2|Sum of the first n odd numbers = n^2 = 81^2 = 6561.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 55 odd numbers?|3025|9077/3|1/3025|-3025|0|Sum of the first n odd numbers = n^2 = 55^2 = 3025.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 38 odd numbers?|-1444|1446|1443|1444|3|Sum of the first n odd numbers = n^2 = 38^2 = 1444.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 89 odd numbers?|7921|15841/2|23765/3|15843/2|0|Sum of the first n odd numbers = n^2 = 89^2 = 7921.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 37 odd numbers?|1369|1367|1372|1371|0|Sum of the first n odd numbers = n^2 = 37^2 = 1369.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 80 odd numbers?|6400|19198/3|6403|6401|0|Sum of the first n odd numbers = n^2 = 80^2 = 6400.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 33 odd numbers?|-1089|3269/3|1090|1089|3|Sum of the first n odd numbers = n^2 = 33^2 = 1089.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 21 odd numbers?|1324/3|-441|881/2|441|3|Sum of the first n odd numbers = n^2 = 21^2 = 441.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 78 odd numbers?|6083|18251/3|6084|12169/2|2|Sum of the first n odd numbers = n^2 = 78^2 = 6084.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 53 odd numbers?|8429/3|5618|1/2809|2809|3|Sum of the first n odd numbers = n^2 = 53^2 = 2809.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 18 odd numbers?|324|973/3|1/324|647/2|0|Sum of the first n odd numbers = n^2 = 18^2 = 324.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 29 odd numbers?|2521/3|841|-841|840|1|Sum of the first n odd numbers = n^2 = 29^2 = 841.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 30 odd numbers?|2701/3|900|1801/2|2699/3|1|Sum of the first n odd numbers = n^2 = 30^2 = 900.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 44 odd numbers?|5806/3|5809/3|1/1936|1936|3|Sum of the first n odd numbers = n^2 = 44^2 = 1936.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 2 odd numbers?|3|6|1|4|3|Sum of the first n odd numbers = n^2 = 2^2 = 4.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 31 odd numbers?|2885/3|961|1923/2|1922|1|Sum of the first n odd numbers = n^2 = 31^2 = 961.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 83 odd numbers?|6889/2|1/6889|6888|6889|3|Sum of the first n odd numbers = n^2 = 83^2 = 6889.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 62 odd numbers?|3844|7687/2|3842|3847|0|Sum of the first n odd numbers = n^2 = 62^2 = 3844.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 88 odd numbers?|3872|7741|7745|7744|3|Sum of the first n odd numbers = n^2 = 88^2 = 7744.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 11 odd numbers?|122|365/3|362/3|121|3|Sum of the first n odd numbers = n^2 = 11^2 = 121.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 56 odd numbers?|1568|6272|3135|3136|3|Sum of the first n odd numbers = n^2 = 56^2 = 3136.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 52 odd numbers?|1352|5408|2704|2702|2|Sum of the first n odd numbers = n^2 = 52^2 = 2704.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 17 odd numbers?|865/3|289|866/3|868/3|1|Sum of the first n odd numbers = n^2 = 17^2 = 289.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 23 odd numbers?|530|529|528|1586/3|1|Sum of the first n odd numbers = n^2 = 23^2 = 529.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 72 odd numbers?|5185|5181|5184|1/5184|2|Sum of the first n odd numbers = n^2 = 72^2 = 5184.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 10 odd numbers?|299/3|100|98|50|1|Sum of the first n odd numbers = n^2 = 10^2 = 100.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 100 odd numbers?|10000|10001|5000|10003|0|Sum of the first n odd numbers = n^2 = 100^2 = 10000.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 47 odd numbers?|2209|2207|4417/2|6625/3|0|Sum of the first n odd numbers = n^2 = 47^2 = 2209.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 73 odd numbers?|5329/2|5326|15989/3|5329|3|Sum of the first n odd numbers = n^2 = 73^2 = 5329.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 5 odd numbers?|26|49/2|28|25|3|Sum of the first n odd numbers = n^2 = 5^2 = 25.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 58 odd numbers?|1/3364|3364|10090/3|3366|1|Sum of the first n odd numbers = n^2 = 58^2 = 3364.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 19 odd numbers?|1085/3|359|1/361|361|3|Sum of the first n odd numbers = n^2 = 19^2 = 361.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 20 odd numbers?|398|1201/3|400|399|2|Sum of the first n odd numbers = n^2 = 20^2 = 400.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 96 odd numbers?|-9216|27646/3|9216|18433/2|2|Sum of the first n odd numbers = n^2 = 96^2 = 9216.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 50 odd numbers?|7501/3|1/2500|2500|7502/3|2|Sum of the first n odd numbers = n^2 = 50^2 = 2500.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 70 odd numbers?|4903|4900|9801/2|9800|1|Sum of the first n odd numbers = n^2 = 70^2 = 4900.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 92 odd numbers?|25391/3|4232|8466|8464|3|Sum of the first n odd numbers = n^2 = 92^2 = 8464.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 63 odd numbers?|3972|11909/3|3968|3969|3|Sum of the first n odd numbers = n^2 = 63^2 = 3969.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 42 odd numbers?|1/1764|5290/3|3529/2|1764|3|Sum of the first n odd numbers = n^2 = 42^2 = 1764.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 82 odd numbers?|6727|6724|6722|20171/3|1|Sum of the first n odd numbers = n^2 = 82^2 = 6724.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 26 odd numbers?|338|1351/2|2027/3|676|3|Sum of the first n odd numbers = n^2 = 26^2 = 676.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 93 odd numbers?|8649|-8649|25948/3|25946/3|0|Sum of the first n odd numbers = n^2 = 93^2 = 8649.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 22 odd numbers?|484|486|485|-484|0|Sum of the first n odd numbers = n^2 = 22^2 = 484.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 65 odd numbers?|8449/2|4225|-4225|4225/2|1|Sum of the first n odd numbers = n^2 = 65^2 = 4225.
+Class 11 Mathematics|Miscellaneous Series|Sum of odd numbers|What is the sum of the first 69 odd numbers?|1/4761|4758|9523/2|4761|3|Sum of the first n odd numbers = n^2 = 69^2 = 4761.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 55 even numbers?|9239/3|3077|1/3080|3080|3|Sum of the first n even numbers = n(n + 1) = 55 x 56 = 3080.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 54 even numbers?|2970|5940|8909/3|8912/3|0|Sum of the first n even numbers = n(n + 1) = 54 x 55 = 2970.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 32 even numbers?|2112|1054|2111/2|1056|3|Sum of the first n even numbers = n(n + 1) = 32 x 33 = 1056.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 3 even numbers?|38/3|12|24|35/3|1|Sum of the first n even numbers = n(n + 1) = 3 x 4 = 12.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 84 even numbers?|-7140|7143|7140|21421/3|2|Sum of the first n even numbers = n(n + 1) = 84 x 85 = 7140.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 88 even numbers?|7832|23494/3|-7832|15663/2|0|Sum of the first n even numbers = n(n + 1) = 88 x 89 = 7832.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 100 even numbers?|10101|10100|5050|20200|1|Sum of the first n even numbers = n(n + 1) = 100 x 101 = 10100.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 47 even numbers?|6766/3|4513/2|2256|4512|2|Sum of the first n even numbers = n(n + 1) = 47 x 48 = 2256.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 35 even numbers?|1257|1260|2521/2|1/1260|1|Sum of the first n even numbers = n(n + 1) = 35 x 36 = 1260.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 68 even numbers?|4692|4691|4694|4689|0|Sum of the first n even numbers = n(n + 1) = 68 x 69 = 4692.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 62 even numbers?|3906|11717/3|7813/2|1953|0|Sum of the first n even numbers = n(n + 1) = 62 x 63 = 3906.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 66 even numbers?|4420|13265/3|4422|8843/2|2|Sum of the first n even numbers = n(n + 1) = 66 x 67 = 4422.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 19 even numbers?|379|380|382|1142/3|1|Sum of the first n even numbers = n(n + 1) = 19 x 20 = 380.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 15 even numbers?|480|242|240|481/2|2|Sum of the first n even numbers = n(n + 1) = 15 x 16 = 240.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 82 even numbers?|13613/2|3403|6806|13612|2|Sum of the first n even numbers = n(n + 1) = 82 x 83 = 6806.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 42 even numbers?|1806|-1806|1808|1/1806|0|Sum of the first n even numbers = n(n + 1) = 42 x 43 = 1806.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 98 even numbers?|29107/3|9702|19403/2|9704|1|Sum of the first n even numbers = n(n + 1) = 98 x 99 = 9702.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 71 even numbers?|10223/2|10224|5112|15334/3|2|Sum of the first n even numbers = n(n + 1) = 71 x 72 = 5112.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 96 even numbers?|9314|-9312|9312|9311|2|Sum of the first n even numbers = n(n + 1) = 96 x 97 = 9312.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 50 even numbers?|1/2550|-2550|2550|2553|2|Sum of the first n even numbers = n(n + 1) = 50 x 51 = 2550.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 95 even numbers?|9121|27362/3|27361/3|9120|3|Sum of the first n even numbers = n(n + 1) = 95 x 96 = 9120.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 28 even numbers?|810|2435/3|815|812|3|Sum of the first n even numbers = n(n + 1) = 28 x 29 = 812.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 4 even numbers?|1/20|41/2|58/3|20|3|Sum of the first n even numbers = n(n + 1) = 4 x 5 = 20.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 2 even numbers?|6|7|3|9|0|Sum of the first n even numbers = n(n + 1) = 2 x 3 = 6.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 43 even numbers?|5678/3|1892|3783/2|3784|1|Sum of the first n even numbers = n(n + 1) = 43 x 44 = 1892.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 45 even numbers?|4141/2|2070|2067|6208/3|1|Sum of the first n even numbers = n(n + 1) = 45 x 46 = 2070.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 29 even numbers?|2612/3|870|868|1740|1|Sum of the first n even numbers = n(n + 1) = 29 x 30 = 870.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 58 even numbers?|10268/3|6845/2|3424|3422|3|Sum of the first n even numbers = n(n + 1) = 58 x 59 = 3422.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 79 even numbers?|18961/3|6321|6320|18962/3|2|Sum of the first n even numbers = n(n + 1) = 79 x 80 = 6320.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 8 even numbers?|70|218/3|72|143/2|2|Sum of the first n even numbers = n(n + 1) = 8 x 9 = 72.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 72 even numbers?|15766/3|10513/2|5256|5254|2|Sum of the first n even numbers = n(n + 1) = 72 x 73 = 5256.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 60 even numbers?|3659|3660|10981/3|3662|1|Sum of the first n even numbers = n(n + 1) = 60 x 61 = 3660.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 26 even numbers?|-702|699|702|351|2|Sum of the first n even numbers = n(n + 1) = 26 x 27 = 702.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 53 even numbers?|2862|8585/3|8584/3|1431|0|Sum of the first n even numbers = n(n + 1) = 53 x 54 = 2862.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 48 even numbers?|4705/2|-2352|2354|2352|3|Sum of the first n even numbers = n(n + 1) = 48 x 49 = 2352.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 12 even numbers?|156|470/3|467/3|153|0|Sum of the first n even numbers = n(n + 1) = 12 x 13 = 156.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 61 even numbers?|3782|3781|7563/2|11345/3|0|Sum of the first n even numbers = n(n + 1) = 61 x 62 = 3782.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 80 even numbers?|6480|12960|19438/3|19442/3|0|Sum of the first n even numbers = n(n + 1) = 80 x 81 = 6480.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 16 even numbers?|818/3|272|817/3|544|1|Sum of the first n even numbers = n(n + 1) = 16 x 17 = 272.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 85 even numbers?|7308|7310|14619/2|7312|1|Sum of the first n even numbers = n(n + 1) = 85 x 86 = 7310.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 13 even numbers?|182|-182|364|179|0|Sum of the first n even numbers = n(n + 1) = 13 x 14 = 182.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 6 even numbers?|43|21|42|125/3|2|Sum of the first n even numbers = n(n + 1) = 6 x 7 = 42.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 92 even numbers?|8556|25670/3|1/8556|-8556|0|Sum of the first n even numbers = n(n + 1) = 92 x 93 = 8556.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 9 even numbers?|180|90|181/2|87|1|Sum of the first n even numbers = n(n + 1) = 9 x 10 = 90.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 56 even numbers?|9577/3|3192|6385/2|3190|1|Sum of the first n even numbers = n(n + 1) = 56 x 57 = 3192.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 76 even numbers?|5853|5850|5852|17554/3|2|Sum of the first n even numbers = n(n + 1) = 76 x 77 = 5852.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 36 even numbers?|1330|1332|3994/3|1331|1|Sum of the first n even numbers = n(n + 1) = 36 x 37 = 1332.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 23 even numbers?|554|1103/2|555|552|3|Sum of the first n even numbers = n(n + 1) = 23 x 24 = 552.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 46 even numbers?|-2162|1081|2162|6487/3|2|Sum of the first n even numbers = n(n + 1) = 46 x 47 = 2162.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 86 even numbers?|22447/3|14965/2|7482|3741|2|Sum of the first n even numbers = n(n + 1) = 86 x 87 = 7482.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 93 even numbers?|8742|26224/3|17483/2|17485/2|0|Sum of the first n even numbers = n(n + 1) = 93 x 94 = 8742.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 30 even numbers?|930|1860|931|2788/3|0|Sum of the first n even numbers = n(n + 1) = 30 x 31 = 930.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 87 even numbers?|7657|1/7656|-7656|7656|3|Sum of the first n even numbers = n(n + 1) = 87 x 88 = 7656.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 64 even numbers?|4160|4157|8320|2080|0|Sum of the first n even numbers = n(n + 1) = 64 x 65 = 4160.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 17 even numbers?|303|916/3|1/306|306|3|Sum of the first n even numbers = n(n + 1) = 17 x 18 = 306.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 97 even numbers?|9506|-9506|28519/3|9507|0|Sum of the first n even numbers = n(n + 1) = 97 x 98 = 9506.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 5 even numbers?|29|89/3|31|30|3|Sum of the first n even numbers = n(n + 1) = 5 x 6 = 30.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 83 even numbers?|6971|6970|20918/3|6972|3|Sum of the first n even numbers = n(n + 1) = 83 x 84 = 6972.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 40 even numbers?|1640|1642|3279/2|1638|0|Sum of the first n even numbers = n(n + 1) = 40 x 41 = 1640.
+Class 11 Mathematics|Miscellaneous Series|Sum of even numbers|What is the sum of the first 39 even numbers?|1557|1559|4682/3|1560|3|Sum of the first n even numbers = n(n + 1) = 39 x 40 = 1560.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 3n plus 7, what is the sum of its first 29 terms?|4522/3|3017/2|1/1508|1508|3|Sum = 3 x n(n + 1)/2 + 7 x n = 1508.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 9n minus 7, what is the sum of its first 3 terms?|-33|33|97/3|35|1|Sum = 9 x n(n + 1)/2 + -7 x n = 33.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 9, what is the sum of its first 9 terms?|-433/3|-144|-288|-287/2|1|Sum = -5 x n(n + 1)/2 + 9 x n = -144.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 3, what is the sum of its first 10 terms?|-390|195|-195|-197|2|Sum = -3 x n(n + 1)/2 + -3 x n = -195.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n minus 6, what is the sum of its first 27 terms?|864|1728|1727|1726|1|Sum = 5 x n(n + 1)/2 + -6 x n = 1728.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 1, what is the sum of its first 36 terms?|3957|11878/3|11881/3|3960|3|Sum = 6 x n(n + 1)/2 + -1 x n = 3960.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 4n minus 2, what is the sum of its first 7 terms?|1/98|96|99|98|3|Sum = 4 x n(n + 1)/2 + -2 x n = 98.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n minus 6, what is the sum of its first 4 terms?|-14|-15|-11|-12|0|Sum = 1 x n(n + 1)/2 + -6 x n = -14.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 2, what is the sum of its first 18 terms?|990|2968/3|2972/3|1981/2|0|Sum = 6 x n(n + 1)/2 + -2 x n = 990.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 6, what is the sum of its first 33 terms?|1/3168|3168|-3168|9502/3|1|Sum = 6 x n(n + 1)/2 + -6 x n = 3168.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 7, what is the sum of its first 34 terms?|-2023/2|-2023|-6067/3|-2022|1|Sum = -3 x n(n + 1)/2 + -7 x n = -2023.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n minus 1, what is the sum of its first 15 terms?|587|1171/2|585|1753/3|2|Sum = 5 x n(n + 1)/2 + -1 x n = 585.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 9, what is the sum of its first 10 terms?|-253|-1/255|-510|-255|3|Sum = -3 x n(n + 1)/2 + -9 x n = -255.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 9, what is the sum of its first 32 terms?|2881|2880|8638/3|5760|1|Sum = 6 x n(n + 1)/2 + -9 x n = 2880.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n, what is the sum of its first 26 terms?|1755|-5267/3|-5264/3|-1755|3|Sum = -5 x n(n + 1)/2 + 0 x n = -1755.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 9n minus 7, what is the sum of its first 24 terms?|2531|2532|2535|-2532|1|Sum = 9 x n(n + 1)/2 + -7 x n = 2532.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n plus 1, what is the sum of its first 33 terms?|-1/2211|-4421/2|-2211|-6635/3|2|Sum = -4 x n(n + 1)/2 + 1 x n = -2211.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n plus 6, what is the sum of its first 20 terms?|1/330|330|331|332|1|Sum = 1 x n(n + 1)/2 + 6 x n = 330.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n plus 7, what is the sum of its first 19 terms?|-437|-873/2|-1313/3|-434|0|Sum = -3 x n(n + 1)/2 + 7 x n = -437.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 8n plus 6, what is the sum of its first 32 terms?|4418|4416|4413|4414|1|Sum = 8 x n(n + 1)/2 + 6 x n = 4416.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 7n plus 8, what is the sum of its first 34 terms?|8873/2|13310/3|8874|4437|3|Sum = 7 x n(n + 1)/2 + 8 x n = 4437.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n plus 9, what is the sum of its first 28 terms?|-4117/3|-4115/3|-2745/2|-1372|3|Sum = -4 x n(n + 1)/2 + 9 x n = -1372.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus n plus 9, what is the sum of its first 33 terms?|-528|-264|-132|-790/3|1|Sum = -1 x n(n + 1)/2 + 9 x n = -264.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 1, what is the sum of its first 26 terms?|2080|2083|4160|1040|0|Sum = 6 x n(n + 1)/2 + -1 x n = 2080.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 3, what is the sum of its first 7 terms?|-314/3|-105|-313/3|-104|1|Sum = -3 x n(n + 1)/2 + -3 x n = -105.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 7n plus 9, what is the sum of its first 25 terms?|2500|5000|1250|7501/3|0|Sum = 7 x n(n + 1)/2 + 9 x n = 2500.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 4n minus 9, what is the sum of its first 5 terms?|1/15|15|15/2|-15|1|Sum = 4 x n(n + 1)/2 + -9 x n = 15.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 2n minus 4, what is the sum of its first 30 terms?|-810|810|1620|2428/3|1|Sum = 2 x n(n + 1)/2 + -4 x n = 810.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 2n plus 1, what is the sum of its first 21 terms?|-882|-438|-441|-883/2|2|Sum = -2 x n(n + 1)/2 + 1 x n = -441.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n plus 2, what is the sum of its first 19 terms?|-266|-532|-530|-1063/2|1|Sum = -3 x n(n + 1)/2 + 2 x n = -532.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 3, what is the sum of its first 9 terms?|-162|-324|-165|-487/3|0|Sum = -3 x n(n + 1)/2 + -3 x n = -162.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 8n plus 1, what is the sum of its first 4 terms?|168|83|81|84|3|Sum = 8 x n(n + 1)/2 + 1 x n = 84.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n plus 8, what is the sum of its first 12 terms?|1129/2|565|564|1127/2|2|Sum = 6 x n(n + 1)/2 + 8 x n = 564.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n plus 6, what is the sum of its first 7 terms?|548/3|179|182|183|2|Sum = 5 x n(n + 1)/2 + 6 x n = 182.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n minus 1, what is the sum of its first 24 terms?|-1224|-1/1224|-2448|-1227|0|Sum = -4 x n(n + 1)/2 + -1 x n = -1224.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n plus 1, what is the sum of its first 37 terms?|3549|1776|7103/2|3552|3|Sum = 5 x n(n + 1)/2 + 1 x n = 3552.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus n plus 9, what is the sum of its first 12 terms?|-30|27|61/2|30|3|Sum = -1 x n(n + 1)/2 + 9 x n = 30.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n plus 2, what is the sum of its first 7 terms?|156|461/3|308|154|3|Sum = 5 x n(n + 1)/2 + 2 x n = 154.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 7n minus 8, what is the sum of its first 23 terms?|3497/2|874|1748|3496|2|Sum = 7 x n(n + 1)/2 + -8 x n = 1748.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 3n minus 8, what is the sum of its first 8 terms?|47|43|133/3|44|3|Sum = 3 x n(n + 1)/2 + -8 x n = 44.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 5, what is the sum of its first 15 terms?|-525|-1574/3|-1050|-1577/3|0|Sum = -5 x n(n + 1)/2 + 5 x n = -525.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 5, what is the sum of its first 10 terms?|280|281|1/280|282|0|Sum = 6 x n(n + 1)/2 + -5 x n = 280.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 7n minus 7, what is the sum of its first 4 terms?|-42|125/3|40|42|3|Sum = 7 x n(n + 1)/2 + -7 x n = 42.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n plus 2, what is the sum of its first 27 terms?|-1460|-1461|-1455|-1458|3|Sum = -4 x n(n + 1)/2 + 2 x n = -1458.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 7n plus 6, what is the sum of its first 28 terms?|6021/2|6020|3010|3013|2|Sum = 7 x n(n + 1)/2 + 6 x n = 3010.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n plus 2, what is the sum of its first 25 terms?|2000|5999/3|6001/3|4001/2|0|Sum = 6 x n(n + 1)/2 + 2 x n = 2000.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 3, what is the sum of its first 4 terms?|-38|-76|-36|-113/3|0|Sum = -5 x n(n + 1)/2 + 3 x n = -38.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 6, what is the sum of its first 4 terms?|-23|-26|-76/3|26|1|Sum = -5 x n(n + 1)/2 + 6 x n = -26.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n minus 7, what is the sum of its first 4 terms?|63/2|95/3|32|98/3|2|Sum = 6 x n(n + 1)/2 + -7 x n = 32.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 6, what is the sum of its first 34 terms?|-2772|-5541/2|-2771|2771|2|Sum = -5 x n(n + 1)/2 + 6 x n = -2771.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 2n minus 5, what is the sum of its first 14 terms?|-280|-839/3|-561/2|-279|0|Sum = -2 x n(n + 1)/2 + -5 x n = -280.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n plus 1, what is the sum of its first 14 terms?|-602|-298|-1/301|-301|3|Sum = -3 x n(n + 1)/2 + 1 x n = -301.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n plus 2, what is the sum of its first 25 terms?|372|375|749/2|-375|1|Sum = 1 x n(n + 1)/2 + 2 x n = 375.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 2n minus 1, what is the sum of its first 28 terms?|-784|782|784|1567/2|2|Sum = 2 x n(n + 1)/2 + -1 x n = 784.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 9n plus 5, what is the sum of its first 4 terms?|110|219/2|332/3|331/3|0|Sum = 9 x n(n + 1)/2 + 5 x n = 110.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n minus 1, what is the sum of its first 28 terms?|377|380|1136/3|378|3|Sum = 1 x n(n + 1)/2 + -1 x n = 378.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n plus 1, what is the sum of its first 11 terms?|-187|-1/187|-190|187|0|Sum = -3 x n(n + 1)/2 + 1 x n = -187.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n minus 8, what is the sum of its first 28 terms?|1806|-1806|903|5416/3|0|Sum = 5 x n(n + 1)/2 + -8 x n = 1806.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus n plus 4, what is the sum of its first 6 terms?|2|3|3/2|6|1|Sum = -1 x n(n + 1)/2 + 4 x n = 3.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n minus 5, what is the sum of its first 8 terms?|138|140|143|141|1|Sum = 5 x n(n + 1)/2 + -5 x n = 140.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n plus 3, what is the sum of its first 17 terms?|2446/3|2447/3|816|818|2|Sum = 5 x n(n + 1)/2 + 3 x n = 816.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 4n plus 7, what is the sum of its first 35 terms?|2767|5529/2|5531/2|2765|3|Sum = 4 x n(n + 1)/2 + 7 x n = 2765.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n plus 1, what is the sum of its first 31 terms?|-527|528|527|1580/3|2|Sum = 1 x n(n + 1)/2 + 1 x n = 527.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 8n plus 1, what is the sum of its first 40 terms?|19799/3|6600|19802/3|1/6600|1|Sum = 8 x n(n + 1)/2 + 1 x n = 6600.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n, what is the sum of its first 12 terms?|387|390|779/2|388|1|Sum = 5 x n(n + 1)/2 + 0 x n = 390.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 3n minus 9, what is the sum of its first 27 terms?|891|891/2|-891|893|0|Sum = 3 x n(n + 1)/2 + -9 x n = 891.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 5n minus 1, what is the sum of its first 21 terms?|1137|1134|2269/2|1136|1|Sum = 5 x n(n + 1)/2 + -1 x n = 1134.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 2n minus 8, what is the sum of its first 18 terms?|-485|486|-488|-486|3|Sum = -2 x n(n + 1)/2 + -8 x n = -486.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n plus 7, what is the sum of its first 18 terms?|558|-555|-557|-558|3|Sum = -4 x n(n + 1)/2 + 7 x n = -558.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 2n plus 3, what is the sum of its first 29 terms?|1914|-957|957|954|2|Sum = 2 x n(n + 1)/2 + 3 x n = 957.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n plus 9, what is the sum of its first 27 terms?|5021/2|2509|2511/2|2511|3|Sum = 6 x n(n + 1)/2 + 9 x n = 2511.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 6n plus 2, what is the sum of its first 6 terms?|138|136|276|-138|0|Sum = 6 x n(n + 1)/2 + 2 x n = 138.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 5n plus 5, what is the sum of its first 13 terms?|-392|-390|-780|-781/2|1|Sum = -5 x n(n + 1)/2 + 5 x n = -390.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 4n plus 9, what is the sum of its first 26 terms?|1170|-1170|-1167|-3511/3|1|Sum = -4 x n(n + 1)/2 + 9 x n = -1170.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 4n minus 4, what is the sum of its first 31 terms?|1857|1860|5581/3|5582/3|1|Sum = 4 x n(n + 1)/2 + -4 x n = 1860.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is minus 3n minus 5, what is the sum of its first 11 terms?|-253|-1/253|-255|-506|0|Sum = -3 x n(n + 1)/2 + -5 x n = -253.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 3n minus 2, what is the sum of its first 21 terms?|651|1951/3|648|650|0|Sum = 3 x n(n + 1)/2 + -2 x n = 651.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n plus 7, what is the sum of its first 24 terms?|234|468|1402/3|465|1|Sum = 1 x n(n + 1)/2 + 7 x n = 468.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 8n plus 1, what is the sum of its first 26 terms?|2834|5668|5667/2|1417|0|Sum = 8 x n(n + 1)/2 + 1 x n = 2834.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is 3n plus 3, what is the sum of its first 30 terms?|1485|4457/3|2969/2|1488|0|Sum = 3 x n(n + 1)/2 + 3 x n = 1485.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 4n minus 8, what is the sum of its first 20 terms?|-1870|3741/2|935|1870|3|Sum = sum of n^2 + -4 x sum of n + -8 x n = 1870.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 5n minus 7, what is the sum of its first 24 terms?|6235|6232|18694/3|12465/2|1|Sum = sum of n^2 + 5 x sum of n + -7 x n = 6232.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n minus 4, what is the sum of its first 12 terms?|3209/3|1070|-1070|1067|1|Sum = sum of n^2 + 6 x sum of n + -4 x n = 1070.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 3n minus 1, what is the sum of its first 18 terms?|3157/2|1578|4735/3|1580|1|Sum = sum of n^2 + -3 x sum of n + -1 x n = 1578.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n plus 7, what is the sum of its first 27 terms?|17262|8631|8630|8633|1|Sum = sum of n^2 + 4 x sum of n + 7 x n = 8631.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 1, what is the sum of its first 26 terms?|28000/3|18668|9334|18667/2|2|Sum = sum of n^2 + 9 x sum of n + -1 x n = 9334.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 1, what is the sum of its first 23 terms?|6785|20354/3|1/6785|20353/3|0|Sum = sum of n^2 + 9 x sum of n + -1 x n = 6785.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 8n plus 6, what is the sum of its first 8 terms?|537|270|540|1/540|2|Sum = sum of n^2 + 8 x sum of n + 6 x n = 540.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n minus 3, what is the sum of its first 22 terms?|11000|5500|5499|16502/3|1|Sum = sum of n^2 + 7 x sum of n + -3 x n = 5500.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n minus 4, what is the sum of its first 8 terms?|1/316|316|-316|317|1|Sum = sum of n^2 + 4 x sum of n + -4 x n = 316.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n plus 2, what is the sum of its first 25 terms?|5900|5902|11800|17702/3|0|Sum = sum of n^2 + 1 x sum of n + 2 x n = 5900.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 9, what is the sum of its first 3 terms?|82|41|40|38|1|Sum = sum of n^2 + 9 x sum of n + -9 x n = 41.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n minus 1, what is the sum of its first 24 terms?|10126/3|6751/2|6753/2|3376|3|Sum = sum of n^2 + -5 x sum of n + -1 x n = 3376.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 2n minus 6, what is the sum of its first 16 terms?|2255/2|3385/3|1128|3382/3|2|Sum = sum of n^2 + -2 x sum of n + -6 x n = 1128.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 3n plus 2, what is the sum of its first 18 terms?|2656|2658|2657|-2658|1|Sum = sum of n^2 + 3 x sum of n + 2 x n = 2658.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 9, what is the sum of its first 5 terms?|144|289/2|145|148|2|Sum = sum of n^2 + 9 x sum of n + -9 x n = 145.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 2n minus 8, what is the sum of its first 16 terms?|1094|1099|1096|1097|2|Sum = sum of n^2 + -2 x sum of n + -8 x n = 1096.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 3n minus 8, what is the sum of its first 21 terms?|3836|3834|3838|3839|0|Sum = sum of n^2 + 3 x sum of n + -8 x n = 3836.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n, what is the sum of its first 29 terms?|17981/2|17979/2|17980|8990|3|Sum = sum of n^2 + 1 x sum of n + 0 x n = 8990.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 2n plus 6, what is the sum of its first 19 terms?|2206|2204|2205|4408|1|Sum = sum of n^2 + -2 x sum of n + 6 x n = 2204.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n minus 1, what is the sum of its first 22 terms?|9571/2|14357/3|4783|4785|3|Sum = sum of n^2 + 4 x sum of n + -1 x n = 4785.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n, what is the sum of its first 24 terms?|7000|14001/2|6999|6998|0|Sum = sum of n^2 + 7 x sum of n + 0 x n = 7000.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n minus 1, what is the sum of its first 13 terms?|898|-897|897|2693/3|2|Sum = sum of n^2 + 1 x sum of n + -1 x n = 897.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9, what is the sum of its first 16 terms?|4921/3|3281/2|1641|1640|3|Sum = sum of n^2 + 0 x sum of n + 9 x n = 1640.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n plus 4, what is the sum of its first 18 terms?|3207|3205|3207/2|3204|0|Sum = sum of n^2 + 6 x sum of n + 4 x n = 3207.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n minus 8, what is the sum of its first 20 terms?|3970|7939/2|1/3970|7941/2|0|Sum = sum of n^2 + 6 x sum of n + -8 x n = 3970.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 2n minus 9, what is the sum of its first 16 terms?|4870/3|1/1624|1624|1623|2|Sum = sum of n^2 + 2 x sum of n + -9 x n = 1624.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 6, what is the sum of its first 7 terms?|296/3|197/2|99|98|3|Sum = sum of n^2 + 0 x sum of n + -6 x n = 98.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 8, what is the sum of its first 23 terms?|4508|2254|13523/3|13526/3|0|Sum = sum of n^2 + 0 x sum of n + 8 x n = 4508.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n plus 4, what is the sum of its first 27 terms?|15442/3|5148|-5148|15443/3|1|Sum = sum of n^2 + -5 x sum of n + 4 x n = 5148.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 3n, what is the sum of its first 12 terms?|416|419|-416|1250/3|0|Sum = sum of n^2 + -3 x sum of n + 0 x n = 416.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n minus 4, what is the sum of its first 8 terms?|776|775/2|386|388|3|Sum = sum of n^2 + 6 x sum of n + -4 x n = 388.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n minus 8, what is the sum of its first 8 terms?|1/392|389|392|395|2|Sum = sum of n^2 + 7 x sum of n + -8 x n = 392.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n minus 3, what is the sum of its first 19 terms?|2225|2226|2223|6667/3|2|Sum = sum of n^2 + -1 x sum of n + -3 x n = 2223.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n plus 8, what is the sum of its first 24 terms?|15585/2|15584|23375/3|7792|3|Sum = sum of n^2 + 9 x sum of n + 8 x n = 7792.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n plus 5, what is the sum of its first 15 terms?|3586/3|1195|2389/2|1196|1|Sum = sum of n^2 + -1 x sum of n + 5 x n = 1195.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 3n plus 2, what is the sum of its first 4 terms?|8|26/3|25/3|6|0|Sum = sum of n^2 + -3 x sum of n + 2 x n = 8.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 4n minus 3, what is the sum of its first 23 terms?|1/3151|3151|3152|3154|1|Sum = sum of n^2 + -4 x sum of n + -3 x n = 3151.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n plus 6, what is the sum of its first 26 terms?|3354|6708|6711|-6708|1|Sum = sum of n^2 + 1 x sum of n + 6 x n = 6708.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n, what is the sum of its first 28 terms?|11368|11370|11367|1/11368|0|Sum = sum of n^2 + 9 x sum of n + 0 x n = 11368.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n minus 3, what is the sum of its first 14 terms?|1/1078|3232/3|2155/2|1078|3|Sum = sum of n^2 + 1 x sum of n + -3 x n = 1078.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 5, what is the sum of its first 26 terms?|6332|18994/3|6331|18991/3|2|Sum = sum of n^2 + 0 x sum of n + 5 x n = 6331.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n plus 5, what is the sum of its first 24 terms?|9441/2|14161/3|9440|4720|3|Sum = sum of n^2 + -1 x sum of n + 5 x n = 4720.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n plus 4, what is the sum of its first 4 terms?|34|36|18|38|1|Sum = sum of n^2 + -1 x sum of n + 4 x n = 36.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n minus 2, what is the sum of its first 11 terms?|549|1648/3|550|1651/3|2|Sum = sum of n^2 + 1 x sum of n + -2 x n = 550.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n plus 1, what is the sum of its first 24 terms?|6723|6721|6724|13448|2|Sum = sum of n^2 + 6 x sum of n + 1 x n = 6724.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n minus 7, what is the sum of its first 23 terms?|8348/3|1/2783|5565/2|2783|3|Sum = sum of n^2 + -5 x sum of n + -7 x n = 2783.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n plus 9, what is the sum of its first 24 terms?|1/6316|6315|6316|6319|2|Sum = sum of n^2 + 4 x sum of n + 9 x n = 6316.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 2n, what is the sum of its first 28 terms?|25577/3|25576/3|8526|-8526|2|Sum = sum of n^2 + 2 x sum of n + 0 x n = 8526.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n plus 5, what is the sum of its first 22 terms?|12363/2|6182|18544/3|6184|1|Sum = sum of n^2 + 9 x sum of n + 5 x n = 6182.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5, what is the sum of its first 9 terms?|239|240|722/3|120|1|Sum = sum of n^2 + 0 x sum of n + -5 x n = 240.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n plus 6, what is the sum of its first 4 terms?|57|1/114|114|113|2|Sum = sum of n^2 + 6 x sum of n + 6 x n = 114.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n minus 8, what is the sum of its first 28 terms?|1/10332|20665/2|-10332|10332|3|Sum = sum of n^2 + 7 x sum of n + -8 x n = 10332.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n, what is the sum of its first 16 terms?|2448|4897/2|2446|1224|0|Sum = sum of n^2 + 7 x sum of n + 0 x n = 2448.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 4n plus 8, what is the sum of its first 18 terms?|3139/2|3137/2|1567|1569|3|Sum = sum of n^2 + -4 x sum of n + 8 x n = 1569.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 2n minus 4, what is the sum of its first 12 terms?|2273/3|1/758|1516|758|3|Sum = sum of n^2 + 2 x sum of n + -4 x n = 758.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n minus 1, what is the sum of its first 7 terms?|103|107|105|108|2|Sum = sum of n^2 + -1 x sum of n + -1 x n = 105.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n plus 2, what is the sum of its first 9 terms?|485|1448/3|483|1447/3|2|Sum = sum of n^2 + 4 x sum of n + 2 x n = 483.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n minus 1, what is the sum of its first 7 terms?|-7|-22/3|-20/3|7|0|Sum = sum of n^2 + -5 x sum of n + -1 x n = -7.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n plus 7, what is the sum of its first 10 terms?|787|785|784|785/2|1|Sum = sum of n^2 + 6 x sum of n + 7 x n = 785.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 2n minus 5, what is the sum of its first 17 terms?|1395|2788|697|1394|3|Sum = sum of n^2 + -2 x sum of n + -5 x n = 1394.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n plus 3, what is the sum of its first 16 terms?|4226/3|1408|1411|1409|1|Sum = sum of n^2 + -1 x sum of n + 3 x n = 1408.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n minus 9, what is the sum of its first 14 terms?|2353/3|785|784|1569/2|2|Sum = sum of n^2 + -1 x sum of n + -9 x n = 784.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 6n plus 5, what is the sum of its first 14 terms?|1714|-1715|1715|5147/3|2|Sum = sum of n^2 + 6 x sum of n + 5 x n = 1715.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n plus 6, what is the sum of its first 6 terms?|947/3|316|313|318|1|Sum = sum of n^2 + 9 x sum of n + 6 x n = 316.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 2n minus 2, what is the sum of its first 22 terms?|3248|3243|3245|6490|2|Sum = sum of n^2 + -2 x sum of n + -2 x n = 3245.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7, what is the sum of its first 4 terms?|58|59|60|116|0|Sum = sum of n^2 + 0 x sum of n + 7 x n = 58.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n plus 6, what is the sum of its first 11 terms?|242|245|727/3|1/242|0|Sum = sum of n^2 + -5 x sum of n + 6 x n = 242.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 3n minus 8, what is the sum of its first 8 terms?|32|98/3|64|95/3|0|Sum = sum of n^2 + -3 x sum of n + -8 x n = 32.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 8, what is the sum of its first 24 terms?|7408|22225/3|22222/3|7410|0|Sum = sum of n^2 + 9 x sum of n + -8 x n = 7408.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 4n plus 6, what is the sum of its first 22 terms?|2915/2|2916|2918|2915|3|Sum = sum of n^2 + -4 x sum of n + 6 x n = 2915.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus n minus 9, what is the sum of its first 5 terms?|23|26|-25|25|3|Sum = sum of n^2 + 1 x sum of n + -9 x n = 25.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 4n minus 1, what is the sum of its first 5 terms?|-11|-20|-10|-28/3|2|Sum = sum of n^2 + -4 x sum of n + -1 x n = -10.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4, what is the sum of its first 7 terms?|169|-168|337/2|168|3|Sum = sum of n^2 + 0 x sum of n + 4 x n = 168.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus n plus 7, what is the sum of its first 17 terms?|3502|1751|3503/2|-1751|1|Sum = sum of n^2 + -1 x sum of n + 7 x n = 1751.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 4n plus 1, what is the sum of its first 19 terms?|3250|6498|3249/2|3249|3|Sum = sum of n^2 + 4 x sum of n + 1 x n = 3249.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n plus 4, what is the sum of its first 6 terms?|262|265|264|261|0|Sum = sum of n^2 + 7 x sum of n + 4 x n = 262.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 minus 5n plus 3, what is the sum of its first 24 terms?|10414/3|3472|-3472|10418/3|1|Sum = sum of n^2 + -5 x sum of n + 3 x n = 3472.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 9n minus 9, what is the sum of its first 18 terms?|3489|3487|1/3486|3486|3|Sum = sum of n^2 + 9 x sum of n + -9 x n = 3486.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|If the nth term of a series is n^2 plus 7n plus 1, what is the sum of its first 22 terms?|5590|-5588|5588|11176|2|Sum = sum of n^2 + 7 x sum of n + 1 x n = 5588.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(4 x 5)?|-11/5|2/15|13/10|4/5|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/5 = 4/5.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(68 x 69)?|34/69|68/69|-1/69|206/69|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/69 = 68/69.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(70 x 71)?|352/213|-143/71|70/71|212/71|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/71 = 70/71.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(2 x 3)?|8/3|3/2|4/3|2/3|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/3 = 2/3.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(64 x 65)?|193/130|62/195|64/65|65/64|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/65 = 64/65.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(96 x 97)?|-96/97|192/97|482/291|96/97|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/97 = 96/97.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(66 x 67)?|132/67|67/66|200/67|66/67|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/67 = 66/67.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(39 x 40)?|-41/40|39/40|157/120|159/40|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/40 = 39/40.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(79 x 80)?|397/240|79/80|77/240|39/80|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/80 = 79/80.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(7 x 8)?|3/8|5/24|7/8|-9/8|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/8 = 7/8.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(85 x 86)?|257/86|-1/86|85/86|-173/86|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/86 = 85/86.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(91 x 92)?|-185/92|45/92|-1/92|91/92|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/92 = 91/92.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(16 x 17)?|65/51|15/34|16/17|82/51|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/17 = 16/17.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(73 x 74)?|293/222|147/74|73/148|73/74|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/74 = 73/74.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(56 x 57)?|-56/57|112/57|56/57|170/57|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/57 = 56/57.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(35 x 36)?|-35/36|11/36|59/36|35/36|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/36 = 35/36.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(45 x 46)?|45/46|-93/46|91/46|46/45|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/46 = 45/46.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(80 x 81)?|241/162|80/81|160/81|26/81|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/81 = 80/81.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(11 x 12)?|11/12|12/11|17/12|-25/12|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/12 = 11/12.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(22 x 23)?|91/23|22/23|23/22|-22/23|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/23 = 22/23.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(44 x 45)?|133/90|45/44|44/45|-91/45|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/45 = 44/45.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(29 x 30)?|29/30|-1/30|-61/30|30/29|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/30 = 29/30.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(14 x 15)?|4/15|-16/15|-1/15|14/15|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/15 = 14/15.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(78 x 79)?|76/237|235/158|-80/79|78/79|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/79 = 78/79.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(50 x 51)?|-50/51|11/17|50/51|101/51|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/51 = 50/51.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(95 x 96)?|53/32|47/96|-1/96|95/96|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/96 = 95/96.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(30 x 31)?|30/31|91/62|-32/31|123/31|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/31 = 30/31.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(54 x 55)?|54/55|27/55|164/55|-56/55|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/55 = 54/55.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(67 x 68)?|33/68|271/68|67/68|203/68|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/68 = 67/68.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(52 x 53)?|52/53|104/53|262/159|209/159|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/53 = 52/53.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(94 x 95)?|47/95|-191/95|94/95|-94/95|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/95 = 94/95.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(51 x 52)?|-105/52|51/52|51/104|25/52|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/52 = 51/52.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(58 x 59)?|58/59|235/59|233/177|59/58|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/59 = 58/59.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(99 x 100)?|-201/100|97/300|99/100|-1/100|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/100 = 99/100.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(43 x 44)?|65/44|43/88|43/44|175/44|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/44 = 43/44.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(37 x 38)?|38/37|-77/38|-37/38|37/38|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/38 = 37/38.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(31 x 32)?|32/31|31/32|157/96|125/96|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/32 = 31/32.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(72 x 73)?|289/219|72/73|143/219|-72/73|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/73 = 72/73.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(42 x 43)?|42/43|128/43|43/42|212/129|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/43 = 42/43.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(26 x 27)?|26/27|27/26|52/27|44/27|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/27 = 26/27.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(13 x 14)?|13/7|-29/14|25/42|13/14|3|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/14 = 13/14.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(48 x 49)?|49/48|48/49|-48/49|95/147|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/49 = 48/49.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(20 x 21)?|20/21|41/21|83/21|40/21|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/21 = 20/21.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(84 x 85)?|85/84|84/85|-86/85|337/255|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/85 = 84/85.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(23 x 24)?|7/24|71/24|23/24|23/48|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/24 = 23/24.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(5 x 6)?|5/6|23/6|4/3|1/2|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/6 = 5/6.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(63 x 64)?|63/64|61/192|-129/64|-65/64|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/64 = 63/64.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(25 x 26)?|25/26|-1/26|25/13|77/26|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/26 = 25/26.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(59 x 60)?|19/60|59/60|59/30|-61/60|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/60 = 59/60.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(19 x 20)?|19/20|19/10|19/40|39/20|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/20 = 19/20.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(46 x 47)?|232/141|185/141|46/47|187/47|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/47 = 46/47.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(6 x 7)?|7/6|6/7|19/14|4/21|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/7 = 6/7.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(75 x 76)?|75/38|377/228|75/76|227/76|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/76 = 75/76.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(38 x 39)?|-40/39|38/39|4/13|-1/39|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/39 = 38/39.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(33 x 34)?|33/17|33/34|25/17|101/34|1|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/34 = 33/34.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(90 x 91)?|90/91|452/273|89/182|363/91|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/91 = 90/91.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(60 x 61)?|-123/61|181/122|60/61|-1/61|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/61 = 60/61.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(10 x 11)?|10/11|31/22|5/11|41/33|0|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/11 = 10/11.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(77 x 78)?|233/78|25/78|77/78|-1/78|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/78 = 77/78.
+Class 11 Mathematics|Miscellaneous Series|Telescoping series|What is 1/(1 x 2) + 1/(2 x 3) + ... + 1/(88 x 89)?|44/89|175/267|88/89|-179/89|2|1/(k(k + 1)) = 1/k - 1/(k + 1), so the sum telescopes to 1 - 1/89 = 88/89.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 38 multiples of 7?|5187|5188|10375/2|1/5187|0|Sum = 7 x n(n + 1)/2 = 7 x 38 x 39/2 = 5187.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 17 multiples of 5?|765|1531/2|2296/3|762|0|Sum = 5 x n(n + 1)/2 = 5 x 17 x 18/2 = 765.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 19 multiples of 6?|1139|3421/3|3422/3|1140|3|Sum = 6 x n(n + 1)/2 = 6 x 19 x 20/2 = 1140.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 38 multiples of 6?|4446|4443|4449|13339/3|0|Sum = 6 x n(n + 1)/2 = 6 x 38 x 39/2 = 4446.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 14 multiples of 7?|735|733|1471/2|2207/3|0|Sum = 7 x n(n + 1)/2 = 7 x 14 x 15/2 = 735.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 21 multiples of 2?|465|463|1387/3|462|3|Sum = 2 x n(n + 1)/2 = 2 x 21 x 22/2 = 462.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 40 multiples of 2?|4919/3|1640|1641|3279/2|1|Sum = 2 x n(n + 1)/2 = 2 x 40 x 41/2 = 1640.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 14 multiples of 4?|419|420|839/2|418|1|Sum = 4 x n(n + 1)/2 = 4 x 14 x 15/2 = 420.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 4 multiples of 4?|118/3|40|81/2|20|1|Sum = 4 x n(n + 1)/2 = 4 x 4 x 5/2 = 40.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 35 multiples of 4?|7561/3|2517|1/2520|2520|3|Sum = 4 x n(n + 1)/2 = 4 x 35 x 36/2 = 2520.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 33 multiples of 6?|10097/3|6733/2|1683|3366|3|Sum = 6 x n(n + 1)/2 = 6 x 33 x 34/2 = 3366.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 36 multiples of 3?|3997/2|1998|5992/3|1995|1|Sum = 3 x n(n + 1)/2 = 3 x 36 x 37/2 = 1998.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 24 multiples of 8?|4799/2|2402|2400|4801/2|2|Sum = 8 x n(n + 1)/2 = 8 x 24 x 25/2 = 2400.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 10 multiples of 2?|107|108|-110|110|3|Sum = 2 x n(n + 1)/2 = 2 x 10 x 11/2 = 110.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 24 multiples of 5?|1503|1497|1500|4502/3|2|Sum = 5 x n(n + 1)/2 = 5 x 24 x 25/2 = 1500.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 32 multiples of 6?|3166|3169|3168|6337/2|2|Sum = 6 x n(n + 1)/2 = 6 x 32 x 33/2 = 3168.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 31 multiples of 3?|1490|1488|1/1488|2975/2|1|Sum = 3 x n(n + 1)/2 = 3 x 31 x 32/2 = 1488.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 15 multiples of 6?|2159/3|1/720|720|2162/3|2|Sum = 6 x n(n + 1)/2 = 6 x 15 x 16/2 = 720.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 10 multiples of 3?|165|166|329/2|496/3|0|Sum = 3 x n(n + 1)/2 = 3 x 10 x 11/2 = 165.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 17 multiples of 4?|612|611|306|1837/3|0|Sum = 4 x n(n + 1)/2 = 4 x 17 x 18/2 = 612.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 4 multiples of 5?|50|-50|47|1/50|0|Sum = 5 x n(n + 1)/2 = 5 x 4 x 5/2 = 50.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 32 multiples of 3?|1586|1581|-1584|1584|3|Sum = 3 x n(n + 1)/2 = 3 x 32 x 33/2 = 1584.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 23 multiples of 2?|1657/3|1105/2|551|552|3|Sum = 2 x n(n + 1)/2 = 2 x 23 x 24/2 = 552.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 25 multiples of 9?|-2925|2925|8776/3|2925/2|1|Sum = 9 x n(n + 1)/2 = 9 x 25 x 26/2 = 2925.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 5 multiples of 4?|60|182/3|63|30|0|Sum = 4 x n(n + 1)/2 = 4 x 5 x 6/2 = 60.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 33 multiples of 9?|5052|5048|10097/2|5049|3|Sum = 9 x n(n + 1)/2 = 9 x 33 x 34/2 = 5049.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 18 multiples of 6?|-1026|2052|1023|1026|3|Sum = 6 x n(n + 1)/2 = 6 x 18 x 19/2 = 1026.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 38 multiples of 3?|2220|2223|6667/3|2222|1|Sum = 3 x n(n + 1)/2 = 3 x 38 x 39/2 = 2223.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 32 multiples of 8?|8449/2|12674/3|12671/3|4224|3|Sum = 8 x n(n + 1)/2 = 8 x 32 x 33/2 = 4224.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 23 multiples of 9?|2481|2484|-2484|2485|1|Sum = 9 x n(n + 1)/2 = 9 x 23 x 24/2 = 2484.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 37 multiples of 4?|2809|2812|5625/2|2814|1|Sum = 4 x n(n + 1)/2 = 4 x 37 x 38/2 = 2812.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 15 multiples of 4?|1442/3|480|1441/3|1439/3|1|Sum = 4 x n(n + 1)/2 = 4 x 15 x 16/2 = 480.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 34 multiples of 4?|7142/3|7141/3|4759/2|2380|3|Sum = 4 x n(n + 1)/2 = 4 x 34 x 35/2 = 2380.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 4 multiples of 2?|1/20|18|20|10|2|Sum = 2 x n(n + 1)/2 = 2 x 4 x 5/2 = 20.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 8 multiples of 7?|757/3|754/3|252|254|2|Sum = 7 x n(n + 1)/2 = 7 x 8 x 9/2 = 252.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 25 multiples of 3?|1950|1949/2|975|1951/2|2|Sum = 3 x n(n + 1)/2 = 3 x 25 x 26/2 = 975.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 13 multiples of 4?|1091/3|364|367|728|1|Sum = 4 x n(n + 1)/2 = 4 x 13 x 14/2 = 364.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 21 multiples of 6?|1386|1/1386|4156/3|1389|0|Sum = 6 x n(n + 1)/2 = 6 x 21 x 22/2 = 1386.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 4 multiples of 6?|63|59|60|181/3|2|Sum = 6 x n(n + 1)/2 = 6 x 4 x 5/2 = 60.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 28 multiples of 9?|3652|1/3654|3657|3654|3|Sum = 9 x n(n + 1)/2 = 9 x 28 x 29/2 = 3654.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 27 multiples of 2?|756|1513/2|757|1511/2|0|Sum = 2 x n(n + 1)/2 = 2 x 27 x 28/2 = 756.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 3 multiples of 9?|53|1/54|54|52|2|Sum = 9 x n(n + 1)/2 = 9 x 3 x 4/2 = 54.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 6 multiples of 5?|105|316/3|313/3|105/2|0|Sum = 5 x n(n + 1)/2 = 5 x 6 x 7/2 = 105.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 7 multiples of 8?|227|224|671/3|222|1|Sum = 8 x n(n + 1)/2 = 8 x 7 x 8/2 = 224.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 22 multiples of 2?|1517/3|253|506|1011/2|2|Sum = 2 x n(n + 1)/2 = 2 x 22 x 23/2 = 506.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 25 multiples of 7?|6827/3|2275|2275/2|2272|1|Sum = 7 x n(n + 1)/2 = 7 x 25 x 26/2 = 2275.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 15 multiples of 2?|242|240|238|718/3|1|Sum = 2 x n(n + 1)/2 = 2 x 15 x 16/2 = 240.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 12 multiples of 9?|2104/3|1403/2|702|1404|2|Sum = 9 x n(n + 1)/2 = 9 x 12 x 13/2 = 702.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 36 multiples of 9?|5991|-5994|5994|5995|2|Sum = 9 x n(n + 1)/2 = 9 x 36 x 37/2 = 5994.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 21 multiples of 5?|1155|1/1155|3467/3|3466/3|0|Sum = 5 x n(n + 1)/2 = 5 x 21 x 22/2 = 1155.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 9 multiples of 5?|222|450|225|228|2|Sum = 5 x n(n + 1)/2 = 5 x 9 x 10/2 = 225.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 31 multiples of 4?|3969/2|1984|1981|-1984|1|Sum = 4 x n(n + 1)/2 = 4 x 31 x 32/2 = 1984.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 12 multiples of 5?|780|387|390|391|2|Sum = 5 x n(n + 1)/2 = 5 x 12 x 13/2 = 390.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 32 multiples of 4?|1/2112|2112|4225/2|2113|1|Sum = 4 x n(n + 1)/2 = 4 x 32 x 33/2 = 2112.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 40 multiples of 9?|14759/2|7380|7377|7382|1|Sum = 9 x n(n + 1)/2 = 9 x 40 x 41/2 = 7380.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 39 multiples of 7?|5460|5458|10919/2|10921/2|0|Sum = 7 x n(n + 1)/2 = 7 x 39 x 40/2 = 5460.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 15 multiples of 8?|963|2878/3|960|957|2|Sum = 8 x n(n + 1)/2 = 8 x 15 x 16/2 = 960.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 26 multiples of 2?|702|2105/3|2107/3|700|0|Sum = 2 x n(n + 1)/2 = 2 x 26 x 27/2 = 702.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 25 multiples of 4?|1303|1300|2601/2|2600|1|Sum = 4 x n(n + 1)/2 = 4 x 25 x 26/2 = 1300.
+Class 11 Mathematics|Miscellaneous Series|Sum of multiples|What is the sum of the first 18 multiples of 3?|1541/3|513|1025/2|-513|1|Sum = 3 x n(n + 1)/2 = 3 x 18 x 19/2 = 513.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 43 x 44?|28377|28379|28380|56760|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 28380.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 74 x 75?|140601|140600|1/140600|140597|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 140600.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 50 x 51?|132599/3|44201|44203|44200|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 44200.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 6 x 7?|112|338/3|110|225/2|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 112.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 34 x 35?|42838/3|14283|7140|14280|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 14280.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 65 x 66?|287431/3|95810|95812|95811|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 95810.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 11 x 12?|573|575|-572|572|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 572.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 10 x 11?|1318/3|441|440|880|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 440.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 33 x 34?|13090|26179/2|13089|-13090|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 13090.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 8 x 9?|481/2|240|243|718/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 240.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 7 x 8?|165|336|168|505/3|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 168.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 79 x 80?|341279/2|170640|170639|511922/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 170640.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 54 x 55?|1/55440|27720|55440|55437|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 55440.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 47 x 48?|73696|36847|36848|-36848|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 36848.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 52 x 53?|99216|-49608|24804|49608|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 49608.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 24 x 25?|5198|15601/3|-5200|5200|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 5200.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 3 x 4?|-20|39/2|22|20|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 20.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 13 x 14?|913|907|910|1820|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 910.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 53 x 54?|26235|52470|157408/3|52471|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 52470.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 19 x 20?|2660|7979/3|5319/2|5320|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 2660.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 55 x 56?|58518|58520|175561/3|175562/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 58520.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 26 x 27?|19658/3|13105/2|6552|13104|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 6552.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 23 x 24?|13802/3|4600|4597|-4600|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 4600.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 57 x 58?|65018|195052/3|130036|32509|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 65018.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 18 x 19?|6842/3|2280|4561/2|4560|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 2280.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 4 x 5?|40|39|121/3|79/2|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 40.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 38 x 39?|19758|39519/2|19757|19760|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 19760.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 14 x 15?|2241/2|2239/2|1123|1120|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 1120.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 45 x 46?|32432|97288/3|32431|32430|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 32430.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 9 x 10?|330|333|-330|992/3|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 330.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 58 x 59?|68443|136881/2|68440|205321/3|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 68440.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 5 x 6?|141/2|140|70|72|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 70.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 35 x 36?|15543|31079/2|15540|46621/3|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 15540.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 29 x 30?|8992|8989|8990|1/8990|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 8990.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 25 x 26?|17552/3|2925|5850|11699/2|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 5850.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 73 x 74?|135050|1/135050|270101/2|135047|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 135050.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 39 x 40?|21320|21321|21317|42639/2|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 21320.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 46 x 47?|34592|34590|103774/3|103778/3|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 34592.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 59 x 60?|215938/3|215941/3|143960|71980|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 71980.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 60 x 61?|151280|37820|226919/3|75640|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 75640.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 16 x 17?|1632|4894/3|1629|1/1632|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 1632.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 62 x 63?|83328|83327|83326|1/83328|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 83328.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 71 x 72?|373174/3|124392|124389|373177/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 124392.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 77 x 78?|316315/2|158158|474475/3|158161|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 158158.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 70 x 71?|119277|357838/3|119280|59640|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 119280.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 40 x 41?|22960|22957|22963|45921/2|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 22960.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 27 x 28?|7309|-7308|7307|7308|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 7308.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 76 x 77?|152152|152155|152151|-152152|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 152152.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 15 x 16?|1360|1357|4078/3|680|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 1360.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 20 x 21?|9242/3|3080|6161/2|1/3080|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 3080.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 69 x 70?|342929/3|342928/3|114311|114310|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 114310.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 61 x 62?|158843/2|79422|238265/3|79424|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 79422.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 42 x 43?|52976|26487|26488|52977/2|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 26488.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 21 x 22?|3542|7084|10625/3|10628/3|0|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 3542.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 51 x 52?|46853|1/46852|46852|46849|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 46852.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 78 x 79?|1/164320|164317|164320|328641/2|2|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 164320.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 48 x 49?|117601/3|39200|39202|39201|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 39200.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 32 x 33?|1/11968|11968|35903/3|35905/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 11968.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 66 x 67?|300694/3|300695/3|100234|100232|3|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 100232.
+Class 11 Mathematics|Miscellaneous Series|Sum of products|What is 1 x 2 + 2 x 3 + 3 x 4 + ... + 12 x 13?|-728|728|1455/2|2186/3|1|nth term = n(n + 1) = n^2 + n, so sum = sum of n^2 + sum of n = 728.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (35^2 - 35)?|14280|14279|14282|42842/3|0|Sum = sum of n^2 - sum of n = 14280.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (63^2 - 63)?|83326|83331|83328|83329|2|Sum = sum of n^2 - sum of n = 83328.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (44^2 - 44)?|-28380|28382|28379|28380|3|Sum = sum of n^2 - sum of n = 28380.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (28^2 - 28)?|7308|1/7308|21923/3|14616|0|Sum = sum of n^2 - sum of n = 7308.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (69^2 - 69)?|328439/3|109480|218960|218961/2|1|Sum = sum of n^2 - sum of n = 109480.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (10^2 - 10)?|330|660|661/2|1/330|0|Sum = sum of n^2 - sum of n = 330.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (42^2 - 42)?|49364|74048/3|24682|24679|2|Sum = sum of n^2 - sum of n = 24682.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (55^2 - 55)?|55441|110880|55440|-55440|2|Sum = sum of n^2 - sum of n = 55440.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (29^2 - 29)?|8120|-8120|8117|24358/3|0|Sum = sum of n^2 - sum of n = 8120.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (19^2 - 19)?|1140|2280|2282|6839/3|1|Sum = sum of n^2 - sum of n = 2280.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (37^2 - 37)?|50615/3|33744|50617/3|16872|3|Sum = sum of n^2 - sum of n = 16872.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (6^2 - 6)?|-70|70|73|209/3|1|Sum = sum of n^2 - sum of n = 70.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (76^2 - 76)?|-146300|146301|292601/2|146300|3|Sum = sum of n^2 - sum of n = 146300.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (26^2 - 26)?|2925|11700|5850|1/5850|2|Sum = sum of n^2 - sum of n = 5850.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (13^2 - 13)?|2185/3|2182/3|730|728|3|Sum = sum of n^2 - sum of n = 728.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (53^2 - 53)?|49608|49606|1/49608|-49608|0|Sum = sum of n^2 - sum of n = 49608.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (73^2 - 73)?|388943/3|129648|388945/3|129646|1|Sum = sum of n^2 - sum of n = 129648.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (45^2 - 45)?|30360|30361|30359|91082/3|0|Sum = sum of n^2 - sum of n = 30360.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (50^2 - 50)?|124949/3|-41650|41653|41650|3|Sum = sum of n^2 - sum of n = 41650.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (54^2 - 54)?|-52470|104940|52470|52473|2|Sum = sum of n^2 - sum of n = 52470.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (72^2 - 72)?|124395|373175/3|124394|124392|3|Sum = sum of n^2 - sum of n = 124392.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (12^2 - 12)?|569|572|1715/3|1/572|1|Sum = sum of n^2 - sum of n = 572.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (23^2 - 23)?|4050|4051|4048|12142/3|2|Sum = sum of n^2 - sum of n = 4048.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (58^2 - 58)?|65018|195055/3|65019|65016|0|Sum = sum of n^2 - sum of n = 65018.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (25^2 - 25)?|5202|5200|10399/2|5199|1|Sum = sum of n^2 - sum of n = 5200.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (66^2 - 66)?|191621/2|191619/2|95810|287428/3|2|Sum = sum of n^2 - sum of n = 95810.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (80^2 - 80)?|170638|170640|170637|511918/3|1|Sum = sum of n^2 - sum of n = 170640.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (5^2 - 5)?|119/3|118/3|79/2|40|3|Sum = sum of n^2 - sum of n = 40.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (59^2 - 59)?|68440|136880|68438|-68440|0|Sum = sum of n^2 - sum of n = 68440.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (9^2 - 9)?|238|718/3|481/2|240|3|Sum = sum of n^2 - sum of n = 240.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (3^2 - 3)?|8|10|25/3|4|0|Sum = sum of n^2 - sum of n = 8.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (56^2 - 56)?|58520|175562/3|58522|58519|0|Sum = sum of n^2 - sum of n = 58520.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (38^2 - 38)?|18275|18281|18278|1/18278|2|Sum = sum of n^2 - sum of n = 18278.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (67^2 - 67)?|100230|100232|300698/3|300697/3|1|Sum = sum of n^2 - sum of n = 100232.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (11^2 - 11)?|440|1318/3|220|1/440|0|Sum = sum of n^2 - sum of n = 440.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (32^2 - 32)?|21825/2|10912|1/10912|10914|1|Sum = sum of n^2 - sum of n = 10912.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (18^2 - 18)?|-1938|1938|1936|5813/3|1|Sum = sum of n^2 - sum of n = 1938.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (68^2 - 68)?|314366/3|104790|104788|104791|2|Sum = sum of n^2 - sum of n = 104788.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (62^2 - 62)?|158844|238265/3|158845/2|79422|3|Sum = sum of n^2 - sum of n = 79422.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (34^2 - 34)?|13089|-13090|13092|13090|3|Sum = sum of n^2 - sum of n = 13090.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (79^2 - 79)?|82160|164321|492959/3|164320|3|Sum = sum of n^2 - sum of n = 164320.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (41^2 - 41)?|22962|22960|68881/3|11480|1|Sum = sum of n^2 - sum of n = 22960.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (30^2 - 30)?|26969/3|-8990|8990|8992|2|Sum = sum of n^2 - sum of n = 8990.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (77^2 - 77)?|152151|152152|304305/2|152150|1|Sum = sum of n^2 - sum of n = 152152.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (36^2 - 36)?|15540|1/15540|46621/3|15539|0|Sum = sum of n^2 - sum of n = 15540.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (64^2 - 64)?|87360|174720|174721/2|262082/3|0|Sum = sum of n^2 - sum of n = 87360.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (75^2 - 75)?|421802/3|281201/2|421798/3|140600|3|Sum = sum of n^2 - sum of n = 140600.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (65^2 - 65)?|45760|91523|91520|274558/3|2|Sum = sum of n^2 - sum of n = 91520.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (33^2 - 33)?|11971|11968|11966|35906/3|1|Sum = sum of n^2 - sum of n = 11968.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (20^2 - 20)?|2660|5321/2|5319/2|2659|0|Sum = sum of n^2 - sum of n = 2660.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (4^2 - 4)?|-20|58/3|19|20|3|Sum = sum of n^2 - sum of n = 20.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (14^2 - 14)?|910|2731/3|1820|455|0|Sum = sum of n^2 - sum of n = 910.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (8^2 - 8)?|-168|168|337/2|84|1|Sum = sum of n^2 - sum of n = 168.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (60^2 - 60)?|215938/3|71980|215941/3|143960|1|Sum = sum of n^2 - sum of n = 71980.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (43^2 - 43)?|26486|79463/3|79466/3|26488|3|Sum = sum of n^2 - sum of n = 26488.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (39^2 - 39)?|19760|1/19760|59282/3|19762|0|Sum = sum of n^2 - sum of n = 19760.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (2^2 - 2)?|2|5|8/3|3/2|0|Sum = sum of n^2 - sum of n = 2.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (61^2 - 61)?|151280|75638|226922/3|75640|3|Sum = sum of n^2 - sum of n = 75640.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (49^2 - 49)?|39203|117599/3|39200|19600|2|Sum = sum of n^2 - sum of n = 39200.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 - 1) + (2^2 - 2) + (3^2 - 3) + ... + (27^2 - 27)?|6552|1/6552|6550|6551|0|Sum = sum of n^2 - sum of n = 6552.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 16 terms of 1, 2, 4, 8, ...|65535|-65535|196607/3|65532|0|Sum = (2^16 - 1)/(2 - 1) = 65535.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 6 terms of 1, 2, 4, 8, ...|1/63|191/3|62|63|3|Sum = (2^6 - 1)/(2 - 1) = 63.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 7 terms of 1, 2, 4, 8, ...|127|125|255/2|-127|0|Sum = (2^7 - 1)/(2 - 1) = 127.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^5.|127/2|63/2|63|188/3|2|Sum = (2^6 - 1)/(2 - 1) = 63.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 15 terms?|32764|32767|98299/3|32767/2|1|Sum = (2^15 - 1)/(2 - 1) = 32767.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 10 terms?|29521|29526|29524|29525|2|Sum = (3^10 - 1)/(3 - 1) = 29524.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 14 terms?|49148/3|1/16383|16386|16383|3|Sum = (2^14 - 1)/(2 - 1) = 16383.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 18 terms?|786430/3|262145|262143|524285/2|2|Sum = (2^18 - 1)/(2 - 1) = 262143.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 9 terms?|19682|9841|19681/2|9844|1|Sum = (3^9 - 1)/(3 - 1) = 9841.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 11 terms of 1, 2, 4, 8, ...|4093/2|2047/2|4094|2047|3|Sum = (2^11 - 1)/(2 - 1) = 2047.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 12 terms of 1, 2, 4, 8, ...|4095|12286/3|8190|8191/2|0|Sum = (2^12 - 1)/(2 - 1) = 4095.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^14.|65533/2|98302/3|32767|-32767|2|Sum = (2^15 - 1)/(2 - 1) = 32767.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^13.|49150/3|16383/2|16383|-16383|2|Sum = (2^14 - 1)/(2 - 1) = 16383.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 8 terms?|3280|9841/3|1/3280|3282|0|Sum = (3^8 - 1)/(3 - 1) = 3280.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 5 terms of 1, 3, 9, 27, ...|120|361/3|242|121|3|Sum = (3^5 - 1)/(3 - 1) = 121.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 7 terms of 1, 3, 9, 27, ...|1093|1095|2187/2|3278/3|0|Sum = (3^7 - 1)/(3 - 1) = 1093.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 4 terms?|29/2|30|15|16|2|Sum = (2^4 - 1)/(2 - 1) = 15.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 3 terms of 1, 3, 9, 27, ...|13|40/3|27/2|38/3|0|Sum = (3^3 - 1)/(3 - 1) = 13.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^9.|1022|1021|1026|1023|3|Sum = (2^10 - 1)/(2 - 1) = 1023.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 8 terms of 1, 2, 4, 8, ...|254|764/3|256|255|3|Sum = (2^8 - 1)/(2 - 1) = 255.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 10 terms?|2045/2|1023|1024|3070/3|1|Sum = (2^10 - 1)/(2 - 1) = 1023.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 3 terms?|37/3|14|13/2|13|3|Sum = (3^3 - 1)/(3 - 1) = 13.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^7.|766/3|255|767/3|258|1|Sum = (2^8 - 1)/(2 - 1) = 255.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 2 terms?|2|1|7/2|3|3|Sum = (2^2 - 1)/(2 - 1) = 3.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^12.|24572/3|8191|8189|24571/3|1|Sum = (2^13 - 1)/(2 - 1) = 8191.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 16 terms?|196604/3|131069/2|196603/3|65535|3|Sum = (2^16 - 1)/(2 - 1) = 65535.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^16.|262143/2|131071|393214/3|131074|1|Sum = (2^17 - 1)/(2 - 1) = 131071.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 20 terms of 1, 2, 4, 8, ...|1048572|-1048575|1/1048575|1048575|3|Sum = (2^20 - 1)/(2 - 1) = 1048575.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 5 terms?|1/31|33|31|63/2|2|Sum = (2^5 - 1)/(2 - 1) = 31.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 5 terms?|121|119|241/2|122|0|Sum = (3^5 - 1)/(3 - 1) = 121.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^18.|1/524287|1048573/2|1572863/3|524287|3|Sum = (2^19 - 1)/(2 - 1) = 524287.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 3 terms of 1, 2, 4, 8, ...|14|23/3|7|13/2|2|Sum = (2^3 - 1)/(2 - 1) = 7.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 11 terms?|2047|6143/3|4095/2|2046|0|Sum = (2^11 - 1)/(2 - 1) = 2047.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 7 terms?|3281/3|1094|1092|1093|3|Sum = (3^7 - 1)/(3 - 1) = 1093.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 4 terms of 1, 3, 9, 27, ...|37|81/2|40|121/3|2|Sum = (3^4 - 1)/(3 - 1) = 40.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 4 terms?|118/3|1/40|40|80|2|Sum = (3^4 - 1)/(3 - 1) = 40.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 7 terms?|383/3|-127|254|127|3|Sum = (2^7 - 1)/(2 - 1) = 127.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 14 terms of 1, 2, 4, 8, ...|16382|16385|16383|49151/3|2|Sum = (2^14 - 1)/(2 - 1) = 16383.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^19.|1048577|1/1048575|-1048575|1048575|3|Sum = (2^20 - 1)/(2 - 1) = 1048575.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 2 terms?|8|13/3|4|2|2|Sum = (3^2 - 1)/(3 - 1) = 4.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 8 terms?|255|252|257|766/3|0|Sum = (2^8 - 1)/(2 - 1) = 255.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 9 terms of 1, 3, 9, 27, ...|9841|19682|9838|1/9841|0|Sum = (3^9 - 1)/(3 - 1) = 9841.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 20 terms?|3145724/3|1048575|1048573|1048576|1|Sum = (2^20 - 1)/(2 - 1) = 1048575.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 10 terms of 1, 3, 9, 27, ...|29521|29524|14762|88573/3|1|Sum = (3^10 - 1)/(3 - 1) = 29524.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 2 terms of 1, 3, 9, 27, ...|-4|4|1|13/3|1|Sum = (3^2 - 1)/(3 - 1) = 4.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 17 terms?|131070|131071|131069|131072|1|Sum = (2^17 - 1)/(2 - 1) = 131071.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^10.|4093/2|2046|4094|2047|3|Sum = (2^11 - 1)/(2 - 1) = 2047.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 18 terms of 1, 2, 4, 8, ...|262143|262140|786430/3|786428/3|0|Sum = (2^18 - 1)/(2 - 1) = 262143.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 3 terms?|22/3|4|7|23/3|2|Sum = (2^3 - 1)/(2 - 1) = 7.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 9 terms?|1534/3|511|511/2|512|1|Sum = (2^9 - 1)/(2 - 1) = 511.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^8.|510|1534/3|511|-511|2|Sum = (2^9 - 1)/(2 - 1) = 511.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^2.|19/3|8|7|7/2|2|Sum = (2^3 - 1)/(2 - 1) = 7.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 12 terms?|4095/2|12283/3|4096|4095|3|Sum = (2^12 - 1)/(2 - 1) = 4095.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^1.|1|6|7/3|3|3|Sum = (2^2 - 1)/(2 - 1) = 3.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 3 + 9 + 27 + ... up to 6 terms?|367|364|728|-364|1|Sum = (3^6 - 1)/(3 - 1) = 364.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^4.|31|29|61/2|34|0|Sum = (2^5 - 1)/(2 - 1) = 31.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^17.|524287/2|-262143|524286|262143|3|Sum = (2^18 - 1)/(2 - 1) = 262143.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 2 + 4 + 8 + ... up to 6 terms?|63|191/3|126|66|0|Sum = (2^6 - 1)/(2 - 1) = 63.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 13 terms of 1, 2, 4, 8, ...|8191|8192|8188|16382|0|Sum = (2^13 - 1)/(2 - 1) = 8191.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 2 + 4 + ... + 2^11.|4095|4092|4093|4097|0|Sum = (2^12 - 1)/(2 - 1) = 4095.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 19 terms?|9139/2|1/9139|9139|27415/3|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 9139.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 15 terms?|4495|13486/3|13484/3|13487/3|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 4495.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 47 terms?|138418|415243/3|276830|138415|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 138415.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 24 odd numbers.|18426|36849/2|36848|18424|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 18424.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 26 terms?|23427|70277/3|23426|46853/2|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 23426.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 26 odd numbers.|23426|23428|46852|46853/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 23426.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 9 terms?|969|971|968|1/969|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 969.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 22 terms?|14193|42569/3|14191|14190|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 14190.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 50 terms?|499952/3|166650|499951/3|333300|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 166650.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 4 odd numbers.|169/2|1/84|84|250/3|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 84.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 21 terms?|24682|37021/3|12341|12338|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 12341.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 27 terms?|52469/2|78706/3|26235|78704/3|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 26235.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 23 terms?|16215|16212|16213|16215/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 16215.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 21 odd numbers.|12344|12341|12343|-12341|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 12341.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 5 odd numbers.|163|168|165/2|165|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 165.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 42 terms?|197541/2|98767|296308/3|98770|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 98770.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 7 terms?|455|454|911/2|452|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 455.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 36 terms?|62196|186590/3|186589/3|186587/3|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 62196.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 9 odd numbers.|969|968|2905/3|-969|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 969.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 20 odd numbers.|21319/2|31979/3|10659|10660|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 10660.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 39 terms?|79080|79079|79078|237239/3|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 79079.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 31 odd numbers.|79423/2|119132/3|-39711|39711|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 39711.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 28 terms?|87779/3|29260|58521/2|58520|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 29260.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 16 odd numbers.|5459|5456|5454|-5456|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 5456.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 6 terms?|287|859/3|286|573/2|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 286.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 15 odd numbers.|4495|13486/3|-4495|13487/3|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 4495.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 28 odd numbers.|29260|87782/3|14630|29263|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 29260.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 33 terms?|47905|-47905|47906|95811/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 47905.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 35 odd numbers.|57156|171464/3|171466/3|57155|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 57155.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 13 odd numbers.|8777/3|2924|5850|2925|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 2925.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 25 odd numbers.|41650|62477/3|20825|20827|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 20825.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 47 odd numbers.|1/138415|138415|276829/2|276831/2|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 138415.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 29 terms?|32509|97528/3|32510|32506|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 32509.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 40 terms?|85320|42660|85323|170639/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 85320.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 17 odd numbers.|6544|13089/2|6545|6545/2|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 6545.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 48 terms?|442321/3|294879/2|147440|442322/3|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 147440.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 46 terms?|129769|64883|259533/2|129766|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 129766.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 24 terms?|36847/2|18424|18427|36849/2|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 18424.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 19 odd numbers.|-9139|27415/3|9139|9137|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 9139.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 14 terms?|1/3654|3654|3657|10961/3|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 3654.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 49 odd numbers.|156849|313699/2|470545/3|156849/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 156849.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 5 terms?|-165|165|163|329/2|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 165.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 27 odd numbers.|52469/2|26235|52470|26236|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 26235.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 25 terms?|62476/3|20825|-20825|1/20825|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 20825.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 50 odd numbers.|166649|166652|166650|166647|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 166650.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 29 odd numbers.|32509|97529/3|32509/2|97526/3|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 32509.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 35 terms?|57153|114310|114311/2|57155|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 57155.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 11 terms?|1771|5312/3|1769|3541/2|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 1771.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 22 odd numbers.|42569/3|14191|14190|28380|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 14190.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 10 terms?|1330|3988/3|3989/3|1327|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 1330.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 32 odd numbers.|87360|1/43680|43678|43680|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 43680.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 45 odd numbers.|1/121485|121485|121488|121487|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 121485.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 37 odd numbers.|67523|-67525|1/67525|67525|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 67525.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 8 odd numbers.|2038/3|683|680|-680|2|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 680.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 6 odd numbers.|571/2|286|859/3|289|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 286.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 23 odd numbers.|16215|-16215|48646/3|16217|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 16215.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 30 odd numbers.|35990|107968/3|71981/2|35987|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 35990.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 40 odd numbers.|85319|1/85320|85322|85320|3|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 85320.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|What is 1^2 + 3^2 + 5^2 + ... up to 8 terms?|340|680|2039/3|679|1|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 680.
+Class 11 Mathematics|Miscellaneous Series|Sum of squares of odd numbers|Find the sum of the squares of the first 36 odd numbers.|62196|124393/2|62198|186589/3|0|Sum of squares of the first n odd numbers = n(2n - 1)(2n + 1)/3 = 62196.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (33^2 + 1)?|12562|37687/3|25125/2|1/12562|0|Sum = sum of n^2 + sum of 1 = 12562.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 59 terms of the series whose nth term is n^2 + 1.|70269|140537/2|70269/2|70268|0|Sum = sum of n^2 + sum of 1 = 70269.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (14^2 + 1)?|1032|2059/2|1029|1031|2|Sum = sum of n^2 + sum of 1 = 1029.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (48^2 + 1)?|38074|38072|76145/2|38071|1|Sum = sum of n^2 + sum of 1 = 38072.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (18^2 + 1)?|6379/3|4255/2|2127|2124|2|Sum = sum of n^2 + sum of 1 = 2127.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (60^2 + 1)?|73871|1/73870|221612/3|73870|3|Sum = sum of n^2 + sum of 1 = 73870.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 33 terms of the series whose nth term is n^2 + 1.|12563|12562|37685/3|37684/3|1|Sum = sum of n^2 + sum of 1 = 12562.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 34 terms of the series whose nth term is n^2 + 1.|13720|-13719|13719|13716|2|Sum = sum of n^2 + sum of 1 = 13719.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 24 terms of the series whose nth term is n^2 + 1.|4924|14771/3|9847/2|2462|0|Sum = sum of n^2 + sum of 1 = 4924.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (38^2 + 1)?|19057|19055|38114|57169/3|0|Sum = sum of n^2 + sum of 1 = 19057.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (23^2 + 1)?|13043/3|4346|4347|13039/3|2|Sum = sum of n^2 + sum of 1 = 4347.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (8^2 + 1)?|423/2|212|634/3|635/3|1|Sum = sum of n^2 + sum of 1 = 212.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (10^2 + 1)?|392|789/2|395|791/2|2|Sum = sum of n^2 + sum of 1 = 395.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 8 terms of the series whose nth term is n^2 + 1.|212|423/2|635/3|213|0|Sum = sum of n^2 + sum of 1 = 212.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 52 terms of the series whose nth term is n^2 + 1.|48282|96564|48283|1/48282|0|Sum = sum of n^2 + sum of 1 = 48282.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (20^2 + 1)?|2890|2888|5779/2|8671/3|0|Sum = sum of n^2 + sum of 1 = 2890.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 35 terms of the series whose nth term is n^2 + 1.|29891/2|14945|1/14945|29890|1|Sum = sum of n^2 + sum of 1 = 14945.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (28^2 + 1)?|15485/2|7742|7741|7745|1|Sum = sum of n^2 + sum of 1 = 7742.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 51 terms of the series whose nth term is n^2 + 1.|45574|136733/3|45575|45577|3|Sum = sum of n^2 + sum of 1 = 45577.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (56^2 + 1)?|60171|180514/3|60169|60172|3|Sum = sum of n^2 + sum of 1 = 60172.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 42 terms of the series whose nth term is n^2 + 1.|25627|25629|25627/2|-25627|0|Sum = sum of n^2 + sum of 1 = 25627.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (59^2 + 1)?|70266|210805/3|70267|70269|3|Sum = sum of n^2 + sum of 1 = 70269.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (5^2 + 1)?|120|182/3|60|181/3|2|Sum = sum of n^2 + sum of 1 = 60.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (40^2 + 1)?|22180|44361/2|22177|-22180|0|Sum = sum of n^2 + sum of 1 = 22180.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 43 terms of the series whose nth term is n^2 + 1.|27479|27477|82429/3|1/27477|1|Sum = sum of n^2 + sum of 1 = 27477.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 16 terms of the series whose nth term is n^2 + 1.|4537/3|-1512|1512|3024|2|Sum = sum of n^2 + sum of 1 = 1512.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 49 terms of the series whose nth term is n^2 + 1.|40471|40472|20237|40474|3|Sum = sum of n^2 + sum of 1 = 40474.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (21^2 + 1)?|3330|3335|6665/2|3332|3|Sum = sum of n^2 + sum of 1 = 3332.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (53^2 + 1)?|25546|102185/2|51092|102183/2|2|Sum = sum of n^2 + sum of 1 = 51092.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 29 terms of the series whose nth term is n^2 + 1.|25753/3|8585|8584|17167/2|2|Sum = sum of n^2 + sum of 1 = 8584.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 39 terms of the series whose nth term is n^2 + 1.|20579|1/20579|20581|61735/3|0|Sum = sum of n^2 + sum of 1 = 20579.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 20 terms of the series whose nth term is n^2 + 1.|2888|2890|5779/2|8669/3|1|Sum = sum of n^2 + sum of 1 = 2890.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 44 terms of the series whose nth term is n^2 + 1.|1/29414|88241/3|88243/3|29414|3|Sum = sum of n^2 + sum of 1 = 29414.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 19 terms of the series whose nth term is n^2 + 1.|7465/3|4979/2|2486|2489|3|Sum = sum of n^2 + sum of 1 = 2489.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (25^2 + 1)?|1/5550|5548|5550|5553|2|Sum = sum of n^2 + sum of 1 = 5550.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 27 terms of the series whose nth term is n^2 + 1.|6955|20872/3|6957|13913/2|2|Sum = sum of n^2 + sum of 1 = 6957.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (22^2 + 1)?|3817|11449/3|11450/3|7633/2|0|Sum = sum of n^2 + sum of 1 = 3817.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (9^2 + 1)?|296|589/2|292|294|3|Sum = sum of n^2 + sum of 1 = 294.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 56 terms of the series whose nth term is n^2 + 1.|60170|60171|120345/2|60172|3|Sum = sum of n^2 + sum of 1 = 60172.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (16^2 + 1)?|3025/2|1512|756|1511|1|Sum = sum of n^2 + sum of 1 = 1512.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 23 terms of the series whose nth term is n^2 + 1.|13043/3|4348|4347/2|4347|3|Sum = sum of n^2 + sum of 1 = 4347.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (44^2 + 1)?|29414|29417|58829/2|29415|0|Sum = sum of n^2 + sum of 1 = 29414.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 14 terms of the series whose nth term is n^2 + 1.|1032|3089/3|3085/3|1029|3|Sum = sum of n^2 + sum of 1 = 1029.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (13^2 + 1)?|2497/3|416|-832|832|3|Sum = sum of n^2 + sum of 1 = 832.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (39^2 + 1)?|41157/2|20579|20582|-20579|1|Sum = sum of n^2 + sum of 1 = 20579.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (55^2 + 1)?|171106/3|57033|57035|57036|2|Sum = sum of n^2 + sum of 1 = 57035.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (12^2 + 1)?|-662|1324|662|665|2|Sum = sum of n^2 + sum of 1 = 662.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 10 terms of the series whose nth term is n^2 + 1.|395|1187/3|1/395|394|0|Sum = sum of n^2 + sum of 1 = 395.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (3^2 + 1)?|17|50/3|-17|20|0|Sum = sum of n^2 + sum of 1 = 17.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (57^2 + 1)?|190264/3|63421|1/63422|63422|3|Sum = sum of n^2 + sum of 1 = 63422.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (7^2 + 1)?|440/3|294|147|1/147|2|Sum = sum of n^2 + sum of 1 = 147.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 55 terms of the series whose nth term is n^2 + 1.|-57035|57035|171107/3|57032|1|Sum = sum of n^2 + sum of 1 = 57035.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 50 terms of the series whose nth term is n^2 + 1.|42974|42975|85949/2|42977|1|Sum = sum of n^2 + sum of 1 = 42975.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (37^2 + 1)?|17610|17612|8806|17615|1|Sum = sum of n^2 + sum of 1 = 17612.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 32 terms of the series whose nth term is n^2 + 1.|11472|11470|1/11472|22945/2|0|Sum = sum of n^2 + sum of 1 = 11472.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 18 terms of the series whose nth term is n^2 + 1.|4253/2|2128|2127|2130|2|Sum = sum of n^2 + sum of 1 = 2127.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 2 terms of the series whose nth term is n^2 + 1.|9|20/3|4|7|3|Sum = sum of n^2 + sum of 1 = 7.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|What is (1^2 + 1) + (2^2 + 1) + (3^2 + 1) + ... + (45^2 + 1)?|31440|1/31440|94321/3|62881/2|0|Sum = sum of n^2 + sum of 1 = 31440.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 7 terms of the series whose nth term is n^2 + 1.|147/2|442/3|439/3|147|3|Sum = sum of n^2 + sum of 1 = 147.
+Class 11 Mathematics|Miscellaneous Series|Sum from the nth term|Find the sum of the first 12 terms of the series whose nth term is n^2 + 1.|331|660|665|662|3|Sum = sum of n^2 + sum of 1 = 662.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 5 terms of the G.P. 1, 1/4, 1/16, ...|-427/256|511/768|341/256|-341/256|2|Sum = (1 - (1/4)^5)/(1 - 1/4) = 341/256.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 3 terms?|21/16|47/48|79/48|69/16|0|Sum = (1 - (1/4)^3)/(1 - 1/4) = 21/16.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 7 terms of the G.P. 1, 1/4, 1/16, ...|5461/4096|1365/4096|5461/8192|20479/12288|0|Sum = (1 - (1/4)^7)/(1 - 1/4) = 5461/4096.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 2 terms?|5/2|3/2|2/3|2|1|Sum = (1 - (1/2)^2)/(1 - 1/2) = 3/2.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 6 terms.|-364/243|485/486|1093/243|364/243|3|Sum = (1 - (1/3)^6)/(1 - 1/3) = 364/243.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 11 terms?|2047/1024|4095/1024|2559/1024|-1/1024|0|Sum = (1 - (1/2)^11)/(1 - 1/2) = 2047/1024.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 4 terms of the G.P. 1, 1/2, 1/4, ...|-1/8|15/8|31/8|53/24|1|Sum = (1 - (1/2)^4)/(1 - 1/2) = 15/8.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 2 terms of the G.P. 1, 1/4, 1/16, ...|5/4|7/12|-7/4|9/4|0|Sum = (1 - (1/4)^2)/(1 - 1/4) = 5/4.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 7 terms.|1336/729|-1094/729|1457/1458|1093/729|3|Sum = (1 - (1/3)^7)/(1 - 1/3) = 1093/729.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 12 terms.|-265721/177147|88573/177147|708587/354294|265720/177147|3|Sum = (1 - (1/3)^12)/(1 - 1/3) = 265720/177147.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 8 terms.|-1/128|509/384|255/128|639/128|2|Sum = (1 - (1/2)^8)/(1 - 1/2) = 255/128.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 6 terms?|1365/1024|-1365/1024|341/1024|5119/3072|0|Sum = (1 - (1/4)^6)/(1 - 1/4) = 1365/1024.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 8 terms of the G.P. 1, 1/2, 1/4, ...|255/128|127/128|255/256|255/64|0|Sum = (1 - (1/2)^8)/(1 - 1/2) = 255/128.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 9 terms?|383/256|255/256|1279/256|511/256|3|Sum = (1 - (1/2)^9)/(1 - 1/2) = 511/256.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 11 terms?|1922389/1048576|1398101/1048576|6291455/3145728|1048576/1398101|1|Sum = (1 - (1/4)^11)/(1 - 1/4) = 1398101/1048576.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 2 terms of the G.P. 1, 1/3, 1/9, ...|13/3|5/3|2/3|4/3|3|Sum = (1 - (1/3)^2)/(1 - 1/3) = 4/3.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 10 terms.|349525/524288|524287/786432|218453/262144|349525/262144|3|Sum = (1 - (1/4)^10)/(1 - 1/4) = 349525/262144.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 7 terms?|63/64|95/64|127/64|445/192|2|Sum = (1 - (1/2)^7)/(1 - 1/2) = 127/64.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 4 terms?|29/24|15/4|11/8|15/8|3|Sum = (1 - (1/2)^4)/(1 - 1/2) = 15/8.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 3 terms of the G.P. 1, 1/3, 1/9, ...|9/13|16/9|13/18|13/9|3|Sum = (1 - (1/3)^3)/(1 - 1/3) = 13/9.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 2 terms.|1/4|11/12|5/4|9/4|2|Sum = (1 - (1/4)^2)/(1 - 1/4) = 5/4.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 6 terms.|47/32|221/96|63/32|-33/32|2|Sum = (1 - (1/2)^6)/(1 - 1/2) = 63/32.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 11 terms.|873813/1048576|3145727/3145728|1398101/1048576|1398101/524288|2|Sum = (1 - (1/4)^11)/(1 - 1/4) = 1398101/1048576.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 10 terms?|1023/512|3581/1536|512/1023|2045/1536|0|Sum = (1 - (1/2)^10)/(1 - 1/2) = 1023/512.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 12 terms of the G.P. 1, 1/4, 1/16, ...|-2796203/4194304|12582911/12582912|5592405/4194304|8388607/12582912|2|Sum = (1 - (1/4)^12)/(1 - 1/4) = 5592405/4194304.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 12 terms?|-5592405/4194304|13981013/4194304|4194304/5592405|5592405/4194304|3|Sum = (1 - (1/4)^12)/(1 - 1/4) = 5592405/4194304.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 5 terms?|341/512|-427/256|511/768|341/256|3|Sum = (1 - (1/4)^5)/(1 - 1/4) = 341/256.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 5 terms of the G.P. 1, 1/3, 1/9, ...|67/81|323/162|121/81|40/81|2|Sum = (1 - (1/3)^5)/(1 - 1/3) = 121/81.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 3 terms.|13/18|-14/9|13/9|31/9|2|Sum = (1 - (1/3)^3)/(1 - 1/3) = 13/9.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 7 terms.|317/192|319/64|127/64|253/192|2|Sum = (1 - (1/2)^7)/(1 - 1/2) = 127/64.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 11 terms?|68890/59049|88573/59049|59049/88573|88573/118098|1|Sum = (1 - (1/3)^11)/(1 - 1/3) = 88573/59049.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 6 terms of the G.P. 1, 1/4, 1/16, ...|4437/1024|-1365/1024|3071/3072|1365/1024|3|Sum = (1 - (1/4)^6)/(1 - 1/4) = 1365/1024.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 2 terms.|3/2|1|11/6|9/2|0|Sum = (1 - (1/2)^2)/(1 - 1/2) = 3/2.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 10 terms.|-1023/512|1279/512|2047/512|1023/512|3|Sum = (1 - (1/2)^10)/(1 - 1/2) = 1023/512.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 10 terms of the G.P. 1, 1/2, 1/4, ...|1279/512|1023/256|1023/512|-1/512|2|Sum = (1 - (1/2)^10)/(1 - 1/2) = 1023/512.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 10 terms?|78731/39366|49207/19683|19683/29524|29524/19683|3|Sum = (1 - (1/3)^10)/(1 - 1/3) = 29524/19683.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 12 terms?|708587/354294|265720/177147|-88574/177147|383818/177147|1|Sum = (1 - (1/3)^12)/(1 - 1/3) = 265720/177147.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 10 terms of the G.P. 1, 1/3, 1/9, ...|19683/29524|29524/19683|22963/19683|59048/19683|1|Sum = (1 - (1/3)^10)/(1 - 1/3) = 29524/19683.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 6 terms?|607/243|364/243|728/243|-365/243|1|Sum = (1 - (1/3)^6)/(1 - 1/3) = 364/243.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 5 terms.|341/256|-341/256|-427/256|1535/768|0|Sum = (1 - (1/4)^5)/(1 - 1/4) = 341/256.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 3 terms.|21/32|21/16|69/16|31/48|1|Sum = (1 - (1/4)^3)/(1 - 1/4) = 21/16.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 4 terms of the G.P. 1, 1/3, 1/9, ...|121/27|67/27|49/27|40/27|3|Sum = (1 - (1/3)^4)/(1 - 1/3) = 40/27.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 4 terms of the G.P. 1, 1/4, 1/16, ...|213/64|-85/64|-43/64|85/64|3|Sum = (1 - (1/4)^4)/(1 - 1/4) = 85/64.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 6 terms of the G.P. 1, 1/3, 1/9, ...|364/243|850/243|283/243|445/243|0|Sum = (1 - (1/3)^6)/(1 - 1/3) = 364/243.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 11 terms of the G.P. 1, 1/4, 1/16, ...|1398101/524288|-699051/1048576|1398101/1048576|2446677/1048576|2|Sum = (1 - (1/4)^11)/(1 - 1/4) = 1398101/1048576.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 2 terms.|-2/3|2/3|4/3|5/3|2|Sum = (1 - (1/3)^2)/(1 - 1/3) = 4/3.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 9 terms?|-9841/6561|3280/6561|6561/9841|9841/6561|3|Sum = (1 - (1/3)^9)/(1 - 1/3) = 9841/6561.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 9 terms.|1021/768|511/256|511/512|1023/256|1|Sum = (1 - (1/2)^9)/(1 - 1/2) = 511/256.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 3 terms of the G.P. 1, 1/4, 1/16, ...|29/16|21/16|21/32|16/21|1|Sum = (1 - (1/4)^3)/(1 - 1/4) = 21/16.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 3 terms?|7/4|-1/4|-7/4|15/4|0|Sum = (1 - (1/2)^3)/(1 - 1/2) = 7/4.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/2 + 1/4 + ... to 11 terms.|1535/1024|2047/1024|2047/2048|5117/3072|1|Sum = (1 - (1/2)^11)/(1 - 1/2) = 2047/1024.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/2 + 1/4 + ... up to 5 terms?|15/16|109/48|47/16|31/16|3|Sum = (1 - (1/2)^5)/(1 - 1/2) = 31/16.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/3 + 1/9 + ... up to 8 terms?|3280/2187|8747/4374|-1094/2187|2551/2187|0|Sum = (1 - (1/3)^8)/(1 - 1/3) = 3280/2187.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 7 terms of the G.P. 1, 1/2, 1/4, ...|509/192|127/64|319/64|317/192|1|Sum = (1 - (1/2)^7)/(1 - 1/2) = 127/64.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 12 terms.|5592405/4194304|7689557/4194304|18175317/4194304|25165823/12582912|0|Sum = (1 - (1/4)^12)/(1 - 1/4) = 5592405/4194304.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/4 + 1/16 + ... to 9 terms.|21845/65536|87381/131072|87381/65536|283989/65536|2|Sum = (1 - (1/4)^9)/(1 - 1/4) = 87381/65536.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|What is 1 + 1/4 + 1/16 + ... up to 4 terms?|85/128|277/64|-43/64|85/64|3|Sum = (1 - (1/4)^4)/(1 - 1/4) = 85/64.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 10 terms of the G.P. 1, 1/4, 1/16, ...|349525/262144|786431/786432|218453/262144|480597/262144|0|Sum = (1 - (1/4)^10)/(1 - 1/4) = 349525/262144.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Find the sum of the first 7 terms of the G.P. 1, 1/3, 1/9, ...|2551/729|607/729|1093/729|1336/729|2|Sum = (1 - (1/3)^7)/(1 - 1/3) = 1093/729.
+Class 11 Mathematics|Miscellaneous Series|Geometric series|Evaluate 1 + 1/3 + 1/9 + ... to 5 terms.|-122/81|121/162|121/81|81/121|2|Sum = (1 - (1/3)^5)/(1 - 1/3) = 121/81.

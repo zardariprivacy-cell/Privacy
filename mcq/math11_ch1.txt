@@ -1,0 +1,1000 @@
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^376.|-1|-i|i|1|3|i^4 = 1, so i^376 = (i^4)^94 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^106.|1|-i|i|-1|3|i^4 = 1, so i^106 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^192.|-i|i|1|-1|2|i^4 = 1, so i^192 = (i^4)^48 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^323?|-1|1|-i|i|2|i^4 = 1, so i^323 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^303?|-i|1|i|-1|0|i^4 = 1, so i^303 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^102?|-i|-1|1|i|1|i^4 = 1, so i^102 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^257?|-i|-1|i|1|2|i^4 = 1, so i^257 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^136.|i|-1|1|-i|2|i^4 = 1, so i^136 = (i^4)^34 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^69?|-1|1|-i|i|3|i^4 = 1, so i^69 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^125.|i|1|-1|-i|0|i^4 = 1, so i^125 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^316.|-i|-1|1|i|2|i^4 = 1, so i^316 = (i^4)^79 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^183.|1|-1|-i|i|2|i^4 = 1, so i^183 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^348?|i|-i|-1|1|3|i^4 = 1, so i^348 = (i^4)^87 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^185.|-i|-1|1|i|3|i^4 = 1, so i^185 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^379.|i|-1|1|-i|3|i^4 = 1, so i^379 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^108.|i|1|-i|-1|1|i^4 = 1, so i^108 = (i^4)^27 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^210.|-i|i|-1|1|2|i^4 = 1, so i^210 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^26.|-i|1|i|-1|3|i^4 = 1, so i^26 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^177.|-i|i|1|-1|1|i^4 = 1, so i^177 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^352?|1|-1|i|-i|0|i^4 = 1, so i^352 = (i^4)^88 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^222.|-1|i|1|-i|0|i^4 = 1, so i^222 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^372.|-i|-1|i|1|3|i^4 = 1, so i^372 = (i^4)^93 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^217?|1|-i|i|-1|2|i^4 = 1, so i^217 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^336.|-i|1|-1|i|1|i^4 = 1, so i^336 = (i^4)^84 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^230?|-1|i|-i|1|0|i^4 = 1, so i^230 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^112?|-1|1|i|-i|1|i^4 = 1, so i^112 = (i^4)^28 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^201.|-i|i|-1|1|1|i^4 = 1, so i^201 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^283?|i|1|-1|-i|3|i^4 = 1, so i^283 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^165.|1|-i|-1|i|3|i^4 = 1, so i^165 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^268?|-1|i|-i|1|3|i^4 = 1, so i^268 = (i^4)^67 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^395?|-i|-1|1|i|0|i^4 = 1, so i^395 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^372.|-1|1|i|-i|1|i^4 = 1, so i^372 = (i^4)^93 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^40.|i|-1|-i|1|3|i^4 = 1, so i^40 = (i^4)^10 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^134.|-i|-1|1|i|1|i^4 = 1, so i^134 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^325.|1|i|-i|-1|1|i^4 = 1, so i^325 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^342.|-1|1|i|-i|0|i^4 = 1, so i^342 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^132?|i|-1|1|-i|2|i^4 = 1, so i^132 = (i^4)^33 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^298.|1|i|-i|-1|3|i^4 = 1, so i^298 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^44.|i|-1|-i|1|3|i^4 = 1, so i^44 = (i^4)^11 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^182.|-1|1|i|-i|0|i^4 = 1, so i^182 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^203.|1|-i|-1|i|1|i^4 = 1, so i^203 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^398.|i|-i|1|-1|3|i^4 = 1, so i^398 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^209.|-i|1|-1|i|3|i^4 = 1, so i^209 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^294.|-i|i|1|-1|3|i^4 = 1, so i^294 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^140?|-i|-1|1|i|2|i^4 = 1, so i^140 = (i^4)^35 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^263.|i|-1|-i|1|2|i^4 = 1, so i^263 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^324.|-1|i|-i|1|3|i^4 = 1, so i^324 = (i^4)^81 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^18.|-i|1|-1|i|2|i^4 = 1, so i^18 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^309.|1|-1|-i|i|3|i^4 = 1, so i^309 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^131?|-1|1|-i|i|2|i^4 = 1, so i^131 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^31.|-i|-1|i|1|0|i^4 = 1, so i^31 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^365.|i|1|-1|-i|0|i^4 = 1, so i^365 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^165.|1|-1|-i|i|3|i^4 = 1, so i^165 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^151.|-i|-1|1|i|0|i^4 = 1, so i^151 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^21?|-i|i|-1|1|1|i^4 = 1, so i^21 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^45.|i|1|-1|-i|0|i^4 = 1, so i^45 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^67.|-1|i|-i|1|2|i^4 = 1, so i^67 = i^3 = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^317.|1|-1|-i|i|3|i^4 = 1, so i^317 = i^1 = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is the value of i^92?|1|i|-1|-i|0|i^4 = 1, so i^92 = (i^4)^23 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^202.|i|-i|1|-1|3|i^4 = 1, so i^202 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^5.|-1|i|-i|1|1|i^5 = i^4 x i = 1 x i = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^5.|1|-1|i|-i|2|i^5 = i^4 x i = 1 x i = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^4.|i|-1|1|-i|2|i^4 = (i^2)^2 = (-1)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^8.|i|-i|1|-1|2|i^8 = (i^4)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of (-i)^3.|i|-1|1|-i|0|(-i)^3 = -i^3 = -(-i) = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^6.|1|-i|i|-1|3|i^6 = (i^2)^3 = (-1)^3 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is (-i)^2?|-i|1|-1|i|2|(-i)^2 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate 1/i.|-i|i|1|-1|0|1/i = i/i^2 = i/(-1) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^6?|-i|1|i|-1|3|i^6 = (i^2)^3 = (-1)^3 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate 1/i^2.|1|-i|-1|i|2|1/i^2 = 1/(-1) = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^0.|1|-i|i|-1|0|Any non-zero number raised to 0 is 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^3?|-i|-1|1|i|0|i^3 = i^2 x i = -1 x i = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^6.|i|1|-1|-i|2|i^6 = (i^2)^3 = (-1)^3 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify (-i)^2.|1|i|-i|-1|3|(-i)^2 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^3.|-i|-1|1|i|0|i^3 = i^2 x i = -1 x i = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify 1/i^2.|1|-1|i|-i|1|1/i^2 = 1/(-1) = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^5?|1|-i|-1|i|3|i^5 = i^4 x i = 1 x i = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^2.|1|-1|i|-i|1|i^2 = -1 by definition.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of 1/i^2.|-1|1|i|-i|0|1/i^2 = 1/(-1) = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^7?|1|i|-1|-i|3|i^7 = i^4 x i^3 = 1 x (-i) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^7.|i|-i|-1|1|1|i^7 = i^4 x i^3 = 1 x (-i) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^5.|1|i|-1|-i|1|i^5 = i^4 x i = 1 x i = i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^7.|1|-i|-1|i|1|i^7 = i^4 x i^3 = 1 x (-i) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is 1/i^2?|-i|i|-1|1|2|1/i^2 = 1/(-1) = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^8.|i|-i|-1|1|3|i^8 = (i^4)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is 1/i?|-i|1|-1|i|0|1/i = i/i^2 = i/(-1) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of (-i)^2.|1|-1|-i|i|1|(-i)^2 = i^2 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^4.|-1|i|1|-i|2|i^4 = (i^2)^2 = (-1)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^0.|i|-i|1|-1|2|Any non-zero number raised to 0 is 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^0?|-1|-i|1|i|2|Any non-zero number raised to 0 is 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^4?|-i|1|-1|i|1|i^4 = (i^2)^2 = (-1)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^0.|1|i|-1|-i|0|Any non-zero number raised to 0 is 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of i^7.|1|-i|-1|i|1|i^7 = i^4 x i^3 = 1 x (-i) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^3.|i|-i|1|-1|1|i^3 = i^2 x i = -1 x i = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify 1/i.|1|i|-1|-i|3|1/i = i/i^2 = i/(-1) = -i.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^4.|i|-i|-1|1|3|i^4 = (i^2)^2 = (-1)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|What is i^8?|i|-i|1|-1|2|i^8 = (i^4)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Evaluate i^6.|-i|-1|1|i|1|i^6 = (i^2)^3 = (-1)^3 = -1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Simplify i^8.|-1|1|i|-i|1|i^8 = (i^4)^2 = 1.
+Class 11 Mathematics|Complex Numbers|Powers of i|Find the value of 1/i.|1|-i|-1|i|1|1/i = i/i^2 = i/(-1) = -i.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 2 plus 9i?|-1|-5/2|-2|-7/3|2|The real part of negative 2 plus 9i is -2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 8 plus 7i?|-8|-26/3|-10|-22/3|0|The real part of negative 8 plus 7i is -8.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 9 minus i?|-8|-26/3|9|-9|3|The real part of negative 9 minus i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 9 minus 7i?|8|9|28/3|12|1|The real part of 9 minus 7i is 9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 3 minus 5i?|7/2|1/3|11/3|3|3|The real part of 3 minus 5i is 3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 5 minus 7i?|-23/3|-10|-7|-7/2|2|The imaginary part of negative 5 minus 7i is -7.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 plus i?|3/2|3|1|5/3|2|The imaginary part of 5 plus i is 1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 4 minus 9i?|-1|4|-4|-11/3|2|The real part of negative 4 minus 9i is -4.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 9 plus 6i?|-9|28/3|9|10|2|The real part of 9 plus 6i is 9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 2i?|-4|-8/3|-3|-2|3|The imaginary part of negative 2i is -2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 6 plus 2i?|5/3|4|2|4/3|2|The imaginary part of negative 6 plus 2i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 9 minus 4i?|-26/3|-25/3|-9|9|2|The real part of negative 9 minus 4i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 3 minus 5i?|-1|-3|3|-6|1|The real part of negative 3 minus 5i is -3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 8 minus 2i?|-2|-5/2|0|-1|0|The imaginary part of negative 8 minus 2i is -2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 7 minus 2i?|22/3|7/2|20/3|7|3|The real part of 7 minus 2i is 7.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 3 minus 5i?|-5|-5/2|-1/5|-3|0|The imaginary part of negative 3 minus 5i is -5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 2 plus 2i?|4/3|2|5/3|5|1|The imaginary part of 2 plus 2i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 1 plus i?|-2|1/3|5/3|1|3|The imaginary part of 1 plus i is 1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 7 plus 4i?|3|4|5|7/2|1|The imaginary part of 7 plus 4i is 4.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 3 plus 5i?|1/5|7|5|17/3|2|The imaginary part of 3 plus 5i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 2 plus 4i?|2|5/3|8/3|7/3|0|The real part of 2 plus 4i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 minus 3i?|3|-10/3|-11/3|-3|3|The imaginary part of 5 minus 3i is -3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 2 minus 6i?|-9|-3|-6|-12|2|The imaginary part of 2 minus 6i is -6.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 plus 4i?|4|7/2|10/3|9/2|0|The imaginary part of 5 plus 4i is 4.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 8 plus 5i?|3|10|17/3|5|3|The imaginary part of negative 8 plus 5i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 7 minus 9i?|-6|-19/2|-9|-12|2|The imaginary part of 7 minus 9i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 1 minus 9i?|-18|-11|-9|-8|2|The imaginary part of negative 1 minus 9i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 1 minus 4i?|1|3/2|4/3|5/3|0|The real part of 1 minus 4i is 1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 2i?|-1/2|-2/3|0|-1|2|The real part of negative 2i is 0.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 3 plus 3i?|8/3|6|-3|3|3|The imaginary part of 3 plus 3i is 3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 7 minus 6i?|-6|-20/3|-7|-3|0|The imaginary part of negative 7 minus 6i is -6.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 9 minus 2i?|-9|-8|-11|-9/2|0|The real part of negative 9 minus 2i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 plus 5i?|9/2|5|6|3|1|The imaginary part of 5 plus 5i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 2 plus 7i?|1|2|0|4|1|The real part of 2 plus 7i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 1 plus 4i?|3|1|0|-2|1|The real part of 1 plus 4i is 1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 plus 8i?|4|22/3|8|11|2|The imaginary part of 5 plus 8i is 8.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 2 plus 6i?|11/2|19/3|16/3|6|3|The imaginary part of 2 plus 6i is 6.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 3 minus 2i?|-4|-1|-1/2|-2|3|The imaginary part of negative 3 minus 2i is -2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 7i?|-2|0|-3|-1/3|1|The real part of 7i is 0.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 8 plus 4i?|-4|2|13/3|4|3|The imaginary part of negative 8 plus 4i is 4.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 4 minus 3i?|-3|-11/3|-10/3|-7/2|0|The imaginary part of negative 4 minus 3i is -3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5i?|9/2|13/3|5|3|2|The imaginary part of 5i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 9 plus 5i?|-28/3|-29/3|-9|-19/2|2|The real part of negative 9 plus 5i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 4 plus 5i?|10|17/3|9/2|5|3|The imaginary part of 4 plus 5i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 9 plus 9i?|18|7|9|28/3|2|The real part of 9 plus 9i is 9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 2 plus 7i?|-7|7/2|19/3|7|3|The imaginary part of negative 2 plus 7i is 7.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 6 plus 8i?|8|-8|4|16|0|The imaginary part of 6 plus 8i is 8.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 3i?|-5/2|-1|-3/2|-3|3|The imaginary part of negative 3i is -3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 6 plus 2i?|3|2|-2|4|1|The imaginary part of 6 plus 2i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 3 minus 9i?|-19/2|-12|-9|-11|2|The imaginary part of negative 3 minus 9i is -9.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 5 minus 5i?|-5|-1/5|-6|-11/2|0|The real part of negative 5 minus 5i is -5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 5 plus i?|7|9/2|14/3|5|3|The real part of 5 plus i is 5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 7 plus 3i?|2|1|3|3/2|2|The imaginary part of negative 7 plus 3i is 3.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 7 minus 5i?|-5|-4|-14/3|-3|0|The imaginary part of negative 7 minus 5i is -5.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 1 minus 6i?|-4/3|-3/2|-1|-3|2|The real part of negative 1 minus 6i is -1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of 5 plus 2i?|2|-2|1|1/2|0|The imaginary part of 5 plus 2i is 2.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of 3i?|1/2|1/3|3|0|3|The real part of 3i is 0.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 5 plus i?|3|3/2|1|1/3|2|The imaginary part of negative 5 plus i is 1.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the real part of negative 6i?|2/3|0|-3|1|1|The real part of negative 6i is 0.
+Class 11 Mathematics|Complex Numbers|Real and imaginary parts|What is the imaginary part of negative 6 plus 6i?|6|9|19/3|12|0|The imaginary part of negative 6 plus 6i is 6.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 15 minus 20i?|77/3|-25|24|25|3|,negative 15 minus 20i, = sqrt(-15^2 + -20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 11 plus 60i.|58|121/2|61|181/3|2|,negative 11 plus 60i, = sqrt(-11^2 + 60^2) = sqrt(3721) = 61.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 5 plus 12i?|25/2|13/2|26|13|3|,5 plus 12i, = sqrt(5^2 + 12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,11 minus 60i,.|60|61|121/2|59|1|,11 minus 60i, = sqrt(11^2 + -60^2) = sqrt(3721) = 61.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 11 minus 60i.|62|121/2|123/2|61|3|,negative 11 minus 60i, = sqrt(-11^2 + -60^2) = sqrt(3721) = 61.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,8 plus 15i,.|-17|17/2|53/3|17|3|,8 plus 15i, = sqrt(8^2 + 15^2) = sqrt(289) = 17.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 5 plus 12i.|16|13|27/2|-13|1|,negative 5 plus 12i, = sqrt(-5^2 + 12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 20 plus 21i,.|86/3|29|59/2|29/2|1|,negative 20 plus 21i, = sqrt(-20^2 + 21^2) = sqrt(841) = 29.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,9 minus 40i,.|125/3|82|43|41|3|,9 minus 40i, = sqrt(9^2 + -40^2) = sqrt(1681) = 41.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 8 minus 15i?|15|17|33/2|19|1|,negative 8 minus 15i, = sqrt(-8^2 + -15^2) = sqrt(289) = 17.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 21 minus 28i,.|69/2|36|32|35|3|,negative 21 minus 28i, = sqrt(-21^2 + -28^2) = sqrt(1225) = 35.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,10 minus 24i,.|77/3|29|26|28|2|,10 minus 24i, = sqrt(10^2 + -24^2) = sqrt(676) = 26.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 3 minus 4i?|5|3|5/2|14/3|0|,negative 3 minus 4i, = sqrt(-3^2 + -4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 7 minus 24i?|28|25|77/3|-25|1|,7 minus 24i, = sqrt(7^2 + -24^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 15 plus 20i.|25|50|77/3|24|0|,15 plus 20i, = sqrt(15^2 + 20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 3 plus 4i.|5|10|8|6|0|,3 plus 4i, = sqrt(3^2 + 4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 7 minus 24i,.|-25|25|73/3|24|1|,negative 7 minus 24i, = sqrt(-7^2 + -24^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 18 minus 24i,.|59/2|92/3|33|30|3|,negative 18 minus 24i, = sqrt(-18^2 + -24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 7 plus 24i.|24|25|76/3|22|1|,negative 7 plus 24i, = sqrt(-7^2 + 24^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 18 plus 24i?|33|30|88/3|31|1|,18 plus 24i, = sqrt(18^2 + 24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 5 minus 12i.|15|16|1/13|13|3|,5 minus 12i, = sqrt(5^2 + -12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,3 minus 4i,.|5|4|6|14/3|0|,3 minus 4i, = sqrt(3^2 + -4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,18 minus 24i,.|27|61/2|1/30|30|3|,18 minus 24i, = sqrt(18^2 + -24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 10 plus 24i?|25|52|77/3|26|3|,10 plus 24i, = sqrt(10^2 + 24^2) = sqrt(676) = 26.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 3 minus 4i,.|5|13/3|2|3|0|,negative 3 minus 4i, = sqrt(-3^2 + -4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 9 plus 12i?|15|46/3|31/2|12|0|,negative 9 plus 12i, = sqrt(-9^2 + 12^2) = sqrt(225) = 15.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 15 plus 20i?|26|25|23|25/2|1|,negative 15 plus 20i, = sqrt(-15^2 + 20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 6 minus 8i?|28/3|10|5|1/10|1|,negative 6 minus 8i, = sqrt(-6^2 + -8^2) = sqrt(100) = 10.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 5 plus 12i,.|38/3|27/2|13|40/3|2|,negative 5 plus 12i, = sqrt(-5^2 + 12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,3 plus 4i,.|7|6|5|3|2|,3 plus 4i, = sqrt(3^2 + 4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,30 plus 40i,.|148/3|151/3|50|53|2|,30 plus 40i, = sqrt(30^2 + 40^2) = sqrt(2500) = 50.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 5 plus 12i?|15|13|16|25/2|1|,negative 5 plus 12i, = sqrt(-5^2 + 12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,5 plus 12i,.|-13|27/2|14|13|3|,5 plus 12i, = sqrt(5^2 + 12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 18 minus 24i.|91/3|28|29|30|3|,negative 18 minus 24i, = sqrt(-18^2 + -24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 5 minus 12i?|41/3|38/3|13|15|2|,negative 5 minus 12i, = sqrt(-5^2 + -12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 18 minus 24i?|29|33|30|28|2|,negative 18 minus 24i, = sqrt(-18^2 + -24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 3 minus 4i.|5/2|11/2|2|5|3|,negative 3 minus 4i, = sqrt(-3^2 + -4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 11 minus 60i?|61/2|61|185/3|181/3|1|,negative 11 minus 60i, = sqrt(-11^2 + -60^2) = sqrt(3721) = 61.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 15 plus 20i?|77/3|23|25|25/2|2|,15 plus 20i, = sqrt(15^2 + 20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 15 minus 20i?|26|25|49/2|51/2|1|,15 minus 20i, = sqrt(15^2 + -20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 8 plus 15i.|34|-17|35/2|17|3|,negative 8 plus 15i, = sqrt(-8^2 + 15^2) = sqrt(289) = 17.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 18 minus 24i?|60|89/3|30|15|2|,18 minus 24i, = sqrt(18^2 + -24^2) = sqrt(900) = 30.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 8 minus 15i?|20|1/17|53/3|17|3|,8 minus 15i, = sqrt(8^2 + -15^2) = sqrt(289) = 17.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 20 minus 21i.|1/29|29|88/3|29/2|1|,20 minus 21i, = sqrt(20^2 + -21^2) = sqrt(841) = 29.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 11 plus 60i.|122|64|61|-61|2|,11 plus 60i, = sqrt(11^2 + 60^2) = sqrt(3721) = 61.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,20 minus 21i,.|26|58|86/3|29|3|,20 minus 21i, = sqrt(20^2 + -21^2) = sqrt(841) = 29.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 9 minus 12i?|15|17|1/15|18|0|,negative 9 minus 12i, = sqrt(-9^2 + -12^2) = sqrt(225) = 15.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 30 minus 40i.|50|101/2|151/3|-50|0|,negative 30 minus 40i, = sqrt(-30^2 + -40^2) = sqrt(2500) = 50.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,9 minus 12i,.|15|-15|43/3|17|0|,9 minus 12i, = sqrt(9^2 + -12^2) = sqrt(225) = 15.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 16 minus 30i,.|35|31|103/3|34|3|,negative 16 minus 30i, = sqrt(-16^2 + -30^2) = sqrt(1156) = 34.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of 16 minus 30i?|35|34|103/3|17|1|,16 minus 30i, = sqrt(16^2 + -30^2) = sqrt(1156) = 34.
+Class 11 Mathematics|Complex Numbers|Modulus|What is the modulus of negative 9 plus 40i?|42|41|40|41/2|1|,negative 9 plus 40i, = sqrt(-9^2 + 40^2) = sqrt(1681) = 41.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,16 minus 30i,.|34|68|32|37|0|,16 minus 30i, = sqrt(16^2 + -30^2) = sqrt(1156) = 34.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,15 plus 20i,.|25/2|77/3|25|26|2|,15 plus 20i, = sqrt(15^2 + 20^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 7 minus 24i.|1/25|26|25|28|2|,7 minus 24i, = sqrt(7^2 + -24^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,negative 30 minus 40i,.|50|47|99/2|49|0|,negative 30 minus 40i, = sqrt(-30^2 + -40^2) = sqrt(2500) = 50.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,7 minus 24i,.|23|73/3|25|27|2|,7 minus 24i, = sqrt(7^2 + -24^2) = sqrt(625) = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|Find ,5 minus 12i,.|27/2|38/3|1/13|13|3|,5 minus 12i, = sqrt(5^2 + -12^2) = sqrt(169) = 13.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number negative 20 minus 21i.|1/29|31|29|85/3|2|,negative 20 minus 21i, = sqrt(-20^2 + -21^2) = sqrt(841) = 29.
+Class 11 Mathematics|Complex Numbers|Modulus|Find the modulus of the complex number 3 minus 4i.|17/3|5|2|3|1|,3 minus 4i, = sqrt(3^2 + -4^2) = sqrt(25) = 5.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 8 plus 5i?|-9 - 5i|8 - 5i|-8 - 6i|-8 - 5i|3|The conjugate changes the sign of the imaginary part: conjugate of negative 8 plus 5i is -8 - 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 1 plus 4i?|-1 + 4i|1 - 5i|-5i|1 - 4i|3|The conjugate changes the sign of the imaginary part: conjugate of 1 plus 4i is 1 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 4 minus 2i, what is z bar (the conjugate of z)?|-4 + 2i|-4 + i|-4 + 3i|4 + 2i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 4 minus 2i is -4 + 2i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 8 minus 3i.|8 + 3i|-8 + 3i|7 + 3i|3 + 8i|0|The conjugate changes the sign of the imaginary part: conjugate of 8 minus 3i is 8 + 3i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 4 minus 6i.|3 + 5i|4 + 6i|5 + 7i|-4 + 6i|1|The conjugate changes the sign of the imaginary part: conjugate of 4 minus 6i is 4 + 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 6 plus 6i, what is z bar (the conjugate of z)?|-4 - 6i|-5 - 5i|-6 - 5i|-6 - 6i|3|The conjugate changes the sign of the imaginary part: conjugate of negative 6 plus 6i is -6 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 4 minus 7i?|-5 + 6i|-4 + 7i|-4 + 6i|7 - 4i|1|The conjugate changes the sign of the imaginary part: conjugate of negative 4 minus 7i is -4 + 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 minus 6i, what is z bar (the conjugate of z)?|-9 + 6i|8 + 5i|9 - 6i|9 + 6i|3|The conjugate changes the sign of the imaginary part: conjugate of 9 minus 6i is 9 + 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 4 plus 5i, what is z bar (the conjugate of z)?|4 - 5i|-4 - 6i|-4 - 5i|-3 - 5i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 4 plus 5i is -4 - 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 7 plus 9i, what is z bar (the conjugate of z)?|7 + 9i|-6 - 9i|-7 - 9i|-7 - 8i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 7 plus 9i is -7 - 9i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 8 plus 4i?|-6 - 4i|-8 + 4i|-8 - 4i|8 + 4i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 8 plus 4i is -8 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 4 plus 6i.|4 - 6i|5 - 6i|4 + 6i|4 - 7i|0|The conjugate changes the sign of the imaginary part: conjugate of 4 plus 6i is 4 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 7 minus 7i, what is z bar (the conjugate of z)?|-7 + 8i|-7 + 7i|-7 + 6i|-6 + 8i|1|The conjugate changes the sign of the imaginary part: conjugate of negative 7 minus 7i is -7 + 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 5 plus 8i.|4 - 8i|6 - 7i|5 - 7i|5 - 8i|3|The conjugate changes the sign of the imaginary part: conjugate of 5 plus 8i is 5 - 8i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 4 plus 2i.|-4 - 2i|3 - 3i|4 - 2i|4|2|The conjugate changes the sign of the imaginary part: conjugate of 4 plus 2i is 4 - 2i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 9 minus 6i.|9 + 7i|10 + 6i|9 + 6i|10 + 7i|2|The conjugate changes the sign of the imaginary part: conjugate of 9 minus 6i is 9 + 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of negative 5 minus i.|-5 + i|-4 + i|-6 + i|-6|0|The conjugate changes the sign of the imaginary part: conjugate of negative 5 minus i is -5 + i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 minus i, what is z bar (the conjugate of z)?|6 + 2i|5 + i|6 + i|-5 - i|1|The conjugate changes the sign of the imaginary part: conjugate of 5 minus i is 5 + i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 1 plus 3i?|1 - 2i|1 - 4i|1 - 3i|-4i|2|The conjugate changes the sign of the imaginary part: conjugate of 1 plus 3i is 1 - 3i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 5i, what is z bar (the conjugate of z)?|4 - 6i|4 - 5i|4 + 5i|-4 - 5i|1|The conjugate changes the sign of the imaginary part: conjugate of 4 plus 5i is 4 - 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of negative 6 plus 7i.|-6 - 7i|-6 - 8i|-7 - 6i|-7 - 8i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 6 plus 7i is -6 - 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 9 plus 3i, what is z bar (the conjugate of z)?|-8 - 2i|-8 - 3i|-9 - 2i|-9 - 3i|3|The conjugate changes the sign of the imaginary part: conjugate of negative 9 plus 3i is -9 - 3i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 8 minus 4i, what is z bar (the conjugate of z)?|-9 + 3i|8 - 4i|-8 + 6i|-8 + 4i|3|The conjugate changes the sign of the imaginary part: conjugate of negative 8 minus 4i is -8 + 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 6 plus i.|6 - i|-1 + 6i|5 - 2i|7|0|The conjugate changes the sign of the imaginary part: conjugate of 6 plus i is 6 - i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 minus 6i?|-9 + 6i|10 + 6i|9 + 7i|9 + 6i|3|The conjugate changes the sign of the imaginary part: conjugate of 9 minus 6i is 9 + 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4i, what is z bar (the conjugate of z)?|-3i|-1 - 5i|-4i|-2i|2|The conjugate changes the sign of the imaginary part: conjugate of 4i is -4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of negative 3 minus 3i.|3 + 3i|-4 + 3i|-3 + 2i|-3 + 3i|3|The conjugate changes the sign of the imaginary part: conjugate of negative 3 minus 3i is -3 + 3i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus 2i, what is z bar (the conjugate of z)?|7 - i|5 - 2i|7 - 2i|6 - 2i|3|The conjugate changes the sign of the imaginary part: conjugate of 6 plus 2i is 6 - 2i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 minus 5i?|5 + 9i|9 + 7i|9 + 5i|8 + 4i|2|The conjugate changes the sign of the imaginary part: conjugate of 9 minus 5i is 9 + 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 8 plus 7i, what is z bar (the conjugate of z)?|-8 - 7i|-6 - 7i|-9 - 8i|8 + 7i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 8 plus 7i is -8 - 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 4i, what is z bar (the conjugate of z)?|4 - 4i|3 - 2i|3 - 4i|-4 + 3i|2|The conjugate changes the sign of the imaginary part: conjugate of 3 plus 4i is 3 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 6 minus 8i?|-6 + 8i|-7 + 8i|-6 + 10i|-4 + 8i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 6 minus 8i is -6 + 8i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 7 minus 4i?|8 + 4i|7 + 6i|7 + 5i|7 + 4i|3|The conjugate changes the sign of the imaginary part: conjugate of 7 minus 4i is 7 + 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 8 minus 6i?|-9 + 5i|-6 + 6i|-8 + 6i|-8 + 8i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 8 minus 6i is -8 + 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 8i, what is z bar (the conjugate of z)?|8i|2 + 8i|-1 + 7i|1 + 9i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 8i is 8i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus i, what is z bar (the conjugate of z)?|2 - i|-2 + i|1 - i|-2 - i|0|The conjugate changes the sign of the imaginary part: conjugate of 2 plus i is 2 - i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 7 minus 9i, what is z bar (the conjugate of z)?|7 + 9i|-7 + 9i|9 - 7i|-5 + 9i|1|The conjugate changes the sign of the imaginary part: conjugate of negative 7 minus 9i is -7 + 9i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of negative 8 minus 5i.|-8 + 6i|5 - 8i|-8 + 5i|-8 + 7i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 8 minus 5i is -8 + 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 5 minus 5i?|5 + 5i|-5 - 5i|5 + 7i|5 - 5i|0|The conjugate changes the sign of the imaginary part: conjugate of 5 minus 5i is 5 + 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 6 plus 4i, what is z bar (the conjugate of z)?|6 - 4i|-5 - 3i|-6 - 4i|-6 - 3i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 6 plus 4i is -6 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus 5i, what is z bar (the conjugate of z)?|8 - 5i|6 - 4i|7 - 5i|6 - 5i|3|The conjugate changes the sign of the imaginary part: conjugate of 6 plus 5i is 6 - 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 2i.|-2i|2 - 2i|-1 - 3i|2i|0|The conjugate changes the sign of the imaginary part: conjugate of 2i is -2i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 plus 3i?|10 - 2i|9 - 2i|-3 + 9i|9 - 3i|3|The conjugate changes the sign of the imaginary part: conjugate of 9 plus 3i is 9 - 3i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 8 minus 7i?|8 - 7i|-8 + 7i|8 + 7i|-8 - 7i|1|The conjugate changes the sign of the imaginary part: conjugate of negative 8 minus 7i is -8 + 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 5 plus 5i?|5 - 3i|-5 - 5i|4 - 5i|5 - 5i|3|The conjugate changes the sign of the imaginary part: conjugate of 5 plus 5i is 5 - 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of i.|-i|-1|-2i|i|0|The conjugate changes the sign of the imaginary part: conjugate of i is -i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 8 plus 4i?|-8 - 4i|7 - 4i|8 - 4i|7 - 5i|2|The conjugate changes the sign of the imaginary part: conjugate of 8 plus 4i is 8 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 3 minus 7i.|3 + 7i|4 + 8i|7 + 3i|3 - 7i|0|The conjugate changes the sign of the imaginary part: conjugate of 3 minus 7i is 3 + 7i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 plus 6i?|9 - 5i|8 - 7i|9 - 6i|9 + 6i|2|The conjugate changes the sign of the imaginary part: conjugate of 9 plus 6i is 9 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 plus 4i?|9 - 4i|-9 - 4i|9 - 2i|9 + 4i|0|The conjugate changes the sign of the imaginary part: conjugate of 9 plus 4i is 9 - 4i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 3 minus 2i.|2 + 2i|-3 - 2i|3 + i|3 + 2i|3|The conjugate changes the sign of the imaginary part: conjugate of 3 minus 2i is 3 + 2i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 3 minus 9i, what is z bar (the conjugate of z)?|-3 + 10i|3 - 9i|-3 + 9i|-1 + 9i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 3 minus 9i is -3 + 9i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = negative 2 plus 6i, what is z bar (the conjugate of z)?|-2 - 6i|-6i|-1 - 6i|-2 - 5i|0|The conjugate changes the sign of the imaginary part: conjugate of negative 2 plus 6i is -2 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of negative 6 plus 6i.|-6 - 4i|6 - 6i|-6 - 6i|-7 - 6i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 6 plus 6i is -6 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of negative 2 plus 9i?|-2 - 7i|2 - 9i|-2 - 9i|-9 - 2i|2|The conjugate changes the sign of the imaginary part: conjugate of negative 2 plus 9i is -2 - 9i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 8 plus 8i?|-8 - 8i|8 - 8i|-8 + 8i|9 - 8i|1|The conjugate changes the sign of the imaginary part: conjugate of 8 plus 8i is 8 - 8i.
+Class 11 Mathematics|Complex Numbers|Conjugate|Find the complex conjugate of 8 minus 5i.|10 + 5i|-8 + 5i|8 + 5i|8 + 4i|2|The conjugate changes the sign of the imaginary part: conjugate of 8 minus 5i is 8 + 5i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 9 plus 9i?|-9 + 9i|8 - 9i|9 - 9i|9 + 9i|2|The conjugate changes the sign of the imaginary part: conjugate of 9 plus 9i is 9 - 9i.
+Class 11 Mathematics|Complex Numbers|Conjugate|What is the conjugate of 3 plus 6i?|3 - 6i|-6 + 3i|2 - 6i|3 - 5i|0|The conjugate changes the sign of the imaginary part: conjugate of 3 plus 6i is 3 - 6i.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9i, what is z bar (the conjugate of z)?|-7i|-1 - 10i|9i|-9i|3|The conjugate changes the sign of the imaginary part: conjugate of 9i is -9i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 plus 8i) plus (1 minus 4i)?|9 + 6i|9 + 3i|9 + 4i|8 + 4i|2|Add/subtract real and imaginary parts separately: (8 + 1) + (8 + -4)i = 9 + 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 plus 3i) plus (negative 1 minus 2i)?|-7 + i|-8 + i|1 - 7i|-6 + i|0|Add/subtract real and imaginary parts separately: (-6 + -1) + (3 + -2)i = -7 + i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 1 minus 3i) plus (negative 4 minus 3i)?|5 - 6i|-6 - 6i|-5 + 6i|-5 - 6i|3|Add/subtract real and imaginary parts separately: (-1 + -4) + (-3 + -3)i = -5 - 6i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 minus 9i) minus (negative 3 minus 5i)?|7 - 4i|6 - 4i|6 + 4i|6 - 3i|1|Add/subtract real and imaginary parts separately: (3 - -3) + (-9 - -5)i = 6 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (1 plus 7i) plus (-1)?|2 + 7i|6i|7i|9i|2|Add/subtract real and imaginary parts separately: (1 + -1) + (7 + 0)i = 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 3 plus i) plus (3 plus 5i)?|6i|5i|7i|6|0|Add/subtract real and imaginary parts separately: (-3 + 3) + (1 + 5)i = 6i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 7 minus i) plus (negative 1 plus 8i)?|-8 + 8i|-7 + 7i|-8 + 9i|-8 + 7i|3|Add/subtract real and imaginary parts separately: (-7 + -1) + (-1 + 8)i = -8 + 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (-1) minus (negative 4 plus 4i)?|2 - 5i|3 - 4i|3 - 5i|3 - 2i|1|Add/subtract real and imaginary parts separately: (-1 - -4) + (0 - 4)i = 3 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 2 plus 9i) minus (4 plus 7i)?|6 + 2i|-6 + 2i|-6 + 4i|-6 + 3i|1|Add/subtract real and imaginary parts separately: (-2 - 4) + (9 - 7)i = -6 + 2i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 minus 3i) minus (negative 5i)?|8 + 2i|9 + 3i|10 + 2i|8 + 3i|0|Add/subtract real and imaginary parts separately: (8 - 0) + (-3 - -5)i = 8 + 2i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5 plus 8i) minus (negative 9 minus 6i)?|14 + 14i|15 + 14i|13 + 13i|14 + 16i|0|Add/subtract real and imaginary parts separately: (5 - -9) + (8 - -6)i = 14 + 14i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 plus 5i) plus (2 minus 6i)?|10|11|9 - i|10 - i|3|Add/subtract real and imaginary parts separately: (8 + 2) + (5 + -6)i = 10 - i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 minus 8i) minus (9 plus 6i)?|-6 - 14i|-6 - 12i|-7 - 15i|-7 - 14i|0|Add/subtract real and imaginary parts separately: (3 - 9) + (-8 - 6)i = -6 - 14i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (4 minus 4i) minus (negative 7 minus 7i)?|10 + 3i|11 + 3i|11 - 3i|12 + 3i|1|Add/subtract real and imaginary parts separately: (4 - -7) + (-4 - -7)i = 11 + 3i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 4 minus i) plus (negative 7 minus 4i)?|11 - 5i|-12 - 6i|-11 - 4i|-11 - 5i|3|Add/subtract real and imaginary parts separately: (-4 + -7) + (-1 + -4)i = -11 - 5i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (4 minus 6i) plus (negative 6 minus 9i)?|-2 - 16i|2 - 15i|-3 - 15i|-2 - 15i|3|Add/subtract real and imaginary parts separately: (4 + -6) + (-6 + -9)i = -2 - 15i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5 plus 8i) plus (2 plus 5i)?|7 + 13i|7 + 14i|-7 - 13i|8 + 14i|0|Add/subtract real and imaginary parts separately: (5 + 2) + (8 + 5)i = 7 + 13i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5i) minus (3 minus 7i)?|-1 + 12i|-2 + 12i|-3 + 14i|-3 + 12i|3|Add/subtract real and imaginary parts separately: (0 - 3) + (5 - -7)i = -3 + 12i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 2 plus i) minus (7 plus 8i)?|-7 - 7i|-9 - 7i|-10 - 7i|-9 - 8i|1|Add/subtract real and imaginary parts separately: (-2 - 7) + (1 - 8)i = -9 - 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 3 plus 3i) plus (7 minus i)?|4 + 4i|4 - 2i|4 + 2i|4 + 3i|2|Add/subtract real and imaginary parts separately: (-3 + 7) + (3 + -1)i = 4 + 2i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 minus 3i) minus (negative 8 minus 2i)?|11 - 2i|-11 + i|10 - i|11 - i|3|Add/subtract real and imaginary parts separately: (3 - -8) + (-3 - -2)i = 11 - i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (6 minus 7i) plus (3 minus 5i)?|10 - 12i|11 - 12i|9 - 12i|9 - 11i|2|Add/subtract real and imaginary parts separately: (6 + 3) + (-7 + -5)i = 9 - 12i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (-2) minus (negative 6 plus 8i)?|4 - 8i|4 - 6i|4 - 7i|4 - 9i|0|Add/subtract real and imaginary parts separately: (-2 - -6) + (0 - 8)i = 4 - 8i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 plus 7i) plus (negative 3 plus 7i)?|-5 + 14i|5 - 14i|5 + 14i|7 + 14i|2|Add/subtract real and imaginary parts separately: (8 + -3) + (7 + 7)i = 5 + 14i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 5 plus 2i) minus (negative 6 plus 3i)?|2 - i|1|1 - i|-1 - i|2|Add/subtract real and imaginary parts separately: (-5 - -6) + (2 - 3)i = 1 - i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 8 minus 2i) minus (negative 5 plus 2i)?|-3 - 4i|-3 - 3i|-3 - 2i|-3 + 4i|0|Add/subtract real and imaginary parts separately: (-8 - -5) + (-2 - 2)i = -3 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (1 minus 7i) minus (7 minus 3i)?|-6 - 3i|-6 - 4i|-4 - 4i|-4 - 6i|1|Add/subtract real and imaginary parts separately: (1 - 7) + (-7 - -3)i = -6 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (6 plus 9i) plus (negative 2 plus 4i)?|13 + 4i|4 + 14i|5 + 14i|4 + 13i|3|Add/subtract real and imaginary parts separately: (6 + -2) + (9 + 4)i = 4 + 13i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (6 minus 9i) minus (9 plus 2i)?|-4 - 12i|-2 - 11i|-3 - 11i|3 - 11i|2|Add/subtract real and imaginary parts separately: (6 - 9) + (-9 - 2)i = -3 - 11i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5 plus 5i) minus (7 minus i)?|-2 + 6i|-2 + 8i|2 - 6i|-1 + 6i|0|Add/subtract real and imaginary parts separately: (5 - 7) + (5 - -1)i = -2 + 6i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 minus 9i) plus (4 plus 9i)?|7|-7|8|9|0|Add/subtract real and imaginary parts separately: (3 + 4) + (-9 + 9)i = 7.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 plus 8i) plus (9 plus 2i)?|2 + 10i|-3 - 10i|3 + 12i|3 + 10i|3|Add/subtract real and imaginary parts separately: (-6 + 9) + (8 + 2)i = 3 + 10i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (2 plus 6i) minus (1 minus 9i)?|1 - 15i|15 + i|-1 + 15i|1 + 15i|3|Add/subtract real and imaginary parts separately: (2 - 1) + (6 - -9)i = 1 + 15i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 minus 8i) minus (9 minus 4i)?|-14 - 3i|-15 - 3i|-14 - 4i|-15 - 4i|3|Add/subtract real and imaginary parts separately: (-6 - 9) + (-8 - -4)i = -15 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 7 plus 9i) plus (negative 1 plus 7i)?|-9 + 15i|-8 + 16i|8 - 16i|-8 - 16i|1|Add/subtract real and imaginary parts separately: (-7 + -1) + (9 + 7)i = -8 + 16i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 3 plus 5i) plus (1 plus 2i)?|2 - 7i|-2 + 6i|7 - 2i|-2 + 7i|3|Add/subtract real and imaginary parts separately: (-3 + 1) + (5 + 2)i = -2 + 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (6i) plus (3 minus 6i)?|3|4 + i|3 - i|3 + i|0|Add/subtract real and imaginary parts separately: (0 + 3) + (6 + -6)i = 3.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 plus 8i) plus (1 plus i)?|3 + 9i|4 + 9i|6 + 9i|3 + 8i|1|Add/subtract real and imaginary parts separately: (3 + 1) + (8 + 1)i = 4 + 9i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (3 plus 5i) plus (negative 8 plus 4i)?|-6 + 9i|-4 + 10i|-4 + 9i|-5 + 9i|3|Add/subtract real and imaginary parts separately: (3 + -8) + (5 + 4)i = -5 + 9i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 plus 3i) plus (5 plus 4i)?|7 - i|-1 + 8i|-2 + 7i|-1 + 7i|3|Add/subtract real and imaginary parts separately: (-6 + 5) + (3 + 4)i = -1 + 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 9 plus 6i) plus (negative 1 plus 9i)?|-11 + 15i|-10 + 16i|-10 + 15i|-9 + 16i|2|Add/subtract real and imaginary parts separately: (-9 + -1) + (6 + 9)i = -10 + 15i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 5 minus 5i) plus (negative 3 minus 2i)?|-9 - 7i|-8 - 8i|-8 - 7i|-8 + 7i|2|Add/subtract real and imaginary parts separately: (-5 + -3) + (-5 + -2)i = -8 - 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 plus 2i) minus (1 minus 6i)?|-7 + 10i|7 + 8i|-7 + 8i|-5 + 8i|2|Add/subtract real and imaginary parts separately: (-6 - 1) + (2 - -6)i = -7 + 8i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5 plus 4i) plus (3 minus 4i)?|8 + 2i|8|8i|7 - i|1|Add/subtract real and imaginary parts separately: (5 + 3) + (4 + -4)i = 8.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 8 plus 9i) plus (1 plus 7i)?|16 - 7i|-7 + 16i|-7 - 16i|-7 + 15i|1|Add/subtract real and imaginary parts separately: (-8 + 1) + (9 + 7)i = -7 + 16i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 minus 5i) minus (2 minus 8i)?|7 + 4i|6 + 3i|3 + 6i|6 + 5i|1|Add/subtract real and imaginary parts separately: (8 - 2) + (-5 - -8)i = 6 + 3i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 3 plus 4i) minus (9i)?|-3 - 6i|-3 - 3i|-3 + 5i|-3 - 5i|3|Add/subtract real and imaginary parts separately: (-3 - 0) + (4 - 9)i = -3 - 5i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (9 minus 2i) minus (negative 5 plus 5i)?|14 - 7i|-14 + 7i|14 + 7i|-14 - 7i|0|Add/subtract real and imaginary parts separately: (9 - -5) + (-2 - 5)i = 14 - 7i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 6 minus i) plus (4 minus 4i)?|-1 - 4i|-2 - 4i|-2 + 5i|-2 - 5i|3|Add/subtract real and imaginary parts separately: (-6 + 4) + (-1 + -4)i = -2 - 5i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (1 plus 4i) plus (negative 7 minus 9i)?|-5 - 4i|-6 + 5i|-6 - 5i|-5 - 5i|2|Add/subtract real and imaginary parts separately: (1 + -7) + (4 + -9)i = -6 - 5i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (-1) plus (negative 3 plus i)?|-4 + i|-4 + 3i|4 + i|-4 - i|0|Add/subtract real and imaginary parts separately: (-1 + -3) + (0 + 1)i = -4 + i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 2 minus 8i) minus (7 minus 2i)?|-9 - 6i|-9 - 7i|-9 - 5i|-7 - 6i|0|Add/subtract real and imaginary parts separately: (-2 - 7) + (-8 - -2)i = -9 - 6i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (9 plus 2i) minus (9 plus 6i)?|-4i|-2i|-5i|4i|0|Add/subtract real and imaginary parts separately: (9 - 9) + (2 - 6)i = -4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 8 minus 8i) plus (negative 5i)?|-7 - 13i|-8 - 13i|-8 - 14i|-9 - 13i|1|Add/subtract real and imaginary parts separately: (-8 + 0) + (-8 + -5)i = -8 - 13i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (5 plus 4i) plus (3 plus 8i)?|9 + 13i|8 + 12i|8 + 13i|-8 + 12i|1|Add/subtract real and imaginary parts separately: (5 + 3) + (4 + 8)i = 8 + 12i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (6 plus 4i) plus (-5)?|4 + i|4i|1 + 3i|1 + 4i|3|Add/subtract real and imaginary parts separately: (6 + -5) + (4 + 0)i = 1 + 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (9 plus 4i) minus (negative 3 plus 5i)?|12 + i|12 - i|14 - i|-12 - i|1|Add/subtract real and imaginary parts separately: (9 - -3) + (4 - 5)i = 12 - i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 4 minus 6i) minus (8 minus 5i)?|-12 - i|12 + i|-12 - 2i|-13 - i|0|Add/subtract real and imaginary parts separately: (-4 - 8) + (-6 - -5)i = -12 - i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (negative 8 minus 9i) plus (9 plus 5i)?|1 - 5i|-4i|1 - 4i|2 - 3i|2|Add/subtract real and imaginary parts separately: (-8 + 9) + (-9 + 5)i = 1 - 4i.
+Class 11 Mathematics|Complex Numbers|Addition and subtraction|What is (8 minus 4i) minus (negative 8 minus 4i)?|16 + 2i|16 + i|16i|16|3|Add/subtract real and imaginary parts separately: (8 - -8) + (-4 - -4)i = 16.
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 plus 5i)(3 plus 3i)?|-3 + 29i|-3 - 27i|-3 + 27i|-4 + 27i|2|(4 + 5i)(3 + 3i) = 12 + 12i + 15i + 15i^2 = -3 + 27i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 4 minus i)(negative 6 minus i)?|23 + 10i|24 + 10i|22 + 10i|24 + 11i|0|(-4 + -1i)(-6 + -1i) = 24 + 4i + 6i + 1i^2 = 23 + 10i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 6i)(negative 5 minus 2i)?|-13 + 30i|-12 + 30i|-12 - 30i|-13 + 29i|1|(0 + -6i)(-5 + -2i) = 0 + 0i + 30i + 12i^2 = -12 + 30i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6i)(negative 5 minus i)?|6 - 30i|5 - 30i|5 - 31i|8 - 30i|0|(0 + 6i)(-5 + -1i) = 0 + 0i + -30i + -6i^2 = 6 - 30i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (2 plus 6i)(4i)?|-23 + 9i|-24 - 8i|-25 + 7i|-24 + 8i|3|(2 + 6i)(0 + 4i) = 0 + 8i + 0i + 24i^2 = -24 + 8i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 4 minus 4i)(negative 2i)?|-8 + 9i|-8 + 8i|-8 + 10i|-8 + 7i|1|(-4 + -4i)(0 + -2i) = 0 + 8i + 0i + 8i^2 = -8 + 8i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (1 minus 3i)(negative 1 minus i)?|-5 + i|-4 + 2i|-3 + 2i|-3 + 3i|1|(1 + -3i)(-1 + -1i) = -1 + -1i + 3i + 3i^2 = -4 + 2i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (3 plus 5i)(4)?|20 + 12i|12 + 20i|11 + 20i|-12 + 20i|1|(3 + 5i)(4 + 0i) = 12 + 0i + 20i + 0i^2 = 12 + 20i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 minus 4i)(4 plus 4i)?|41 + 9i|8 + 40i|42 + 8i|40 + 8i|3|(6 + -4i)(4 + 4i) = 24 + 24i + -16i + -16i^2 = 40 + 8i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (i)(1 plus 3i)?|-3 + i|1 - 3i|-2 + 2i|-4 + i|0|(0 + 1i)(1 + 3i) = 0 + 0i + 1i + 3i^2 = -3 + i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5 plus 3i)(6 minus 4i)?|38 - 18i|-18 + 38i|18 + 38i|-17 + 38i|1|(-5 + 3i)(6 + -4i) = -30 + 20i + 18i + -12i^2 = -18 + 38i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (1)(negative 5 minus i)?|-5 - i|-6 - 2i|5 - i|-3 - i|0|(1 + 0i)(-5 + -1i) = -5 + -1i + 0i + 0i^2 = -5 - i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 minus 3i)(negative 2 minus 4i)?|-19 - 10i|-20 - 10i|-19 - 9i|-20 - 8i|1|(4 + -3i)(-2 + -4i) = -8 + -16i + 6i + 12i^2 = -20 - 10i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 minus 2i)(6 plus i)?|26 - 6i|26 - 8i|-26 + 8i|25 - 9i|1|(4 + -2i)(6 + 1i) = 24 + 4i + -12i + -2i^2 = 26 - 8i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (2)(negative 5 minus i)?|-9 - i|-8 - 2i|10 - 2i|-10 - 2i|3|(2 + 0i)(-5 + -1i) = -10 + -2i + 0i + 0i^2 = -10 - 2i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5i)(negative 5 minus 2i)?|10 - 23i|11 - 25i|10 + 25i|10 - 25i|3|(0 + 5i)(-5 + -2i) = 0 + 0i + -25i + -10i^2 = 10 - 25i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (2 plus 2i)(negative 6 minus 2i)?|-8 - 16i|-8 - 15i|-8 + 16i|-8 - 17i|0|(2 + 2i)(-6 + -2i) = -12 + -4i + -12i + -4i^2 = -8 - 16i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (1 plus 3i)(negative 5 plus i)?|-9 - 14i|-8 - 14i|-8 - 13i|8 + 14i|1|(1 + 3i)(-5 + 1i) = -5 + 1i + -15i + 3i^2 = -8 - 14i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 1 minus 6i)(3 plus 2i)?|9 - 20i|10 - 20i|9 - 19i|9 - 21i|0|(-1 + -6i)(3 + 2i) = -3 + -2i + -18i + -12i^2 = 9 - 20i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 plus 5i)(5 minus 5i)?|55 - 5i|55 - 3i|55 - 6i|57 - 5i|0|(6 + 5i)(5 + -5i) = 30 + -30i + 25i + -25i^2 = 55 - 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 6 plus i)(2 plus 6i)?|-18 - 34i|-17 - 34i|-18 - 33i|-34 - 18i|0|(-6 + 1i)(2 + 6i) = -12 + -36i + 2i + 6i^2 = -18 - 34i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4i)(4 plus 6i)?|-25 + 15i|-24 + 18i|24 + 16i|-24 + 16i|3|(0 + 4i)(4 + 6i) = 0 + 0i + 16i + 24i^2 = -24 + 16i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6i)(i)?|-6 - i|-6|-7 - i|6|1|(0 + 6i)(0 + 1i) = 0 + 0i + 0i + 6i^2 = -6 (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 4 minus i)(2 minus 4i)?|-13 + 14i|-12 + 15i|-12 + 13i|-12 + 14i|3|(-4 + -1i)(2 + -4i) = -8 + 16i + -2i + 4i^2 = -12 + 14i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5 minus 6i)(negative 4 minus i)?|-26 + 19i|-25 + 20i|-27 + 18i|-26 - 19i|0|(5 + -6i)(-4 + -1i) = -20 + -5i + 24i + 6i^2 = -26 + 19i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 minus 2i)(2)?|-12 + 4i|12 - 4i|11 - 4i|13 - 3i|1|(6 + -2i)(2 + 0i) = 12 + 0i + -4i + 0i^2 = 12 - 4i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5)(6 plus i)?|30 + 4i|30 + 5i|29 + 4i|30 - 5i|1|(5 + 0i)(6 + 1i) = 30 + 5i + 0i + 0i^2 = 30 + 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5 plus 4i)(-3)?|-15 - 13i|-15 - 12i|-14 - 12i|-16 - 13i|1|(5 + 4i)(-3 + 0i) = -15 + 0i + -12i + 0i^2 = -15 - 12i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4i)(negative 1 plus i)?|-4 - 3i|-2 - 4i|4 - 4i|-4 - 4i|3|(0 + 4i)(-1 + 1i) = 0 + 0i + -4i + 4i^2 = -4 - 4i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 6 minus 2i)(5 plus i)?|-28 - 15i|-26 - 16i|-29 - 16i|-28 - 16i|3|(-6 + -2i)(5 + 1i) = -30 + -6i + -10i + -2i^2 = -28 - 16i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (i)(negative 5 plus 4i)?|4 + 5i|-4 - 5i|-4 - 6i|4 - 5i|1|(0 + 1i)(-5 + 4i) = 0 + 0i + -5i + 4i^2 = -4 - 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (i)(negative 1 minus 2i)?|1 - i|2 - i|2 + i|2 - 2i|1|(0 + 1i)(-1 + -2i) = 0 + 0i + -1i + -2i^2 = 2 - i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (3 minus 3i)(2 minus 5i)?|-9 - 22i|-9 - 21i|-8 - 20i|-7 - 21i|1|(3 + -3i)(2 + -5i) = 6 + -15i + -6i + 15i^2 = -9 - 21i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 plus i)(4 minus i)?|25 - 2i|25 + 2i|27 - 2i|24 - 3i|0|(6 + 1i)(4 + -1i) = 24 + -6i + 4i + -1i^2 = 25 - 2i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 minus i)(negative 6 minus 2i)?|-38 - 6i|-6 - 38i|38 - 6i|-37 - 6i|0|(6 + -1i)(-6 + -2i) = -36 + -12i + 6i + 2i^2 = -38 - 6i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 1 plus 2i)(5 plus 5i)?|-14 + 5i|-15 + 5i|-15 + 7i|15 + 5i|1|(-1 + 2i)(5 + 5i) = -5 + -5i + 10i + 10i^2 = -15 + 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6)(-4)?|-24 + 2i|-24|-24 + i|24|1|(6 + 0i)(-4 + 0i) = -24 + 0i + 0i + 0i^2 = -24 (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 plus 4i)(negative 3 plus 3i)?|-28 + 6i|-30 + 6i|30 - 6i|-30 + 8i|1|(6 + 4i)(-3 + 3i) = -18 + 18i + -12i + 12i^2 = -30 + 6i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5 minus 2i)(1)?|-5 + 2i|-3 - 2i|-5 - 2i|-4 - i|2|(-5 + -2i)(1 + 0i) = -5 + 0i + -2i + 0i^2 = -5 - 2i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (2 plus 2i)(-5)?|-10 - 10i|-11 - 10i|-9 - 9i|10 + 10i|0|(2 + 2i)(-5 + 0i) = -10 + 0i + -10i + 0i^2 = -10 - 10i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5i)(negative 5 plus 4i)?|20 + 25i|21 + 25i|21 + 26i|20 + 24i|0|(0 + -5i)(-5 + 4i) = 0 + 0i + 25i + -20i^2 = 20 + 25i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 6 plus 5i)(1)?|-6 + 5i|-5 + 6i|6 + 5i|-4 + 5i|0|(-6 + 5i)(1 + 0i) = -6 + 0i + 5i + 0i^2 = -6 + 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 2 plus 5i)(negative 4 plus 5i)?|-17 - 30i|-16 - 30i|-17 - 31i|-16 - 29i|0|(-2 + 5i)(-4 + 5i) = 8 + -10i + -20i + 25i^2 = -17 - 30i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 plus 4i)(negative 5 plus 6i)?|-44 + 4i|-44 - 4i|-42 + 4i|-44 + 6i|0|(4 + 4i)(-5 + 6i) = -20 + 24i + -20i + 24i^2 = -44 + 4i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 1 plus 2i)(negative 5 plus i)?|2 - 11i|-3 - 11i|3 - 11i|4 - 10i|2|(-1 + 2i)(-5 + 1i) = 5 + -1i + -10i + 2i^2 = 3 - 11i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5 minus 3i)(negative 3 minus 6i)?|-34 - 21i|-33 - 19i|-33 - 20i|-33 - 21i|3|(5 + -3i)(-3 + -6i) = -15 + -30i + 9i + 18i^2 = -33 - 21i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5 minus 2i)(negative 3 plus 6i)?|-27 + 24i|27 - 24i|28 - 24i|26 - 25i|1|(-5 + -2i)(-3 + 6i) = 15 + -30i + 6i + -12i^2 = 27 - 24i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (3i)(negative 5 minus 5i)?|15 - 15i|-15 + 15i|15 - 16i|17 - 15i|0|(0 + 3i)(-5 + -5i) = 0 + 0i + -15i + -15i^2 = 15 - 15i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 plus i)(2 minus 4i)?|16 - 23i|16 - 22i|-16 + 22i|16 + 22i|1|(6 + 1i)(2 + -4i) = 12 + -24i + 2i + -4i^2 = 16 - 22i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 4 plus 2i)(5 minus 2i)?|-16 + 18i|-16 + 20i|-14 + 18i|16 - 18i|0|(-4 + 2i)(5 + -2i) = -20 + 8i + 10i + -4i^2 = -16 + 18i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (1)(5i)?|5i|5|-1 + 4i|1 + 6i|0|(1 + 0i)(0 + 5i) = 0 + 5i + 0i + 0i^2 = 5i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5i)(6 plus 5i)?|25 - 30i|26 - 30i|24 - 30i|25 + 30i|0|(0 + -5i)(6 + 5i) = 0 + 0i + -30i + -25i^2 = 25 - 30i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 5 minus 3i)(negative 5 plus 6i)?|44 - 15i|-43 - 15i|43 + 15i|43 - 15i|3|(-5 + -3i)(-5 + 6i) = 25 + -30i + 15i + -18i^2 = 43 - 15i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (-1)(2i)?|2i|-1 - 3i|-2i|-2|2|(-1 + 0i)(0 + 2i) = 0 + -2i + 0i + 0i^2 = -2i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (negative 6 plus i)(2 minus 6i)?|-6 + 38i|-5 + 39i|-4 + 38i|-6 + 39i|0|(-6 + 1i)(2 + -6i) = -12 + 36i + 2i + -6i^2 = -6 + 38i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (2 minus 5i)(negative 5 minus i)?|-15 - 23i|15 - 23i|-15 + 24i|-15 + 23i|3|(2 + -5i)(-5 + -1i) = -10 + -2i + 25i + 5i^2 = -15 + 23i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (6 plus 5i)(negative 5 plus 6i)?|-60 - 11i|60 - 11i|-60 + 12i|-60 + 11i|3|(6 + 5i)(-5 + 6i) = -30 + 36i + -25i + 30i^2 = -60 + 11i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (5)(2 minus 5i)?|10 - 23i|-25 + 10i|10 - 26i|10 - 25i|3|(5 + 0i)(2 + -5i) = 10 + -25i + 0i + 0i^2 = 10 - 25i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 minus 4i)(negative 3 plus 4i)?|4 + 28i|4 + 30i|5 + 29i|6 + 28i|0|(4 + -4i)(-3 + 4i) = -12 + 16i + 12i + -16i^2 = 4 + 28i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Multiplication|What is (4 minus 4i)(1 minus 2i)?|-4 + 12i|-4 - 10i|-4 - 12i|-5 - 12i|2|(4 + -4i)(1 + -2i) = 4 + -8i + -4i + 8i^2 = -4 - 12i (since i^2 = -1).
+Class 11 Mathematics|Complex Numbers|Division|What is (1 minus 2i) divided by (-2)?|-1/2|-1/2 + i|-3/2|-1/2 - i|1|Multiply numerator and denominator by the conjugate -2: (1 + -2i)/(-2 + 0i) = -1/2 + i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 plus i) divided by (3 plus 4i)?|-3/5 - 1/5i|-2/5 - 1/5i|2/5 - 1/5i|-3/5 - 6/5i|2|Multiply numerator and denominator by the conjugate 3 - 4i: (2 + 1i)/(3 + 4i) = 2/5 - 1/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 minus i) divided by (3 minus 4i)?|-8/25 - 19/25i|8/25 + 19/25i|-19/25 - 8/25i|8/25 - 19/25i|0|Multiply numerator and denominator by the conjugate 3 + 4i: (-4 + -1i)/(3 + -4i) = -8/25 - 19/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 3 plus 4i) divided by (negative 4 plus 3i)?|24/25 - 7/25i|24/25 + 7/25i|24/25 + 43/25i|49/25 + 18/25i|0|Multiply numerator and denominator by the conjugate -4 - 3i: (-3 + 4i)/(-4 + 3i) = 24/25 - 7/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 plus i) divided by (2 minus 2i)?|7/4 + 5/4i|5/4 + 7/4i|5/4 + 11/4i|13/4 + 7/4i|1|Multiply numerator and denominator by the conjugate 2 + 2i: (6 + 1i)/(2 + -2i) = 5/4 + 7/4i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 plus i) divided by (2 plus 4i)?|1/5 - 9/10i|-1/5 + 19/10i|-1/5 + 9/10i|-1/5 - 9/10i|2|Multiply numerator and denominator by the conjugate 2 - 4i: (-4 + 1i)/(2 + 4i) = -1/5 + 9/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 minus 4i) divided by (negative 2 minus 3i)?|-2i|2i|-1 + i|-1 + 2i|1|Multiply numerator and denominator by the conjugate -2 + 3i: (6 + -4i)/(-2 + -3i) = 2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 1 plus 3i) divided by (negative 2i)?|3/2 - 1/2i|-3/2 + 3/2i|-3/2 - 1/2i|-1/2 + 1/2i|2|Multiply numerator and denominator by the conjugate 2i: (-1 + 3i)/(0 + -2i) = -3/2 - 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 minus 5i) divided by (negative 1 plus i)?|11/2 + 1/2i|11/2 - 1/2i|-11/2 - 1/2i|-13/2 - 1/2i|2|Multiply numerator and denominator by the conjugate -1 - i: (6 + -5i)/(-1 + 1i) = -11/2 - 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 minus i) divided by (negative 1 plus i)?|5/2 + 7/2i|-3/2 + 5/2i|3/2 + 7/2i|3/2 + 5/2i|3|Multiply numerator and denominator by the conjugate -1 - i: (-4 + -1i)/(-1 + 1i) = 3/2 + 5/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (5 plus i) divided by (1 minus 3i)?|6/5 + 8/5i|1/5 - 8/5i|1/5 + 8/5i|8/5 + 1/5i|2|Multiply numerator and denominator by the conjugate 1 + 3i: (5 + 1i)/(1 + -3i) = 1/5 + 8/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (5 minus 4i) divided by (1 minus 3i)?|17/10 - 11/10i|-17/10 - 11/10i|-17/10 + 11/10i|17/10 + 11/10i|3|Multiply numerator and denominator by the conjugate 1 + 3i: (5 + -4i)/(1 + -3i) = 17/10 + 11/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 3 minus 2i) divided by (2 plus 2i)?|-5/4 - 1/4i|-9/4 - 3/4i|-5/4 + 1/4i|-5/4 + 5/4i|2|Multiply numerator and denominator by the conjugate 2 - 2i: (-3 + -2i)/(2 + 2i) = -5/4 + 1/4i.
+Class 11 Mathematics|Complex Numbers|Division|What is (-4) divided by (3 minus 2i)?|-8/13 - 12/13i|1/13 + 5/13i|12/13 - 8/13i|-12/13 - 8/13i|3|Multiply numerator and denominator by the conjugate 3 + 2i: (-4 + 0i)/(3 + -2i) = -12/13 - 8/13i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 5 plus 2i) divided by (4 minus 3i)?|-26/25 + 43/25i|24/25 - 7/25i|-26/25 - 7/25i|26/25 + 7/25i|2|Multiply numerator and denominator by the conjugate 4 + 3i: (-5 + 2i)/(4 + -3i) = -26/25 - 7/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 2 plus 5i) divided by (1 plus 2i)?|13/5 + 14/5i|8/5 + 19/5i|8/5 + 9/5i|18/5 + 9/5i|2|Multiply numerator and denominator by the conjugate 1 - 2i: (-2 + 5i)/(1 + 2i) = 8/5 + 9/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (3 minus 6i) divided by (-3)?|-2 + 2i|3i|-1 + 2i|-1 + 4i|2|Multiply numerator and denominator by the conjugate -3: (3 + -6i)/(-3 + 0i) = -1 + 2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (5 plus i) divided by (negative 3 plus 2i)?|-2 - 2i|1 + i|-2 - i|-1 - i|3|Multiply numerator and denominator by the conjugate -3 - 2i: (5 + 1i)/(-3 + 2i) = -1 - i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6i) divided by (negative 3 plus 4i)?|24/25 + 7/25i|-1/25 - 43/25i|24/25 - 18/25i|24/25 + 18/25i|2|Multiply numerator and denominator by the conjugate -3 - 4i: (0 + 6i)/(-3 + 4i) = 24/25 - 18/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 5 plus 4i) divided by (4 plus 3i)?|-8/25 + 6/25i|-8/25 + 31/25i|-8/25 + 56/25i|42/25 + 31/25i|1|Multiply numerator and denominator by the conjugate 4 - 3i: (-5 + 4i)/(4 + 3i) = -8/25 + 31/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (-3) divided by (negative 3 plus 3i)?|-1/2 - 1/2i|1/2 + 1/2i|1/2 - 1/2i|-1/2 + 1/2i|1|Multiply numerator and denominator by the conjugate -3 - 3i: (-3 + 0i)/(-3 + 3i) = 1/2 + 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (1 minus 5i) divided by (3 minus 2i)?|1 - i|1 + i|-i|1|0|Multiply numerator and denominator by the conjugate 3 + 2i: (1 + -5i)/(3 + -2i) = 1 - i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 minus 2i) divided by (negative 1 minus i)?|-2i|2 + 2i|1 + 3i|2i|3|Multiply numerator and denominator by the conjugate -1 + i: (2 + -2i)/(-1 + -1i) = 2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 minus 4i) divided by (2 plus 4i)?|6/5 + 2/5i|6/5 - 2/5i|-6/5 + 2/5i|4/5 + 2/5i|2|Multiply numerator and denominator by the conjugate 2 - 4i: (-4 + -4i)/(2 + 4i) = -6/5 + 2/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (i) divided by (negative 4 minus 2i)?|9/10 - 1/5i|19/10 - 1/5i|-1/10 - 1/5i|-1/10 + 4/5i|2|Multiply numerator and denominator by the conjugate -4 + 2i: (0 + 1i)/(-4 + -2i) = -1/10 - 1/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4i) divided by (1 minus 4i)?|-1/17 - 4/17i|16/17 - 4/17i|16/17 + 13/17i|-16/17 + 4/17i|1|Multiply numerator and denominator by the conjugate 1 + 4i: (0 + -4i)/(1 + -4i) = 16/17 - 4/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (1 minus 2i) divided by (3 plus i)?|-1/10 - 7/10i|1/10 + 3/10i|-9/10 - 17/10i|1/10 - 7/10i|3|Multiply numerator and denominator by the conjugate 3 - i: (1 + -2i)/(3 + 1i) = 1/10 - 7/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (1 plus 3i) divided by (negative 3 minus 3i)?|-2/3 - 1/3i|4/3 - 1/3i|-5/3 - 4/3i|-1/3 - 2/3i|0|Multiply numerator and denominator by the conjugate -3 + 3i: (1 + 3i)/(-3 + -3i) = -2/3 - 1/3i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 plus 5i) divided by (negative 1 plus 3i)?|19/10 - 3/10i|29/10 + 7/10i|-19/10 - 7/10i|19/10 + 7/10i|3|Multiply numerator and denominator by the conjugate -1 - 3i: (-4 + 5i)/(-1 + 3i) = 19/10 + 7/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (5 plus 3i) divided by (negative 2 minus 2i)?|-2 - 1/2i|-1 + 1/2i|-2 + 3/2i|-2 + 1/2i|3|Multiply numerator and denominator by the conjugate -2 + 2i: (5 + 3i)/(-2 + -2i) = -2 + 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 5 plus 3i) divided by (4 plus 2i)?|-7/10 + 1/10i|-7/10 + 11/10i|11/10 - 7/10i|-17/10 + 11/10i|1|Multiply numerator and denominator by the conjugate 4 - 2i: (-5 + 3i)/(4 + 2i) = -7/10 + 11/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (3 minus 2i) divided by (3 minus i)?|11/10 - 3/10i|-11/10 + 3/10i|11/10 + 3/10i|21/10 + 7/10i|0|Multiply numerator and denominator by the conjugate 3 + i: (3 + -2i)/(3 + -1i) = 11/10 - 3/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 2 minus 6i) divided by (1)?|-1 - 5i|-2 - 6i|-2 - 5i|-6i|1|Multiply numerator and denominator by the conjugate 1: (-2 + -6i)/(1 + 0i) = -2 - 6i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 plus i) divided by (negative 1 minus 2i)?|-9/5 - 2/5i|-4/5 - 3/5i|1/5 + 8/5i|-4/5 + 3/5i|3|Multiply numerator and denominator by the conjugate -1 + 2i: (2 + 1i)/(-1 + -2i) = -4/5 + 3/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (4 plus i) divided by (negative 3 plus i)?|-11/10 - 7/10i|-21/10 - 7/10i|-11/10 - 17/10i|9/10 - 7/10i|0|Multiply numerator and denominator by the conjugate -3 - i: (4 + 1i)/(-3 + 1i) = -11/10 - 7/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 2 plus i) divided by (negative 1 plus 3i)?|5/2 + 1/2i|-1/2 + 1/2i|1/2 + 1/2i|1/2 - 1/2i|2|Multiply numerator and denominator by the conjugate -1 - 3i: (-2 + 1i)/(-1 + 3i) = 1/2 + 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 plus 5i) divided by (negative 3 plus 3i)?|7/2 - 1/6i|3/2 + 5/6i|3/2 - 1/6i|5/2 - 1/6i|2|Multiply numerator and denominator by the conjugate -3 - 3i: (-4 + 5i)/(-3 + 3i) = 3/2 - 1/6i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 1 minus 5i) divided by (negative 4 plus i)?|-1/17 - 21/17i|1/17 + 21/17i|-1/17 + 21/17i|-18/17 + 21/17i|2|Multiply numerator and denominator by the conjugate -4 - i: (-1 + -5i)/(-4 + 1i) = -1/17 + 21/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 plus 5i) divided by (negative i)?|-3 - 4i|-5 + 4i|5 - 4i|-5 - 4i|3|Multiply numerator and denominator by the conjugate i: (-4 + 5i)/(0 + -1i) = -5 - 4i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 minus 2i) divided by (negative 3 minus i)?|-2/5 + 4/5i|8/5 + 4/5i|-7/5 - 1/5i|-2/5 + 9/5i|0|Multiply numerator and denominator by the conjugate -3 + i: (2 + -2i)/(-3 + -1i) = -2/5 + 4/5i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 plus 3i) divided by (2i)?|3/2 - i|1/2 - 2i|-1 + 3/2i|5/2|0|Multiply numerator and denominator by the conjugate -2i: (2 + 3i)/(0 + 2i) = 3/2 - i.
+Class 11 Mathematics|Complex Numbers|Division|What is (4 minus 3i) divided by (negative 3 minus 4i)?|0|i|1 + i|1|1|Multiply numerator and denominator by the conjugate -3 + 4i: (4 + -3i)/(-3 + -4i) = i.
+Class 11 Mathematics|Complex Numbers|Division|What is (4 plus 4i) divided by (2 plus 3i)?|20/13 - 4/13i|7/13 - 4/13i|46/13 - 4/13i|20/13 + 4/13i|0|Multiply numerator and denominator by the conjugate 2 - 3i: (4 + 4i)/(2 + 3i) = 20/13 - 4/13i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4i) divided by (negative 4 minus i)?|16/17 + 4/17i|38/17 + 16/17i|21/17 + 16/17i|4/17 + 16/17i|3|Multiply numerator and denominator by the conjugate -4 + i: (0 + -4i)/(-4 + -1i) = 4/17 + 16/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 5 minus 5i) divided by (negative 3 plus 3i)?|2/3i|5/3i|2 + 5/3i|-5/3i|1|Multiply numerator and denominator by the conjugate -3 - 3i: (-5 + -5i)/(-3 + 3i) = 5/3i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 4 minus i) divided by (1 plus 4i)?|26/17 + 15/17i|-8/17 + 15/17i|-8/17 - 15/17i|9/17 + 32/17i|1|Multiply numerator and denominator by the conjugate 1 - 4i: (-4 + -1i)/(1 + 4i) = -8/17 + 15/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 minus 2i) divided by (3 plus 3i)?|-2/3i|2/3i|1 - 2/3i|-1 - 2/3i|0|Multiply numerator and denominator by the conjugate 3 - 3i: (2 + -2i)/(3 + 3i) = -2/3i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 2 plus i) divided by (4 plus i)?|-7/17 - 11/17i|-7/17 + 40/17i|-7/17 + 6/17i|-7/17 + 23/17i|2|Multiply numerator and denominator by the conjugate 4 - i: (-2 + 1i)/(4 + 1i) = -7/17 + 6/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (1 plus 3i) divided by (3 minus 2i)?|23/13 + 11/13i|11/13 - 3/13i|-3/13 + 11/13i|3/13 - 11/13i|2|Multiply numerator and denominator by the conjugate 3 + 2i: (1 + 3i)/(3 + -2i) = -3/13 + 11/13i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 minus 3i) divided by (negative 1 minus i)?|-3/2 + 7/2i|-5/2 + 7/2i|-3/2 + 9/2i|3/2 - 9/2i|2|Multiply numerator and denominator by the conjugate -1 + i: (6 + -3i)/(-1 + -1i) = -3/2 + 9/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (4 minus i) divided by (1 minus 3i)?|-3/10 + 1/10i|7/10 + 1/10i|7/10 - 11/10i|7/10 + 11/10i|3|Multiply numerator and denominator by the conjugate 1 + 3i: (4 + -1i)/(1 + -3i) = 7/10 + 11/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 5 minus 3i) divided by (negative 3 plus 4i)?|3/25 + 4/25i|3/25 + 29/25i|-3/25 - 29/25i|53/25 + 29/25i|1|Multiply numerator and denominator by the conjugate -3 - 4i: (-5 + -3i)/(-3 + 4i) = 3/25 + 29/25i.
+Class 11 Mathematics|Complex Numbers|Division|What is (3 minus 2i) divided by (negative 1 plus 3i)?|-9/10 - 7/10i|1/10 + 3/10i|9/10 + 7/10i|-9/10 - 17/10i|0|Multiply numerator and denominator by the conjugate -1 - 3i: (3 + -2i)/(-1 + 3i) = -9/10 - 7/10i.
+Class 11 Mathematics|Complex Numbers|Division|What is (2 minus 6i) divided by (2 minus 3i)?|22/13 - 19/13i|-6/13 + 22/13i|35/13 + 7/13i|22/13 - 6/13i|3|Multiply numerator and denominator by the conjugate 2 + 3i: (2 + -6i)/(2 + -3i) = 22/13 - 6/13i.
+Class 11 Mathematics|Complex Numbers|Division|What is (3 plus 4i) divided by (negative 3i)?|-7/3 + i|-1/3 + 2i|-4/3 + 3i|-4/3 + i|3|Multiply numerator and denominator by the conjugate 3i: (3 + 4i)/(0 + -3i) = -4/3 + i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 plus 2i) divided by (-4)?|1/2 - 1/2i|-3/2 + 1/2i|-1/2 - 1/2i|-3/2 - 1/2i|3|Multiply numerator and denominator by the conjugate -4: (6 + 2i)/(-4 + 0i) = -3/2 - 1/2i.
+Class 11 Mathematics|Complex Numbers|Division|What is (1 minus i) divided by (-1)?|-1 + i|-1 + 2i|-1|-1 - i|0|Multiply numerator and denominator by the conjugate -1: (1 + -1i)/(-1 + 0i) = -1 + i.
+Class 11 Mathematics|Complex Numbers|Division|What is (6 minus 4i) divided by (negative 1 plus i)?|-5 - i|-1 - 5i|5 - i|-6 - i|0|Multiply numerator and denominator by the conjugate -1 - i: (6 + -4i)/(-1 + 1i) = -5 - i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 6 plus 3i) divided by (4 plus i)?|-21/17 + 52/17i|-21/17 + 18/17i|-21/17 - 18/17i|-4/17 + 18/17i|1|Multiply numerator and denominator by the conjugate 4 - i: (-6 + 3i)/(4 + 1i) = -21/17 + 18/17i.
+Class 11 Mathematics|Complex Numbers|Division|What is (negative 3 plus 5i) divided by (4)?|-3/4 + 5/4i|-3/4 + 1/4i|1/4 + 5/4i|-7/4 + 1/4i|0|Multiply numerator and denominator by the conjugate 4: (-3 + 5i)/(4 + 0i) = -3/4 + 5/4i.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 10 minus 24i,^2?|676|2027/3|1352|1353/2|0|,negative 10 minus 24i,^2 = -10^2 + -24^2 = 676.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 3 minus 4i,^2?|25|24|22|51/2|0|,negative 3 minus 4i,^2 = -3^2 + -4^2 = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,3 minus 4i,^2?|25|-25|24|1/25|0|,3 minus 4i,^2 = 3^2 + -4^2 = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,3 plus 4i,^2?|27|25|49/2|23|1|,3 plus 4i,^2 = 3^2 + 4^2 = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 15 plus 20i,^2?|624|625|622|623|1|,negative 15 plus 20i,^2 = -15^2 + 20^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,10 minus 24i,^2?|679|2026/3|676|674|2|,10 minus 24i,^2 = 10^2 + -24^2 = 676.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 3 plus 4i,^2?|22|77/3|25|-25|2|,negative 3 plus 4i,^2 = -3^2 + 4^2 = 25.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,11 plus 60i,^2?|7443/2|11161/3|3721|11165/3|2|,11 plus 60i,^2 = 11^2 + 60^2 = 3721.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 5 minus 12i,^2?|508/3|169|170|505/3|1|,negative 5 minus 12i,^2 = -5^2 + -12^2 = 169.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 12 plus 35i,^2?|2739/2|1367|1369|2738|2|,negative 12 plus 35i,^2 = -12^2 + 35^2 = 1369.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,10 plus 24i,^2?|1351/2|1353/2|676|675|2|,10 plus 24i,^2 = 10^2 + 24^2 = 676.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 8 plus 15i,^2?|288|869/3|289|577/2|2|,negative 8 plus 15i,^2 = -8^2 + 15^2 = 289.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,15 minus 20i,^2?|628|625/2|625|1874/3|2|,15 minus 20i,^2 = 15^2 + -20^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 9 minus 12i,^2?|449/2|222|225|673/3|2|,negative 9 minus 12i,^2 = -9^2 + -12^2 = 225.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 21 plus 28i,^2?|2451/2|1222|1226|1225|3|,negative 21 plus 28i,^2 = -21^2 + 28^2 = 1225.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,9 plus 40i,^2?|3363/2|1681|3362|-1681|1|,9 plus 40i,^2 = 9^2 + 40^2 = 1681.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,16 minus 30i,^2?|578|2313/2|3467/3|1156|3|,16 minus 30i,^2 = 16^2 + -30^2 = 1156.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 30 minus 40i,^2?|1/2500|7501/3|2500|2498|2|,negative 30 minus 40i,^2 = -30^2 + -40^2 = 2500.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 7 minus 24i,^2?|1874/3|625|1877/3|625/2|1|,negative 7 minus 24i,^2 = -7^2 + -24^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 20 plus 21i,^2?|2522/3|844|1683/2|841|3|,negative 20 plus 21i,^2 = -20^2 + 21^2 = 841.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,7 plus 24i,^2?|1877/3|625|1249/2|1250|1|,7 plus 24i,^2 = 7^2 + 24^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,8 plus 15i,^2?|577/2|292|289|1/289|2|,8 plus 15i,^2 = 8^2 + 15^2 = 289.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,12 plus 35i,^2?|2739/2|-1369|1369|4109/3|2|,12 plus 35i,^2 = 12^2 + 35^2 = 1369.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 16 minus 30i,^2?|1158|1156|1159|2311/2|1|,negative 16 minus 30i,^2 = -16^2 + -30^2 = 1156.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 5 plus 12i,^2?|170|337/2|508/3|169|3|,negative 5 plus 12i,^2 = -5^2 + 12^2 = 169.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,5 minus 12i,^2?|167|172|169|168|2|,5 minus 12i,^2 = 5^2 + -12^2 = 169.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,20 plus 21i,^2?|841|1683/2|-841|839|0|,20 plus 21i,^2 = 20^2 + 21^2 = 841.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 30 plus 40i,^2?|2498|7499/3|2500|2503|2|,negative 30 plus 40i,^2 = -30^2 + 40^2 = 2500.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 12 minus 35i,^2?|-1369|4105/3|2738|1369|3|,negative 12 minus 35i,^2 = -12^2 + -35^2 = 1369.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 9 plus 40i,^2?|5042/3|1678|1679|1681|3|,negative 9 plus 40i,^2 = -9^2 + 40^2 = 1681.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,5 plus 12i,^2?|169|171|505/3|172|0|,5 plus 12i,^2 = 5^2 + 12^2 = 169.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,15 plus 20i,^2?|625|1877/3|1876/3|627|0|,15 plus 20i,^2 = 15^2 + 20^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,9 minus 12i,^2?|673/3|676/3|225|674/3|2|,9 minus 12i,^2 = 9^2 + -12^2 = 225.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 16 plus 30i,^2?|1158|3467/3|1156|2312|2|,negative 16 plus 30i,^2 = -16^2 + 30^2 = 1156.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,30 plus 40i,^2?|2500|1/2500|-2500|2499|0|,30 plus 40i,^2 = 30^2 + 40^2 = 2500.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 7 plus 24i,^2?|625|1250|626|622|0|,negative 7 plus 24i,^2 = -7^2 + 24^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,6 minus 8i,^2?|301/3|201/2|100|298/3|2|,6 minus 8i,^2 = 6^2 + -8^2 = 100.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,30 minus 40i,^2?|7499/3|7502/3|2500|1250|2|,30 minus 40i,^2 = 30^2 + -40^2 = 2500.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,8 minus 15i,^2?|288|290|865/3|289|3|,8 minus 15i,^2 = 8^2 + -15^2 = 289.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 6 plus 8i,^2?|99|50|98|100|3|,negative 6 plus 8i,^2 = -6^2 + 8^2 = 100.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 18 minus 24i,^2?|902|450|900|2699/3|2|,negative 18 minus 24i,^2 = -18^2 + -24^2 = 900.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 20 minus 21i,^2?|841|843|2521/3|840|0|,negative 20 minus 21i,^2 = -20^2 + -21^2 = 841.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,7 minus 24i,^2?|1/625|625|624|-625|1|,7 minus 24i,^2 = 7^2 + -24^2 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,16 plus 30i,^2?|-1156|3470/3|2311/2|1156|3|,16 plus 30i,^2 = 16^2 + 30^2 = 1156.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 18 plus 24i,^2?|900|2701/3|450|1/900|0|,negative 18 plus 24i,^2 = -18^2 + 24^2 = 900.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,12 minus 35i,^2?|1372|4106/3|2739/2|1369|3|,12 minus 35i,^2 = 12^2 + -35^2 = 1369.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,21 minus 28i,^2?|1224|3674/3|1228|1225|3|,21 minus 28i,^2 = 21^2 + -28^2 = 1225.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,9 plus 12i,^2?|677/3|228|225|673/3|2|,9 plus 12i,^2 = 9^2 + 12^2 = 225.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,9 minus 40i,^2?|1678|1682|1681|3361/2|2|,9 minus 40i,^2 = 9^2 + -40^2 = 1681.
+Class 11 Mathematics|Complex Numbers|Modulus|What is ,negative 9 plus 12i,^2?|227|225|450|224|1|,negative 9 plus 12i,^2 = -9^2 + 12^2 = 225.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 1 plus 7i, what is z times z bar?|53|48|152/3|50|3|z x z bar = ,z,^2 = 1^2 + 7^2 = 50.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus 4i, what is z times z bar?|59/3|23|40|20|3|z x z bar = ,z,^2 = 2^2 + 4^2 = 20.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 7i, what is z times z bar?|176/3|58|1/58|115/2|1|z x z bar = ,z,^2 = 3^2 + 7^2 = 58.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 4i, what is z times z bar?|40|77|-80|80|3|z x z bar = ,z,^2 = 8^2 + 4^2 = 80.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus 6i, what is z times z bar?|75|143/2|72|217/3|2|z x z bar = ,z,^2 = 6^2 + 6^2 = 72.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 2i, what is z times z bar?|19|10|18|20|3|z x z bar = ,z,^2 = 4^2 + 2^2 = 20.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus i, what is z times z bar?|26|77/3|1/26|80/3|0|z x z bar = ,z,^2 = 5^2 + 1^2 = 26.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 7i, what is z times z bar?|65|63|131/2|194/3|0|z x z bar = ,z,^2 = 4^2 + 7^2 = 65.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus i, what is z times z bar?|11|21/2|10|19/2|2|z x z bar = ,z,^2 = 3^2 + 1^2 = 10.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 3i, what is z times z bar?|18|53/3|17|15|0|z x z bar = ,z,^2 = 3^2 + 3^2 = 18.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 1 plus 9i, what is z times z bar?|163/2|84|82|81|2|z x z bar = ,z,^2 = 1^2 + 9^2 = 82.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 plus 8i, what is z times z bar?|145|-145|291/2|433/3|0|z x z bar = ,z,^2 = 9^2 + 8^2 = 145.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 1 plus i, what is z times z bar?|4/3|-2|1/2|2|3|z x z bar = ,z,^2 = 1^2 + 1^2 = 2.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus 7i, what is z times z bar?|97|98|96|1/98|1|z x z bar = ,z,^2 = 7^2 + 7^2 = 98.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 5i, what is z times z bar?|38|41|124/3|1/41|1|z x z bar = ,z,^2 = 4^2 + 5^2 = 41.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 8i, what is z times z bar?|129|125|128|130|2|z x z bar = ,z,^2 = 8^2 + 8^2 = 128.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 6i, what is z times z bar?|154/3|103/2|52|104|2|z x z bar = ,z,^2 = 4^2 + 6^2 = 52.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 plus i, what is z times z bar?|82|85|245/3|163/2|0|z x z bar = ,z,^2 = 9^2 + 1^2 = 82.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 4i, what is z times z bar?|25|1/25|50|23|0|z x z bar = ,z,^2 = 3^2 + 4^2 = 25.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus 7i, what is z times z bar?|161/3|106|53|157/3|2|z x z bar = ,z,^2 = 2^2 + 7^2 = 53.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 6i, what is z times z bar?|45|-45|89/2|133/3|0|z x z bar = ,z,^2 = 3^2 + 6^2 = 45.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 plus 9i, what is z times z bar?|162|159|160|163|0|z x z bar = ,z,^2 = 9^2 + 9^2 = 162.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 3 plus 2i, what is z times z bar?|13|37/3|12|26|0|z x z bar = ,z,^2 = 3^2 + 2^2 = 13.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 8i, what is z times z bar?|80|160|238/3|81|0|z x z bar = ,z,^2 = 4^2 + 8^2 = 80.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus 3i, what is z times z bar?|101/3|34|-34|100/3|1|z x z bar = ,z,^2 = 5^2 + 3^2 = 34.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus 4i, what is z times z bar?|62|196/3|65|131/2|2|z x z bar = ,z,^2 = 7^2 + 4^2 = 65.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 3i, what is z times z bar?|73|220/3|76|70|0|z x z bar = ,z,^2 = 8^2 + 3^2 = 73.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 6i, what is z times z bar?|100|97|101|301/3|0|z x z bar = ,z,^2 = 8^2 + 6^2 = 100.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 5i, what is z times z bar?|177/2|89|92|1/89|1|z x z bar = ,z,^2 = 8^2 + 5^2 = 89.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 plus 3i, what is z times z bar?|90|91|1/90|180|0|z x z bar = ,z,^2 = 9^2 + 3^2 = 90.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus i, what is z times z bar?|17|1/17|33/2|34|0|z x z bar = ,z,^2 = 4^2 + 1^2 = 17.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus 5i, what is z times z bar?|220/3|148|74|-74|2|z x z bar = ,z,^2 = 7^2 + 5^2 = 74.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus i, what is z times z bar?|50|49|100|101/2|0|z x z bar = ,z,^2 = 7^2 + 1^2 = 50.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus 2i, what is z times z bar?|8|1/8|23/3|22/3|0|z x z bar = ,z,^2 = 2^2 + 2^2 = 8.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 1 plus 3i, what is z times z bar?|10|28/3|32/3|1/10|0|z x z bar = ,z,^2 = 1^2 + 3^2 = 10.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus 6i, what is z times z bar?|185/3|61|61/2|-61|1|z x z bar = ,z,^2 = 5^2 + 6^2 = 61.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus 7i, what is z times z bar?|171/2|85|253/3|88|1|z x z bar = ,z,^2 = 6^2 + 7^2 = 85.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus 5i, what is z times z bar?|121/2|61|122|62|1|z x z bar = ,z,^2 = 6^2 + 5^2 = 61.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus 5i, what is z times z bar?|1/29|29|32|-29|1|z x z bar = ,z,^2 = 2^2 + 5^2 = 29.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 6 plus i, what is z times z bar?|37|40|112/3|34|0|z x z bar = ,z,^2 = 6^2 + 1^2 = 37.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus 8i, what is z times z bar?|89|178|177/2|91|0|z x z bar = ,z,^2 = 5^2 + 8^2 = 89.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus 5i, what is z times z bar?|50|-50|52|47|0|z x z bar = ,z,^2 = 5^2 + 5^2 = 50.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 2 plus 6i, what is z times z bar?|118/3|37|40|81/2|2|z x z bar = ,z,^2 = 2^2 + 6^2 = 40.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus 2i, what is z times z bar?|53|161/3|52|1/53|0|z x z bar = ,z,^2 = 7^2 + 2^2 = 53.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 8 plus 9i, what is z times z bar?|145|143|433/3|437/3|0|z x z bar = ,z,^2 = 8^2 + 9^2 = 145.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 3i, what is z times z bar?|77/3|27|22|25|3|z x z bar = ,z,^2 = 4^2 + 3^2 = 25.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 4 plus 9i, what is z times z bar?|100|1/97|194|97|3|z x z bar = ,z,^2 = 4^2 + 9^2 = 97.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 5 plus 9i, what is z times z bar?|316/3|109|319/3|106|3|z x z bar = ,z,^2 = 5^2 + 9^2 = 106.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 9 plus 4i, what is z times z bar?|94|99|293/3|97|3|z x z bar = ,z,^2 = 9^2 + 4^2 = 97.
+Class 11 Mathematics|Complex Numbers|Conjugate|If z = 7 plus 9i, what is z times z bar?|130|1/130|127|389/3|0|z x z bar = ,z,^2 = 7^2 + 9^2 = 130.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 1 minus 8i where x and y are real numbers, what is y?|-9|-16|-23/3|-8|3|Equating imaginary parts: y = -8.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 7 plus 4i where x and y are real numbers, what is y?|8|1/4|4|1|2|Equating imaginary parts: y = 4.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 6 plus 5i where x and y are real numbers, what is x + y?|-1|2|-1/2|0|0|x = -6 and y = 5, so x + y = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 2 plus 3i where x and y are real numbers, what is x + y?|1|1/2|-1|4/3|0|x = -2 and y = 3, so x + y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 5 minus 5i where x and y are real numbers, what is x?|16/3|7|4|5|3|Equating real parts: x = 5.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 8 plus 6i where x and y are real numbers, what is x?|-8|-1/8|-10|-23/3|0|Equating real parts: x = -8.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 8 minus 5i where x and y are real numbers, what is y?|-8|-9/2|-10|-5|3|Equating imaginary parts: y = -5.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 9 plus 7i where x and y are real numbers, what is x + y?|15|16|46/3|1/16|1|x = 9 and y = 7, so x + y = 16.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 7 minus 9i where x and y are real numbers, what is x - y?|16|19|1/16|47/3|0|x = 7 and y = -9, so x - y = 16.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 7i where x and y are real numbers, what is x + y?|20/3|23/3|14|7|3|x = 0 and y = 7, so x + y = 7.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 plus 7i where x and y are real numbers, what is y?|7|10|20/3|22/3|0|Equating imaginary parts: y = 7.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 4 plus 6i where x and y are real numbers, what is x + y?|28/3|10|32/3|20|1|x = 4 and y = 6, so x + y = 10.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 4 plus 9i where x and y are real numbers, what is x - y?|-38/3|-13|-15|13|1|x = -4 and y = 9, so x - y = -13.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 2 minus 4i where x and y are real numbers, what is x - y?|7|13/2|6|1/6|2|x = 2 and y = -4, so x - y = 6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 3 plus 9i where x and y are real numbers, what is x + y?|34/3|-12|37/3|12|3|x = 3 and y = 9, so x + y = 12.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 2 minus 6i where x and y are real numbers, what is y?|-3|-6|-16/3|-4|1|Equating imaginary parts: y = -6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 6 plus 6i where x and y are real numbers, what is y?|6|13/2|17/3|7|0|Equating imaginary parts: y = 6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 5 plus i where x and y are real numbers, what is y?|-1|1/3|1|4/3|2|Equating imaginary parts: y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 plus 8i where x and y are real numbers, what is x - y?|-32/3|-11|-9|-13|1|x = -3 and y = 8, so x - y = -11.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 7 minus 7i where x and y are real numbers, what is x?|10|8|7|6|2|Equating real parts: x = 7.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 5 plus i where x and y are real numbers, what is y?|2|4/3|5/3|1|3|Equating imaginary parts: y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 4 plus 5i where x and y are real numbers, what is x - y?|-28/3|-11|-9|9|2|x = -4 and y = 5, so x - y = -9.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 2 minus 8i where x and y are real numbers, what is x + y?|6|-3|-6|-7|2|x = 2 and y = -8, so x + y = -6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 3 plus 2i where x and y are real numbers, what is x - y?|-2|0|3|1|3|x = 3 and y = 2, so x - y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 2 plus 9i where x and y are real numbers, what is x - y?|-35/3|-11|-9|-34/3|1|x = -2 and y = 9, so x - y = -11.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 8 plus i where x and y are real numbers, what is y?|-2|1/3|0|1|3|Equating imaginary parts: y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 8 minus i where x and y are real numbers, what is y?|-3|-1|-1/2|-5/3|1|Equating imaginary parts: y = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 2 plus 6i where x and y are real numbers, what is x + y?|4|-4|7|2|0|x = -2 and y = 6, so x + y = 4.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 1 plus 2i where x and y are real numbers, what is x?|1|-1|-2|-3/2|1|Equating real parts: x = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 2 plus 5i where x and y are real numbers, what is x + y?|22/3|-7|7|19/3|2|x = 2 and y = 5, so x + y = 7.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 9 plus 9i where x and y are real numbers, what is x - y?|-1/18|-36|-55/3|-18|3|x = -9 and y = 9, so x - y = -18.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 5 plus 8i where x and y are real numbers, what is x - y?|-3|-11/3|-7/3|-1/3|0|x = 5 and y = 8, so x - y = -3.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 4 minus 5i where x and y are real numbers, what is x?|1|7/2|7|4|3|Equating real parts: x = 4.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 plus 5i where x and y are real numbers, what is x + y?|4|1|3/2|2|3|x = -3 and y = 5, so x + y = 2.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 8 plus 5i where x and y are real numbers, what is x - y?|3|6|3/2|10/3|0|x = 8 and y = 5, so x - y = 3.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 3 plus 7i where x and y are real numbers, what is x + y?|-10|10|21/2|5|1|x = 3 and y = 7, so x + y = 10.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 6 plus 7i where x and y are real numbers, what is x - y?|-13/2|-13|13|-41/3|1|x = -6 and y = 7, so x - y = -13.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 6 minus 7i where x and y are real numbers, what is x?|-6|-4|-9|-17/3|0|Equating real parts: x = -6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 2 plus i where x and y are real numbers, what is x + y?|-1/2|-4|-3/2|-1|3|x = -2 and y = 1, so x + y = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 1 minus 9i where x and y are real numbers, what is y?|-7|-29/3|-25/3|-9|3|Equating imaginary parts: y = -9.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 1 minus 6i where x and y are real numbers, what is x?|2|3|1/3|1|3|Equating real parts: x = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 minus i where x and y are real numbers, what is y?|-1|-2/3|-5/3|1|0|Equating imaginary parts: y = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 4 plus 6i where x and y are real numbers, what is x?|7/2|4|10/3|1/4|1|Equating real parts: x = 4.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 6 minus 6i where x and y are real numbers, what is y?|-20/3|6|-6|-12|2|Equating imaginary parts: y = -6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 8 minus i where x and y are real numbers, what is x - y?|25/3|9|-9|28/3|1|x = 8 and y = -1, so x - y = 9.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 4 minus 6i where x and y are real numbers, what is x - y?|4|-1|2|4/3|2|x = -4 and y = -6, so x - y = 2.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 plus i where x and y are real numbers, what is x + y?|-7/3|-1|-2|-5/2|2|x = -3 and y = 1, so x + y = -2.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 7 minus 2i where x and y are real numbers, what is x?|-4|-22/3|-7|-13/2|2|Equating real parts: x = -7.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 8 minus 7i where x and y are real numbers, what is x + y?|1|-1|4|1/2|0|x = 8 and y = -7, so x + y = 1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 5 minus 5i where x and y are real numbers, what is x - y?|10|8|5|13|0|x = 5 and y = -5, so x - y = 10.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 4 plus 2i where x and y are real numbers, what is x + y?|-4|-2|-8/3|-1|1|x = -4 and y = 2, so x + y = -2.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 1 minus 4i where x and y are real numbers, what is x - y?|2|8|16/3|5|3|x = 1 and y = -4, so x - y = 5.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 3 plus 2i where x and y are real numbers, what is x?|-3|-4|-1|-3/2|0|Equating real parts: x = -3.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 6i where x and y are real numbers, what is y?|6|-3|-7|-6|3|Equating imaginary parts: y = -6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 6 minus 7i where x and y are real numbers, what is x + y?|-1/3|-1|1|0|1|x = 6 and y = -7, so x + y = -1.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 6 plus 2i where x and y are real numbers, what is x - y?|-22/3|-11|-26/3|-8|3|x = -6 and y = 2, so x - y = -8.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 6 plus 5i where x and y are real numbers, what is x?|11/2|3|-6|6|3|Equating real parts: x = 6.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = negative 8 minus 5i where x and y are real numbers, what is x - y?|-7/2|-3|-7/3|-5/2|1|x = -8 and y = -5, so x - y = -3.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 6i where x and y are real numbers, what is x?|-1|0|2|-1/3|1|Equating real parts: x = 0.
+Class 11 Mathematics|Complex Numbers|Equality of complex numbers|If x + yi = 1 minus 2i where x and y are real numbers, what is x?|5/3|2|1|4/3|2|Equating real parts: x = 1.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 2x plus 5 = 0?|x = -1 + 2i, x = -1 - 2i|x = 1 + 3i, x = 1 - 3i|x = 1 + 2i, x = 1 - 2i|x = 1 + i, x = 1 - i|2|Discriminant = -2^2 - 4(5) = -16 < 0, so x = (2 +- 4i)/2, giving x = 1 + 2i or x = 1 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 8x plus 41 = 0?|x = 4 + 5i, x = 4 - 5i|x = -4 + 4i, x = -4 - 4i|x = -4 + 6i, x = -4 - 6i|x = -4 + 5i, x = -4 - 5i|3|Discriminant = 8^2 - 4(41) = -100 < 0, so x = (-8 +- 10i)/2, giving x = -4 + 5i or x = -4 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 4x plus 13 = 0?|x = -2 + 4i, x = -2 - 4i|x = -2 + 3i, x = -2 - 3i|x = 2 + 3i, x = 2 - 3i|x = -2 + 2i, x = -2 - 2i|1|Discriminant = 4^2 - 4(13) = -36 < 0, so x = (-4 +- 6i)/2, giving x = -2 + 3i or x = -2 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 10x plus 29 = 0?|x = -5 + i, x = -5 - i|x = -5 + 2i, x = -5 - 2i|x = 5 + 2i, x = 5 - 2i|x = -5 + 3i, x = -5 - 3i|1|Discriminant = 10^2 - 4(29) = -16 < 0, so x = (-10 +- 4i)/2, giving x = -5 + 2i or x = -5 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 12x plus 45 = 0?|x = 6 + 4i, x = 6 - 4i|x = 6 + 3i, x = 6 - 3i|x = -6 + 3i, x = -6 - 3i|x = 6 + 2i, x = 6 - 2i|1|Discriminant = -12^2 - 4(45) = -36 < 0, so x = (12 +- 6i)/2, giving x = 6 + 3i or x = 6 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 10x plus 41 = 0?|x = -5 + 4i, x = -5 - 4i|x = -5 + 3i, x = -5 - 3i|x = -5 + 5i, x = -5 - 5i|x = 5 + 4i, x = 5 - 4i|0|Discriminant = 10^2 - 4(41) = -64 < 0, so x = (-10 +- 8i)/2, giving x = -5 + 4i or x = -5 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 2x plus 10 = 0?|x = 1 + 4i, x = 1 - 4i|x = 1 + 3i, x = 1 - 3i|x = -1 + 3i, x = -1 - 3i|x = 1 + 2i, x = 1 - 2i|1|Discriminant = -2^2 - 4(10) = -36 < 0, so x = (2 +- 6i)/2, giving x = 1 + 3i or x = 1 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 8x plus 25 = 0?|x = -4 + 3i, x = -4 - 3i|x = 4 + 2i, x = 4 - 2i|x = 4 + 3i, x = 4 - 3i|x = 4 + 4i, x = 4 - 4i|2|Discriminant = -8^2 - 4(25) = -36 < 0, so x = (8 +- 6i)/2, giving x = 4 + 3i or x = 4 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 8x plus 41 = 0?|x = -4 + 5i, x = -4 - 5i|x = 4 + 5i, x = 4 - 5i|x = 4 + 6i, x = 4 - 6i|x = 4 + 4i, x = 4 - 4i|1|Discriminant = -8^2 - 4(41) = -100 < 0, so x = (8 +- 10i)/2, giving x = 4 + 5i or x = 4 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 4x plus 29 = 0?|x = 2 + 5i, x = 2 - 5i|x = 2 + 6i, x = 2 - 6i|x = -2 + 5i, x = -2 - 5i|x = 2 + 4i, x = 2 - 4i|0|Discriminant = -4^2 - 4(29) = -100 < 0, so x = (4 +- 10i)/2, giving x = 2 + 5i or x = 2 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 10x plus 34 = 0?|x = 5 + 2i, x = 5 - 2i|x = 5 + 3i, x = 5 - 3i|x = 5 + 4i, x = 5 - 4i|x = -5 + 3i, x = -5 - 3i|1|Discriminant = -10^2 - 4(34) = -36 < 0, so x = (10 +- 6i)/2, giving x = 5 + 3i or x = 5 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 10x plus 50 = 0?|x = -5 + 4i, x = -5 - 4i|x = -5 + 6i, x = -5 - 6i|x = 5 + 5i, x = 5 - 5i|x = -5 + 5i, x = -5 - 5i|3|Discriminant = 10^2 - 4(50) = -100 < 0, so x = (-10 +- 10i)/2, giving x = -5 + 5i or x = -5 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 2x plus 26 = 0?|x = 1 + 5i, x = 1 - 5i|x = -1 + 6i, x = -1 - 6i|x = -1 + 4i, x = -1 - 4i|x = -1 + 5i, x = -1 - 5i|3|Discriminant = 2^2 - 4(26) = -100 < 0, so x = (-2 +- 10i)/2, giving x = -1 + 5i or x = -1 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 10x plus 61 = 0?|x = 5 + 5i, x = 5 - 5i|x = -5 + 6i, x = -5 - 6i|x = 5 + 7i, x = 5 - 7i|x = 5 + 6i, x = 5 - 6i|3|Discriminant = -10^2 - 4(61) = -144 < 0, so x = (10 +- 12i)/2, giving x = 5 + 6i or x = 5 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 4x plus 13 = 0?|x = 2 + 2i, x = 2 - 2i|x = 2 + 3i, x = 2 - 3i|x = 2 + 4i, x = 2 - 4i|x = -2 + 3i, x = -2 - 3i|1|Discriminant = -4^2 - 4(13) = -36 < 0, so x = (4 +- 6i)/2, giving x = 2 + 3i or x = 2 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 12x plus 61 = 0?|x = -6 + 4i, x = -6 - 4i|x = -6 + 6i, x = -6 - 6i|x = -6 + 5i, x = -6 - 5i|x = 6 + 5i, x = 6 - 5i|2|Discriminant = 12^2 - 4(61) = -100 < 0, so x = (-12 +- 10i)/2, giving x = -6 + 5i or x = -6 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 12x plus 52 = 0?|x = -6 + 3i, x = -6 - 3i|x = -6 + 5i, x = -6 - 5i|x = 6 + 4i, x = 6 - 4i|x = -6 + 4i, x = -6 - 4i|3|Discriminant = 12^2 - 4(52) = -64 < 0, so x = (-12 +- 8i)/2, giving x = -6 + 4i or x = -6 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 8x plus 52 = 0?|x = -4 + 5i, x = -4 - 5i|x = 4 + 6i, x = 4 - 6i|x = -4 + 7i, x = -4 - 7i|x = -4 + 6i, x = -4 - 6i|3|Discriminant = 8^2 - 4(52) = -144 < 0, so x = (-8 +- 12i)/2, giving x = -4 + 6i or x = -4 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 2x plus 37 = 0?|x = 1 + 5i, x = 1 - 5i|x = 1 + 7i, x = 1 - 7i|x = -1 + 6i, x = -1 - 6i|x = 1 + 6i, x = 1 - 6i|3|Discriminant = -2^2 - 4(37) = -144 < 0, so x = (2 +- 12i)/2, giving x = 1 + 6i or x = 1 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 6x plus 34 = 0?|x = 3 + 6i, x = 3 - 6i|x = 3 + 5i, x = 3 - 5i|x = 3 + 4i, x = 3 - 4i|x = -3 + 5i, x = -3 - 5i|1|Discriminant = -6^2 - 4(34) = -100 < 0, so x = (6 +- 10i)/2, giving x = 3 + 5i or x = 3 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 6x plus 18 = 0?|x = 3 + 3i, x = 3 - 3i|x = -3 + 3i, x = -3 - 3i|x = 3 + 4i, x = 3 - 4i|x = 3 + 2i, x = 3 - 2i|0|Discriminant = -6^2 - 4(18) = -36 < 0, so x = (6 +- 6i)/2, giving x = 3 + 3i or x = 3 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 4x plus 20 = 0?|x = -2 + 4i, x = -2 - 4i|x = 2 + 3i, x = 2 - 3i|x = 2 + 5i, x = 2 - 5i|x = 2 + 4i, x = 2 - 4i|3|Discriminant = -4^2 - 4(20) = -64 < 0, so x = (4 +- 8i)/2, giving x = 2 + 4i or x = 2 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 8x plus 32 = 0?|x = 4 + 4i, x = 4 - 4i|x = -4 + 5i, x = -4 - 5i|x = -4 + 4i, x = -4 - 4i|x = -4 + 3i, x = -4 - 3i|2|Discriminant = 8^2 - 4(32) = -64 < 0, so x = (-8 +- 8i)/2, giving x = -4 + 4i or x = -4 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 2x plus 37 = 0?|x = -1 + 5i, x = -1 - 5i|x = -1 + 6i, x = -1 - 6i|x = 1 + 6i, x = 1 - 6i|x = -1 + 7i, x = -1 - 7i|1|Discriminant = 2^2 - 4(37) = -144 < 0, so x = (-2 +- 12i)/2, giving x = -1 + 6i or x = -1 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 8x plus 32 = 0?|x = 4 + 3i, x = 4 - 3i|x = 4 + 5i, x = 4 - 5i|x = 4 + 4i, x = 4 - 4i|x = -4 + 4i, x = -4 - 4i|2|Discriminant = -8^2 - 4(32) = -64 < 0, so x = (8 +- 8i)/2, giving x = 4 + 4i or x = 4 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 12x plus 40 = 0?|x = -6 + 2i, x = -6 - 2i|x = 6 + i, x = 6 - i|x = 6 + 2i, x = 6 - 2i|x = 6 + 3i, x = 6 - 3i|2|Discriminant = -12^2 - 4(40) = -16 < 0, so x = (12 +- 4i)/2, giving x = 6 + 2i or x = 6 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 4x plus 8 = 0?|x = -2 + 3i, x = -2 - 3i|x = -2 + i, x = -2 - i|x = 2 + 2i, x = 2 - 2i|x = -2 + 2i, x = -2 - 2i|3|Discriminant = 4^2 - 4(8) = -16 < 0, so x = (-4 +- 4i)/2, giving x = -2 + 2i or x = -2 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 4x plus 29 = 0?|x = -2 + 5i, x = -2 - 5i|x = 2 + 5i, x = 2 - 5i|x = -2 + 6i, x = -2 - 6i|x = -2 + 4i, x = -2 - 4i|0|Discriminant = 4^2 - 4(29) = -100 < 0, so x = (-4 +- 10i)/2, giving x = -2 + 5i or x = -2 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 10x plus 29 = 0?|x = 5 + 3i, x = 5 - 3i|x = 5 + i, x = 5 - i|x = 5 + 2i, x = 5 - 2i|x = -5 + 2i, x = -5 - 2i|2|Discriminant = -10^2 - 4(29) = -16 < 0, so x = (10 +- 4i)/2, giving x = 5 + 2i or x = 5 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 4x plus 40 = 0?|x = -2 + 5i, x = -2 - 5i|x = -2 + 7i, x = -2 - 7i|x = -2 + 6i, x = -2 - 6i|x = 2 + 6i, x = 2 - 6i|2|Discriminant = 4^2 - 4(40) = -144 < 0, so x = (-4 +- 12i)/2, giving x = -2 + 6i or x = -2 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 6x plus 45 = 0?|x = 3 + 6i, x = 3 - 6i|x = 3 + 5i, x = 3 - 5i|x = -3 + 6i, x = -3 - 6i|x = 3 + 7i, x = 3 - 7i|0|Discriminant = -6^2 - 4(45) = -144 < 0, so x = (6 +- 12i)/2, giving x = 3 + 6i or x = 3 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 6x plus 34 = 0?|x = -3 + 6i, x = -3 - 6i|x = -3 + 4i, x = -3 - 4i|x = -3 + 5i, x = -3 - 5i|x = 3 + 5i, x = 3 - 5i|2|Discriminant = 6^2 - 4(34) = -100 < 0, so x = (-6 +- 10i)/2, giving x = -3 + 5i or x = -3 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 6x plus 45 = 0?|x = -3 + 6i, x = -3 - 6i|x = -3 + 5i, x = -3 - 5i|x = -3 + 7i, x = -3 - 7i|x = 3 + 6i, x = 3 - 6i|0|Discriminant = 6^2 - 4(45) = -144 < 0, so x = (-6 +- 12i)/2, giving x = -3 + 6i or x = -3 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 12x plus 72 = 0?|x = -6 + 6i, x = -6 - 6i|x = 6 + 5i, x = 6 - 5i|x = 6 + 7i, x = 6 - 7i|x = 6 + 6i, x = 6 - 6i|3|Discriminant = -12^2 - 4(72) = -144 < 0, so x = (12 +- 12i)/2, giving x = 6 + 6i or x = 6 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 6x plus 18 = 0?|x = 3 + 3i, x = 3 - 3i|x = -3 + 4i, x = -3 - 4i|x = -3 + 3i, x = -3 - 3i|x = -3 + 2i, x = -3 - 2i|2|Discriminant = 6^2 - 4(18) = -36 < 0, so x = (-6 +- 6i)/2, giving x = -3 + 3i or x = -3 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 2x plus 17 = 0?|x = 1 + 3i, x = 1 - 3i|x = 1 + 4i, x = 1 - 4i|x = -1 + 4i, x = -1 - 4i|x = 1 + 5i, x = 1 - 5i|1|Discriminant = -2^2 - 4(17) = -64 < 0, so x = (2 +- 8i)/2, giving x = 1 + 4i or x = 1 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 4x plus 8 = 0?|x = 2 + 2i, x = 2 - 2i|x = 2 + i, x = 2 - i|x = 2 + 3i, x = 2 - 3i|x = -2 + 2i, x = -2 - 2i|0|Discriminant = -4^2 - 4(8) = -16 < 0, so x = (4 +- 4i)/2, giving x = 2 + 2i or x = 2 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 12x plus 52 = 0?|x = -6 + 4i, x = -6 - 4i|x = 6 + 5i, x = 6 - 5i|x = 6 + 4i, x = 6 - 4i|x = 6 + 3i, x = 6 - 3i|2|Discriminant = -12^2 - 4(52) = -64 < 0, so x = (12 +- 8i)/2, giving x = 6 + 4i or x = 6 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 10x plus 50 = 0?|x = 5 + 4i, x = 5 - 4i|x = -5 + 5i, x = -5 - 5i|x = 5 + 5i, x = 5 - 5i|x = 5 + 6i, x = 5 - 6i|2|Discriminant = -10^2 - 4(50) = -100 < 0, so x = (10 +- 10i)/2, giving x = 5 + 5i or x = 5 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 6x plus 13 = 0?|x = 3 + 2i, x = 3 - 2i|x = 3 + i, x = 3 - i|x = 3 + 3i, x = 3 - 3i|x = -3 + 2i, x = -3 - 2i|0|Discriminant = -6^2 - 4(13) = -16 < 0, so x = (6 +- 4i)/2, giving x = 3 + 2i or x = 3 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 12x plus 40 = 0?|x = -6 + 2i, x = -6 - 2i|x = -6 + 3i, x = -6 - 3i|x = -6 + i, x = -6 - i|x = 6 + 2i, x = 6 - 2i|0|Discriminant = 12^2 - 4(40) = -16 < 0, so x = (-12 +- 4i)/2, giving x = -6 + 2i or x = -6 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 8x plus 25 = 0?|x = -4 + 2i, x = -4 - 2i|x = -4 + 3i, x = -4 - 3i|x = 4 + 3i, x = 4 - 3i|x = -4 + 4i, x = -4 - 4i|1|Discriminant = 8^2 - 4(25) = -36 < 0, so x = (-8 +- 6i)/2, giving x = -4 + 3i or x = -4 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 8x plus 20 = 0?|x = -4 + i, x = -4 - i|x = -4 + 2i, x = -4 - 2i|x = 4 + 2i, x = 4 - 2i|x = -4 + 3i, x = -4 - 3i|1|Discriminant = 8^2 - 4(20) = -16 < 0, so x = (-8 +- 4i)/2, giving x = -4 + 2i or x = -4 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 12x plus 72 = 0?|x = -6 + 5i, x = -6 - 5i|x = -6 + 6i, x = -6 - 6i|x = -6 + 7i, x = -6 - 7i|x = 6 + 6i, x = 6 - 6i|1|Discriminant = 12^2 - 4(72) = -144 < 0, so x = (-12 +- 12i)/2, giving x = -6 + 6i or x = -6 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 12x plus 45 = 0?|x = -6 + 4i, x = -6 - 4i|x = 6 + 3i, x = 6 - 3i|x = -6 + 2i, x = -6 - 2i|x = -6 + 3i, x = -6 - 3i|3|Discriminant = 12^2 - 4(45) = -36 < 0, so x = (-12 +- 6i)/2, giving x = -6 + 3i or x = -6 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 6x plus 25 = 0?|x = -3 + 5i, x = -3 - 5i|x = -3 + 4i, x = -3 - 4i|x = 3 + 4i, x = 3 - 4i|x = -3 + 3i, x = -3 - 3i|1|Discriminant = 6^2 - 4(25) = -64 < 0, so x = (-6 +- 8i)/2, giving x = -3 + 4i or x = -3 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 8x plus 20 = 0?|x = 4 + i, x = 4 - i|x = 4 + 2i, x = 4 - 2i|x = 4 + 3i, x = 4 - 3i|x = -4 + 2i, x = -4 - 2i|1|Discriminant = -8^2 - 4(20) = -16 < 0, so x = (8 +- 4i)/2, giving x = 4 + 2i or x = 4 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 10x plus 61 = 0?|x = -5 + 5i, x = -5 - 5i|x = 5 + 6i, x = 5 - 6i|x = -5 + 7i, x = -5 - 7i|x = -5 + 6i, x = -5 - 6i|3|Discriminant = 10^2 - 4(61) = -144 < 0, so x = (-10 +- 12i)/2, giving x = -5 + 6i or x = -5 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 2x plus 10 = 0?|x = -1 + 3i, x = -1 - 3i|x = -1 + 2i, x = -1 - 2i|x = -1 + 4i, x = -1 - 4i|x = 1 + 3i, x = 1 - 3i|0|Discriminant = 2^2 - 4(10) = -36 < 0, so x = (-2 +- 6i)/2, giving x = -1 + 3i or x = -1 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 4x plus 20 = 0?|x = 2 + 4i, x = 2 - 4i|x = -2 + 4i, x = -2 - 4i|x = -2 + 3i, x = -2 - 3i|x = -2 + 5i, x = -2 - 5i|1|Discriminant = 4^2 - 4(20) = -64 < 0, so x = (-4 +- 8i)/2, giving x = -2 + 4i or x = -2 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 2x plus 26 = 0?|x = -1 + 5i, x = -1 - 5i|x = 1 + 5i, x = 1 - 5i|x = 1 + 4i, x = 1 - 4i|x = 1 + 6i, x = 1 - 6i|1|Discriminant = -2^2 - 4(26) = -100 < 0, so x = (2 +- 10i)/2, giving x = 1 + 5i or x = 1 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 12x plus 61 = 0?|x = -6 + 5i, x = -6 - 5i|x = 6 + 5i, x = 6 - 5i|x = 6 + 6i, x = 6 - 6i|x = 6 + 4i, x = 6 - 4i|1|Discriminant = -12^2 - 4(61) = -100 < 0, so x = (12 +- 10i)/2, giving x = 6 + 5i or x = 6 - 5i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 2x plus 17 = 0?|x = 1 + 4i, x = 1 - 4i|x = -1 + 4i, x = -1 - 4i|x = -1 + 3i, x = -1 - 3i|x = -1 + 5i, x = -1 - 5i|1|Discriminant = 2^2 - 4(17) = -64 < 0, so x = (-2 +- 8i)/2, giving x = -1 + 4i or x = -1 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 10x plus 41 = 0?|x = 5 + 3i, x = 5 - 3i|x = 5 + 5i, x = 5 - 5i|x = -5 + 4i, x = -5 - 4i|x = 5 + 4i, x = 5 - 4i|3|Discriminant = -10^2 - 4(41) = -64 < 0, so x = (10 +- 8i)/2, giving x = 5 + 4i or x = 5 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 8x plus 52 = 0?|x = 4 + 5i, x = 4 - 5i|x = -4 + 6i, x = -4 - 6i|x = 4 + 6i, x = 4 - 6i|x = 4 + 7i, x = 4 - 7i|2|Discriminant = -8^2 - 4(52) = -144 < 0, so x = (8 +- 12i)/2, giving x = 4 + 6i or x = 4 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 2x plus 5 = 0?|x = -1 + 2i, x = -1 - 2i|x = 1 + 2i, x = 1 - 2i|x = -1 + 3i, x = -1 - 3i|x = -1 + i, x = -1 - i|0|Discriminant = 2^2 - 4(5) = -16 < 0, so x = (-2 +- 4i)/2, giving x = -1 + 2i or x = -1 - 2i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 10x plus 34 = 0?|x = -5 + 4i, x = -5 - 4i|x = 5 + 3i, x = 5 - 3i|x = -5 + 2i, x = -5 - 2i|x = -5 + 3i, x = -5 - 3i|3|Discriminant = 10^2 - 4(34) = -36 < 0, so x = (-10 +- 6i)/2, giving x = -5 + 3i or x = -5 - 3i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 4x plus 40 = 0?|x = 2 + 5i, x = 2 - 5i|x = 2 + 7i, x = 2 - 7i|x = 2 + 6i, x = 2 - 6i|x = -2 + 6i, x = -2 - 6i|2|Discriminant = -4^2 - 4(40) = -144 < 0, so x = (4 +- 12i)/2, giving x = 2 + 6i or x = 2 - 6i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 minus 6x plus 25 = 0?|x = 3 + 3i, x = 3 - 3i|x = 3 + 4i, x = 3 - 4i|x = -3 + 4i, x = -3 - 4i|x = 3 + 5i, x = 3 - 5i|1|Discriminant = -6^2 - 4(25) = -64 < 0, so x = (6 +- 8i)/2, giving x = 3 + 4i or x = 3 - 4i.
+Class 11 Mathematics|Complex Numbers|Complex roots of quadratics|What are the roots of x^2 plus 6x plus 13 = 0?|x = 3 + 2i, x = 3 - 2i|x = -3 + 3i, x = -3 - 3i|x = -3 + i, x = -3 - i|x = -3 + 2i, x = -3 - 2i|3|Discriminant = 6^2 - 4(13) = -16 < 0, so x = (-6 +- 4i)/2, giving x = -3 + 2i or x = -3 - 2i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 289).|17|17i|negative 17i|289i|1|sqrt(-289) = sqrt(289) x sqrt(-1) = 17i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 81).|9i|9|negative 9i|81i|0|sqrt(-81) = sqrt(81) x sqrt(-1) = 9i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 169).|13i|negative 13i|169i|13|0|sqrt(-169) = sqrt(169) x sqrt(-1) = 13i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 11).|negative sqrt(11)i|11i|sqrt(11)i|sqrt(11)|2|sqrt(-11) = sqrt(11) x sqrt(-1) = sqrt(11)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 15?|15i|sqrt(15)i|sqrt(15)|negative sqrt(15)i|1|sqrt(-15) = sqrt(15) x sqrt(-1) = sqrt(15)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 15).|negative sqrt(15)i|sqrt(15)i|15i|sqrt(15)|1|sqrt(-15) = sqrt(15) x sqrt(-1) = sqrt(15)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 9?|negative 3i|9i|3|3i|3|sqrt(-9) = sqrt(9) x sqrt(-1) = 3i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 3?|sqrt(3)|3i|negative sqrt(3)i|sqrt(3)i|3|sqrt(-3) = sqrt(3) x sqrt(-1) = sqrt(3)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 11?|sqrt(11)i|negative sqrt(11)i|11i|sqrt(11)|0|sqrt(-11) = sqrt(11) x sqrt(-1) = sqrt(11)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 289.|17i|289i|17|negative 17i|0|sqrt(-289) = sqrt(289) x sqrt(-1) = 17i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 7?|7i|sqrt(7)i|sqrt(7)|negative sqrt(7)i|1|sqrt(-7) = sqrt(7) x sqrt(-1) = sqrt(7)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 13?|sqrt(13)|negative sqrt(13)i|sqrt(13)i|13i|2|sqrt(-13) = sqrt(13) x sqrt(-1) = sqrt(13)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 10?|sqrt(10)i|10i|sqrt(10)|negative sqrt(10)i|0|sqrt(-10) = sqrt(10) x sqrt(-1) = sqrt(10)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 4).|negative 2i|4i|2|2i|3|sqrt(-4) = sqrt(4) x sqrt(-1) = 2i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 8?|sqrt(8)i|negative sqrt(8)i|sqrt(8)|8i|0|sqrt(-8) = sqrt(8) x sqrt(-1) = sqrt(8)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 3).|negative sqrt(3)i|sqrt(3)i|sqrt(3)|3i|1|sqrt(-3) = sqrt(3) x sqrt(-1) = sqrt(3)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 14?|sqrt(14)|14i|sqrt(14)i|negative sqrt(14)i|2|sqrt(-14) = sqrt(14) x sqrt(-1) = sqrt(14)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 36.|6|6i|negative 6i|36i|1|sqrt(-36) = sqrt(36) x sqrt(-1) = 6i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 361?|19i|361i|19|negative 19i|0|sqrt(-361) = sqrt(361) x sqrt(-1) = 19i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 144).|12|negative 12i|144i|12i|3|sqrt(-144) = sqrt(144) x sqrt(-1) = 12i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 361.|361i|negative 19i|19i|19|2|sqrt(-361) = sqrt(361) x sqrt(-1) = 19i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 7).|sqrt(7)i|7i|negative sqrt(7)i|sqrt(7)|0|sqrt(-7) = sqrt(7) x sqrt(-1) = sqrt(7)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 12).|sqrt(12)i|12i|negative sqrt(12)i|sqrt(12)|0|sqrt(-12) = sqrt(12) x sqrt(-1) = sqrt(12)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 10).|sqrt(10)|10i|negative sqrt(10)i|sqrt(10)i|3|sqrt(-10) = sqrt(10) x sqrt(-1) = sqrt(10)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 64.|8|64i|8i|negative 8i|2|sqrt(-64) = sqrt(64) x sqrt(-1) = 8i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 49.|49i|7|7i|negative 7i|2|sqrt(-49) = sqrt(49) x sqrt(-1) = 7i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 196).|14i|negative 14i|14|196i|0|sqrt(-196) = sqrt(196) x sqrt(-1) = 14i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 49?|49i|7|negative 7i|7i|3|sqrt(-49) = sqrt(49) x sqrt(-1) = 7i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 225).|15|15i|225i|negative 15i|1|sqrt(-225) = sqrt(225) x sqrt(-1) = 15i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 25?|negative 5i|5|5i|25i|2|sqrt(-25) = sqrt(25) x sqrt(-1) = 5i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 400).|400i|20|20i|negative 20i|2|sqrt(-400) = sqrt(400) x sqrt(-1) = 20i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 324.|324i|18i|18|negative 18i|1|sqrt(-324) = sqrt(324) x sqrt(-1) = 18i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 121?|121i|11i|negative 11i|11|1|sqrt(-121) = sqrt(121) x sqrt(-1) = 11i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 2).|2i|sqrt(2)i|negative sqrt(2)i|sqrt(2)|1|sqrt(-2) = sqrt(2) x sqrt(-1) = sqrt(2)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 289?|17|17i|289i|negative 17i|1|sqrt(-289) = sqrt(289) x sqrt(-1) = 17i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 256.|negative 16i|256i|16i|16|2|sqrt(-256) = sqrt(256) x sqrt(-1) = 16i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 9.|3|3i|negative 3i|9i|1|sqrt(-9) = sqrt(9) x sqrt(-1) = 3i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 25.|5|25i|5i|negative 5i|2|sqrt(-25) = sqrt(25) x sqrt(-1) = 5i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 100.|10i|negative 10i|10|100i|0|sqrt(-100) = sqrt(100) x sqrt(-1) = 10i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 64).|8|8i|negative 8i|64i|1|sqrt(-64) = sqrt(64) x sqrt(-1) = 8i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 12?|sqrt(12)i|negative sqrt(12)i|sqrt(12)|12i|0|sqrt(-12) = sqrt(12) x sqrt(-1) = sqrt(12)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 169.|negative 13i|13|169i|13i|3|sqrt(-169) = sqrt(169) x sqrt(-1) = 13i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 256).|256i|16|negative 16i|16i|3|sqrt(-256) = sqrt(256) x sqrt(-1) = 16i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 5?|sqrt(5)i|5i|sqrt(5)|negative sqrt(5)i|0|sqrt(-5) = sqrt(5) x sqrt(-1) = sqrt(5)i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 400.|20|20i|400i|negative 20i|1|sqrt(-400) = sqrt(400) x sqrt(-1) = 20i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 196.|negative 14i|14|14i|196i|2|sqrt(-196) = sqrt(196) x sqrt(-1) = 14i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Find sqrt(negative 9).|3|negative 3i|9i|3i|3|sqrt(-9) = sqrt(9) x sqrt(-1) = 3i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 64?|64i|8i|8|negative 8i|1|sqrt(-64) = sqrt(64) x sqrt(-1) = 8i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|What is the square root of negative 144?|12|144i|12i|negative 12i|2|sqrt(-144) = sqrt(144) x sqrt(-1) = 12i.
+Class 11 Mathematics|Complex Numbers|Square roots of negative numbers|Evaluate the square root of negative 121.|negative 11i|11|121i|11i|3|sqrt(-121) = sqrt(121) x sqrt(-1) = 11i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 minus 4i)^2?|-12 - 14i|-12 - 16i|-13 - 16i|-12 - 17i|1|(2 + -4i)^2 = 4 + 2(2)(-4)i + 16i^2 = -12 - 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 minus 2i)^2?|12 - 16i|14 + 16i|13 + 16i|12 + 16i|3|(-4 + -2i)^2 = 16 + 2(-4)(-2)i + 4i^2 = 12 + 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 minus 4i)^2?|32i|-32i|1 + 33i|-1 + 31i|0|(-4 + -4i)^2 = 16 + 2(-4)(-4)i + 16i^2 = 32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (4 plus 2i)^2?|13 + 17i|12 + 16i|16 + 12i|12 + 15i|1|(4 + 2i)^2 = 16 + 2(4)(2)i + 4i^2 = 12 + 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 plus 6i)^2?|-25 - 36i|-27 - 36i|-28 - 36i|-27 - 34i|1|(-3 + 6i)^2 = 9 + 2(-3)(6)i + 36i^2 = -27 - 36i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^2?|2i|4i|-2i|-1 + i|0|(1 + 1i)^2 = 1 + 2(1)(1)i + 1i^2 = 2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (3 plus 2i)^2?|4 + 11i|5 + 12i|12 + 5i|-5 - 12i|1|(3 + 2i)^2 = 9 + 2(3)(2)i + 4i^2 = 5 + 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 plus 3i)^2?|-5 + 13i|-5 + 12i|-5 - 12i|12 - 5i|1|(2 + 3i)^2 = 4 + 2(2)(3)i + 9i^2 = -5 + 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 plus i)^2?|10 - 6i|8 - 4i|8 - 6i|7 - 7i|2|(-3 + 1i)^2 = 9 + 2(-3)(1)i + 1i^2 = 8 - 6i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (4 minus 5i)^2?|9 + 40i|-9 - 40i|-7 - 40i|-40 - 9i|1|(4 + -5i)^2 = 16 + 2(4)(-5)i + 25i^2 = -9 - 40i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 1 plus 4i)^2?|-8 - 15i|-15 - 8i|-15 - 7i|-15 + 8i|1|(-1 + 4i)^2 = 1 + 2(-1)(4)i + 16i^2 = -15 - 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 plus 6i)^2?|32 + 24i|-31 + 25i|-32 + 24i|-33 + 24i|2|(2 + 6i)^2 = 4 + 2(2)(6)i + 36i^2 = -32 + 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 5 minus 6i)^2?|-10 + 61i|-9 + 60i|-11 + 60i|60 - 11i|2|(-5 + -6i)^2 = 25 + 2(-5)(-6)i + 36i^2 = -11 + 60i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (4 plus 4i)^2?|32i|31i|2 + 32i|1 + 33i|0|(4 + 4i)^2 = 16 + 2(4)(4)i + 16i^2 = 32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 plus 3i)^2?|28 - 35i|27 - 36i|26 - 36i|27 - 34i|1|(-6 + 3i)^2 = 36 + 2(-6)(3)i + 9i^2 = 27 - 36i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 2 plus 5i)^2?|-21 - 21i|-19 - 20i|-21 - 20i|-22 - 21i|2|(-2 + 5i)^2 = 4 + 2(-2)(5)i + 25i^2 = -21 - 20i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (6 minus 4i)^2?|20 - 48i|20 - 46i|-20 - 48i|-48 + 20i|0|(6 + -4i)^2 = 36 + 2(6)(-4)i + 16i^2 = 20 - 48i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (4 plus 5i)^2?|-9 + 40i|-7 + 40i|-10 + 39i|-9 + 42i|0|(4 + 5i)^2 = 16 + 2(4)(5)i + 25i^2 = -9 + 40i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 minus 6i)^2?|-25 + 36i|-26 + 37i|-27 + 36i|-26 + 36i|2|(-3 + -6i)^2 = 9 + 2(-3)(-6)i + 36i^2 = -27 + 36i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 5 plus 2i)^2?|21 - 20i|21 - 21i|-20 + 21i|22 - 19i|0|(-5 + 2i)^2 = 25 + 2(-5)(2)i + 4i^2 = 21 - 20i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus 5i)^2?|-24 + 10i|-24 + 11i|-25 + 9i|-24 + 12i|0|(1 + 5i)^2 = 1 + 2(1)(5)i + 25i^2 = -24 + 10i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 plus 6i)^2?|-20 - 48i|-20 - 49i|20 - 48i|-48 - 20i|0|(-4 + 6i)^2 = 16 + 2(-4)(6)i + 36i^2 = -20 - 48i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (6 plus 6i)^2?|71i|1 + 72i|74i|72i|3|(6 + 6i)^2 = 36 + 2(6)(6)i + 36i^2 = 72i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (3 plus 6i)^2?|-27 + 37i|27 + 36i|-25 + 36i|-27 + 36i|3|(3 + 6i)^2 = 9 + 2(3)(6)i + 36i^2 = -27 + 36i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 minus 2i)^2?|5 + 12i|5 + 14i|4 + 11i|5 + 11i|0|(-3 + -2i)^2 = 9 + 2(-3)(-2)i + 4i^2 = 5 + 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 1 plus i)^2?|2i|-2i|1 - 2i|-3i|1|(-1 + 1i)^2 = 1 + 2(-1)(1)i + 1i^2 = -2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 5 plus 6i)^2?|-10 - 59i|-11 + 60i|-11 - 61i|-11 - 60i|3|(-5 + 6i)^2 = 25 + 2(-5)(6)i + 36i^2 = -11 - 60i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (5 minus 5i)^2?|2 - 50i|-49i|-50i|50i|2|(5 + -5i)^2 = 25 + 2(5)(-5)i + 25i^2 = -50i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (5 minus i)^2?|24 - 8i|26 - 10i|24 - 10i|-24 + 10i|2|(5 + -1i)^2 = 25 + 2(5)(-1)i + 1i^2 = 24 - 10i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 plus 2i)^2?|7i|-1 + 8i|9i|8i|3|(2 + 2i)^2 = 4 + 2(2)(2)i + 4i^2 = 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 minus 3i)^2?|7 + 24i|24 + 7i|7 + 26i|8 + 25i|0|(-4 + -3i)^2 = 16 + 2(-4)(-3)i + 9i^2 = 7 + 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (3 minus 2i)^2?|7 - 12i|4 - 13i|6 - 11i|5 - 12i|3|(3 + -2i)^2 = 9 + 2(3)(-2)i + 4i^2 = 5 - 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (4 minus 6i)^2?|-20 - 48i|-20 - 46i|-20 - 47i|-20 + 48i|0|(4 + -6i)^2 = 16 + 2(4)(-6)i + 36i^2 = -20 - 48i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 minus 6i)^2?|74i|72i|2 + 72i|-72i|1|(-6 + -6i)^2 = 36 + 2(-6)(-6)i + 36i^2 = 72i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 2 minus 6i)^2?|-32 + 26i|-32 - 24i|32 - 24i|-32 + 24i|3|(-2 + -6i)^2 = 4 + 2(-2)(-6)i + 36i^2 = -32 + 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 2 minus 3i)^2?|-6 + 11i|-5 + 12i|-5 + 13i|12 - 5i|1|(-2 + -3i)^2 = 4 + 2(-2)(-3)i + 9i^2 = -5 + 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (6 plus 2i)^2?|31 + 24i|-32 - 24i|32 + 23i|32 + 24i|3|(6 + 2i)^2 = 36 + 2(6)(2)i + 4i^2 = 32 + 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 plus 4i)^2?|32i|1 - 31i|-32|-32i|3|(-4 + 4i)^2 = 16 + 2(-4)(4)i + 16i^2 = -32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus 3i)^2?|-9 + 6i|-8 + 5i|-8 + 6i|8 - 6i|2|(1 + 3i)^2 = 1 + 2(1)(3)i + 9i^2 = -8 + 6i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 2 minus 2i)^2?|1 + 8i|8i|1 + 9i|-8i|1|(-2 + -2i)^2 = 4 + 2(-2)(-2)i + 4i^2 = 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 2 plus 6i)^2?|-32 - 22i|32 + 24i|-32 - 25i|-32 - 24i|3|(-2 + 6i)^2 = 4 + 2(-2)(6)i + 36i^2 = -32 - 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 minus 2i)^2?|32 + 23i|31 + 24i|32 + 24i|-32 + 24i|2|(-6 + -2i)^2 = 36 + 2(-6)(-2)i + 4i^2 = 32 + 24i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 minus 5i)^2?|-15 + 30i|-15 + 31i|-16 + 30i|-17 + 30i|2|(-3 + -5i)^2 = 9 + 2(-3)(-5)i + 25i^2 = -16 + 30i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus 6i)^2?|-35 + 12i|-36 + 11i|-35 - 12i|-35 + 11i|0|(1 + 6i)^2 = 1 + 2(1)(6)i + 36i^2 = -35 + 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (5 minus 4i)^2?|9 - 40i|-9 + 40i|9 + 40i|10 - 39i|0|(5 + -4i)^2 = 25 + 2(5)(-4)i + 16i^2 = 9 - 40i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 1 plus 3i)^2?|8 + 6i|-8 - 7i|-8 - 6i|-7 - 5i|2|(-1 + 3i)^2 = 1 + 2(-1)(3)i + 9i^2 = -8 - 6i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 plus i)^2?|35 + 12i|-35 - 12i|34 - 13i|35 - 12i|3|(-6 + 1i)^2 = 36 + 2(-6)(1)i + 1i^2 = 35 - 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 minus i)^2?|3 - 5i|3 - 4i|5 - 4i|3 - 2i|1|(2 + -1i)^2 = 4 + 2(2)(-1)i + 1i^2 = 3 - 4i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 5 minus 2i)^2?|21 + 21i|20 + 19i|21 + 20i|22 + 20i|2|(-5 + -2i)^2 = 25 + 2(-5)(-2)i + 4i^2 = 21 + 20i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 minus i)^2?|9 + 6i|10 + 6i|8 + 6i|7 + 5i|2|(-3 + -1i)^2 = 9 + 2(-3)(-1)i + 1i^2 = 8 + 6i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 3 plus 3i)^2?|-18i|-18|2 - 18i|1 - 17i|0|(-3 + 3i)^2 = 9 + 2(-3)(3)i + 9i^2 = -18i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 minus 3i)^2?|27 - 36i|27 + 37i|27 + 36i|29 + 36i|2|(-6 + -3i)^2 = 36 + 2(-6)(-3)i + 9i^2 = 27 + 36i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus 4i)^2?|-8 - 15i|-14 - 8i|15 + 8i|-15 - 8i|3|(1 + -4i)^2 = 1 + 2(1)(-4)i + 16i^2 = -15 - 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 5 plus i)^2?|24 - 10i|25 - 9i|24 + 10i|23 - 10i|0|(-5 + 1i)^2 = 25 + 2(-5)(1)i + 1i^2 = 24 - 10i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 4 plus 2i)^2?|12 - 16i|11 - 17i|-12 - 16i|12 - 15i|0|(-4 + 2i)^2 = 16 + 2(-4)(2)i + 4i^2 = 12 - 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 1 plus 2i)^2?|-3 - 4i|-2 - 4i|-4 - 3i|3 - 4i|0|(-1 + 2i)^2 = 1 + 2(-1)(2)i + 4i^2 = -3 - 4i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 plus 4i)^2?|-13 + 15i|-13 + 16i|-12 - 16i|-12 + 16i|3|(2 + 4i)^2 = 4 + 2(2)(4)i + 16i^2 = -12 + 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 minus 3i)^2?|-5 - 12i|5 + 12i|-5 + 12i|-5 - 11i|0|(2 + -3i)^2 = 4 + 2(2)(-3)i + 9i^2 = -5 - 12i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (negative 6 plus 5i)^2?|-60 + 11i|11 - 60i|11 + 60i|11 - 58i|1|(-6 + 5i)^2 = 36 + 2(-6)(5)i + 25i^2 = 11 - 60i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (5 plus i)^2?|24 + 10i|-24 + 10i|24 - 10i|25 + 11i|0|(5 + 1i)^2 = 25 + 2(5)(1)i + 1i^2 = 24 + 10i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (2 minus 2i)^2.|-9i|2 - 8i|-8i|8i|2|Expanding (2 minus 2i)^2 using i^2 = -1 gives -8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^5?|-4 - 4i|-5 - 5i|4 - 4i|-3 - 4i|0|Expanding (1 plus i)^5 using i^2 = -1 gives -4 - 4i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (2 minus 2i)^2?|-8i|8i|2 - 8i|-8|0|Expanding (2 minus 2i)^2 using i^2 = -1 gives -8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^10?|-1 + 32i|32i|-1 + 31i|31i|1|Expanding (1 plus i)^10 using i^2 = -1 gives 32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (2 plus 2i)^2.|1 + 8i|1 + 9i|8i|8|2|Expanding (2 plus 2i)^2 using i^2 = -1 gives 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^6?|-8i|1 - 8i|-1 - 8i|8i|0|Expanding (1 plus i)^6 using i^2 = -1 gives -8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^16.|-256|256|257 + i|256 - i|1|Expanding (1 minus i)^16 using i^2 = -1 gives 256.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^12?|-64|-65|-64 + 2i|64|0|Expanding (1 minus i)^12 using i^2 = -1 gives -64.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^4.|-5|-3|-4i|-4|3|Expanding (1 plus i)^4 using i^2 = -1 gives -4.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^9?|15 - 16i|16 - 14i|15 - 17i|16 - 16i|3|Expanding (1 minus i)^9 using i^2 = -1 gives 16 - 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^6.|2 - 8i|8i|-1 - 9i|-8i|3|Expanding (1 plus i)^6 using i^2 = -1 gives -8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^9.|15 + 15i|16 + 16i|-16 - 16i|16 + 18i|1|Expanding (1 plus i)^9 using i^2 = -1 gives 16 + 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^3.|-3 + i|-2 + 3i|-2 + i|-2 + 2i|3|Expanding (1 plus i)^3 using i^2 = -1 gives -2 + 2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^6?|10i|1 + 9i|8i|-8i|2|Expanding (1 minus i)^6 using i^2 = -1 gives 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^4?|-4|-2|-3|-4 - i|0|Expanding (1 plus i)^4 using i^2 = -1 gives -4.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^10.|32i|2 - 32i|-32i|-33i|2|Expanding (1 minus i)^10 using i^2 = -1 gives -32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^8?|16|18|17|16 + 2i|0|Expanding (1 minus i)^8 using i^2 = -1 gives 16.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^7?|8 + 9i|9 + 8i|8 + 8i|7 + 7i|2|Expanding (1 minus i)^7 using i^2 = -1 gives 8 + 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^5.|-5 - 4i|-4 - 4i|-4 - 3i|-4 - 5i|1|Expanding (1 plus i)^5 using i^2 = -1 gives -4 - 4i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^5.|-4 + 3i|-4 + 4i|4 - 4i|-5 + 4i|1|Expanding (1 minus i)^5 using i^2 = -1 gives -4 + 4i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^3?|-2 + 2i|-2 + 4i|-2 + 3i|2 - 2i|0|Expanding (1 plus i)^3 using i^2 = -1 gives -2 + 2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^12.|-63|-64 + 2i|64|-64|3|Expanding (1 minus i)^12 using i^2 = -1 gives -64.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^6.|-8i|2 + 8i|8i|10i|2|Expanding (1 minus i)^6 using i^2 = -1 gives 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^4?|-4i|-4|-4 - i|-3 + i|1|Expanding (1 minus i)^4 using i^2 = -1 gives -4.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^16?|256 + i|258|256|257|2|Expanding (1 minus i)^16 using i^2 = -1 gives 256.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^8.|15 - i|15|16|17|2|Expanding (1 plus i)^8 using i^2 = -1 gives 16.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^7.|8 + 10i|-8 - 8i|8 + 8i|9 + 8i|2|Expanding (1 minus i)^7 using i^2 = -1 gives 8 + 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^12?|-64|-64 + i|-65|-64 + 2i|0|Expanding (1 plus i)^12 using i^2 = -1 gives -64.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^9.|15 - 16i|16 - 15i|17 - 16i|16 - 16i|3|Expanding (1 minus i)^9 using i^2 = -1 gives 16 - 16i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^2.|2i|i|2|2 + 2i|0|Expanding (1 plus i)^2 using i^2 = -1 gives 2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^8.|16|18|15|16i|0|Expanding (1 minus i)^8 using i^2 = -1 gives 16.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^7?|7 - 8i|8 + 8i|9 - 7i|8 - 8i|3|Expanding (1 plus i)^7 using i^2 = -1 gives 8 - 8i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^4.|-4i|4|-3|-4|3|Expanding (1 minus i)^4 using i^2 = -1 gives -4.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^8?|-16|18|16|15|2|Expanding (1 plus i)^8 using i^2 = -1 gives 16.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 plus i)^12.|-64|-64 + 2i|-65 - i|-63 + i|0|Expanding (1 plus i)^12 using i^2 = -1 gives -64.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 plus i)^16?|-256|256|257|257 + i|1|Expanding (1 plus i)^16 using i^2 = -1 gives 256.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^3.|-2i|-2 + 2i|-3 - 3i|-2 - 2i|3|Expanding (1 minus i)^3 using i^2 = -1 gives -2 - 2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^10?|-1 - 33i|-32i|-31i|-1 - 32i|1|Expanding (1 minus i)^10 using i^2 = -1 gives -32i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|Evaluate (1 minus i)^2.|-3i|1 - 2i|-2i|2i|2|Expanding (1 minus i)^2 using i^2 = -1 gives -2i.
+Class 11 Mathematics|Complex Numbers|Powers of complex numbers|What is (1 minus i)^3?|-2 + 2i|2 - 2i|-2 - 2i|-1 - i|2|Expanding (1 minus i)^3 using i^2 = -1 gives -2 - 2i.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 17 and ,z2, = 15, what is ,z1 z2,?|255|-255|766/3|767/3|0|,z1 z2, = ,z1, x ,z2, = 17 x 15 = 255.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 10 and ,z2, = 29, what is ,z1/z2,?|88/87|10/29|5/29|-19/29|1|,z1/z2, = ,z1,/,z2, = 10/29 = 10/29.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 25 and ,z2, = 5, what is ,z1/z2,?|11/2|5/2|1/5|5|3|,z1/z2, = ,z1,/,z2, = 25/5 = 5.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 15, what is ,z1 z2,?|586/3|390|195|197|2|,z1 z2, = ,z1, x ,z2, = 13 x 15 = 195.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 61 and ,z2, = 37, what is ,z1 z2,?|2257|2256|1/2257|6773/3|0|,z1 z2, = ,z1, x ,z2, = 61 x 37 = 2257.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 50 and ,z2, = 25, what is ,z1/z2,?|3|2|-1|-2|1|,z1/z2, = ,z1,/,z2, = 50/25 = 2.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 25, what is ,z1/z2,?|13/25|63/25|-12/25|64/75|0|,z1/z2, = ,z1,/,z2, = 13/25 = 13/25.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 25 and ,z2, = 25, what is ,z1 z2,?|1251/2|625|627|628|1|,z1 z2, = ,z1, x ,z2, = 25 x 25 = 625.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 41 and ,z2, = 25, what is ,z1 z2,?|3077/3|1025|1025/2|1022|1|,z1 z2, = ,z1, x ,z2, = 41 x 25 = 1025.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 26 and ,z2, = 10, what is ,z1 z2,?|779/3|261|781/3|260|3|,z1 z2, = ,z1, x ,z2, = 26 x 10 = 260.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 29 and ,z2, = 37, what is ,z1/z2,?|29/37|21/74|50/111|140/37|0|,z1/z2, = ,z1,/,z2, = 29/37 = 29/37.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 41 and ,z2, = 61, what is ,z1 z2,?|7502/3|2501|7505/3|1/2501|1|,z1 z2, = ,z1, x ,z2, = 41 x 61 = 2501.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 30 and ,z2, = 5, what is ,z1 z2,?|299/2|75|150|148|2|,z1 z2, = ,z1, x ,z2, = 30 x 5 = 150.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 17 and ,z2, = 34, what is ,z1/z2,?|1/2|7/6|2|3/2|0|,z1/z2, = ,z1,/,z2, = 17/34 = 1/2.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 37, what is ,z1/z2,?|-11/74|26/37|13/37|2/111|2|,z1/z2, = ,z1,/,z2, = 13/37 = 13/37.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 5 and ,z2, = 61, what is ,z1 z2,?|308|305|305/2|914/3|1|,z1 z2, = ,z1, x ,z2, = 5 x 61 = 305.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 26 and ,z2, = 41, what is ,z1/z2,?|26/41|-56/41|37/123|41/26|0|,z1/z2, = ,z1,/,z2, = 26/41 = 26/41.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 17, what is ,z1 z2,?|1/221|220|218|221|3|,z1 z2, = ,z1, x ,z2, = 13 x 17 = 221.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 26 and ,z2, = 13, what is ,z1/z2,?|8/3|2|-2|3/2|1|,z1/z2, = ,z1,/,z2, = 26/13 = 2.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 37 and ,z2, = 10, what is ,z1/z2,?|37/10|121/30|37/5|10/37|0|,z1/z2, = ,z1,/,z2, = 37/10 = 37/10.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 35 and ,z2, = 26, what is ,z1/z2,?|61/26|35/26|11/13|157/78|1|,z1/z2, = ,z1,/,z2, = 35/26 = 35/26.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 5, what is ,z1 z2,?|196/3|65|1/65|194/3|1|,z1 z2, = ,z1, x ,z2, = 13 x 5 = 65.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 50 and ,z2, = 13, what is ,z1 z2,?|650|1951/3|1949/3|325|0|,z1 z2, = ,z1, x ,z2, = 50 x 13 = 650.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 61 and ,z2, = 30, what is ,z1/z2,?|31/30|30/61|61/30|38/15|2|,z1/z2, = ,z1,/,z2, = 61/30 = 61/30.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 5 and ,z2, = 13, what is ,z1 z2,?|63|129/2|65|194/3|2|,z1 z2, = ,z1, x ,z2, = 5 x 13 = 65.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 17 and ,z2, = 17, what is ,z1/z2,?|1|4|4/3|1/3|0|,z1/z2, = ,z1,/,z2, = 17/17 = 1.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 25 and ,z2, = 50, what is ,z1/z2,?|7/6|5/6|5/2|1/2|3|,z1/z2, = ,z1,/,z2, = 25/50 = 1/2.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 25 and ,z2, = 29, what is ,z1 z2,?|1449/2|726|725|2174/3|2|,z1 z2, = ,z1, x ,z2, = 25 x 29 = 725.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 41 and ,z2, = 15, what is ,z1 z2,?|613|-615|1229/2|615|3|,z1 z2, = ,z1, x ,z2, = 41 x 15 = 615.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 15 and ,z2, = 13, what is ,z1/z2,?|15/13|2/13|54/13|28/13|0|,z1/z2, = ,z1,/,z2, = 15/13 = 15/13.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 37 and ,z2, = 35, what is ,z1 z2,?|2589/2|1295|3887/3|3886/3|1|,z1 z2, = ,z1, x ,z2, = 37 x 35 = 1295.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 34 and ,z2, = 61, what is ,z1 z2,?|2077|1/2074|2074|2076|2|,z1 z2, = ,z1, x ,z2, = 34 x 61 = 2074.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 17 and ,z2, = 13, what is ,z1/z2,?|77/39|17/13|-17/13|38/39|1|,z1/z2, = ,z1,/,z2, = 17/13 = 17/13.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 5 and ,z2, = 5, what is ,z1/z2,?|1/2|3|4|1|3|,z1/z2, = ,z1,/,z2, = 5/5 = 1.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 30 and ,z2, = 26, what is ,z1 z2,?|781|390|2341/3|780|3|,z1 z2, = ,z1, x ,z2, = 30 x 26 = 780.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 61 and ,z2, = 13, what is ,z1 z2,?|793|1587/2|2378/3|790|0|,z1 z2, = ,z1, x ,z2, = 61 x 13 = 793.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 34, what is ,z1 z2,?|1/442|1327/3|884|442|3|,z1 z2, = ,z1, x ,z2, = 13 x 34 = 442.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 61 and ,z2, = 29, what is ,z1/z2,?|212/87|-61/29|241/87|61/29|3|,z1/z2, = ,z1,/,z2, = 61/29 = 61/29.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 10 and ,z2, = 50, what is ,z1/z2,?|1/5|7/10|-7/15|13/15|0|,z1/z2, = ,z1,/,z2, = 10/50 = 1/5.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 5 and ,z2, = 25, what is ,z1 z2,?|376/3|128|125|127|2|,z1 z2, = ,z1, x ,z2, = 5 x 25 = 125.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 29 and ,z2, = 25, what is ,z1/z2,?|104/25|58/25|29/25|33/50|2|,z1/z2, = ,z1,/,z2, = 29/25 = 29/25.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 29 and ,z2, = 5, what is ,z1/z2,?|97/15|29/5|-29/5|82/15|1|,z1/z2, = ,z1,/,z2, = 29/5 = 29/5.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 50 and ,z2, = 15, what is ,z1 z2,?|2249/3|2252/3|750|1499/2|2|,z1 z2, = ,z1, x ,z2, = 50 x 15 = 750.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 5 and ,z2, = 29, what is ,z1 z2,?|146|143|148|145|3|,z1 z2, = ,z1, x ,z2, = 5 x 29 = 145.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 15 and ,z2, = 37, what is ,z1 z2,?|555|558|1109/2|1110|0|,z1 z2, = ,z1, x ,z2, = 15 x 37 = 555.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 10 and ,z2, = 34, what is ,z1/z2,?|-5/17|5/17|22/17|-12/17|1|,z1/z2, = ,z1,/,z2, = 10/34 = 5/17.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 34 and ,z2, = 5, what is ,z1 z2,?|168|173|170|1/170|2|,z1 z2, = ,z1, x ,z2, = 34 x 5 = 170.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 15 and ,z2, = 30, what is ,z1/z2,?|1|1/2|-1/6|-5/2|1|,z1/z2, = ,z1,/,z2, = 15/30 = 1/2.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 61 and ,z2, = 25, what is ,z1/z2,?|11/25|158/75|97/50|61/25|3|,z1/z2, = ,z1,/,z2, = 61/25 = 61/25.
+Class 11 Mathematics|Complex Numbers|Modulus properties|If ,z1, = 13 and ,z2, = 35, what is ,z1 z2,?|-455|455|909/2|456|1|,z1 z2, = ,z1, x ,z2, = 13 x 35 = 455.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative i.|180 degrees|270 degrees|315 degrees|90 degrees|1|negative i lies in the direction making angle 270 degrees with the positive real axis, so arg = 270 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number 9 minus 9i.|315 degrees|0 degrees|45 degrees|90 degrees|0|9 minus 9i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative i).|270 degrees|315 degrees|180 degrees|135 degrees|0|negative i lies in the direction making angle 270 degrees with the positive real axis, so arg = 270 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(5 minus 5i).|45 degrees|135 degrees|225 degrees|315 degrees|3|5 minus 5i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of -1?|0 degrees|180 degrees|90 degrees|315 degrees|1|-1 lies in the direction making angle 180 degrees with the positive real axis, so arg = 180 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 3 plus 3i?|90 degrees|135 degrees|180 degrees|315 degrees|1|negative 3 plus 3i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 2 minus 2i).|225 degrees|315 degrees|180 degrees|270 degrees|0|negative 2 minus 2i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 1 minus i).|90 degrees|225 degrees|180 degrees|270 degrees|1|negative 1 minus i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 5 plus 5i.|180 degrees|135 degrees|225 degrees|90 degrees|1|negative 5 plus 5i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number i.|315 degrees|0 degrees|225 degrees|90 degrees|3|i lies in the direction making angle 90 degrees with the positive real axis, so arg = 90 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 2 plus 2i.|90 degrees|315 degrees|270 degrees|135 degrees|3|negative 2 plus 2i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number 3 minus 3i.|315 degrees|135 degrees|225 degrees|270 degrees|0|3 minus 3i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number 2 plus 2i.|225 degrees|45 degrees|135 degrees|270 degrees|1|2 plus 2i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(4 plus 4i).|90 degrees|270 degrees|0 degrees|45 degrees|3|4 plus 4i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 4 plus 4i?|270 degrees|0 degrees|45 degrees|90 degrees|2|4 plus 4i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(9 minus 9i).|180 degrees|315 degrees|270 degrees|135 degrees|1|9 minus 9i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 7 minus 7i?|0 degrees|180 degrees|225 degrees|90 degrees|2|negative 7 minus 7i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(i).|90 degrees|45 degrees|0 degrees|225 degrees|0|i lies in the direction making angle 90 degrees with the positive real axis, so arg = 90 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 1 minus i.|45 degrees|225 degrees|315 degrees|270 degrees|1|negative 1 minus i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number 1.|180 degrees|315 degrees|45 degrees|0 degrees|3|1 lies in the direction making angle 0 degrees with the positive real axis, so arg = 0 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 4 minus 4i).|90 degrees|0 degrees|225 degrees|180 degrees|2|negative 4 minus 4i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 6 plus 6i?|180 degrees|0 degrees|90 degrees|45 degrees|3|6 plus 6i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 2 plus 2i?|90 degrees|45 degrees|270 degrees|135 degrees|1|2 plus 2i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 2 minus 2i.|45 degrees|225 degrees|135 degrees|270 degrees|1|negative 2 minus 2i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 9 plus 9i?|45 degrees|225 degrees|270 degrees|180 degrees|0|9 plus 9i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(9 plus 9i).|45 degrees|90 degrees|0 degrees|270 degrees|0|9 plus 9i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 1 plus i.|45 degrees|0 degrees|135 degrees|180 degrees|2|negative 1 plus i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 6 plus 6i?|270 degrees|135 degrees|0 degrees|225 degrees|1|negative 6 plus 6i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 6 minus 6i?|315 degrees|45 degrees|180 degrees|135 degrees|0|6 minus 6i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 9 plus 9i).|45 degrees|135 degrees|0 degrees|180 degrees|1|negative 9 plus 9i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 3 plus 3i.|180 degrees|270 degrees|0 degrees|135 degrees|3|negative 3 plus 3i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 7 minus 7i.|225 degrees|270 degrees|45 degrees|135 degrees|0|negative 7 minus 7i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 7 minus 7i?|315 degrees|45 degrees|270 degrees|180 degrees|0|7 minus 7i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 8 plus 8i?|225 degrees|315 degrees|135 degrees|0 degrees|2|negative 8 plus 8i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 9 minus 9i?|180 degrees|135 degrees|225 degrees|0 degrees|2|negative 9 minus 9i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(1 minus i).|270 degrees|180 degrees|45 degrees|315 degrees|3|1 minus i lies in the direction making angle 315 degrees with the positive real axis, so arg = 315 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 1 plus i?|90 degrees|135 degrees|315 degrees|45 degrees|3|1 plus i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 4 plus 4i).|225 degrees|45 degrees|135 degrees|315 degrees|2|negative 4 plus 4i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(7 plus 7i).|0 degrees|90 degrees|45 degrees|315 degrees|2|7 plus 7i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(6 plus 6i).|315 degrees|45 degrees|90 degrees|225 degrees|1|6 plus 6i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of 7 plus 7i?|90 degrees|45 degrees|315 degrees|180 degrees|1|7 plus 7i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 4 plus 4i.|135 degrees|315 degrees|180 degrees|90 degrees|0|negative 4 plus 4i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(-1).|270 degrees|45 degrees|180 degrees|90 degrees|2|-1 lies in the direction making angle 180 degrees with the positive real axis, so arg = 180 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of i?|90 degrees|180 degrees|315 degrees|135 degrees|0|i lies in the direction making angle 90 degrees with the positive real axis, so arg = 90 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 9 minus 9i).|225 degrees|0 degrees|45 degrees|315 degrees|0|negative 9 minus 9i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the argument of negative 3 minus 3i?|225 degrees|90 degrees|270 degrees|315 degrees|0|negative 3 minus 3i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(negative 5 plus 5i).|135 degrees|225 degrees|45 degrees|270 degrees|0|negative 5 plus 5i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 4 minus 4i.|225 degrees|90 degrees|45 degrees|180 degrees|0|negative 4 minus 4i lies in the direction making angle 225 degrees with the positive real axis, so arg = 225 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find the argument of the complex number negative 8 plus 8i.|0 degrees|315 degrees|270 degrees|135 degrees|3|negative 8 plus 8i lies in the direction making angle 135 degrees with the positive real axis, so arg = 135 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|Find arg(3 plus 3i).|0 degrees|180 degrees|45 degrees|135 degrees|2|3 plus 3i lies in the direction making angle 45 degrees with the positive real axis, so arg = 45 degrees.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 6 plus 8i?|21/2|5|13|10|3|r = ,negative 6 plus 8i, = sqrt(-6^2 + 8^2) = 10.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 5 plus 12i?|38/3|13|15|26|1|r = ,negative 5 plus 12i, = sqrt(-5^2 + 12^2) = 13.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 7 plus 24i?|25|27|26|24|0|r = ,negative 7 plus 24i, = sqrt(-7^2 + 24^2) = 25.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 12 plus 35i?|34|75/2|37|35|2|r = ,12 plus 35i, = sqrt(12^2 + 35^2) = 37.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 12 minus 35i?|110/3|38|34|37|3|r = ,negative 12 minus 35i, = sqrt(-12^2 + -35^2) = 37.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 6 minus 8i?|10|8|5|1/10|0|r = ,6 minus 8i, = sqrt(6^2 + -8^2) = 10.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 11 plus 60i?|121/2|184/3|59|61|3|r = ,negative 11 plus 60i, = sqrt(-11^2 + 60^2) = 61.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 6 minus 8i?|8|9|10|1/10|2|r = ,negative 6 minus 8i, = sqrt(-6^2 + -8^2) = 10.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 3 minus 4i?|11/2|5|14/3|7|1|r = ,3 minus 4i, = sqrt(3^2 + -4^2) = 5.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 30 plus 40i?|47|100|49|50|3|r = ,negative 30 plus 40i, = sqrt(-30^2 + 40^2) = 50.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 9 plus 40i?|41|83/2|38|122/3|0|r = ,9 plus 40i, = sqrt(9^2 + 40^2) = 41.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 10 plus 24i?|29|52|26|28|2|r = ,10 plus 24i, = sqrt(10^2 + 24^2) = 26.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 8 plus 15i?|17|52/3|-17|33/2|0|r = ,8 plus 15i, = sqrt(8^2 + 15^2) = 17.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 11 minus 60i?|182/3|1/61|61|181/3|2|r = ,11 minus 60i, = sqrt(11^2 + -60^2) = 61.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 3 minus 4i?|13/3|5|6|3|1|r = ,negative 3 minus 4i, = sqrt(-3^2 + -4^2) = 5.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 16 plus 30i?|34|33|104/3|-34|0|r = ,16 plus 30i, = sqrt(16^2 + 30^2) = 34.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 18 minus 24i?|89/3|29|30|27|2|r = ,negative 18 minus 24i, = sqrt(-18^2 + -24^2) = 30.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 12 plus 35i?|36|37|75/2|34|1|r = ,negative 12 plus 35i, = sqrt(-12^2 + 35^2) = 37.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 30 plus 40i?|99/2|151/3|100|50|3|r = ,30 plus 40i, = sqrt(30^2 + 40^2) = 50.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 21 plus 28i?|107/3|70|35|34|2|r = ,negative 21 plus 28i, = sqrt(-21^2 + 28^2) = 35.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 21 minus 28i?|38|35|34|36|1|r = ,21 minus 28i, = sqrt(21^2 + -28^2) = 35.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 9 plus 12i?|29/2|15|16|31/2|1|r = ,negative 9 plus 12i, = sqrt(-9^2 + 12^2) = 15.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 11 plus 60i?|60|59|1/61|61|3|r = ,11 plus 60i, = sqrt(11^2 + 60^2) = 61.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 20 minus 21i?|29|32|57/2|-29|0|r = ,20 minus 21i, = sqrt(20^2 + -21^2) = 29.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 3 plus 4i?|8|5|13/3|10|1|r = ,negative 3 plus 4i, = sqrt(-3^2 + 4^2) = 5.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 6 plus 8i?|10|32/3|20|8|0|r = ,6 plus 8i, = sqrt(6^2 + 8^2) = 10.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 9 minus 12i?|18|15|44/3|31/2|1|r = ,negative 9 minus 12i, = sqrt(-9^2 + -12^2) = 15.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of 15 minus 20i?|50|1/25|25|49/2|2|r = ,15 minus 20i, = sqrt(15^2 + -20^2) = 25.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 16 plus 30i?|68|31|34|104/3|2|r = ,negative 16 plus 30i, = sqrt(-16^2 + 30^2) = 34.
+Class 11 Mathematics|Complex Numbers|Argument and polar form|What is the value of r (the modulus) in the polar form of negative 20 minus 21i?|85/3|28|89/3|29|3|r = ,negative 20 minus 21i, = sqrt(-20^2 + -21^2) = 29.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 3 + 2i, 2i, 3 - i or 3?|2i|3|3 + 2i|3 - i|0|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 8, 7 - 8i, 7i or 8 + 7i?|8 + 7i|8|7i|7 - 8i|2|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 1 + 8i, 1, 8i or 7 - i?|1|8i|7 - i|1 + 8i|1|A purely imaginary number has zero real part, like 8i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 4 - 4i, 2 + 9i, 9i or 2?|2|9i|4 - 4i|2 + 9i|1|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2i, 4, 2 - 6i or 4 + 2i?|4 + 2i|4|2 - 6i|2i|3|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2 + 9i, 2, 9i or 1 - 4i?|2 + 9i|1 - 4i|2|9i|3|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 5i, 6, 6 + 5i or 1 - 6i?|5i|6|6 + 5i|1 - 6i|0|A purely imaginary number has zero real part, like 5i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 4, 4 - 6i, 9i or 4 + 9i?|4|4 + 9i|4 - 6i|9i|3|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6i, 5 - 8i, 7 + 6i or 7?|7 + 6i|7|6i|5 - 8i|2|A purely imaginary number has zero real part, like 6i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 9 - i, 8 + 9i, 8 or 9i?|8|8 + 9i|9 - i|9i|3|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 4 - 9i, 6, 6i or 6 + 6i?|4 - 9i|6|6 + 6i|6i|3|A purely imaginary number has zero real part, like 6i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2 - 4i, 7, 5i or 7 + 5i?|2 - 4i|7|5i|7 + 5i|2|A purely imaginary number has zero real part, like 5i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 5 + 7i, 7i, 4 - 3i or 5?|5|5 + 7i|4 - 3i|7i|3|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 7i, 5 - 3i, 5 or 5 + 7i?|5|5 - 3i|5 + 7i|7i|3|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 3 + 7i, 3, 9 - 9i or 7i?|3 + 7i|3|9 - 9i|7i|3|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 9 - 4i, 6 + 9i, 9i or 6?|9 - 4i|9i|6|6 + 9i|1|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 4 + 9i, 7 - 6i, 4 or 9i?|4|7 - 6i|4 + 9i|9i|3|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6 + 5i, 5 - 9i, 6 or 5i?|5 - 9i|6 + 5i|5i|6|2|A purely imaginary number has zero real part, like 5i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6 - 4i, 2 + 6i, 6i or 2?|6i|2|2 + 6i|6 - 4i|0|A purely imaginary number has zero real part, like 6i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2i, 8, 1 - 2i or 8 + 2i?|8 + 2i|8|1 - 2i|2i|3|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2, 9i, 2 - 3i or 2 + 9i?|9i|2|2 + 9i|2 - 3i|0|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 4i, 3, 3 + 4i or 9 - 5i?|4i|3|3 + 4i|9 - 5i|0|A purely imaginary number has zero real part, like 4i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 8 + 5i, 1 - i, 5i or 8?|8 + 5i|8|5i|1 - i|2|A purely imaginary number has zero real part, like 5i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2 + 8i, 2 - 6i, 8i or 2?|2 + 8i|2|2 - 6i|8i|3|A purely imaginary number has zero real part, like 8i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 5 - 6i, 6 + 2i, 2i or 6?|2i|6|5 - 6i|6 + 2i|0|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2 + 2i, 2, 2i or 7 - 8i?|2|2i|2 + 2i|7 - 8i|1|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 1 - 8i, 4, 4 + 9i or 9i?|1 - 8i|4 + 9i|9i|4|2|A purely imaginary number has zero real part, like 9i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 7i, 9, 7 - i or 9 + 7i?|9 + 7i|7i|9|7 - i|1|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 7, 1 - 5i, 7 + 6i or 6i?|6i|1 - 5i|7|7 + 6i|0|A purely imaginary number has zero real part, like 6i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 8i, 2 - 3i, 3 or 3 + 8i?|3 + 8i|3|2 - 3i|8i|3|A purely imaginary number has zero real part, like 8i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 1 - 4i, 2, 2 + 2i or 2i?|2 + 2i|1 - 4i|2i|2|2|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 1 - 6i, 3 + 7i, 7i or 3?|3|1 - 6i|7i|3 + 7i|2|A purely imaginary number has zero real part, like 7i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 9 - 8i, 4i, 1 + 4i or 1?|9 - 8i|4i|1|1 + 4i|1|A purely imaginary number has zero real part, like 4i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6, 2 - 6i, 2i or 6 + 2i?|2 - 6i|6 + 2i|6|2i|3|A purely imaginary number has zero real part, like 2i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6 - 5i, 4i, 6 + 4i or 6?|6|6 + 4i|4i|6 - 5i|2|A purely imaginary number has zero real part, like 4i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 5i, 8 + 5i, 8 or 6 - 8i?|8|8 + 5i|6 - 8i|5i|3|A purely imaginary number has zero real part, like 5i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 3i, 4 - 4i, 2 or 2 + 3i?|2|4 - 4i|2 + 3i|3i|3|A purely imaginary number has zero real part, like 3i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 2 - 9i, 5, 6i or 5 + 6i?|2 - 9i|6i|5|5 + 6i|1|A purely imaginary number has zero real part, like 6i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6 + 3i, 3i, 6 or 8 - i?|8 - i|6|6 + 3i|3i|3|A purely imaginary number has zero real part, like 3i.
+Class 11 Mathematics|Complex Numbers|Types of complex numbers|Which of the following is a purely imaginary number: 6 + 2i, 5 - 2i, 6 or 2i?|6|6 + 2i|2i|5 - 2i|2|A purely imaginary number has zero real part, like 2i.
