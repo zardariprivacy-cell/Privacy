@@ -1,0 +1,1000 @@
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "happy":|unhappy|courageous|joyful|truthful|2|'joyful' is nearest in meaning to 'happy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "sad":|unhappy|truthful|joyful|courageous|0|'unhappy' is nearest in meaning to 'sad'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "brave":|truthful|unhappy|joyful|courageous|3|'courageous' is nearest in meaning to 'brave'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "honest":|courageous|joyful|truthful|unhappy|2|'truthful' is nearest in meaning to 'honest'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "rich":|unhappy|wealthy|joyful|courageous|1|'wealthy' is nearest in meaning to 'rich'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "poor":|joyful|needy|courageous|unhappy|1|'needy' is nearest in meaning to 'poor'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "big":|joyful|courageous|unhappy|large|3|'large' is nearest in meaning to 'big'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "small":|courageous|joyful|tiny|unhappy|2|'tiny' is nearest in meaning to 'small'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "fast":|unhappy|courageous|quick|joyful|2|'quick' is nearest in meaning to 'fast'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "slow":|gradual|courageous|joyful|unhappy|0|'gradual' is nearest in meaning to 'slow'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "strong":|powerful|unhappy|joyful|courageous|0|'powerful' is nearest in meaning to 'strong'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "weak":|feeble|courageous|unhappy|joyful|0|'feeble' is nearest in meaning to 'weak'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "kind":|unhappy|gentle|joyful|courageous|1|'gentle' is nearest in meaning to 'kind'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "cruel":|courageous|unhappy|ruthless|joyful|2|'ruthless' is nearest in meaning to 'cruel'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "wise":|courageous|intelligent|joyful|unhappy|1|'intelligent' is nearest in meaning to 'wise'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "foolish":|unhappy|joyful|silly|courageous|2|'silly' is nearest in meaning to 'foolish'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "beautiful":|unhappy|courageous|joyful|pretty|3|'pretty' is nearest in meaning to 'beautiful'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "ugly":|courageous|unhappy|joyful|hideous|3|'hideous' is nearest in meaning to 'ugly'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "bright":|unhappy|courageous|joyful|shining|3|'shining' is nearest in meaning to 'bright'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "dark":|courageous|joyful|unhappy|gloomy|3|'gloomy' is nearest in meaning to 'dark'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "cold":|courageous|joyful|chilly|unhappy|2|'chilly' is nearest in meaning to 'cold'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "hot":|scorching|courageous|joyful|unhappy|0|'scorching' is nearest in meaning to 'hot'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "angry":|courageous|unhappy|furious|joyful|2|'furious' is nearest in meaning to 'angry'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "calm":|unhappy|peaceful|joyful|courageous|1|'peaceful' is nearest in meaning to 'calm'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "glad":|delighted|joyful|courageous|unhappy|0|'delighted' is nearest in meaning to 'glad'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "sorry":|unhappy|joyful|regretful|courageous|2|'regretful' is nearest in meaning to 'sorry'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "afraid":|frightened|courageous|unhappy|joyful|0|'frightened' is nearest in meaning to 'afraid'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "clever":|smart|courageous|unhappy|joyful|0|'smart' is nearest in meaning to 'clever'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "eager":|joyful|unhappy|keen|courageous|2|'keen' is nearest in meaning to 'eager'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "lazy":|courageous|unhappy|idle|joyful|2|'idle' is nearest in meaning to 'lazy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "hard":|courageous|joyful|unhappy|difficult|3|'difficult' is nearest in meaning to 'hard'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "easy":|courageous|simple|unhappy|joyful|1|'simple' is nearest in meaning to 'easy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "true":|correct|joyful|courageous|unhappy|0|'correct' is nearest in meaning to 'true'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "false":|wrong|unhappy|joyful|courageous|0|'wrong' is nearest in meaning to 'false'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "old":|unhappy|courageous|joyful|ancient|3|'ancient' is nearest in meaning to 'old'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "new":|courageous|unhappy|fresh|joyful|2|'fresh' is nearest in meaning to 'new'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "young":|unhappy|youthful|joyful|courageous|1|'youthful' is nearest in meaning to 'young'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "modern":|courageous|joyful|new|unhappy|2|'new' is nearest in meaning to 'modern'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "famous":|joyful|courageous|unhappy|renowned|3|'renowned' is nearest in meaning to 'famous'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "unknown":|unhappy|obscure|courageous|joyful|1|'obscure' is nearest in meaning to 'unknown'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "important":|unhappy|courageous|significant|joyful|2|'significant' is nearest in meaning to 'important'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "useless":|courageous|unhappy|joyful|worthless|3|'worthless' is nearest in meaning to 'useless'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "valuable":|unhappy|joyful|precious|courageous|2|'precious' is nearest in meaning to 'valuable'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "cheap":|inexpensive|joyful|unhappy|courageous|0|'inexpensive' is nearest in meaning to 'cheap'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "dear":|joyful|unhappy|courageous|expensive|3|'expensive' is nearest in meaning to 'dear'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "safe":|courageous|secure|joyful|unhappy|1|'secure' is nearest in meaning to 'safe'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "dangerous":|courageous|risky|unhappy|joyful|1|'risky' is nearest in meaning to 'dangerous'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "quiet":|courageous|unhappy|joyful|silent|3|'silent' is nearest in meaning to 'quiet'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "noisy":|loud|unhappy|joyful|courageous|0|'loud' is nearest in meaning to 'noisy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "sweet":|pleasant|joyful|unhappy|courageous|0|'pleasant' is nearest in meaning to 'sweet'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "bitter":|harsh|courageous|unhappy|joyful|0|'harsh' is nearest in meaning to 'bitter'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "soft":|tender|courageous|unhappy|joyful|0|'tender' is nearest in meaning to 'soft'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "tough":|joyful|courageous|hard|unhappy|2|'hard' is nearest in meaning to 'tough'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "clean":|neat|joyful|courageous|unhappy|0|'neat' is nearest in meaning to 'clean'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "dirty":|joyful|unhappy|courageous|filthy|3|'filthy' is nearest in meaning to 'dirty'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "fat":|stout|joyful|unhappy|courageous|0|'stout' is nearest in meaning to 'fat'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "thin":|unhappy|joyful|slim|courageous|2|'slim' is nearest in meaning to 'thin'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "tall":|courageous|joyful|unhappy|high|3|'high' is nearest in meaning to 'tall'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "short":|unhappy|brief|joyful|courageous|1|'brief' is nearest in meaning to 'short'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "long":|lengthy|unhappy|courageous|joyful|0|'lengthy' is nearest in meaning to 'long'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "wide":|unhappy|broad|courageous|joyful|1|'broad' is nearest in meaning to 'wide'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "narrow":|unhappy|tight|joyful|courageous|1|'tight' is nearest in meaning to 'narrow'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "deep":|joyful|unhappy|courageous|profound|3|'profound' is nearest in meaning to 'deep'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "shallow":|courageous|joyful|unhappy|superficial|3|'superficial' is nearest in meaning to 'shallow'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "high":|lofty|unhappy|courageous|joyful|0|'lofty' is nearest in meaning to 'high'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "low":|unhappy|courageous|humble|joyful|2|'humble' is nearest in meaning to 'low'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "early":|courageous|joyful|prompt|unhappy|2|'prompt' is nearest in meaning to 'early'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "late":|courageous|tardy|joyful|unhappy|1|'tardy' is nearest in meaning to 'late'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "near":|courageous|joyful|close|unhappy|2|'close' is nearest in meaning to 'near'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "far":|distant|joyful|courageous|unhappy|0|'distant' is nearest in meaning to 'far'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "full":|joyful|complete|unhappy|courageous|1|'complete' is nearest in meaning to 'full'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "empty":|joyful|courageous|vacant|unhappy|2|'vacant' is nearest in meaning to 'empty'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "busy":|courageous|unhappy|joyful|occupied|3|'occupied' is nearest in meaning to 'busy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "free":|courageous|unhappy|liberated|joyful|2|'liberated' is nearest in meaning to 'free'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "pleased":|glad|joyful|courageous|unhappy|0|'glad' is nearest in meaning to 'pleased'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "cheerful":|joyful|courageous|happy|unhappy|2|'happy' is nearest in meaning to 'cheerful'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "gloomy":|joyful|unhappy|sad|courageous|2|'sad' is nearest in meaning to 'gloomy'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "enraged":|courageous|unhappy|joyful|angry|3|'angry' is nearest in meaning to 'enraged'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "valiant":|joyful|courageous|brave|unhappy|2|'brave' is nearest in meaning to 'valiant'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "timid":|unhappy|joyful|cowardly|courageous|2|'cowardly' is nearest in meaning to 'timid'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "sincere":|joyful|unhappy|courageous|honest|3|'honest' is nearest in meaning to 'sincere'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "brilliant":|courageous|unhappy|clever|joyful|2|'clever' is nearest in meaning to 'brilliant'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "sagacious":|courageous|joyful|unhappy|wise|3|'wise' is nearest in meaning to 'sagacious'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "ancient":|joyful|unhappy|courageous|old|3|'old' is nearest in meaning to 'ancient'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "fresh":|unhappy|new|joyful|courageous|1|'new' is nearest in meaning to 'fresh'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "renowned":|courageous|unhappy|famous|joyful|2|'famous' is nearest in meaning to 'renowned'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "obscure":|courageous|unhappy|unknown|joyful|2|'unknown' is nearest in meaning to 'obscure'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "significant":|important|courageous|unhappy|joyful|0|'important' is nearest in meaning to 'significant'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "worthless":|unhappy|courageous|joyful|useless|3|'useless' is nearest in meaning to 'worthless'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "precious":|courageous|unhappy|valuable|joyful|2|'valuable' is nearest in meaning to 'precious'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "inexpensive":|joyful|cheap|courageous|unhappy|1|'cheap' is nearest in meaning to 'inexpensive'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "expensive":|courageous|unhappy|dear|joyful|2|'dear' is nearest in meaning to 'expensive'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "secure":|joyful|courageous|unhappy|safe|3|'safe' is nearest in meaning to 'secure'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "risky":|courageous|unhappy|dangerous|joyful|2|'dangerous' is nearest in meaning to 'risky'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "silent":|joyful|unhappy|courageous|quiet|3|'quiet' is nearest in meaning to 'silent'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "loud":|joyful|courageous|unhappy|noisy|3|'noisy' is nearest in meaning to 'loud'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "pleasant":|joyful|sweet|courageous|unhappy|1|'sweet' is nearest in meaning to 'pleasant'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "harsh":|bitter|joyful|courageous|unhappy|0|'bitter' is nearest in meaning to 'harsh'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "tender":|soft|joyful|courageous|unhappy|0|'soft' is nearest in meaning to 'tender'.
+Class 10 English|Vocabulary|Synonyms I|Pick the word nearest in meaning to "neat":|courageous|clean|unhappy|joyful|1|'clean' is nearest in meaning to 'neat'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "filthy":|dirty|unhappy|courageous|joyful|0|'dirty' is nearest in meaning to 'filthy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "stout":|unhappy|courageous|fat|joyful|2|'fat' is nearest in meaning to 'stout'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "slim":|joyful|unhappy|courageous|thin|3|'thin' is nearest in meaning to 'slim'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "brief":|short|courageous|unhappy|joyful|0|'short' is nearest in meaning to 'brief'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "lengthy":|courageous|joyful|long|unhappy|2|'long' is nearest in meaning to 'lengthy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "broad":|wide|courageous|joyful|unhappy|0|'wide' is nearest in meaning to 'broad'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "tight":|courageous|unhappy|joyful|narrow|3|'narrow' is nearest in meaning to 'tight'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "profound":|courageous|unhappy|joyful|deep|3|'deep' is nearest in meaning to 'profound'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "superficial":|courageous|joyful|shallow|unhappy|2|'shallow' is nearest in meaning to 'superficial'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "lofty":|courageous|joyful|high|unhappy|2|'high' is nearest in meaning to 'lofty'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "humble":|courageous|joyful|unhappy|low|3|'low' is nearest in meaning to 'humble'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "prompt":|early|unhappy|courageous|joyful|0|'early' is nearest in meaning to 'prompt'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "tardy":|late|courageous|unhappy|joyful|0|'late' is nearest in meaning to 'tardy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "close":|courageous|unhappy|near|joyful|2|'near' is nearest in meaning to 'close'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "distant":|far|unhappy|joyful|courageous|0|'far' is nearest in meaning to 'distant'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "complete":|courageous|full|unhappy|joyful|1|'full' is nearest in meaning to 'complete'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "vacant":|joyful|unhappy|empty|courageous|2|'empty' is nearest in meaning to 'vacant'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "occupied":|busy|courageous|joyful|unhappy|0|'busy' is nearest in meaning to 'occupied'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "liberated":|joyful|courageous|unhappy|free|3|'free' is nearest in meaning to 'liberated'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "delighted":|glad|courageous|joyful|unhappy|0|'glad' is nearest in meaning to 'delighted'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "regretful":|sorry|unhappy|joyful|courageous|0|'sorry' is nearest in meaning to 'regretful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "frightened":|courageous|afraid|unhappy|joyful|1|'afraid' is nearest in meaning to 'frightened'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "smart":|joyful|unhappy|courageous|clever|3|'clever' is nearest in meaning to 'smart'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "keen":|eager|unhappy|joyful|courageous|0|'eager' is nearest in meaning to 'keen'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "idle":|lazy|unhappy|joyful|courageous|0|'lazy' is nearest in meaning to 'idle'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "difficult":|unhappy|courageous|hard|joyful|2|'hard' is nearest in meaning to 'difficult'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "simple":|joyful|unhappy|courageous|easy|3|'easy' is nearest in meaning to 'simple'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "correct":|true|joyful|unhappy|courageous|0|'true' is nearest in meaning to 'correct'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "wrong":|joyful|false|unhappy|courageous|1|'false' is nearest in meaning to 'wrong'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "rapid":|joyful|unhappy|courageous|fast|3|'fast' is nearest in meaning to 'rapid'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "youthful":|joyful|unhappy|young|courageous|2|'young' is nearest in meaning to 'youthful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "joyful":|joyful|unhappy|courageous|happy|3|'happy' is nearest in meaning to 'joyful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "unhappy":|joyful|unhappy|courageous|sad|3|'sad' is nearest in meaning to 'unhappy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "courageous":|unhappy|brave|courageous|joyful|1|'brave' is nearest in meaning to 'courageous'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "truthful":|unhappy|courageous|joyful|honest|3|'honest' is nearest in meaning to 'truthful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "wealthy":|unhappy|rich|courageous|joyful|1|'rich' is nearest in meaning to 'wealthy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "needy":|unhappy|poor|joyful|courageous|1|'poor' is nearest in meaning to 'needy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "large":|big|courageous|joyful|unhappy|0|'big' is nearest in meaning to 'large'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "tiny":|unhappy|joyful|courageous|small|3|'small' is nearest in meaning to 'tiny'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "quick":|joyful|fast|courageous|unhappy|1|'fast' is nearest in meaning to 'quick'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "gradual":|slow|joyful|unhappy|courageous|0|'slow' is nearest in meaning to 'gradual'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "powerful":|unhappy|courageous|strong|joyful|2|'strong' is nearest in meaning to 'powerful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "feeble":|courageous|unhappy|weak|joyful|2|'weak' is nearest in meaning to 'feeble'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "gentle":|courageous|unhappy|kind|joyful|2|'kind' is nearest in meaning to 'gentle'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "ruthless":|courageous|cruel|joyful|unhappy|1|'cruel' is nearest in meaning to 'ruthless'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "intelligent":|courageous|joyful|unhappy|wise|3|'wise' is nearest in meaning to 'intelligent'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "silly":|foolish|joyful|courageous|unhappy|0|'foolish' is nearest in meaning to 'silly'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "pretty":|courageous|beautiful|joyful|unhappy|1|'beautiful' is nearest in meaning to 'pretty'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "hideous":|joyful|unhappy|courageous|ugly|3|'ugly' is nearest in meaning to 'hideous'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "shining":|unhappy|courageous|joyful|bright|3|'bright' is nearest in meaning to 'shining'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "swift":|courageous|unhappy|joyful|quick|3|'quick' is nearest in meaning to 'swift'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "chilly":|unhappy|cold|joyful|courageous|1|'cold' is nearest in meaning to 'chilly'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "scorching":|joyful|unhappy|hot|courageous|2|'hot' is nearest in meaning to 'scorching'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "furious":|courageous|unhappy|angry|joyful|2|'angry' is nearest in meaning to 'furious'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "peaceful":|unhappy|joyful|calm|courageous|2|'calm' is nearest in meaning to 'peaceful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "dumb":|courageous|stupid|joyful|unhappy|1|'stupid' is nearest in meaning to 'dumb'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "stupid":|joyful|dumb|unhappy|courageous|1|'dumb' is nearest in meaning to 'stupid'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "bold":|brave|unhappy|courageous|joyful|0|'brave' is nearest in meaning to 'bold'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "proud":|arrogant|joyful|unhappy|courageous|0|'arrogant' is nearest in meaning to 'proud'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "vast":|courageous|huge|unhappy|joyful|1|'huge' is nearest in meaning to 'vast'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "modest":|humble|courageous|joyful|unhappy|0|'humble' is nearest in meaning to 'modest'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "arrogant":|proud|unhappy|courageous|joyful|0|'proud' is nearest in meaning to 'arrogant'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "generous":|joyful|unhappy|courageous|kind|3|'kind' is nearest in meaning to 'generous'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "miserly":|courageous|stingy|joyful|unhappy|1|'stingy' is nearest in meaning to 'miserly'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "stingy":|unhappy|courageous|joyful|miserly|3|'miserly' is nearest in meaning to 'stingy'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "polite":|joyful|courteous|courageous|unhappy|1|'courteous' is nearest in meaning to 'polite'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "courteous":|polite|courageous|joyful|unhappy|0|'polite' is nearest in meaning to 'courteous'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "rude":|courageous|impolite|unhappy|joyful|1|'impolite' is nearest in meaning to 'rude'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "impolite":|rude|joyful|unhappy|courageous|0|'rude' is nearest in meaning to 'impolite'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "patient":|unhappy|courageous|joyful|tolerant|3|'tolerant' is nearest in meaning to 'patient'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "tolerant":|joyful|courageous|patient|unhappy|2|'patient' is nearest in meaning to 'tolerant'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "careful":|cautious|courageous|joyful|unhappy|0|'cautious' is nearest in meaning to 'careful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "cautious":|unhappy|courageous|joyful|careful|3|'careful' is nearest in meaning to 'cautious'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "regular":|courageous|steady|joyful|unhappy|1|'steady' is nearest in meaning to 'regular'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "steady":|regular|courageous|unhappy|joyful|0|'regular' is nearest in meaning to 'steady'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "legal":|courageous|lawful|joyful|unhappy|1|'lawful' is nearest in meaning to 'legal'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "lawful":|unhappy|legal|joyful|courageous|1|'legal' is nearest in meaning to 'lawful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "moral":|ethical|unhappy|courageous|joyful|0|'ethical' is nearest in meaning to 'moral'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "ethical":|courageous|moral|unhappy|joyful|1|'moral' is nearest in meaning to 'ethical'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "possible":|feasible|unhappy|joyful|courageous|0|'feasible' is nearest in meaning to 'possible'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "feasible":|possible|unhappy|joyful|courageous|0|'possible' is nearest in meaning to 'feasible'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "visible":|joyful|unhappy|courageous|apparent|3|'apparent' is nearest in meaning to 'visible'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "apparent":|courageous|unhappy|visible|joyful|2|'visible' is nearest in meaning to 'apparent'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "fortunate":|unhappy|courageous|lucky|joyful|2|'lucky' is nearest in meaning to 'fortunate'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "lucky":|unhappy|joyful|courageous|fortunate|3|'fortunate' is nearest in meaning to 'lucky'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "grateful":|unhappy|thankful|courageous|joyful|1|'thankful' is nearest in meaning to 'grateful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "thankful":|grateful|unhappy|courageous|joyful|0|'grateful' is nearest in meaning to 'thankful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "faithful":|loyal|unhappy|courageous|joyful|0|'loyal' is nearest in meaning to 'faithful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "loyal":|unhappy|courageous|joyful|faithful|3|'faithful' is nearest in meaning to 'loyal'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "gigantic":|courageous|unhappy|joyful|huge|3|'huge' is nearest in meaning to 'gigantic'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "agreeable":|pleasant|courageous|unhappy|joyful|0|'pleasant' is nearest in meaning to 'agreeable'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "proper":|unhappy|joyful|courageous|correct|3|'correct' is nearest in meaning to 'proper'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "useful":|unhappy|joyful|helpful|courageous|2|'helpful' is nearest in meaning to 'useful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "helpful":|unhappy|joyful|courageous|useful|3|'useful' is nearest in meaning to 'helpful'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "certain":|joyful|courageous|sure|unhappy|2|'sure' is nearest in meaning to 'certain'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "sure":|courageous|unhappy|certain|joyful|2|'certain' is nearest in meaning to 'sure'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "clear":|unhappy|courageous|joyful|obvious|3|'obvious' is nearest in meaning to 'clear'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "obvious":|unhappy|joyful|clear|courageous|2|'clear' is nearest in meaning to 'obvious'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "colossal":|huge|unhappy|joyful|courageous|0|'huge' is nearest in meaning to 'colossal'.
+Class 10 English|Vocabulary|Synonyms II|Pick the word nearest in meaning to "total":|joyful|courageous|unhappy|complete|3|'complete' is nearest in meaning to 'total'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "happy":|dishonest|poor|sad|cowardly|2|'sad' is opposite in meaning to 'happy'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "brave":|cowardly|dishonest|poor|sad|0|'cowardly' is opposite in meaning to 'brave'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "honest":|sad|poor|dishonest|cowardly|2|'dishonest' is opposite in meaning to 'honest'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "rich":|dishonest|cowardly|poor|sad|2|'poor' is opposite in meaning to 'rich'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "big":|cowardly|sad|dishonest|small|3|'small' is opposite in meaning to 'big'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "fast":|sad|slow|cowardly|dishonest|1|'slow' is opposite in meaning to 'fast'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "strong":|cowardly|dishonest|sad|weak|3|'weak' is opposite in meaning to 'strong'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "kind":|cowardly|dishonest|sad|cruel|3|'cruel' is opposite in meaning to 'kind'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "wise":|foolish|cowardly|dishonest|sad|0|'foolish' is opposite in meaning to 'wise'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "beautiful":|sad|ugly|cowardly|dishonest|1|'ugly' is opposite in meaning to 'beautiful'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "bright":|cowardly|dark|sad|dishonest|1|'dark' is opposite in meaning to 'bright'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "cold":|sad|dishonest|cowardly|hot|3|'hot' is opposite in meaning to 'cold'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "angry":|calm|dishonest|sad|cowardly|0|'calm' is opposite in meaning to 'angry'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "glad":|cowardly|sad|sorry|dishonest|2|'sorry' is opposite in meaning to 'glad'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "afraid":|dishonest|brave|sad|cowardly|1|'brave' is opposite in meaning to 'afraid'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "clever":|sad|dishonest|dull|cowardly|2|'dull' is opposite in meaning to 'clever'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "eager":|cowardly|reluctant|dishonest|sad|1|'reluctant' is opposite in meaning to 'eager'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "lazy":|cowardly|dishonest|sad|active|3|'active' is opposite in meaning to 'lazy'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "hard":|easy|sad|dishonest|cowardly|0|'easy' is opposite in meaning to 'hard'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "true":|cowardly|false|sad|dishonest|1|'false' is opposite in meaning to 'true'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "old":|cowardly|new|sad|dishonest|1|'new' is opposite in meaning to 'old'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "ancient":|dishonest|modern|sad|cowardly|1|'modern' is opposite in meaning to 'ancient'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "famous":|unknown|cowardly|dishonest|sad|0|'unknown' is opposite in meaning to 'famous'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "important":|sad|cowardly|dishonest|trivial|3|'trivial' is opposite in meaning to 'important'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "valuable":|cowardly|sad|worthless|dishonest|2|'worthless' is opposite in meaning to 'valuable'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "cheap":|dishonest|expensive|cowardly|sad|1|'expensive' is opposite in meaning to 'cheap'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "safe":|dangerous|sad|cowardly|dishonest|0|'dangerous' is opposite in meaning to 'safe'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "quiet":|sad|noisy|cowardly|dishonest|1|'noisy' is opposite in meaning to 'quiet'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "sweet":|cowardly|bitter|sad|dishonest|1|'bitter' is opposite in meaning to 'sweet'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "soft":|dishonest|hard|sad|cowardly|1|'hard' is opposite in meaning to 'soft'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "clean":|dishonest|cowardly|dirty|sad|2|'dirty' is opposite in meaning to 'clean'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "fat":|sad|cowardly|dishonest|thin|3|'thin' is opposite in meaning to 'fat'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "tall":|short|cowardly|sad|dishonest|0|'short' is opposite in meaning to 'tall'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "long":|sad|dishonest|cowardly|short|3|'short' is opposite in meaning to 'long'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "wide":|dishonest|cowardly|sad|narrow|3|'narrow' is opposite in meaning to 'wide'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "deep":|shallow|sad|cowardly|dishonest|0|'shallow' is opposite in meaning to 'deep'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "high":|dishonest|low|sad|cowardly|1|'low' is opposite in meaning to 'high'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "early":|sad|dishonest|late|cowardly|2|'late' is opposite in meaning to 'early'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "near":|far|cowardly|dishonest|sad|0|'far' is opposite in meaning to 'near'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "full":|sad|dishonest|cowardly|empty|3|'empty' is opposite in meaning to 'full'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "busy":|cowardly|free|sad|dishonest|1|'free' is opposite in meaning to 'busy'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "love":|cowardly|sad|dishonest|hate|3|'hate' is opposite in meaning to 'love'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "friend":|dishonest|cowardly|enemy|sad|2|'enemy' is opposite in meaning to 'friend'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "win":|lose|dishonest|sad|cowardly|0|'lose' is opposite in meaning to 'win'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "come":|sad|cowardly|dishonest|go|3|'go' is opposite in meaning to 'come'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "give":|cowardly|sad|dishonest|take|3|'take' is opposite in meaning to 'give'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "buy":|sad|sell|dishonest|cowardly|1|'sell' is opposite in meaning to 'buy'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "build":|dishonest|cowardly|sad|destroy|3|'destroy' is opposite in meaning to 'build'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "open":|close|cowardly|sad|dishonest|0|'close' is opposite in meaning to 'open'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "start":|cowardly|dishonest|sad|finish|3|'finish' is opposite in meaning to 'start'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "remember":|forget|dishonest|sad|cowardly|0|'forget' is opposite in meaning to 'remember'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "accept":|cowardly|sad|dishonest|refuse|3|'refuse' is opposite in meaning to 'accept'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "agree":|disagree|cowardly|sad|dishonest|0|'disagree' is opposite in meaning to 'agree'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "allow":|dishonest|forbid|cowardly|sad|1|'forbid' is opposite in meaning to 'allow'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "appear":|dishonest|disappear|sad|cowardly|1|'disappear' is opposite in meaning to 'appear'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "arrive":|cowardly|depart|dishonest|sad|1|'depart' is opposite in meaning to 'arrive'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "begin":|cowardly|end|dishonest|sad|1|'end' is opposite in meaning to 'begin'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "borrow":|dishonest|lend|cowardly|sad|1|'lend' is opposite in meaning to 'borrow'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "correct":|dishonest|sad|cowardly|wrong|3|'wrong' is opposite in meaning to 'correct'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "create":|sad|cowardly|destroy|dishonest|2|'destroy' is opposite in meaning to 'create'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "enter":|dishonest|sad|exit|cowardly|2|'exit' is opposite in meaning to 'enter'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "fail":|sad|dishonest|cowardly|pass|3|'pass' is opposite in meaning to 'fail'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "find":|lose|dishonest|sad|cowardly|0|'lose' is opposite in meaning to 'find'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "gain":|dishonest|lose|cowardly|sad|1|'lose' is opposite in meaning to 'gain'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "include":|exclude|dishonest|cowardly|sad|0|'exclude' is opposite in meaning to 'include'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "increase":|sad|dishonest|cowardly|decrease|3|'decrease' is opposite in meaning to 'increase'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "join":|sad|cowardly|separate|dishonest|2|'separate' is opposite in meaning to 'join'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "laugh":|sad|cowardly|cry|dishonest|2|'cry' is opposite in meaning to 'laugh'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "light":|dishonest|cowardly|dark|sad|2|'dark' is opposite in meaning to 'light'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "live":|dishonest|sad|die|cowardly|2|'die' is opposite in meaning to 'live'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "marry":|divorce|cowardly|sad|dishonest|0|'divorce' is opposite in meaning to 'marry'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "pass":|fail|cowardly|dishonest|sad|0|'fail' is opposite in meaning to 'pass'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "present":|dishonest|sad|cowardly|absent|3|'absent' is opposite in meaning to 'present'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "right":|wrong|dishonest|cowardly|sad|0|'wrong' is opposite in meaning to 'right'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "rise":|cowardly|fall|dishonest|sad|1|'fall' is opposite in meaning to 'rise'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "smile":|sad|frown|dishonest|cowardly|1|'frown' is opposite in meaning to 'smile'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "succeed":|cowardly|fail|dishonest|sad|1|'fail' is opposite in meaning to 'succeed'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "teach":|sad|learn|cowardly|dishonest|1|'learn' is opposite in meaning to 'teach'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "victory":|sad|cowardly|dishonest|defeat|3|'defeat' is opposite in meaning to 'victory'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "war":|cowardly|peace|sad|dishonest|1|'peace' is opposite in meaning to 'war'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "wealth":|dishonest|cowardly|sad|poverty|3|'poverty' is opposite in meaning to 'wealth'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "young":|dishonest|sad|cowardly|old|3|'old' is opposite in meaning to 'young'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "generous":|sad|miserly|dishonest|cowardly|1|'miserly' is opposite in meaning to 'generous'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "polite":|cowardly|dishonest|sad|rude|3|'rude' is opposite in meaning to 'polite'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "humble":|proud|sad|dishonest|cowardly|0|'proud' is opposite in meaning to 'humble'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "patient":|dishonest|cowardly|impatient|sad|2|'impatient' is opposite in meaning to 'patient'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "careful":|dishonest|sad|cowardly|careless|3|'careless' is opposite in meaning to 'careful'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "regular":|dishonest|cowardly|irregular|sad|2|'irregular' is opposite in meaning to 'regular'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "legal":|illegal|sad|dishonest|cowardly|0|'illegal' is opposite in meaning to 'legal'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "moral":|immoral|cowardly|sad|dishonest|0|'immoral' is opposite in meaning to 'moral'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "possible":|impossible|sad|cowardly|dishonest|0|'impossible' is opposite in meaning to 'possible'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "visible":|invisible|sad|cowardly|dishonest|0|'invisible' is opposite in meaning to 'visible'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "fortunate":|unfortunate|dishonest|cowardly|sad|0|'unfortunate' is opposite in meaning to 'fortunate'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "grateful":|sad|ungrateful|dishonest|cowardly|1|'ungrateful' is opposite in meaning to 'grateful'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "faithful":|unfaithful|cowardly|sad|dishonest|0|'unfaithful' is opposite in meaning to 'faithful'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "lucky":|sad|unlucky|dishonest|cowardly|1|'unlucky' is opposite in meaning to 'lucky'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "pleasant":|unpleasant|sad|cowardly|dishonest|0|'unpleasant' is opposite in meaning to 'pleasant'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "proper":|dishonest|sad|improper|cowardly|2|'improper' is opposite in meaning to 'proper'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "useful":|dishonest|sad|useless|cowardly|2|'useless' is opposite in meaning to 'useful'.
+Class 10 English|Vocabulary|Antonyms I|Pick the word opposite in meaning to "certain":|uncertain|cowardly|sad|dishonest|0|'uncertain' is opposite in meaning to 'certain'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "admit":|dishonest|cowardly|deny|sad|2|'deny' is opposite in meaning to 'admit'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "attack":|defend|sad|cowardly|dishonest|0|'defend' is opposite in meaning to 'attack'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "attract":|sad|repel|cowardly|dishonest|1|'repel' is opposite in meaning to 'attract'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "care":|sad|cowardly|dishonest|neglect|3|'neglect' is opposite in meaning to 'care'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "cease":|continue|dishonest|cowardly|sad|0|'continue' is opposite in meaning to 'cease'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "change":|cowardly|sad|remain|dishonest|2|'remain' is opposite in meaning to 'change'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "common":|dishonest|sad|cowardly|rare|3|'rare' is opposite in meaning to 'common'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "cruel":|sad|kind|cowardly|dishonest|1|'kind' is opposite in meaning to 'cruel'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dark":|sad|light|cowardly|dishonest|1|'light' is opposite in meaning to 'dark'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dawn":|sad|dishonest|dusk|cowardly|2|'dusk' is opposite in meaning to 'dawn'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dead":|dishonest|sad|cowardly|alive|3|'alive' is opposite in meaning to 'dead'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "defeat":|sad|cowardly|dishonest|victory|3|'victory' is opposite in meaning to 'defeat'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "defend":|dishonest|sad|cowardly|attack|3|'attack' is opposite in meaning to 'defend'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "deny":|dishonest|sad|admit|cowardly|2|'admit' is opposite in meaning to 'deny'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "depart":|sad|arrive|dishonest|cowardly|1|'arrive' is opposite in meaning to 'depart'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "destroy":|cowardly|dishonest|create|sad|2|'create' is opposite in meaning to 'destroy'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "die":|live|dishonest|cowardly|sad|0|'live' is opposite in meaning to 'die'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "difficult":|easy|sad|dishonest|cowardly|0|'easy' is opposite in meaning to 'difficult'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dirty":|sad|dishonest|cowardly|clean|3|'clean' is opposite in meaning to 'dirty'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "disappear":|sad|cowardly|dishonest|appear|3|'appear' is opposite in meaning to 'disappear'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "disagree":|cowardly|sad|dishonest|agree|3|'agree' is opposite in meaning to 'disagree'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "discover":|sad|dishonest|hide|cowardly|2|'hide' is opposite in meaning to 'discover'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "disease":|health|dishonest|sad|cowardly|0|'health' is opposite in meaning to 'disease'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "divide":|unite|sad|dishonest|cowardly|0|'unite' is opposite in meaning to 'divide'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "doubt":|dishonest|cowardly|believe|sad|2|'believe' is opposite in meaning to 'doubt'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "down":|dishonest|cowardly|up|sad|2|'up' is opposite in meaning to 'down'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dry":|sad|cowardly|dishonest|wet|3|'wet' is opposite in meaning to 'dry'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "dull":|sad|cowardly|dishonest|bright|3|'bright' is opposite in meaning to 'dull'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "east":|dishonest|cowardly|west|sad|2|'west' is opposite in meaning to 'east'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "empty":|full|dishonest|sad|cowardly|0|'full' is opposite in meaning to 'empty'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "enemy":|dishonest|friend|sad|cowardly|1|'friend' is opposite in meaning to 'enemy'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "evening":|dishonest|sad|cowardly|morning|3|'morning' is opposite in meaning to 'evening'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "evil":|good|sad|dishonest|cowardly|0|'good' is opposite in meaning to 'evil'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "excited":|sad|calm|dishonest|cowardly|1|'calm' is opposite in meaning to 'excited'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "expensive":|cheap|sad|dishonest|cowardly|0|'cheap' is opposite in meaning to 'expensive'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "export":|import|sad|dishonest|cowardly|0|'import' is opposite in meaning to 'export'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "false":|sad|dishonest|true|cowardly|2|'true' is opposite in meaning to 'false'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "far":|sad|cowardly|dishonest|near|3|'near' is opposite in meaning to 'far'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "fear":|dishonest|sad|cowardly|courage|3|'courage' is opposite in meaning to 'fear'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "few":|sad|many|cowardly|dishonest|1|'many' is opposite in meaning to 'few'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "finish":|dishonest|cowardly|sad|begin|3|'begin' is opposite in meaning to 'finish'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "first":|dishonest|last|cowardly|sad|1|'last' is opposite in meaning to 'first'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "foolish":|sad|cowardly|dishonest|wise|3|'wise' is opposite in meaning to 'foolish'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "forget":|dishonest|sad|cowardly|remember|3|'remember' is opposite in meaning to 'forget'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "freedom":|dishonest|sad|cowardly|slavery|3|'slavery' is opposite in meaning to 'freedom'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "fresh":|cowardly|stale|dishonest|sad|1|'stale' is opposite in meaning to 'fresh'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "future":|dishonest|cowardly|past|sad|2|'past' is opposite in meaning to 'future'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "gentle":|dishonest|sad|cowardly|rough|3|'rough' is opposite in meaning to 'gentle'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "giant":|dwarf|cowardly|dishonest|sad|0|'dwarf' is opposite in meaning to 'giant'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "good":|cowardly|sad|dishonest|bad|3|'bad' is opposite in meaning to 'good'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "grief":|cowardly|joy|dishonest|sad|1|'joy' is opposite in meaning to 'grief'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "guilty":|cowardly|sad|innocent|dishonest|2|'innocent' is opposite in meaning to 'guilty'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hate":|sad|dishonest|cowardly|love|3|'love' is opposite in meaning to 'hate'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "health":|dishonest|sad|disease|cowardly|2|'disease' is opposite in meaning to 'health'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "heaven":|hell|dishonest|cowardly|sad|0|'hell' is opposite in meaning to 'heaven'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "heavy":|sad|dishonest|light|cowardly|2|'light' is opposite in meaning to 'heavy'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hell":|dishonest|sad|heaven|cowardly|2|'heaven' is opposite in meaning to 'hell'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "help":|sad|hinder|dishonest|cowardly|1|'hinder' is opposite in meaning to 'help'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hero":|cowardly|dishonest|villain|sad|2|'villain' is opposite in meaning to 'hero'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hide":|dishonest|cowardly|sad|show|3|'show' is opposite in meaning to 'hide'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hinder":|help|cowardly|dishonest|sad|0|'help' is opposite in meaning to 'hinder'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "honour":|sad|shame|cowardly|dishonest|1|'shame' is opposite in meaning to 'honour'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hope":|sad|dishonest|despair|cowardly|2|'despair' is opposite in meaning to 'hope'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hot":|cold|cowardly|sad|dishonest|0|'cold' is opposite in meaning to 'hot'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "huge":|cowardly|sad|tiny|dishonest|2|'tiny' is opposite in meaning to 'huge'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "hungry":|sad|cowardly|dishonest|full|3|'full' is opposite in meaning to 'hungry'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "import":|sad|cowardly|export|dishonest|2|'export' is opposite in meaning to 'import'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "in":|sad|out|cowardly|dishonest|1|'out' is opposite in meaning to 'in'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "innocent":|sad|guilty|cowardly|dishonest|1|'guilty' is opposite in meaning to 'innocent'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "inside":|dishonest|sad|cowardly|outside|3|'outside' is opposite in meaning to 'inside'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "intelligent":|sad|cowardly|dishonest|stupid|3|'stupid' is opposite in meaning to 'intelligent'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "interesting":|boring|dishonest|sad|cowardly|0|'boring' is opposite in meaning to 'interesting'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "joy":|cowardly|dishonest|sorrow|sad|2|'sorrow' is opposite in meaning to 'joy'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "junior":|senior|dishonest|sad|cowardly|0|'senior' is opposite in meaning to 'junior'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "justice":|cowardly|sad|injustice|dishonest|2|'injustice' is opposite in meaning to 'justice'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "king":|queen|sad|dishonest|cowardly|0|'queen' is opposite in meaning to 'king'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "knowledge":|cowardly|sad|ignorance|dishonest|2|'ignorance' is opposite in meaning to 'knowledge'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "land":|sad|cowardly|dishonest|sea|3|'sea' is opposite in meaning to 'land'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "last":|dishonest|cowardly|first|sad|2|'first' is opposite in meaning to 'last'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "leader":|cowardly|dishonest|sad|follower|3|'follower' is opposite in meaning to 'leader'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "learn":|teach|sad|cowardly|dishonest|0|'teach' is opposite in meaning to 'learn'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "left":|dishonest|sad|right|cowardly|2|'right' is opposite in meaning to 'left'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "lend":|dishonest|borrow|sad|cowardly|1|'borrow' is opposite in meaning to 'lend'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "less":|sad|dishonest|cowardly|more|3|'more' is opposite in meaning to 'less'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "life":|death|cowardly|dishonest|sad|0|'death' is opposite in meaning to 'life'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "like":|sad|dislike|dishonest|cowardly|1|'dislike' is opposite in meaning to 'like'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "little":|cowardly|dishonest|much|sad|2|'much' is opposite in meaning to 'little'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "loose":|sad|dishonest|tight|cowardly|2|'tight' is opposite in meaning to 'loose'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "lose":|cowardly|sad|dishonest|win|3|'win' is opposite in meaning to 'lose'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "loud":|cowardly|soft|sad|dishonest|1|'soft' is opposite in meaning to 'loud'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "major":|minor|dishonest|sad|cowardly|0|'minor' is opposite in meaning to 'major'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "man":|woman|sad|cowardly|dishonest|0|'woman' is opposite in meaning to 'man'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "master":|sad|servant|dishonest|cowardly|1|'servant' is opposite in meaning to 'master'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "maximum":|minimum|cowardly|sad|dishonest|0|'minimum' is opposite in meaning to 'maximum'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "mean":|sad|cowardly|dishonest|generous|3|'generous' is opposite in meaning to 'mean'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "mend":|cowardly|dishonest|sad|break|3|'break' is opposite in meaning to 'mend'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "mercy":|cowardly|cruelty|dishonest|sad|1|'cruelty' is opposite in meaning to 'mercy'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "mess":|sad|order|cowardly|dishonest|1|'order' is opposite in meaning to 'mess'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "middle":|sad|cowardly|end|dishonest|2|'end' is opposite in meaning to 'middle'.
+Class 10 English|Vocabulary|Antonyms II|Pick the word opposite in meaning to "mild":|dishonest|severe|cowardly|sad|1|'severe' is opposite in meaning to 'mild'.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who can use both hands equally well.|philanthropist|ambidextrous|polyglot|misanthropist|1|The one-word substitute is ambidextrous.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who loves mankind.|ambidextrous|polyglot|misanthropist|philanthropist|3|The one-word substitute is philanthropist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who hates mankind.|ambidextrous|philanthropist|polyglot|misanthropist|3|The one-word substitute is misanthropist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who speaks many languages.|ambidextrous|philanthropist|polyglot|misanthropist|2|The one-word substitute is polyglot.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who can do many things.|philanthropist|versatile|ambidextrous|misanthropist|1|The one-word substitute is versatile.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who lives alone.|philanthropist|misanthropist|ambidextrous|recluse|3|The one-word substitute is recluse.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who believes in God.|theist|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is theist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who does not believe in God.|misanthropist|ambidextrous|philanthropist|atheist|3|The one-word substitute is atheist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who knows everything.|omniscient|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is omniscient.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is all-powerful.|philanthropist|misanthropist|omnipotent|ambidextrous|2|The one-word substitute is omnipotent.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is present everywhere.|philanthropist|omnipresent|misanthropist|ambidextrous|1|The one-word substitute is omnipresent.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where birds are kept.|philanthropist|ambidextrous|aviary|misanthropist|2|The one-word substitute is aviary.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where bees are kept.|apiary|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is apiary.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where fish are kept.|philanthropist|aquarium|ambidextrous|misanthropist|1|The one-word substitute is aquarium.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where books are kept.|philanthropist|misanthropist|library|ambidextrous|2|The one-word substitute is library.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where animals are kept.|zoo|ambidextrous|misanthropist|philanthropist|0|The one-word substitute is zoo.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where dead bodies are buried.|cemetery|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is cemetery.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A place where dead bodies are burnt.|philanthropist|ambidextrous|misanthropist|crematorium|3|The one-word substitute is crematorium.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes books.|ambidextrous|philanthropist|misanthropist|author|3|The one-word substitute is author.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes poems.|poet|misanthropist|ambidextrous|philanthropist|0|The one-word substitute is poet.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who acts in plays.|misanthropist|philanthropist|actor|ambidextrous|2|The one-word substitute is actor.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who makes pots.|philanthropist|misanthropist|ambidextrous|potter|3|The one-word substitute is potter.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells bread.|philanthropist|ambidextrous|misanthropist|baker|3|The one-word substitute is baker.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who cuts hair.|barber|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is barber.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who makes shoes.|philanthropist|ambidextrous|cobbler|misanthropist|2|The one-word substitute is cobbler.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who treats the sick.|ambidextrous|philanthropist|misanthropist|doctor|3|The one-word substitute is doctor.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who teaches.|teacher|ambidextrous|philanthropist|misanthropist|0|The one-word substitute is teacher.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who farms.|misanthropist|farmer|ambidextrous|philanthropist|1|The one-word substitute is farmer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who catches fish.|fisherman|ambidextrous|misanthropist|philanthropist|0|The one-word substitute is fisherman.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who drives a car.|misanthropist|driver|ambidextrous|philanthropist|1|The one-word substitute is driver.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who flies an aeroplane.|misanthropist|pilot|philanthropist|ambidextrous|1|The one-word substitute is pilot.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who cooks food.|ambidextrous|philanthropist|misanthropist|cook|3|The one-word substitute is cook.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who serves food.|ambidextrous|philanthropist|waiter|misanthropist|2|The one-word substitute is waiter.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who guards.|watchman|misanthropist|philanthropist|ambidextrous|0|The one-word substitute is watchman.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who delivers letters.|postman|ambidextrous|misanthropist|philanthropist|0|The one-word substitute is postman.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells milk.|ambidextrous|philanthropist|milkman|misanthropist|2|The one-word substitute is milkman.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who steals.|ambidextrous|philanthropist|thief|misanthropist|2|The one-word substitute is thief.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who kills.|murderer|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is murderer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who lies.|liar|philanthropist|misanthropist|ambidextrous|0|The one-word substitute is liar.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who begs.|philanthropist|misanthropist|ambidextrous|beggar|3|The one-word substitute is beggar.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who travels.|ambidextrous|traveller|philanthropist|misanthropist|1|The one-word substitute is traveller.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who studies.|student|misanthropist|philanthropist|ambidextrous|0|The one-word substitute is student.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who works.|worker|misanthropist|philanthropist|ambidextrous|0|The one-word substitute is worker.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who plays.|philanthropist|misanthropist|player|ambidextrous|2|The one-word substitute is player.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sings.|ambidextrous|misanthropist|singer|philanthropist|2|The one-word substitute is singer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who dances.|ambidextrous|dancer|philanthropist|misanthropist|1|The one-word substitute is dancer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who paints.|philanthropist|painter|misanthropist|ambidextrous|1|The one-word substitute is painter.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes plays.|philanthropist|playwright|misanthropist|ambidextrous|1|The one-word substitute is playwright.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes novels.|misanthropist|philanthropist|novelist|ambidextrous|2|The one-word substitute is novelist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes history.|historian|philanthropist|misanthropist|ambidextrous|0|The one-word substitute is historian.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who writes for newspapers.|journalist|philanthropist|misanthropist|ambidextrous|0|The one-word substitute is journalist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who edits.|misanthropist|ambidextrous|philanthropist|editor|3|The one-word substitute is editor.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who makes furniture.|misanthropist|philanthropist|carpenter|ambidextrous|2|The one-word substitute is carpenter.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who builds houses.|misanthropist|philanthropist|builder|ambidextrous|2|The one-word substitute is builder.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who makes clothes.|ambidextrous|tailor|philanthropist|misanthropist|1|The one-word substitute is tailor.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who washes clothes.|washerman|misanthropist|ambidextrous|philanthropist|0|The one-word substitute is washerman.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells medicines.|philanthropist|chemist|misanthropist|ambidextrous|1|The one-word substitute is chemist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells flowers.|ambidextrous|misanthropist|philanthropist|florist|3|The one-word substitute is florist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells fruits.|misanthropist|philanthropist|fruiterer|ambidextrous|2|The one-word substitute is fruiterer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells vegetables.|ambidextrous|philanthropist|misanthropist|greengrocer|3|The one-word substitute is greengrocer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells meat.|butcher|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is butcher.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells fish.|misanthropist|fishmonger|philanthropist|ambidextrous|1|The one-word substitute is fishmonger.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells books.|ambidextrous|misanthropist|philanthropist|bookseller|3|The one-word substitute is bookseller.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells sweets.|misanthropist|philanthropist|confectioner|ambidextrous|2|The one-word substitute is confectioner.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells jewellery.|jeweller|ambidextrous|philanthropist|misanthropist|0|The one-word substitute is jeweller.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells watches.|philanthropist|misanthropist|ambidextrous|watchmaker|3|The one-word substitute is watchmaker.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells spectacles.|ambidextrous|misanthropist|optician|philanthropist|2|The one-word substitute is optician.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A person who sells groceries.|grocer|ambidextrous|philanthropist|misanthropist|0|The one-word substitute is grocer.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by the people.|misanthropist|ambidextrous|democracy|philanthropist|2|The one-word substitute is democracy.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by a king.|monarchy|ambidextrous|misanthropist|philanthropist|0|The one-word substitute is monarchy.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by a few.|oligarchy|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is oligarchy.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by the rich.|ambidextrous|philanthropist|plutocracy|misanthropist|2|The one-word substitute is plutocracy.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by priests.|philanthropist|misanthropist|ambidextrous|theocracy|3|The one-word substitute is theocracy.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A government by the military.|misanthropist|ambidextrous|philanthropist|military rule|3|The one-word substitute is military rule.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is against all government.|misanthropist|philanthropist|anarchist|ambidextrous|2|The one-word substitute is anarchist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who loves his country.|philanthropist|patriot|misanthropist|ambidextrous|1|The one-word substitute is patriot.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who loves himself.|ambidextrous|misanthropist|philanthropist|egoist|3|The one-word substitute is egoist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who thinks only of himself.|philanthropist|selfish|misanthropist|ambidextrous|1|The one-word substitute is selfish.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is selfless.|philanthropist|misanthropist|ambidextrous|altruist|3|The one-word substitute is altruist.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is fond of company.|philanthropist|ambidextrous|misanthropist|sociable|3|The one-word substitute is sociable.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: One who is fond of books.|bibliophile|philanthropist|misanthropist|ambidextrous|0|The one-word substitute is bibliophile.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A book of words.|ambidextrous|misanthropist|dictionary|philanthropist|2|The one-word substitute is dictionary.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A book of maps.|misanthropist|atlas|philanthropist|ambidextrous|1|The one-word substitute is atlas.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A book of accounts.|misanthropist|ledger|ambidextrous|philanthropist|1|The one-word substitute is ledger.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A book of laws.|code|philanthropist|misanthropist|ambidextrous|0|The one-word substitute is code.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A book of poems.|anthology|misanthropist|philanthropist|ambidextrous|0|The one-word substitute is anthology.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of books.|philanthropist|misanthropist|ambidextrous|catalogue|3|The one-word substitute is catalogue.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of names.|philanthropist|misanthropist|directory|ambidextrous|2|The one-word substitute is directory.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of goods.|ambidextrous|misanthropist|inventory|philanthropist|2|The one-word substitute is inventory.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of things to do.|ambidextrous|misanthropist|agenda|philanthropist|2|The one-word substitute is agenda.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of passengers.|misanthropist|philanthropist|ambidextrous|manifest|3|The one-word substitute is manifest.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of words.|ambidextrous|philanthropist|glossary|misanthropist|2|The one-word substitute is glossary.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of dates.|misanthropist|calendar|philanthropist|ambidextrous|1|The one-word substitute is calendar.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of events.|misanthropist|programme|philanthropist|ambidextrous|1|The one-word substitute is programme.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A list of questions.|questionnaire|misanthropist|ambidextrous|philanthropist|0|The one-word substitute is questionnaire.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A medicine that kills germs.|antiseptic|philanthropist|ambidextrous|misanthropist|0|The one-word substitute is antiseptic.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A medicine that cures all diseases.|ambidextrous|panacea|misanthropist|philanthropist|1|The one-word substitute is panacea.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A medicine that relieves pain.|misanthropist|ambidextrous|analgesic|philanthropist|2|The one-word substitute is analgesic.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A medicine that causes sleep.|misanthropist|sedative|philanthropist|ambidextrous|1|The one-word substitute is sedative.
+Class 10 English|Vocabulary|One-Word Substitutes|One word for: A substance that kills insects.|philanthropist|insecticide|ambidextrous|misanthropist|1|The one-word substitute is insecticide.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To break the ice":|to work late at night|to regret what cannot be undone|to start a conversation|to avoid the main point|2|'To break the ice' means to start a conversation.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To beat about the bush":|to regret what cannot be undone|to start a conversation|to work late at night|to avoid the main point|3|'To beat about the bush' means to avoid the main point.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To burn the midnight oil":|to start a conversation|to regret what cannot be undone|to avoid the main point|to work late at night|3|'To burn the midnight oil' means to work late at night.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To cry over spilt milk":|to start a conversation|to regret what cannot be undone|to work late at night|to avoid the main point|1|'To cry over spilt milk' means to regret what cannot be undone.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To cut a sorry figure":|to work late at night|to make a poor impression|to start a conversation|to avoid the main point|1|'To cut a sorry figure' means to make a poor impression.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To die in harness":|to start a conversation|to die while working|to avoid the main point|to work late at night|1|'To die in harness' means to die while working.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To end in smoke":|to work late at night|to start a conversation|to come to nothing|to avoid the main point|2|'To end in smoke' means to come to nothing.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To face the music":|to work late at night|to face the consequences|to avoid the main point|to start a conversation|1|'To face the music' means to face the consequences.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To get into hot water":|to start a conversation|to work late at night|to avoid the main point|to get into trouble|3|'To get into hot water' means to get into trouble.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To hit the nail on the head":|to work late at night|to start a conversation|to avoid the main point|to say exactly the right thing|3|'To hit the nail on the head' means to say exactly the right thing.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To keep the ball rolling":|to avoid the main point|to start a conversation|to keep the work going|to work late at night|2|'To keep the ball rolling' means to keep the work going.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To let the cat out of the bag":|to work late at night|to start a conversation|to avoid the main point|to reveal a secret|3|'To let the cat out of the bag' means to reveal a secret.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To make both ends meet":|to start a conversation|to avoid the main point|to live within one's income|to work late at night|2|'To make both ends meet' means to live within one's income.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To nip in the bud":|to stop at the start|to work late at night|to start a conversation|to avoid the main point|0|'To nip in the bud' means to stop at the start.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To put the cart before the horse":|to work late at night|to avoid the main point|to do things in the wrong order|to start a conversation|2|'To put the cart before the horse' means to do things in the wrong order.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To rain cats and dogs":|to avoid the main point|to start a conversation|to work late at night|to rain heavily|3|'To rain cats and dogs' means to rain heavily.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To read between the lines":|to work late at night|to start a conversation|to avoid the main point|to understand the hidden meaning|3|'To read between the lines' means to understand the hidden meaning.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To take to one's heels":|to avoid the main point|to run away|to start a conversation|to work late at night|1|'To take to one's heels' means to run away.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To turn a deaf ear":|to start a conversation|to avoid the main point|to refuse to listen|to work late at night|2|'To turn a deaf ear' means to refuse to listen.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To throw dust in one's eyes":|to start a conversation|to avoid the main point|to deceive|to work late at night|2|'To throw dust in one's eyes' means to deceive.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To add fuel to the fire":|to make matters worse|to work late at night|to start a conversation|to avoid the main point|0|'To add fuel to the fire' means to make matters worse.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the good books of":|to be in favour with|to avoid the main point|to start a conversation|to work late at night|0|'To be in the good books of' means to be in favour with.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the bad books of":|to start a conversation|to avoid the main point|to be out of favour with|to work late at night|2|'To be in the bad books of' means to be out of favour with.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at a loss":|to start a conversation|to work late at night|to avoid the main point|to be puzzled|3|'To be at a loss' means to be puzzled.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in a fix":|to start a conversation|to avoid the main point|to work late at night|to be in difficulty|3|'To be in a fix' means to be in difficulty.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the dark":|to avoid the main point|to start a conversation|to be unaware|to work late at night|2|'To be in the dark' means to be unaware.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the clouds":|to work late at night|to be absent-minded|to start a conversation|to avoid the main point|1|'To be in the clouds' means to be absent-minded.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in high spirits":|to start a conversation|to be cheerful|to avoid the main point|to work late at night|1|'To be in high spirits' means to be cheerful.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in low spirits":|to work late at night|to be sad|to avoid the main point|to start a conversation|1|'To be in low spirits' means to be sad.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the wrong":|to start a conversation|to avoid the main point|to be at fault|to work late at night|2|'To be in the wrong' means to be at fault.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the right":|to be correct|to avoid the main point|to start a conversation|to work late at night|0|'To be in the right' means to be correct.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be on the safe side":|to start a conversation|to work late at night|to be careful|to avoid the main point|2|'To be on the safe side' means to be careful.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be on the alert":|to work late at night|to avoid the main point|to start a conversation|to be watchful|3|'To be on the alert' means to be watchful.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be on good terms":|to work late at night|to start a conversation|to be friendly|to avoid the main point|2|'To be on good terms' means to be friendly.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be on bad terms":|to work late at night|to start a conversation|to avoid the main point|to be unfriendly|3|'To be on bad terms' means to be unfriendly.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be out of sorts":|to be unwell|to avoid the main point|to work late at night|to start a conversation|0|'To be out of sorts' means to be unwell.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be out of temper":|to start a conversation|to be angry|to avoid the main point|to work late at night|1|'To be out of temper' means to be angry.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be out of the question":|to be impossible|to avoid the main point|to start a conversation|to work late at night|0|'To be out of the question' means to be impossible.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be out of date":|to be old-fashioned|to start a conversation|to avoid the main point|to work late at night|0|'To be out of date' means to be old-fashioned.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be up to date":|to avoid the main point|to work late at night|to start a conversation|to be modern|3|'To be up to date' means to be modern.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at home in":|to work late at night|to be skilled in|to start a conversation|to avoid the main point|1|'To be at home in' means to be skilled in.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at large":|to start a conversation|to avoid the main point|to work late at night|to be free|3|'To be at large' means to be free.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at stake":|to work late at night|to be in danger|to avoid the main point|to start a conversation|1|'To be at stake' means to be in danger.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at sixes and sevens":|to start a conversation|to be in confusion|to avoid the main point|to work late at night|1|'To be at sixes and sevens' means to be in confusion.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at loggerheads":|to be in conflict|to start a conversation|to avoid the main point|to work late at night|0|'To be at loggerheads' means to be in conflict.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at daggers drawn":|to start a conversation|to avoid the main point|to be enemies|to work late at night|2|'To be at daggers drawn' means to be enemies.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at one's wits' end":|to be completely puzzled|to start a conversation|to avoid the main point|to work late at night|0|'To be at one's wits' end' means to be completely puzzled.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at the beck and call of":|to start a conversation|to work late at night|to be ready to obey|to avoid the main point|2|'To be at the beck and call of' means to be ready to obey.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be at the mercy of":|to avoid the main point|to start a conversation|to be under the power of|to work late at night|2|'To be at the mercy of' means to be under the power of.
+Class 10 English|Vocabulary|Idioms|Give the meaning of the idiom "To be in the soup":|to start a conversation|to avoid the main point|to be in trouble|to work late at night|2|'To be in the soup' means to be in trouble.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to start a conversation":|To cry over spilt milk|To break the ice|To beat about the bush|To burn the midnight oil|1|'To break the ice' means to start a conversation.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to avoid the main point":|To cry over spilt milk|To break the ice|To burn the midnight oil|To beat about the bush|3|'To beat about the bush' means to avoid the main point.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to work late at night":|To beat about the bush|To burn the midnight oil|To break the ice|To cry over spilt milk|1|'To burn the midnight oil' means to work late at night.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to regret what cannot be undone":|To burn the midnight oil|To beat about the bush|To cry over spilt milk|To break the ice|2|'To cry over spilt milk' means to regret what cannot be undone.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to make a poor impression":|To burn the midnight oil|To break the ice|To beat about the bush|To cut a sorry figure|3|'To cut a sorry figure' means to make a poor impression.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to die while working":|To burn the midnight oil|To die in harness|To beat about the bush|To break the ice|1|'To die in harness' means to die while working.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to come to nothing":|To burn the midnight oil|To end in smoke|To break the ice|To beat about the bush|1|'To end in smoke' means to come to nothing.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to face the consequences":|To break the ice|To beat about the bush|To burn the midnight oil|To face the music|3|'To face the music' means to face the consequences.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to get into trouble":|To get into hot water|To beat about the bush|To break the ice|To burn the midnight oil|0|'To get into hot water' means to get into trouble.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to say exactly the right thing":|To break the ice|To burn the midnight oil|To hit the nail on the head|To beat about the bush|2|'To hit the nail on the head' means to say exactly the right thing.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to keep the work going":|To beat about the bush|To keep the ball rolling|To break the ice|To burn the midnight oil|1|'To keep the ball rolling' means to keep the work going.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to reveal a secret":|To let the cat out of the bag|To beat about the bush|To burn the midnight oil|To break the ice|0|'To let the cat out of the bag' means to reveal a secret.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to live within one's income":|To make both ends meet|To break the ice|To burn the midnight oil|To beat about the bush|0|'To make both ends meet' means to live within one's income.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to stop at the start":|To burn the midnight oil|To nip in the bud|To beat about the bush|To break the ice|1|'To nip in the bud' means to stop at the start.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to do things in the wrong order":|To break the ice|To put the cart before the horse|To beat about the bush|To burn the midnight oil|1|'To put the cart before the horse' means to do things in the wrong order.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to rain heavily":|To beat about the bush|To burn the midnight oil|To break the ice|To rain cats and dogs|3|'To rain cats and dogs' means to rain heavily.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to understand the hidden meaning":|To burn the midnight oil|To beat about the bush|To read between the lines|To break the ice|2|'To read between the lines' means to understand the hidden meaning.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to run away":|To take to one's heels|To beat about the bush|To burn the midnight oil|To break the ice|0|'To take to one's heels' means to run away.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to refuse to listen":|To turn a deaf ear|To beat about the bush|To break the ice|To burn the midnight oil|0|'To turn a deaf ear' means to refuse to listen.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to deceive":|To break the ice|To beat about the bush|To throw dust in one's eyes|To burn the midnight oil|2|'To throw dust in one's eyes' means to deceive.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to make matters worse":|To add fuel to the fire|To beat about the bush|To break the ice|To burn the midnight oil|0|'To add fuel to the fire' means to make matters worse.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in favour with":|To break the ice|To burn the midnight oil|To be in the good books of|To beat about the bush|2|'To be in the good books of' means to be in favour with.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be out of favour with":|To beat about the bush|To break the ice|To be in the bad books of|To burn the midnight oil|2|'To be in the bad books of' means to be out of favour with.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be puzzled":|To be at a loss|To break the ice|To beat about the bush|To burn the midnight oil|0|'To be at a loss' means to be puzzled.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in difficulty":|To break the ice|To burn the midnight oil|To beat about the bush|To be in a fix|3|'To be in a fix' means to be in difficulty.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be unaware":|To burn the midnight oil|To break the ice|To beat about the bush|To be in the dark|3|'To be in the dark' means to be unaware.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be absent-minded":|To beat about the bush|To be in the clouds|To break the ice|To burn the midnight oil|1|'To be in the clouds' means to be absent-minded.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be cheerful":|To burn the midnight oil|To be in high spirits|To break the ice|To beat about the bush|1|'To be in high spirits' means to be cheerful.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be sad":|To burn the midnight oil|To be in low spirits|To break the ice|To beat about the bush|1|'To be in low spirits' means to be sad.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be at fault":|To burn the midnight oil|To break the ice|To beat about the bush|To be in the wrong|3|'To be in the wrong' means to be at fault.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be correct":|To break the ice|To beat about the bush|To burn the midnight oil|To be in the right|3|'To be in the right' means to be correct.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be careful":|To beat about the bush|To be on the safe side|To burn the midnight oil|To break the ice|1|'To be on the safe side' means to be careful.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be watchful":|To burn the midnight oil|To break the ice|To beat about the bush|To be on the alert|3|'To be on the alert' means to be watchful.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be friendly":|To break the ice|To burn the midnight oil|To be on good terms|To beat about the bush|2|'To be on good terms' means to be friendly.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be unfriendly":|To be on bad terms|To beat about the bush|To break the ice|To burn the midnight oil|0|'To be on bad terms' means to be unfriendly.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be unwell":|To break the ice|To burn the midnight oil|To beat about the bush|To be out of sorts|3|'To be out of sorts' means to be unwell.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be angry":|To beat about the bush|To break the ice|To burn the midnight oil|To be out of temper|3|'To be out of temper' means to be angry.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be impossible":|To break the ice|To beat about the bush|To be out of the question|To burn the midnight oil|2|'To be out of the question' means to be impossible.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be old-fashioned":|To burn the midnight oil|To break the ice|To be out of date|To beat about the bush|2|'To be out of date' means to be old-fashioned.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be modern":|To burn the midnight oil|To be up to date|To beat about the bush|To break the ice|1|'To be up to date' means to be modern.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be skilled in":|To beat about the bush|To burn the midnight oil|To be at home in|To break the ice|2|'To be at home in' means to be skilled in.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be free":|To burn the midnight oil|To beat about the bush|To break the ice|To be at large|3|'To be at large' means to be free.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in danger":|To burn the midnight oil|To break the ice|To beat about the bush|To be at stake|3|'To be at stake' means to be in danger.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in confusion":|To break the ice|To beat about the bush|To burn the midnight oil|To be at sixes and sevens|3|'To be at sixes and sevens' means to be in confusion.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in conflict":|To beat about the bush|To be at loggerheads|To break the ice|To burn the midnight oil|1|'To be at loggerheads' means to be in conflict.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be enemies":|To be at daggers drawn|To beat about the bush|To break the ice|To burn the midnight oil|0|'To be at daggers drawn' means to be enemies.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be completely puzzled":|To be at one's wits' end|To beat about the bush|To break the ice|To burn the midnight oil|0|'To be at one's wits' end' means to be completely puzzled.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be ready to obey":|To break the ice|To burn the midnight oil|To beat about the bush|To be at the beck and call of|3|'To be at the beck and call of' means to be ready to obey.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be under the power of":|To be at the mercy of|To beat about the bush|To burn the midnight oil|To break the ice|0|'To be at the mercy of' means to be under the power of.
+Class 10 English|Vocabulary|Idioms|Pick the idiom that means "to be in trouble":|To burn the midnight oil|To be in the soup|To break the ice|To beat about the bush|1|'To be in the soup' means to be in trouble.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Honesty is the best ___."|policy|race|man|nine|0|The complete proverb is: Honesty is the best policy.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Slow and steady wins the ___."|policy|nine|man|race|3|The complete proverb is: Slow and steady wins the race.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A stitch in time saves ___."|race|man|nine|policy|2|The complete proverb is: A stitch in time saves nine.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Time and tide wait for no ___."|man|race|nine|policy|0|The complete proverb is: Time and tide wait for no man.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Practice makes a man ___."|perfect|nine|policy|race|0|The complete proverb is: Practice makes a man perfect.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Health is ___."|policy|nine|race|wealth|3|The complete proverb is: Health is wealth.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Knowledge is ___."|policy|power|race|nine|1|The complete proverb is: Knowledge is power.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Unity is ___."|policy|nine|race|strength|3|The complete proverb is: Unity is strength.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Where there is a will, there is a ___."|race|way|policy|nine|1|The complete proverb is: Where there is a will, there is a way.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "All that glitters is not ___."|nine|policy|race|gold|3|The complete proverb is: All that glitters is not gold.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A friend in need is a friend ___."|nine|indeed|policy|race|1|The complete proverb is: A friend in need is a friend indeed.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Birds of a feather flock ___."|together|race|nine|policy|0|The complete proverb is: Birds of a feather flock together.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Charity begins at ___."|home|nine|policy|race|0|The complete proverb is: Charity begins at home.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Cut your coat according to your ___."|policy|race|cloth|nine|2|The complete proverb is: Cut your coat according to your cloth.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Don't count your chickens before they are ___."|race|nine|hatched|policy|2|The complete proverb is: Don't count your chickens before they are hatched.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Early to bed and early to rise makes a man healthy, wealthy and ___."|nine|race|wise|policy|2|The complete proverb is: Early to bed and early to rise makes a man healthy, wealthy and wise.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Empty vessels make the most ___."|policy|noise|nine|race|1|The complete proverb is: Empty vessels make the most noise.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Every cloud has a silver ___."|race|nine|policy|lining|3|The complete proverb is: Every cloud has a silver lining.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "God helps those who help ___."|policy|race|nine|themselves|3|The complete proverb is: God helps those who help themselves.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Haste makes ___."|waste|nine|race|policy|0|The complete proverb is: Haste makes waste.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "It is never too late to ___."|race|mend|policy|nine|1|The complete proverb is: It is never too late to mend.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Look before you ___."|policy|leap|race|nine|1|The complete proverb is: Look before you leap.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Make hay while the sun ___."|shines|nine|policy|race|0|The complete proverb is: Make hay while the sun shines.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Necessity is the mother of ___."|nine|race|invention|policy|2|The complete proverb is: Necessity is the mother of invention.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "No pain, no ___."|nine|gain|policy|race|1|The complete proverb is: No pain, no gain.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Once bitten, twice ___."|shy|policy|nine|race|0|The complete proverb is: Once bitten, twice shy.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Rome was not built in a ___."|race|nine|day|policy|2|The complete proverb is: Rome was not built in a day.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Strike while the iron is ___."|hot|nine|policy|race|0|The complete proverb is: Strike while the iron is hot.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "The pen is mightier than the ___."|race|policy|sword|nine|2|The complete proverb is: The pen is mightier than the sword.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Two heads are better than ___."|nine|race|one|policy|2|The complete proverb is: Two heads are better than one.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A bad workman blames his ___."|nine|tools|race|policy|1|The complete proverb is: A bad workman blames his tools.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A barking dog seldom ___."|policy|nine|bites|race|2|The complete proverb is: A barking dog seldom bites.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A bird in hand is worth two in the ___."|nine|bush|race|policy|1|The complete proverb is: A bird in hand is worth two in the bush.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A drowning man catches at a ___."|race|nine|straw|policy|2|The complete proverb is: A drowning man catches at a straw.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A little knowledge is a dangerous ___."|nine|policy|thing|race|2|The complete proverb is: A little knowledge is a dangerous thing.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A man is known by the company he ___."|policy|nine|race|keeps|3|The complete proverb is: A man is known by the company he keeps.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "A rolling stone gathers no ___."|race|policy|moss|nine|2|The complete proverb is: A rolling stone gathers no moss.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Actions speak louder than ___."|words|nine|policy|race|0|The complete proverb is: Actions speak louder than words.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "All is well that ends ___."|well|policy|nine|race|0|The complete proverb is: All is well that ends well.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "An apple a day keeps the doctor ___."|away|policy|race|nine|0|The complete proverb is: An apple a day keeps the doctor away.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "As you sow, so shall you ___."|race|policy|reap|nine|2|The complete proverb is: As you sow, so shall you reap.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Better late than ___."|policy|race|never|nine|2|The complete proverb is: Better late than never.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Blood is thicker than ___."|water|race|policy|nine|0|The complete proverb is: Blood is thicker than water.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Cleanliness is next to ___."|race|policy|nine|godliness|3|The complete proverb is: Cleanliness is next to godliness.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Cowards die many times before their ___."|race|death|policy|nine|1|The complete proverb is: Cowards die many times before their death.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Do not put all your eggs in one ___."|nine|policy|race|basket|3|The complete proverb is: Do not put all your eggs in one basket.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Don't judge a book by its ___."|policy|cover|nine|race|1|The complete proverb is: Don't judge a book by its cover.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "East or West, home is ___."|policy|nine|best|race|2|The complete proverb is: East or West, home is best.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Every dog has his ___."|policy|day|race|nine|1|The complete proverb is: Every dog has his day.
+Class 10 English|Vocabulary|Proverbs|Complete the proverb: "Failures are the pillars of ___."|success|policy|nine|race|0|The complete proverb is: Failures are the pillars of success.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Brave people succeed."?|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|Fortune favours the brave.|3|The proverb is: Fortune favours the brave.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Wise people think the same way."?|Great minds think alike.|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|0|The proverb is: Great minds think alike.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "The final success matters most."?|He who laughs last laughs best.|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|0|The proverb is: He who laughs last laughs best.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "A quarrel needs two people."?|A stitch in time saves nine.|Honesty is the best policy.|It takes two to make a quarrel.|Slow and steady wins the race.|2|The proverb is: It takes two to make a quarrel.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Kindness brings kindness in return."?|Kindness begets kindness.|Honesty is the best policy.|A stitch in time saves nine.|Slow and steady wins the race.|0|The proverb is: Kindness begets kindness.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Happiness spreads to others."?|Slow and steady wins the race.|Laugh and the world laughs with you.|Honesty is the best policy.|A stitch in time saves nine.|1|The proverb is: Laugh and the world laughs with you.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Do not disturb a settled matter."?|Let sleeping dogs lie.|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|0|The proverb is: Let sleeping dogs lie.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Life is full of difficulties."?|Honesty is the best policy.|A stitch in time saves nine.|Life is not a bed of roses.|Slow and steady wins the race.|2|The proverb is: Life is not a bed of roses.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Man plans, but God decides."?|Honesty is the best policy.|A stitch in time saves nine.|Man proposes, God disposes.|Slow and steady wins the race.|2|The proverb is: Man proposes, God disposes.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Money makes things move."?|Slow and steady wins the race.|Money makes the mare go.|A stitch in time saves nine.|Honesty is the best policy.|1|The proverb is: Money makes the mare go.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "No one can live alone."?|A stitch in time saves nine.|No man is an island.|Honesty is the best policy.|Slow and steady wins the race.|1|The proverb is: No man is an island.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Success brings more success."?|Nothing succeeds like success.|Slow and steady wins the race.|Honesty is the best policy.|A stitch in time saves nine.|0|The proverb is: Nothing succeeds like success.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Opposite natures cannot agree."?|Honesty is the best policy.|Slow and steady wins the race.|Oil and water do not mix.|A stitch in time saves nine.|2|The proverb is: Oil and water do not mix.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "What is not seen is forgotten."?|A stitch in time saves nine.|Honesty is the best policy.|Out of sight, out of mind.|Slow and steady wins the race.|2|The proverb is: Out of sight, out of mind.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "It is better to prevent than to cure."?|Slow and steady wins the race.|Honesty is the best policy.|Prevention is better than cure.|A stitch in time saves nine.|2|The proverb is: Prevention is better than cure.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Pride leads to ruin."?|Pride goes before a fall.|Honesty is the best policy.|A stitch in time saves nine.|Slow and steady wins the race.|0|The proverb is: Pride goes before a fall.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Quiet people are often deep thinkers."?|Slow and steady wins the race.|A stitch in time saves nine.|Still waters run deep.|Honesty is the best policy.|2|The proverb is: Still waters run deep.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Early effort brings success."?|A stitch in time saves nine.|Slow and steady wins the race.|The early bird catches the worm.|Honesty is the best policy.|2|The proverb is: The early bird catches the worm.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "People think others are better off."?|The grass is always greener on the other side.|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|0|The proverb is: The grass is always greener on the other side.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Mothers shape the future."?|A stitch in time saves nine.|Slow and steady wins the race.|Honesty is the best policy.|The hand that rocks the cradle rules the world.|3|The proverb is: The hand that rocks the cradle rules the world.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "A thing is judged by its result."?|Slow and steady wins the race.|The proof of the pudding is in the eating.|Honesty is the best policy.|A stitch in time saves nine.|1|The proverb is: The proof of the pudding is in the eating.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Every rumour has some truth."?|Honesty is the best policy.|Slow and steady wins the race.|There is no smoke without fire.|A stitch in time saves nine.|2|The proverb is: There is no smoke without fire.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Forgiveness is a great virtue."?|A stitch in time saves nine.|Honesty is the best policy.|Slow and steady wins the race.|To err is human, to forgive divine.|3|The proverb is: To err is human, to forgive divine.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Real life is stranger than stories."?|A stitch in time saves nine.|Honesty is the best policy.|Slow and steady wins the race.|Truth is stranger than fiction.|3|The proverb is: Truth is stranger than fiction.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Change makes life interesting."?|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|Variety is the spice of life.|3|The proverb is: Variety is the spice of life.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Goodness is rewarded by itself."?|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|Virtue is its own reward.|3|The proverb is: Virtue is its own reward.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Do not waste, and you will not lack."?|Honesty is the best policy.|Waste not, want not.|Slow and steady wins the race.|A stitch in time saves nine.|1|The proverb is: Waste not, want not.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "A good start means half the work is done."?|Slow and steady wins the race.|A stitch in time saves nine.|Well begun is half done.|Honesty is the best policy.|2|The proverb is: Well begun is half done.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Follow the customs of the place."?|Slow and steady wins the race.|A stitch in time saves nine.|When in Rome, do as the Romans do.|Honesty is the best policy.|2|The proverb is: When in Rome, do as the Romans do.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "People misbehave when no one is watching."?|Honesty is the best policy.|Slow and steady wins the race.|A stitch in time saves nine.|While the cat is away, the mice will play.|3|The proverb is: While the cat is away, the mice will play.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "A group is as strong as its weakest member."?|A chain is only as strong as its weakest link.|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|0|The proverb is: A chain is only as strong as its weakest link.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Every great task begins with a small step."?|Slow and steady wins the race.|A stitch in time saves nine.|Honesty is the best policy.|A journey of a thousand miles begins with a single step.|3|The proverb is: A journey of a thousand miles begins with a single step.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "A picture explains more than words."?|Slow and steady wins the race.|A stitch in time saves nine.|A picture is worth a thousand words.|Honesty is the best policy.|2|The proverb is: A picture is worth a thousand words.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Saving money is like earning it."?|Slow and steady wins the race.|A stitch in time saves nine.|A penny saved is a penny earned.|Honesty is the best policy.|2|The proverb is: A penny saved is a penny earned.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Waiting makes time seem longer."?|A stitch in time saves nine.|Slow and steady wins the race.|A watched pot never boils.|Honesty is the best policy.|2|The proverb is: A watched pot never boils.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Distance increases love."?|Honesty is the best policy.|A stitch in time saves nine.|Slow and steady wins the race.|Absence makes the heart grow fonder.|3|The proverb is: Absence makes the heart grow fonder.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Many ways lead to the same goal."?|A stitch in time saves nine.|Honesty is the best policy.|Slow and steady wins the race.|All roads lead to Rome.|3|The proverb is: All roads lead to Rome.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Beauty depends on the viewer."?|Slow and steady wins the race.|Beauty is in the eye of the beholder.|Honesty is the best policy.|A stitch in time saves nine.|1|The proverb is: Beauty is in the eye of the beholder.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Those who ask cannot demand."?|A stitch in time saves nine.|Beggars cannot be choosers.|Slow and steady wins the race.|Honesty is the best policy.|1|The proverb is: Beggars cannot be choosers.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Caution is better than regret."?|Honesty is the best policy.|Slow and steady wins the race.|Better to be safe than sorry.|A stitch in time saves nine.|2|The proverb is: Better to be safe than sorry.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Boys behave in their natural way."?|Honesty is the best policy.|A stitch in time saves nine.|Boys will be boys.|Slow and steady wins the race.|2|The proverb is: Boys will be boys.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Short speech is clever."?|Brevity is the soul of wit.|A stitch in time saves nine.|Slow and steady wins the race.|Honesty is the best policy.|0|The proverb is: Brevity is the soul of wit.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Work comes before enjoyment."?|Slow and steady wins the race.|Business before pleasure.|Honesty is the best policy.|A stitch in time saves nine.|1|The proverb is: Business before pleasure.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Peace follows trouble."?|Calm after storm.|A stitch in time saves nine.|Honesty is the best policy.|Slow and steady wins the race.|0|The proverb is: Calm after storm.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Care brings safety."?|Caution is the parent of safety.|A stitch in time saves nine.|Slow and steady wins the race.|Honesty is the best policy.|0|The proverb is: Caution is the parent of safety.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Character matters more than dress."?|A stitch in time saves nine.|Slow and steady wins the race.|Clothes do not make the man.|Honesty is the best policy.|2|The proverb is: Clothes do not make the man.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Satisfaction brings happiness."?|A stitch in time saves nine.|Contentment is happiness.|Slow and steady wins the race.|Honesty is the best policy.|1|The proverb is: Contentment is happiness.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Politeness is free."?|Courtesy costs nothing.|Slow and steady wins the race.|Honesty is the best policy.|A stitch in time saves nine.|0|The proverb is: Courtesy costs nothing.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Crime brings no real gain."?|A stitch in time saves nine.|Slow and steady wins the race.|Honesty is the best policy.|Crime does not pay.|3|The proverb is: Crime does not pay.
+Class 10 English|Vocabulary|Proverbs|Which proverb means: "Too much curiosity is dangerous."?|A stitch in time saves nine.|Honesty is the best policy.|Curiosity killed the cat.|Slow and steady wins the race.|2|The proverb is: Curiosity killed the cat.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "happy":|unfair|unlucky|unhappy|unkind|2|'un-' + 'happy' = 'unhappy'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "kind":|unkind|unlucky|unhappy|unfair|0|'un-' + 'kind' = 'unkind'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "lucky":|unfair|unlucky|unkind|unhappy|1|'un-' + 'lucky' = 'unlucky'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "fair":|unkind|unlucky|unfair|unhappy|2|'un-' + 'fair' = 'unfair'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "usual":|unlucky|unkind|unusual|unhappy|2|'un-' + 'usual' = 'unusual'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "known":|unkind|unknown|unhappy|unlucky|1|'un-' + 'known' = 'unknown'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "able":|unhappy|unable|unlucky|unkind|1|'un-' + 'able' = 'unable'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "true":|unlucky|untrue|unkind|unhappy|1|'un-' + 'true' = 'untrue'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "safe":|unsafe|unhappy|unlucky|unkind|0|'un-' + 'safe' = 'unsafe'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "clean":|unlucky|unhappy|unkind|unclean|3|'un-' + 'clean' = 'unclean'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "healthy":|unhealthy|unlucky|unhappy|unkind|0|'un-' + 'healthy' = 'unhealthy'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "pleasant":|unkind|unhappy|unpleasant|unlucky|2|'un-' + 'pleasant' = 'unpleasant'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "grateful":|ungrateful|unhappy|unlucky|unkind|0|'un-' + 'grateful' = 'ungrateful'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "fortunate":|unfortunate|unlucky|unkind|unhappy|0|'un-' + 'fortunate' = 'unfortunate'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "faithful":|unlucky|unkind|unfaithful|unhappy|2|'un-' + 'faithful' = 'unfaithful'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "un-" to "tidy":|unlucky|unkind|untidy|unhappy|2|'un-' + 'tidy' = 'untidy'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "honest":|unlucky|unkind|dishonest|unhappy|2|'dis-' + 'honest' = 'dishonest'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "agree":|disagree|unlucky|unhappy|unkind|0|'dis-' + 'agree' = 'disagree'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "like":|unlucky|unhappy|dislike|unkind|2|'dis-' + 'like' = 'dislike'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "obey":|unkind|disobey|unlucky|unhappy|1|'dis-' + 'obey' = 'disobey'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "loyal":|disloyal|unhappy|unkind|unlucky|0|'dis-' + 'loyal' = 'disloyal'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "appear":|disappear|unlucky|unhappy|unkind|0|'dis-' + 'appear' = 'disappear'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "order":|unkind|unlucky|unhappy|disorder|3|'dis-' + 'order' = 'disorder'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "dis-" to "respect":|unkind|unhappy|unlucky|disrespect|3|'dis-' + 'respect' = 'disrespect'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "complete":|unhappy|unlucky|unkind|incomplete|3|'in-' + 'complete' = 'incomplete'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "correct":|unlucky|incorrect|unhappy|unkind|1|'in-' + 'correct' = 'incorrect'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "direct":|unkind|unhappy|indirect|unlucky|2|'in-' + 'direct' = 'indirect'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "visible":|unlucky|unhappy|invisible|unkind|2|'in-' + 'visible' = 'invisible'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "capable":|incapable|unlucky|unhappy|unkind|0|'in-' + 'capable' = 'incapable'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "active":|unkind|unlucky|unhappy|inactive|3|'in-' + 'active' = 'inactive'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "formal":|informal|unhappy|unkind|unlucky|0|'in-' + 'formal' = 'informal'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "in-" to "accurate":|unkind|inaccurate|unhappy|unlucky|1|'in-' + 'accurate' = 'inaccurate'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "possible":|unlucky|unkind|impossible|unhappy|2|'im-' + 'possible' = 'impossible'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "moral":|immoral|unkind|unhappy|unlucky|0|'im-' + 'moral' = 'immoral'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "patient":|unkind|impatient|unhappy|unlucky|1|'im-' + 'patient' = 'impatient'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "polite":|unhappy|unkind|unlucky|impolite|3|'im-' + 'polite' = 'impolite'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "pure":|unlucky|unhappy|impure|unkind|2|'im-' + 'pure' = 'impure'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "perfect":|unkind|imperfect|unlucky|unhappy|1|'im-' + 'perfect' = 'imperfect'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "proper":|improper|unlucky|unkind|unhappy|0|'im-' + 'proper' = 'improper'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "im-" to "mortal":|unlucky|unhappy|unkind|immortal|3|'im-' + 'mortal' = 'immortal'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "il-" to "legal":|illegal|unhappy|unlucky|unkind|0|'il-' + 'legal' = 'illegal'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "il-" to "literate":|illiterate|unlucky|unhappy|unkind|0|'il-' + 'literate' = 'illiterate'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "il-" to "logical":|illogical|unlucky|unkind|unhappy|0|'il-' + 'logical' = 'illogical'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "ir-" to "regular":|unlucky|irregular|unhappy|unkind|1|'ir-' + 'regular' = 'irregular'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "ir-" to "responsible":|irresponsible|unlucky|unhappy|unkind|0|'ir-' + 'responsible' = 'irresponsible'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "ir-" to "relevant":|unkind|unhappy|unlucky|irrelevant|3|'ir-' + 'relevant' = 'irrelevant'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "mis-" to "take":|unkind|unlucky|unhappy|mistake|3|'mis-' + 'take' = 'mistake'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "mis-" to "understand":|misunderstand|unhappy|unkind|unlucky|0|'mis-' + 'understand' = 'misunderstand'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "mis-" to "behave":|misbehave|unkind|unlucky|unhappy|0|'mis-' + 'behave' = 'misbehave'.
+Class 10 English|Vocabulary|Prefixes|Pick the word formed by adding the prefix "mis-" to "use":|unlucky|unhappy|misuse|unkind|2|'mis-' + 'use' = 'misuse'.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "de-" mean?|not|down|before|wrongly|1|The prefix 'de-' means down.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "co-" mean?|not|together|before|wrongly|1|The prefix 'co-' means together.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "ex-" mean?|before|not|out|wrongly|2|The prefix 'ex-' means out.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "trans-" mean?|before|across|wrongly|not|1|The prefix 'trans-' means across.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "tri-" mean?|wrongly|three|not|before|1|The prefix 'tri-' means three.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "multi-" mean?|wrongly|before|many|not|2|The prefix 'multi-' means many.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "mono-" mean?|before|one|not|wrongly|1|The prefix 'mono-' means one.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "poly-" mean?|before|many|not|wrongly|1|The prefix 'poly-' means many.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "ultra-" mean?|beyond|before|wrongly|not|0|The prefix 'ultra-' means beyond.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "extra-" mean?|not|outside|before|wrongly|1|The prefix 'extra-' means outside.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "counter-" mean?|not|before|wrongly|against|3|The prefix 'counter-' means against.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "pro-" mean?|wrongly|before|for|not|2|The prefix 'pro-' means for.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "down-" mean?|wrongly|down|not|before|1|The prefix 'down-' means down.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "off-" mean?|wrongly|away|before|not|1|The prefix 'off-' means away.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "on-" mean?|on|not|before|wrongly|0|The prefix 'on-' means on.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "by-" mean?|before|by|not|wrongly|1|The prefix 'by-' means by.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "with-" mean?|before|not|with|wrongly|2|The prefix 'with-' means with.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "for-" mean?|for|not|before|wrongly|0|The prefix 'for-' means for.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "against-" mean?|before|wrongly|against|not|2|The prefix 'against-' means against.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "before-" mean?|before|wrongly|not|again|0|The prefix 'before-' means before.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "after-" mean?|before|not|wrongly|after|3|The prefix 'after-' means after.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "between-" mean?|not|between|before|wrongly|1|The prefix 'between-' means between.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "among-" mean?|before|among|wrongly|not|1|The prefix 'among-' means among.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "through-" mean?|wrongly|before|not|through|3|The prefix 'through-' means through.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "across-" mean?|not|wrongly|before|across|3|The prefix 'across-' means across.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "along-" mean?|not|before|wrongly|along|3|The prefix 'along-' means along.
+Class 10 English|Vocabulary|Prefixes|What does the prefix "behind-" mean?|not|behind|before|wrongly|1|The prefix 'behind-' means behind.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "happy":|happiness|kindness|weakness|darkness|0|'happy' + '-ness' = 'happiness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "kind":|weakness|happiness|darkness|kindness|3|'kind' + '-ness' = 'kindness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "dark":|darkness|weakness|happiness|kindness|0|'dark' + '-ness' = 'darkness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "weak":|kindness|weakness|darkness|happiness|1|'weak' + '-ness' = 'weakness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "sad":|happiness|darkness|kindness|sadness|3|'sad' + '-ness' = 'sadness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "good":|kindness|happiness|darkness|goodness|3|'good' + '-ness' = 'goodness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "great":|greatness|happiness|darkness|kindness|0|'great' + '-ness' = 'greatness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "bold":|kindness|darkness|boldness|happiness|2|'bold' + '-ness' = 'boldness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "blind":|darkness|blindness|happiness|kindness|1|'blind' + '-ness' = 'blindness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "ill":|kindness|darkness|illness|happiness|2|'ill' + '-ness' = 'illness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "sick":|darkness|kindness|sickness|happiness|2|'sick' + '-ness' = 'sickness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "rich":|kindness|happiness|richness|darkness|2|'rich' + '-ness' = 'richness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "soft":|softness|darkness|happiness|kindness|0|'soft' + '-ness' = 'softness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "sweet":|kindness|sweetness|happiness|darkness|1|'sweet' + '-ness' = 'sweetness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "glad":|happiness|kindness|darkness|gladness|3|'glad' + '-ness' = 'gladness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "mad":|madness|happiness|kindness|darkness|0|'mad' + '-ness' = 'madness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "rude":|kindness|happiness|darkness|rudeness|3|'rude' + '-ness' = 'rudeness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "polite":|kindness|darkness|politeness|happiness|2|'polite' + '-ness' = 'politeness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "quick":|quickness|kindness|happiness|darkness|0|'quick' + '-ness' = 'quickness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "slow":|happiness|kindness|darkness|slowness|3|'slow' + '-ness' = 'slowness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "bright":|brightness|kindness|happiness|darkness|0|'bright' + '-ness' = 'brightness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "dull":|kindness|darkness|happiness|dullness|3|'dull' + '-ness' = 'dullness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "fair":|kindness|darkness|happiness|fairness|3|'fair' + '-ness' = 'fairness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "fit":|darkness|happiness|fitness|kindness|2|'fit' + '-ness' = 'fitness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "eager":|eagerness|happiness|kindness|darkness|0|'eager' + '-ness' = 'eagerness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-ness" to "aware":|kindness|happiness|darkness|awareness|3|'aware' + '-ness' = 'awareness'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "care":|darkness|happiness|kindness|careless|3|'care' + '-less' = 'careless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "hope":|kindness|hopeless|happiness|darkness|1|'hope' + '-less' = 'hopeless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "help":|helpless|darkness|happiness|kindness|0|'help' + '-less' = 'helpless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "use":|happiness|kindness|darkness|useless|3|'use' + '-less' = 'useless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "home":|darkness|happiness|kindness|homeless|3|'home' + '-less' = 'homeless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "fear":|happiness|darkness|kindness|fearless|3|'fear' + '-less' = 'fearless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "pain":|happiness|painless|darkness|kindness|1|'pain' + '-less' = 'painless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "harm":|harmless|happiness|darkness|kindness|0|'harm' + '-less' = 'harmless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "end":|endless|darkness|kindness|happiness|0|'end' + '-less' = 'endless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "count":|countless|happiness|kindness|darkness|0|'count' + '-less' = 'countless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "worth":|darkness|kindness|happiness|worthless|3|'worth' + '-less' = 'worthless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "faith":|faithless|happiness|darkness|kindness|0|'faith' + '-less' = 'faithless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "rest":|darkness|happiness|restless|kindness|2|'rest' + '-less' = 'restless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "sleep":|kindness|darkness|happiness|sleepless|3|'sleep' + '-less' = 'sleepless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "thought":|happiness|thoughtless|kindness|darkness|1|'thought' + '-less' = 'thoughtless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "meaning":|meaningless|happiness|kindness|darkness|0|'meaning' + '-less' = 'meaningless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "power":|kindness|darkness|happiness|powerless|3|'power' + '-less' = 'powerless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "job":|jobless|kindness|darkness|happiness|0|'job' + '-less' = 'jobless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "child":|childless|kindness|darkness|happiness|0|'child' + '-less' = 'childless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "mother":|motherless|kindness|darkness|happiness|0|'mother' + '-less' = 'motherless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "father":|kindness|fatherless|happiness|darkness|1|'father' + '-less' = 'fatherless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "friend":|darkness|friendless|happiness|kindness|1|'friend' + '-less' = 'friendless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "penny":|kindness|penniless|happiness|darkness|1|'penny' + '-less' = 'penniless'.
+Class 10 English|Vocabulary|Suffixes|Pick the word formed by adding the suffix "-less" to "colour":|kindness|darkness|happiness|colourless|3|'colour' + '-less' = 'colourless'.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-sion" mean?|state of|act of|one who|belief in|1|The suffix '-sion' means act of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ty" mean?|act of|belief in|state of|one who|2|The suffix '-ty' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ic" mean?|state of|one who|relating to|act of|2|The suffix '-ic' means relating to.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ize" mean?|one who|act of|to make|state of|2|The suffix '-ize' means to make.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ify" mean?|act of|one who|state of|to make|3|The suffix '-ify' means to make.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ward" mean?|in the direction of|one who|act of|state of|0|The suffix '-ward' means in the direction of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-wise" mean?|in the manner of|one who|state of|act of|0|The suffix '-wise' means in the manner of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ance" mean?|act of|belief in|state of|one who|2|The suffix '-ance' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ence" mean?|belief in|state of|act of|one who|1|The suffix '-ence' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ent" mean?|act of|one who|belief in|state of|1|The suffix '-ent' means one who.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ary" mean?|state of|relating to|act of|one who|1|The suffix '-ary' means relating to.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ery" mean?|state of|one who|place of|act of|2|The suffix '-ery' means place of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ory" mean?|one who|act of|state of|place of|3|The suffix '-ory' means place of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ure" mean?|one who|state of|belief in|act of|3|The suffix '-ure' means act of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ette" mean?|one who|state of|small|act of|2|The suffix '-ette' means small.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-let" mean?|state of|one who|act of|small|3|The suffix '-let' means small.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ling" mean?|act of|state of|small|one who|2|The suffix '-ling' means small.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ess" mean?|one who|act of|state of|female|3|The suffix '-ess' means female.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-rix" mean?|one who|female|state of|act of|1|The suffix '-rix' means female.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ine" mean?|act of|state of|one who|female|3|The suffix '-ine' means female.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-th" mean?|one who|act of|state of|belief in|2|The suffix '-th' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-t" mean?|belief in|one who|act of|state of|3|The suffix '-t' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ce" mean?|belief in|state of|act of|one who|1|The suffix '-ce' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-cy" mean?|state of|one who|belief in|act of|0|The suffix '-cy' means state of.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-fy" mean?|act of|to make|state of|one who|1|The suffix '-fy' means to make.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-ise" mean?|state of|one who|act of|to make|3|The suffix '-ise' means to make.
+Class 10 English|Vocabulary|Suffixes|What does the suffix "-wards" mean?|act of|in the direction of|one who|state of|1|The suffix '-wards' means in the direction of.
+Class 10 English|Vocabulary|Root Words|The root word "dict" means:|write|carry|say|life|2|The root 'dict' means say.
+Class 10 English|Vocabulary|Root Words|The root word "scrib" means:|say|carry|write|life|2|The root 'scrib' means write.
+Class 10 English|Vocabulary|Root Words|The root word "script" means:|life|write|carry|say|1|The root 'script' means write.
+Class 10 English|Vocabulary|Root Words|The root word "port" means:|write|carry|say|life|1|The root 'port' means carry.
+Class 10 English|Vocabulary|Root Words|The root word "bio" means:|write|carry|life|say|2|The root 'bio' means life.
+Class 10 English|Vocabulary|Root Words|The root word "geo" means:|say|carry|earth|write|2|The root 'geo' means earth.
+Class 10 English|Vocabulary|Root Words|The root word "tele" means:|write|carry|far|say|2|The root 'tele' means far.
+Class 10 English|Vocabulary|Root Words|The root word "photo" means:|light|carry|say|write|0|The root 'photo' means light.
+Class 10 English|Vocabulary|Root Words|The root word "graph" means:|say|life|write|carry|2|The root 'graph' means write.
+Class 10 English|Vocabulary|Root Words|The root word "phone" means:|say|carry|write|sound|3|The root 'phone' means sound.
+Class 10 English|Vocabulary|Root Words|The root word "auto" means:|say|write|carry|self|3|The root 'auto' means self.
+Class 10 English|Vocabulary|Root Words|The root word "micro" means:|carry|say|write|small|3|The root 'micro' means small.
+Class 10 English|Vocabulary|Root Words|The root word "mega" means:|say|write|carry|large|3|The root 'mega' means large.
+Class 10 English|Vocabulary|Root Words|The root word "mono" means:|one|carry|say|write|0|The root 'mono' means one.
+Class 10 English|Vocabulary|Root Words|The root word "poly" means:|write|say|many|carry|2|The root 'poly' means many.
+Class 10 English|Vocabulary|Root Words|The root word "bi" means:|say|carry|two|write|2|The root 'bi' means two.
+Class 10 English|Vocabulary|Root Words|The root word "tri" means:|write|carry|three|say|2|The root 'tri' means three.
+Class 10 English|Vocabulary|Root Words|The root word "pre" means:|say|before|write|carry|1|The root 'pre' means before.
+Class 10 English|Vocabulary|Root Words|The root word "post" means:|write|carry|say|after|3|The root 'post' means after.
+Class 10 English|Vocabulary|Root Words|The root word "sub" means:|carry|say|under|write|2|The root 'sub' means under.
+Class 10 English|Vocabulary|Root Words|The root word "super" means:|above|carry|say|write|0|The root 'super' means above.
+Class 10 English|Vocabulary|Root Words|The root word "inter" means:|write|carry|say|between|3|The root 'inter' means between.
+Class 10 English|Vocabulary|Root Words|The root word "trans" means:|write|say|carry|across|3|The root 'trans' means across.
+Class 10 English|Vocabulary|Root Words|The root word "anti" means:|against|carry|write|say|0|The root 'anti' means against.
+Class 10 English|Vocabulary|Root Words|The root word "non" means:|carry|not|write|say|1|The root 'non' means not.
+Class 10 English|Vocabulary|Root Words|The root word "un" means:|write|not|carry|say|1|The root 'un' means not.
+Class 10 English|Vocabulary|Root Words|The root word "dis" means:|not|carry|say|write|0|The root 'dis' means not.
+Class 10 English|Vocabulary|Root Words|The root word "mis" means:|say|carry|write|wrong|3|The root 'mis' means wrong.
+Class 10 English|Vocabulary|Root Words|The root word "re" means:|say|carry|again|write|2|The root 're' means again.
+Class 10 English|Vocabulary|Root Words|The root word "over" means:|write|carry|above|say|2|The root 'over' means above.
+Class 10 English|Vocabulary|Root Words|The root word "under" means:|carry|below|say|write|1|The root 'under' means below.
+Class 10 English|Vocabulary|Root Words|The root word "out" means:|outside|carry|write|say|0|The root 'out' means outside.
+Class 10 English|Vocabulary|Root Words|The root word "up" means:|say|write|up|carry|2|The root 'up' means up.
+Class 10 English|Vocabulary|Root Words|The root word "down" means:|down|carry|write|say|0|The root 'down' means down.
+Class 10 English|Vocabulary|Root Words|The root word "off" means:|write|carry|say|away|3|The root 'off' means away.
+Class 10 English|Vocabulary|Root Words|The root word "on" means:|write|carry|say|on|3|The root 'on' means on.
+Class 10 English|Vocabulary|Root Words|The root word "by" means:|by|carry|write|say|0|The root 'by' means by.
+Class 10 English|Vocabulary|Root Words|The root word "with" means:|carry|say|write|with|3|The root 'with' means with.
+Class 10 English|Vocabulary|Root Words|The root word "for" means:|for|say|carry|write|0|The root 'for' means for.
+Class 10 English|Vocabulary|Root Words|The root word "against" means:|write|carry|say|against|3|The root 'against' means against.
+Class 10 English|Vocabulary|Root Words|The root word "before" means:|carry|before|write|say|1|The root 'before' means before.
+Class 10 English|Vocabulary|Root Words|The root word "after" means:|after|say|carry|write|0|The root 'after' means after.
+Class 10 English|Vocabulary|Root Words|The root word "between" means:|say|carry|between|write|2|The root 'between' means between.
+Class 10 English|Vocabulary|Root Words|The root word "among" means:|carry|among|write|say|1|The root 'among' means among.
+Class 10 English|Vocabulary|Root Words|The root word "through" means:|say|carry|through|write|2|The root 'through' means through.
+Class 10 English|Vocabulary|Root Words|The root word "across" means:|write|across|carry|say|1|The root 'across' means across.
+Class 10 English|Vocabulary|Root Words|The root word "along" means:|say|carry|write|along|3|The root 'along' means along.
+Class 10 English|Vocabulary|Root Words|The root word "behind" means:|behind|carry|say|write|0|The root 'behind' means behind.
+Class 10 English|Vocabulary|Root Words|The root word "in" means:|write|say|in|carry|2|The root 'in' means in.
+Class 10 English|Vocabulary|Root Words|The root word "front" means:|front|carry|write|say|0|The root 'front' means front.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dict":|predict|microscope|transport|telephone|0|'predict' contains the root 'dict'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "scrib":|microscope|telephone|describe|transport|2|'describe' contains the root 'scrib'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "script":|microscope|manuscript|transport|telephone|1|'manuscript' contains the root 'script'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "port":|telephone|autograph|transport|microscope|2|'transport' contains the root 'port'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "bio":|autograph|biology|microscope|telephone|1|'biology' contains the root 'bio'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "geo":|telephone|geography|autograph|microscope|1|'geography' contains the root 'geo'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "tele":|biology|microscope|telephone|autograph|2|'telephone' contains the root 'tele'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "photo":|biology|microscope|photograph|autograph|2|'photograph' contains the root 'photo'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "phone":|microphone|biology|geography|autograph|0|'microphone' contains the root 'phone'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "auto":|telephone|automobile|geography|biology|1|'automobile' contains the root 'auto'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "micro":|biology|geography|microscope|autograph|2|'microscope' contains the root 'micro'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "mega":|autograph|biology|megaphone|geography|2|'megaphone' contains the root 'mega'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "mono":|monologue|geography|autograph|biology|0|'monologue' contains the root 'mono'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "poly":|biology|polygon|geography|autograph|1|'polygon' contains the root 'poly'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "bi":|geography|biology|bicycle|autograph|2|'bicycle' contains the root 'bi'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "tri":|geography|biology|triangle|autograph|2|'triangle' contains the root 'tri'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "pre":|biology|autograph|prehistoric|geography|2|'prehistoric' contains the root 'pre'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "post":|postpone|autograph|biology|geography|0|'postpone' contains the root 'post'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "sub":|autograph|biology|geography|submarine|3|'submarine' contains the root 'sub'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "super":|supermarket|autograph|biology|geography|0|'supermarket' contains the root 'super'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "inter":|biology|autograph|international|geography|2|'international' contains the root 'inter'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "trans":|geography|autograph|biology|transport|3|'transport' contains the root 'trans'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "anti":|antibiotic|autograph|geography|biology|0|'antibiotic' contains the root 'anti'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "non":|nonsense|autograph|biology|geography|0|'nonsense' contains the root 'non'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "un":|geography|autograph|unhappy|biology|2|'unhappy' contains the root 'un'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dis":|autograph|biology|geography|dishonest|3|'dishonest' contains the root 'dis'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "mis":|mistake|geography|autograph|biology|0|'mistake' contains the root 'mis'.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "un-":|not|before|wrongly|again|0|The prefix 'un-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "dis-":|again|not|wrongly|before|1|The prefix 'dis-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "in-":|wrongly|not|before|again|1|The prefix 'in-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "im-":|wrongly|again|before|not|3|The prefix 'im-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "il-":|again|wrongly|not|before|2|The prefix 'il-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "ir-":|wrongly|before|again|not|3|The prefix 'ir-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "mis-":|again|not|wrongly|before|2|The prefix 'mis-' means wrongly.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "pre-":|not|wrongly|again|before|3|The prefix 'pre-' means before.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "re-":|again|before|wrongly|not|0|The prefix 're-' means again.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "over-":|too much|not|wrongly|before|0|The prefix 'over-' means too much.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "under-":|not|below|wrongly|before|1|The prefix 'under-' means below.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "non-":|wrongly|before|again|not|3|The prefix 'non-' means not.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "anti-":|against|not|before|wrongly|0|The prefix 'anti-' means against.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "de-":|not|wrongly|before|down|3|The prefix 'de-' means down.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "co-":|before|wrongly|not|together|3|The prefix 'co-' means together.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "ex-":|wrongly|before|not|out|3|The prefix 'ex-' means out.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "sub-":|before|not|under|wrongly|2|The prefix 'sub-' means under.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "super-":|wrongly|not|above|before|2|The prefix 'super-' means above.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "inter-":|not|wrongly|before|between|3|The prefix 'inter-' means between.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "trans-":|across|not|wrongly|before|0|The prefix 'trans-' means across.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "post-":|before|after|wrongly|not|1|The prefix 'post-' means after.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "fore-":|again|not|before|wrongly|2|The prefix 'fore-' means before.
+Class 10 English|Vocabulary|Prefixes|Give the meaning of the prefix "bi-":|not|two|before|wrongly|1|The prefix 'bi-' means two.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ness":|act of|belief in|one who|state of|3|The suffix '-ness' means state of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ment":|state of|act of|one who|belief in|1|The suffix '-ment' means act of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-tion":|act of|belief in|state of|one who|0|The suffix '-tion' means act of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-sion":|belief in|one who|act of|state of|2|The suffix '-sion' means act of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ity":|one who|act of|belief in|state of|3|The suffix '-ity' means state of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ty":|belief in|state of|act of|one who|1|The suffix '-ty' means state of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-er":|act of|one who|state of|belief in|1|The suffix '-er' means one who.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-or":|one who|act of|state of|belief in|0|The suffix '-or' means one who.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ist":|belief in|one who|state of|act of|1|The suffix '-ist' means one who.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ism":|one who|state of|act of|belief in|3|The suffix '-ism' means belief in.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ful":|state of|full of|one who|act of|1|The suffix '-ful' means full of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-less":|without|state of|one who|act of|0|The suffix '-less' means without.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ly":|act of|state of|one who|in the manner of|3|The suffix '-ly' means in the manner of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ous":|act of|one who|state of|full of|3|The suffix '-ous' means full of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-able":|capable of|act of|state of|one who|0|The suffix '-able' means capable of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ible":|capable of|act of|one who|state of|0|The suffix '-ible' means capable of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-al":|state of|one who|relating to|act of|2|The suffix '-al' means relating to.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ic":|one who|relating to|state of|act of|1|The suffix '-ic' means relating to.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ive":|one who|act of|state of|having the nature of|3|The suffix '-ive' means having the nature of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-y":|state of|full of|act of|one who|1|The suffix '-y' means full of.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-en":|to make|state of|act of|one who|0|The suffix '-en' means to make.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ize":|one who|state of|act of|to make|3|The suffix '-ize' means to make.
+Class 10 English|Vocabulary|Suffixes|Give the meaning of the suffix "-ify":|one who|act of|to make|state of|2|The suffix '-ify' means to make.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dict" [1]:|transport|microscope|telephone|predict|3|'predict' contains the root 'dict'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dict" [2]:|telephone|microscope|transport|dictate|3|'dictate' contains the root 'dict'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dict" [3]:|microscope|contradict|telephone|transport|1|'contradict' contains the root 'dict'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "dict" [4]:|verdict|telephone|transport|microscope|0|'verdict' contains the root 'dict'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "scrib" [5]:|telephone|transport|describe|microscope|2|'describe' contains the root 'scrib'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "scrib" [6]:|transport|microscope|telephone|prescribe|3|'prescribe' contains the root 'scrib'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "script" [7]:|microscope|manuscript|transport|telephone|1|'manuscript' contains the root 'script'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "port" [8]:|microscope|telephone|autograph|transport|3|'transport' contains the root 'port'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "port" [9]:|portable|autograph|microscope|telephone|0|'portable' contains the root 'port'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "port" [10]:|microscope|telephone|autograph|import|3|'import' contains the root 'port'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "port" [11]:|autograph|microscope|export|telephone|2|'export' contains the root 'port'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "bio" [12]:|autograph|biology|telephone|microscope|1|'biology' contains the root 'bio'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "bio" [13]:|telephone|biography|microscope|autograph|1|'biography' contains the root 'bio'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "geo" [14]:|telephone|autograph|geography|microscope|2|'geography' contains the root 'geo'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "geo" [15]:|telephone|autograph|geology|microscope|2|'geology' contains the root 'geo'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "tele" [16]:|telephone|microscope|autograph|biology|0|'telephone' contains the root 'tele'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "tele" [17]:|television|autograph|biology|microscope|0|'television' contains the root 'tele'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "tele" [18]:|telescope|microscope|biology|autograph|0|'telescope' contains the root 'tele'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "photo" [19]:|autograph|microscope|photograph|biology|2|'photograph' contains the root 'photo'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "phone" [20]:|microphone|autograph|geography|biology|0|'microphone' contains the root 'phone'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "phone" [21]:|megaphone|autograph|geography|biology|0|'megaphone' contains the root 'phone'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "auto" [22]:|geography|automobile|telephone|biology|1|'automobile' contains the root 'auto'.
+Class 10 English|Vocabulary|Root Words|Pick the word that contains the root "auto" [23]:|geography|autograph|telephone|biology|1|'autograph' contains the root 'auto'.

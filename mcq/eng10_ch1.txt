@@ -1,0 +1,1000 @@
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "calf".|calves|calfs|calfes|calf|0|The plural of calf is calves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "wolf".|wolfs|wolves|wolfes|wolf|1|The plural of wolf is wolves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "loaf".|loaves|loaf|loafes|loafs|0|The plural of loaf is loaves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "thief".|thiefes|thief|thieves|thiefs|2|The plural of thief is thieves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "life".|lifes|life|lives|lifees|2|The plural of life is lives.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "shelf".|shelf|shelfs|shelfes|shelves|3|The plural of shelf is shelves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "half".|halfs|halves|halfes|half|1|The plural of half is halves.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "roof".|roofes|roofss|roof|roofs|3|The plural of roof is roofs.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "chief".|chiefes|chief|chiefss|chiefs|3|The plural of chief is chiefs.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "piano".|pianoss|pianos|piano|pianoes|1|The plural of piano is pianos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "photo".|photos|photo|photoes|photoss|0|The plural of photo is photos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "kilo".|kiloss|kilos|kilo|kiloes|1|The plural of kilo is kilos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "radio".|radioss|radios|radioes|radio|1|The plural of radio is radios.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "video".|videoss|video|videoes|videos|3|The plural of video is videos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "zoo".|zooes|zoos|zoo|zooss|1|The plural of zoo is zoos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "bamboo".|bambooss|bamboos|bambooes|bamboo|1|The plural of bamboo is bamboos.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "cargo".|cargos|cargoess|cargoes|cargo|2|The plural of cargo is cargoes.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "motto".|motto|mottoess|mottos|mottoes|3|The plural of motto is mottoes.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "buffalo".|buffaloess|buffaloes|buffalos|buffalo|1|The plural of buffalo is buffaloes.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "mosquito".|mosquitos|mosquitoess|mosquito|mosquitoes|3|The plural of mosquito is mosquitoes.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "tornado".|tornadoess|tornado|tornadoes|tornados|2|The plural of tornado is tornadoes.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "appendix".|appendices|appendixes|appendixs|appendix|0|The plural of appendix is appendices.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "memorandum".|memorandums|memorandumes|memoranda|memorandum|2|The plural of memorandum is memoranda.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "curriculum".|curriculum|curricula|curriculums|curriculumes|1|The plural of curriculum is curricula.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "fungus".|fungus|fungi|funguss|funguses|1|The plural of fungus is fungi.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "nucleus".|nucleuss|nucleuses|nuclei|nucleus|2|The plural of nucleus is nuclei.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "syllabus".|syllabus|syllabi|syllabuses|syllabuss|1|The plural of syllabus is syllabi.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "stimulus".|stimuluses|stimuluss|stimulus|stimuli|3|The plural of stimulus is stimuli.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "alumnus".|alumnuss|alumnuses|alumni|alumnus|2|The plural of alumnus is alumni.
+Class 10 English|Parts of Speech|Nouns|Give the plural form of "radius".|radiuss|radii|radiuses|radius|1|The plural of radius is radii.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of spectators?|audience|team|group|crowd|0|A group of spectators is called a audience.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of musicians?|group|team|crowd|band|3|A group of musicians is called a band.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of directors?|team|group|board|crowd|2|A group of directors is called a board.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of chickens?|crowd|group|brood|team|2|A group of chickens is called a brood.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of bushes?|team|clump|group|crowd|1|A group of bushes is called a clump.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of stamps?|crowd|team|group|collection|3|A group of stamps is called a collection.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of sailors?|team|crew|crowd|group|1|A group of sailors is called a crew.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of geese?|gaggle|group|crowd|team|0|A group of geese is called a gaggle.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of puppies?|crowd|team|group|litter|3|A group of puppies is called a litter.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of rioters?|group|mob|team|crowd|1|A group of rioters is called a mob.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of experts?|group|crowd|team|panel|3|A group of experts is called a panel.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of troops?|regiment|crowd|group|team|0|A group of troops is called a regiment.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of flowers?|bouquet|group|team|crowd|0|A group of flowers is called a bouquet.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of pearls?|team|string|group|crowd|1|A group of pearls is called a string.
+Class 10 English|Parts of Speech|Nouns|Which collective noun is used for a group of rooms?|team|suite|group|crowd|1|A group of rooms is called a suite.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or generosity?|pencil|generosity|river|table|1|Generosity names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or humility?|pencil|humility|river|table|1|Humility names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or loyalty?|river|loyalty|table|pencil|1|Loyalty names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or mercy?|table|river|mercy|pencil|2|Mercy names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or pride?|river|table|pencil|pride|3|Pride names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or silence?|silence|pencil|river|table|0|Silence names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or strength?|strength|pencil|table|river|0|Strength names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or victory?|table|victory|pencil|river|1|Victory names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or youth?|table|river|pencil|youth|3|Youth names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is an abstract noun: table, river, pencil or childhood?|table|childhood|river|pencil|1|Childhood names a quality or idea that cannot be seen or touched.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or bread?|book|chair|bread|pen|2|Bread cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or butter?|pen|book|chair|butter|3|Butter cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or cheese?|pen|cheese|book|chair|1|Cheese cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or coffee?|book|pen|chair|coffee|3|Coffee cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or tea?|chair|tea|book|pen|1|Tea cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or oil?|pen|chair|book|oil|3|Oil cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or petrol?|pen|petrol|book|chair|1|Petrol cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or wood?|pen|book|chair|wood|3|Wood cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or paper?|paper|book|chair|pen|0|Paper cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Which word in this list is uncountable: book, pen, chair or gold?|book|pen|chair|gold|3|Gold cannot be counted in separate units.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "This is ___ car. (Sara)"|Sara|Saras|Sara's|Saras'|2|The correct possessive form is Sara's.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "The ___ nest is on the tree. (birds)"|bird's|bird|birds'|birds|2|The correct possessive form is birds'.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "These are the ___ books. (children)"|childs'|children|childrens|children's|3|The correct possessive form is children's.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "That is ___ office. (Mr. Aslam)"|Mr. Aslams|Mr. Aslams'|Mr. Aslam|Mr. Aslam's|3|The correct possessive form is Mr. Aslam's.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "The ___ tail is wagging. (dog)"|dog|dog's|dogs|dogs'|1|The correct possessive form is dog's.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "These are the ___ toys. (girls)"|girls|girl's|girls'|girl|2|The correct possessive form is girls'.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "That is ___ shop. (the baker)"|the baker|the bakers'|the bakers|the baker's|3|The correct possessive form is the baker's.
+Class 10 English|Parts of Speech|Nouns|Choose the correct possessive form: "This is ___ mother. (Ali and Ahmed)"|Ali's and Ahmed's|Ali and Ahmed's|Ali and Ahmed|Alis and Ahmeds|1|The correct possessive form is Ali and Ahmed's.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "nephew"?|lady|madam|princess|niece|3|The feminine form of nephew is niece.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "bachelor"?|princess|madam|lady|spinster|3|The feminine form of bachelor is spinster.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "hero"?|heroine|princess|lady|madam|0|The feminine form of hero is heroine.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "host"?|madam|hostess|lady|princess|1|The feminine form of host is hostess.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "waiter"?|madam|princess|lady|waitress|3|The feminine form of waiter is waitress.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "widower"?|lady|madam|widow|princess|2|The feminine form of widower is widow.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "duke"?|princess|madam|lady|duchess|3|The feminine form of duke is duchess.
+Class 10 English|Parts of Speech|Nouns|What is the feminine form of "lion"?|princess|lady|lioness|madam|2|The feminine form of lion is lioness.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "Karachi is a big city."|is|big|Karachi|a|2|In the sentence, Karachi is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "The baby cried loudly."|baby|cried|loudly|The|0|In the sentence, baby is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "Water is necessary for life."|is|Water|water|necessary|2|In the sentence, water is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "The cat sat on the mat."|cat|The|sat|on|0|In the sentence, cat is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "Ali bought a new bicycle."|bicycle|a|bought|Ali|0|In the sentence, bicycle is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "The sun rises in the east."|rises|in|sun|The|2|In the sentence, sun is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "My mother cooks food daily."|mother|food|cooks|My|0|In the sentence, mother is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "The book is on the table."|on|is|book|The|2|In the sentence, book is the noun.
+Class 10 English|Parts of Speech|Nouns|Which word is the noun in this sentence: "Children play in the park."|play|children|Children|in|1|In the sentence, children is the noun.
+Class 10 English|Parts of Speech|Nouns|The word "Lahore" is a:|abstract noun|material noun|common noun|proper noun|3|Lahore is a proper noun.
+Class 10 English|Parts of Speech|Nouns|The word "honesty" is a:|material noun|common noun|proper noun|abstract noun|3|honesty is a abstract noun.
+Class 10 English|Parts of Speech|Nouns|The word "iron" is a:|abstract noun|proper noun|material noun|common noun|2|iron is a material noun.
+Class 10 English|Parts of Speech|Nouns|The word "team" is a:|collective noun|proper noun|common noun|abstract noun|0|team is a collective noun.
+Class 10 English|Parts of Speech|Nouns|The word "river" is a:|common noun|proper noun|material noun|abstract noun|0|river is a common noun.
+Class 10 English|Parts of Speech|Nouns|The word "Karachi" is a:|common noun|material noun|proper noun|abstract noun|2|Karachi is a proper noun.
+Class 10 English|Parts of Speech|Nouns|The word "flock" is a:|proper noun|collective noun|abstract noun|common noun|1|flock is a collective noun.
+Class 10 English|Parts of Speech|Nouns|The word "gold" is a:|material noun|proper noun|abstract noun|common noun|0|gold is a material noun.
+Class 10 English|Parts of Speech|Nouns|The word "bravery" is a:|proper noun|abstract noun|material noun|common noun|1|bravery is a abstract noun.
+Class 10 English|Parts of Speech|Nouns|The word "boy" is a:|common noun|abstract noun|material noun|proper noun|0|boy is a common noun.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ am going to school."|My|Mine|I|Me|2|The correct pronoun here is I.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is my best friend. (Ahmed)"|It|They|He|She|2|The correct pronoun here is He.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The book is ___. (belonging to me)"|me|I|my|mine|3|The correct pronoun here is mine.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ did you meet yesterday?"|Who|Which|Whom|Whose|2|The correct pronoun here is Whom.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "This is the boy ___ won the prize."|who|whose|which|whom|0|The correct pronoun here is who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The pen ___ I bought is lost."|whose|which|whom|who|1|The correct pronoun here is which.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of you has done this?"|What|Which|Whom|Whose|1|The correct pronoun here is Which.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "She did the work by ___."|she|hers|herself|her|2|The correct pronoun here is herself.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "They enjoyed ___ at the party."|them|themselves|they|their|1|The correct pronoun here is themselves.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is your book?"|What|Which|Whom|Whose|1|The correct pronoun here is Which.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "I saw ___ in the market. (Ali)"|he's|his|he|him|3|The correct pronoun here is him.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ are my friends. (They)"|They|Their|Theirs|Them|0|The correct pronoun here is They.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The house is ___. (belonging to us)"|we|ours|us|our|1|The correct pronoun here is ours.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ bag is this?"|Whose|Who|Whom|Which|0|The correct pronoun here is Whose.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "Nobody was there except ___."|my|me|I|mine|1|The correct pronoun here is me.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is waiting outside?"|Whom|Which|Whose|Who|3|The correct pronoun here is Who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The cat hurt ___."|its|it's|itself|it|2|The correct pronoun here is itself.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "We did the work ___."|we|our|us|ourselves|3|The correct pronoun here is ourselves.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of the two boys is taller?"|What|Which|Whose|Whom|1|The correct pronoun here is Which.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "He is the man ___ I trust."|who|whom|which|whose|1|The correct pronoun here is whom.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is the time now?"|Whose|Whom|Which|What|3|The correct pronoun here is What.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "This pen is ___. (belonging to her)"|hers|she|her|herself|0|The correct pronoun here is hers.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ did the work? (Ali and Ahmed)"|Them|Their|Theirs|They|3|The correct pronoun here is They.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "I met ___ yesterday. (Sara)"|she|hers|her|herself|2|The correct pronoun here is her.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of you will come with me?"|Whom|Who|Which|Whose|1|The correct pronoun here is Who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The dog wagged ___ tail."|it|it's|its|itself|2|The correct pronoun here is its.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ are the students of this class?"|This|These|That|Those|1|The correct pronoun here is These.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "That is the book ___ I was looking for."|that|whom|whose|who|0|The correct pronoun here is that.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ will help me?"|Who|Which|Whose|Whom|0|The correct pronoun here is Who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "He gave the book to ___. (I)"|me|I|mine|my|0|The correct pronoun here is me.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of the boys has a pen?"|All|Each|Some|Every|1|The correct pronoun here is Each.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of them is absent today."|One|Ones|Any|Some|0|The correct pronoun here is One.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is to blame?"|Whose|Who|Which|Whom|1|The correct pronoun here is Who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "The students did it ___."|they|them|their|themselves|3|The correct pronoun here is themselves.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is your father?"|Whom|Which|Whose|Who|3|The correct pronoun here is Who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "I know the man ___ came here."|whom|who|whose|which|1|The correct pronoun here is who.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ of these books is yours?"|What|Whom|Which|Whose|2|The correct pronoun here is Which.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "She blamed ___ for the mistake."|hers|her|she|herself|3|The correct pronoun here is herself.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ have you invited?"|Whom|Whose|Who|Which|0|The correct pronoun here is Whom.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank with the correct pronoun: "___ is mine and that is yours."|This|Those|That|These|0|The correct pronoun here is This.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "himself"?|reflexive pronoun|possessive pronoun|demonstrative pronoun|personal pronoun|0|himself is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "myself"?|reflexive pronoun|personal pronoun|possessive pronoun|demonstrative pronoun|0|myself is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "herself"?|possessive pronoun|personal pronoun|demonstrative pronoun|reflexive pronoun|3|herself is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "ourselves"?|possessive pronoun|demonstrative pronoun|personal pronoun|reflexive pronoun|3|ourselves is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "themselves"?|personal pronoun|possessive pronoun|demonstrative pronoun|reflexive pronoun|3|themselves is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "who"?|demonstrative pronoun|possessive pronoun|relative pronoun|personal pronoun|2|who is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "whom"?|relative pronoun|demonstrative pronoun|personal pronoun|possessive pronoun|0|whom is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "whose"?|relative pronoun|demonstrative pronoun|possessive pronoun|personal pronoun|0|whose is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "which"?|possessive pronoun|demonstrative pronoun|personal pronoun|relative pronoun|3|which is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "that"?|personal pronoun|relative pronoun|demonstrative pronoun|possessive pronoun|1|that is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "someone"?|possessive pronoun|personal pronoun|indefinite pronoun|demonstrative pronoun|2|someone is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "anyone"?|personal pronoun|indefinite pronoun|possessive pronoun|demonstrative pronoun|1|anyone is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "nobody"?|demonstrative pronoun|indefinite pronoun|possessive pronoun|personal pronoun|1|nobody is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "everybody"?|demonstrative pronoun|indefinite pronoun|possessive pronoun|personal pronoun|1|everybody is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "each"?|distributive pronoun|demonstrative pronoun|possessive pronoun|personal pronoun|0|each is a distributive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "either"?|distributive pronoun|possessive pronoun|demonstrative pronoun|personal pronoun|0|either is a distributive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "neither"?|demonstrative pronoun|possessive pronoun|distributive pronoun|personal pronoun|2|neither is a distributive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "this"?|personal pronoun|possessive pronoun|indefinite pronoun|demonstrative pronoun|3|this is a demonstrative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "these"?|indefinite pronoun|demonstrative pronoun|possessive pronoun|personal pronoun|1|these is a demonstrative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "those"?|indefinite pronoun|demonstrative pronoun|personal pronoun|possessive pronoun|1|those is a demonstrative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "itself"?|possessive pronoun|reflexive pronoun|personal pronoun|demonstrative pronoun|1|itself is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "what"?|possessive pronoun|interrogative pronoun|demonstrative pronoun|personal pronoun|1|what is a interrogative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "whoever"?|possessive pronoun|personal pronoun|demonstrative pronoun|relative pronoun|3|whoever is a relative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "whichever"?|demonstrative pronoun|personal pronoun|interrogative pronoun|possessive pronoun|2|whichever is a interrogative pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "oneself"?|possessive pronoun|demonstrative pronoun|reflexive pronoun|personal pronoun|2|oneself is a reflexive pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "each other"?|personal pronoun|possessive pronoun|demonstrative pronoun|reciprocal pronoun|3|each other is a reciprocal pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "one another"?|personal pronoun|possessive pronoun|reciprocal pronoun|demonstrative pronoun|2|one another is a reciprocal pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "whatever"?|demonstrative pronoun|possessive pronoun|indefinite pronoun|personal pronoun|2|whatever is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "some"?|possessive pronoun|demonstrative pronoun|indefinite pronoun|personal pronoun|2|some is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "any"?|personal pronoun|demonstrative pronoun|possessive pronoun|indefinite pronoun|3|any is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "all"?|indefinite pronoun|demonstrative pronoun|possessive pronoun|personal pronoun|0|all is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|What kind of pronoun is "none"?|possessive pronoun|personal pronoun|demonstrative pronoun|indefinite pronoun|3|none is a indefinite pronoun.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Neither of the boys has done ___ homework."|his|its|their|her|0|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Each student must bring ___ book."|our|his|their|its|1|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Every girl should do ___ work."|his|its|her|their|2|The correct pronoun here is her.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Each of the girls has ___ own book."|their|its|her|his|2|The correct pronoun here is her.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "One should keep ___ promise."|one's|their|his|its|0|The correct pronoun here is one's.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Nobody has done ___ duty."|their|its|his|our|2|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Either of the two boys will do ___ work."|their|her|its|his|3|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Everyone must mind ___ own business."|our|their|his|its|2|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Each man must do ___ duty."|his|her|its|their|0|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Anybody can do it if ___ tries."|she|he|they|it|1|The correct pronoun here is he.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "No one has brought ___ book."|its|his|our|their|1|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Somebody has left ___ bag here."|his|their|her|its|0|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Each of the boys has ___ own pen."|its|their|his|her|2|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Everybody should love ___ country."|our|his|its|their|1|The correct pronoun here is his.
+Class 10 English|Parts of Speech|Pronouns|Fill in the blank: "Neither of the girls has ___ book."|its|their|his|her|3|The correct pronoun here is her.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [1]:|It is me who is responsible.|It is I who is responsible.|It is I who am responsible.|It is me who are responsible.|2|The correct sentence is: It is I who am responsible.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [2]:|Let he and I go together.|Let him and me go together.|Let he and me go together.|Let him and I go together.|1|The correct sentence is: Let him and me go together.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [3]:|It is he who did it.|It is he who did them.|It is him who did them.|It is him who did it.|0|The correct sentence is: It is he who did it.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [4]:|The prize was given to me and Ali.|The prize was given to Ali and I.|The prize was given to Ali and me.|The prize was given to I and Ali.|2|The correct sentence is: The prize was given to Ali and me.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [5]:|She is more taller than I.|She is taller than I.|She is taller than I am not.|She is taller than me.|1|The correct sentence is: She is taller than I.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [6]:|Who is there? It is I.|Who is there? It is me.|Who is there? It is mine.|Who is there? It is myself.|0|The correct sentence is: Who is there? It is I.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [7]:|Between I and you, there is no secret.|Between you and me, there is no secret.|Between you and me, there are no secret.|Between you and I, there is no secret.|1|The correct sentence is: Between you and me, there is no secret.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [8]:|He hisself did the work.|He himself did the work.|Himself did the work.|He himself done the work.|1|The correct sentence is: He himself did the work.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [9]:|They theirselves solved the problem.|They themself solved the problem.|Them solved the problem theirselves.|They themselves solved the problem.|3|The correct sentence is: They themselves solved the problem.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [10]:|Whom did you see?|Whom did you saw?|Who you saw?|Who did you see?|0|The correct sentence is: Whom did you see?
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [11]:|This is the boy who's father is a doctor.|This is the boy whose father is a doctor.|This is the boy who father is a doctor.|This is the boy whom father is a doctor.|1|The correct sentence is: This is the boy whose father is a doctor.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [12]:|Each of us has his own book.|Each of us have their own books.|Each of us has their own book.|Each of us have his own book.|0|The correct sentence is: Each of us has his own book.
+Class 10 English|Parts of Speech|Pronouns|Choose the correct sentence [13]:|One must do their duty.|One must do his duty.|One must do its duty.|One must do one's duty.|3|The correct sentence is: One must do one's duty.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "teach".|teached|taught|teaching|teach|1|The past form of teach is taught.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "catch".|catching|catch|catched|caught|3|The past form of catch is caught.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "buy".|buying|bought|buyed|buy|1|The past form of buy is bought.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "bring".|bringed|brought|bringing|bring|1|The past form of bring is brought.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "think".|thought|thinking|thinked|think|0|The past form of think is thought.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "sell".|sold|selled|sell|selling|0|The past form of sell is sold.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "tell".|told|tell|telled|telling|0|The past form of tell is told.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "find".|found|finded|finding|find|0|The past form of find is found.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "give".|gave|giveed|give|giveing|0|The past form of give is gave.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "take".|takeed|takeing|take|took|3|The past form of take is took.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "write".|writeed|write|writeing|wrote|3|The past form of write is wrote.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "speak".|spoke|speaked|speaking|speak|0|The past form of speak is spoke.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "break".|break|breaking|breaked|broke|3|The past form of break is broke.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "choose".|choose|chooseed|chooseing|chose|3|The past form of choose is chose.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "drive".|driveing|driveed|drive|drove|3|The past form of drive is drove.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "eat".|eating|ate|eated|eat|1|The past form of eat is ate.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "fall".|falled|fall|falling|fell|3|The past form of fall is fell.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "forget".|forgeted|forgeting|forgot|forget|2|The past form of forget is forgot.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "get".|geting|geted|get|got|3|The past form of get is got.
+Class 10 English|Parts of Speech|Verbs|Give the past form of "grow".|growed|growing|grew|grow|2|The past form of grow is grew.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "hide".|hideed|hided|hid|hidden|3|The past participle of hide is hidden.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "know".|knowd|knowed|knew|known|3|The past participle of know is known.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "ride".|ridden|rided|rideed|rode|0|The past participle of ride is ridden.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "rise".|risen|rose|riseed|rised|0|The past participle of rise is risen.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "see".|seeed|seen|saw|seed|1|The past participle of see is seen.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "sing".|sang|sung|singd|singed|1|The past participle of sing is sung.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "swim".|swimed|swum|swimd|swam|1|The past participle of swim is swum.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "begin".|begun|began|begind|begined|0|The past participle of begin is begun.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "drink".|drinkd|drunk|drank|drinked|1|The past participle of drink is drunk.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "ring".|rang|ringd|rung|ringed|2|The past participle of ring is rung.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "run".|rund|run|runed|ran|1|The past participle of run is run.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "shake".|shook|shaked|shakeed|shaken|3|The past participle of shake is shaken.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "steal".|steald|stealed|stole|stolen|3|The past participle of steal is stolen.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "wake".|woke|wakeed|woken|waked|2|The past participle of wake is woken.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "wear".|weared|wore|weard|worn|3|The past participle of wear is worn.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "win".|wined|wind|wining|won|3|The past participle of win is won.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "draw".|drawn|drawd|drawed|drew|0|The past participle of draw is drawn.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "fly".|flown|flyed|flew|flyd|0|The past participle of fly is flown.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "speak".|spoken|speaked|speakd|spoke|0|The past participle of speak is spoken.
+Class 10 English|Parts of Speech|Verbs|Give the past participle of "write".|wrote|written|writeed|writed|1|The past participle of write is written.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "She sang a song." is:|linking verb|intransitive verb|modal verb|transitive verb|3|The verb sang has an object, a song.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The baby slept." is:|intransitive verb|linking verb|modal verb|transitive verb|0|The verb slept has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "He kicked the ball." is:|modal verb|transitive verb|intransitive verb|linking verb|1|The verb kicked has an object, the ball.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "Birds fly." is:|modal verb|transitive verb|intransitive verb|linking verb|2|The verb fly has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "Ali wrote a letter." is:|intransitive verb|transitive verb|modal verb|linking verb|1|The verb wrote has an object, a letter.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The sun shines." is:|intransitive verb|transitive verb|linking verb|modal verb|0|The verb shines has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "She bought a book." is:|modal verb|linking verb|intransitive verb|transitive verb|3|The verb bought has an object, a book.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The child laughed." is:|transitive verb|modal verb|linking verb|intransitive verb|3|The verb laughed has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "He opened the door." is:|transitive verb|intransitive verb|linking verb|modal verb|0|The verb opened has an object, the door.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The train arrived." is:|linking verb|intransitive verb|transitive verb|modal verb|1|The verb arrived has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "They built a house." is:|linking verb|modal verb|intransitive verb|transitive verb|3|The verb built has an object, a house.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The dog barked." is:|modal verb|transitive verb|linking verb|intransitive verb|3|The verb barked has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "She drank water." is:|transitive verb|intransitive verb|linking verb|modal verb|0|The verb drank has an object, water.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The river flows." is:|transitive verb|modal verb|intransitive verb|linking verb|2|The verb flows has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "He gave me a pen." is:|transitive verb|intransitive verb|modal verb|linking verb|0|The verb gave has objects, me and a pen.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The moon rose." is:|modal verb|transitive verb|intransitive verb|linking verb|2|The verb rose has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "The teacher praised the boy." is:|transitive verb|intransitive verb|linking verb|modal verb|0|The verb praised has an object, the boy.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "She smiled." is:|intransitive verb|transitive verb|linking verb|modal verb|0|The verb smiled has no object.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "We saw a film." is:|linking verb|transitive verb|intransitive verb|modal verb|1|The verb saw has an object, a film.
+Class 10 English|Parts of Speech|Verbs|The verb in the sentence "He ran fast." is:|transitive verb|intransitive verb|linking verb|modal verb|1|The verb ran has no object.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ respect your elders."|might|may|can|should|3|The correct modal here is should.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ finish your work today."|might|may|can|must|3|The correct modal here is must.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "___ I come in, sir?"|Should|Must|May|Will|2|The correct modal here is May.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "He ___ swim very well."|must|can|should|ought to|1|The correct modal here is can.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "It ___ rain today."|ought to|should|may|must|2|The correct modal here is may.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ not tell a lie."|may|must|can|might|1|The correct modal here is must.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "We ___ obey our parents."|might|ought to|may|can|1|The correct modal here is ought to.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "He ___ be ill; he looks pale."|must|might|may|can|0|The correct modal here is must.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "___ you help me, please?"|Ought to|Must|Should|Will|3|The correct modal here is Will.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ work hard to pass."|might|can|may|should|3|The correct modal here is should.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "He ___ speak English well."|should|ought to|must|can|3|The correct modal here is can.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "It ___ be true; I cannot believe it."|must|cannot|ought to|should|1|The correct modal here is cannot.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ have told me earlier."|can|might|should|may|2|The correct modal here is should.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "___ God bless you!"|Should|Will|May|Must|2|The correct modal here is May.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "He ___ come tomorrow."|ought to|will|should|must|1|The correct modal here is will.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "We ___ go now; it is late."|must|can|may|might|0|The correct modal here is must.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ not smoke here."|must|may|can|might|0|The correct modal here is must.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "She ___ dance beautifully."|ought to|can|must|should|1|The correct modal here is can.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "I ___ rather stay at home."|should|would|must|ought to|1|The correct modal here is would.
+Class 10 English|Parts of Speech|Verbs|Choose the correct modal: "You ___ to respect your teachers."|might|may|can|ought|3|The correct modal here is ought.
+Class 10 English|Parts of Speech|Verbs|In the sentence She is happy, the verb is is a:|modal verb|helping verb|action verb|linking verb|3|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence He runs fast, the verb runs is an:|linking verb|action verb|modal verb|helping verb|1|The verb here is a action verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence The milk tastes sour, the verb tastes is a:|action verb|linking verb|helping verb|modal verb|1|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence She became a doctor, the verb became is a:|helping verb|modal verb|action verb|linking verb|3|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence They laughed loudly, the verb laughed is an:|helping verb|modal verb|action verb|linking verb|2|The verb here is a action verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence The rose smells sweet, the verb smells is a:|action verb|linking verb|modal verb|helping verb|1|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence He seems tired, the verb seems is a:|helping verb|action verb|linking verb|modal verb|2|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence The baby cried, the verb cried is an:|action verb|linking verb|modal verb|helping verb|0|The verb here is a action verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence It looks fine, the verb looks is a:|helping verb|action verb|linking verb|modal verb|2|The verb here is a linking verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence She writes well, the verb writes is an:|linking verb|action verb|helping verb|modal verb|1|The verb here is a action verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence I like to read, the verb to read is a:|finite verb|non-finite verb|linking verb|modal verb|1|The correct answer is non-finite verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence He reads books, the verb reads is a:|modal verb|linking verb|finite verb|non-finite verb|2|The correct answer is finite verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence Reading is good, the word Reading is a:|participle|finite verb|infinitive|gerund|3|The correct answer is gerund.
+Class 10 English|Parts of Speech|Verbs|In the sentence She wants to go, the verb to go is an:|gerund|participle|finite verb|infinitive|3|The correct answer is infinitive.
+Class 10 English|Parts of Speech|Verbs|In the sentence The broken chair is mine, the word broken is a:|gerund|infinitive|past participle|finite verb|2|The correct answer is past participle.
+Class 10 English|Parts of Speech|Verbs|In the sentence They are playing, the verb are playing is a:|infinitive|finite verb|gerund|non-finite verb|1|The correct answer is finite verb.
+Class 10 English|Parts of Speech|Verbs|In the sentence Having finished his work, he went home, the phrase Having finished is a:|finite verb|perfect participle|gerund|infinitive|1|The correct answer is perfect participle.
+Class 10 English|Parts of Speech|Verbs|In the sentence To err is human, the phrase To err is an:|gerund|finite verb|infinitive|participle|2|The correct answer is infinitive.
+Class 10 English|Parts of Speech|Verbs|In the sentence The singing bird is lovely, the word singing is a:|gerund|finite verb|present participle|infinitive|2|The correct answer is present participle.
+Class 10 English|Parts of Speech|Verbs|In the sentence He stopped smoking, the word smoking is a:|gerund|infinitive|finite verb|participle|0|The correct answer is gerund.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "happy".|happy|happier|happyer|happiest|1|The comparative form of happy is happier.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "easy".|easy|easyest|easiest|easier|2|The superlative form of easy is easiest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "big".|biger|big|biggest|bigger|3|The comparative form of big is bigger.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "hot".|hottest|hotest|hot|hotter|0|The superlative form of hot is hottest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "brave".|braveer|bravest|brave|braver|3|The comparative form of brave is braver.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "clever".|cleverer|clever|cleverst|cleverest|3|The superlative form of clever is cleverest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "tall".|tall|tallr|taller|tallest|2|The comparative form of tall is taller.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "short".|short|shortest|shorter|shortst|1|The superlative form of short is shortest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "strong".|strongest|strongr|stronger|strong|2|The comparative form of strong is stronger.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "weak".|weakest|weaker|weak|weakst|0|The superlative form of weak is weakest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "rich".|richr|rich|richest|richer|3|The comparative form of rich is richer.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "poor".|poorst|poor|poorer|poorest|3|The superlative form of poor is poorest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "fast".|fast|fastest|faster|fastr|2|The comparative form of fast is faster.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "slow".|slowst|slowest|slower|slow|1|The superlative form of slow is slowest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "high".|higher|highr|high|highest|0|The comparative form of high is higher.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "low".|lower|lowst|low|lowest|3|The superlative form of low is lowest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "deep".|deep|deepr|deepest|deeper|3|The comparative form of deep is deeper.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "wide".|wider|widest|wide|wideest|1|The superlative form of wide is widest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "bright".|brightr|bright|brighter|brightest|2|The comparative form of bright is brighter.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "dark".|darkest|darkst|dark|darker|0|The superlative form of dark is darkest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "sweet".|sweeter|sweet|sweetest|sweetr|0|The comparative form of sweet is sweeter.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "cold".|colder|coldest|coldst|cold|1|The superlative form of cold is coldest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "warm".|warmest|warmer|warmr|warm|1|The comparative form of warm is warmer.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "young".|youngst|younger|youngest|young|2|The superlative form of young is youngest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "old".|oldest|oldr|old|older|3|The comparative form of old is older.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "new".|newst|newest|new|newer|1|The superlative form of new is newest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "long".|long|longr|longer|longest|2|The comparative form of long is longer.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "heavy".|heavy|heavyest|heaviest|heavier|2|The superlative form of heavy is heaviest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "light".|light|lightest|lightr|lighter|3|The comparative form of light is lighter.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "dirty".|dirtier|dirtiest|dirty|dirtyest|1|The superlative form of dirty is dirtiest.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "good".|better|gooder|best|good|0|The comparative form of good is better.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "bad".|worst|worse|badest|bad|0|The superlative form of bad is worst.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "far".|far|farthest|farer|farther|3|The comparative form of far is farther.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "little".|little|least|less|littleest|1|The superlative form of little is least.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "much".|more|most|mucher|much|0|The comparative form of much is more.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "many".|most|manyest|many|more|0|The superlative form of many is most.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "beautiful".|beautiful|more beautiful|beautifuler|most beautiful|1|The comparative form of beautiful is more beautiful.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "difficult".|difficultest|difficult|more difficult|most difficult|3|The superlative form of difficult is most difficult.
+Class 10 English|Parts of Speech|Adjectives|Give the comparative form of "interesting".|most interesting|more interesting|interesting|interestinger|1|The comparative form of interesting is more interesting.
+Class 10 English|Parts of Speech|Adjectives|Give the superlative form of "careful".|careful|more careful|most careful|carefulest|2|The superlative form of careful is most careful.
+Class 10 English|Parts of Speech|Adjectives|The adjective "this" is a ___ adjective.|quantitative|distributive|possessive|demonstrative|3|this is a demonstrative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "that" is a ___ adjective.|possessive|quantitative|distributive|demonstrative|3|that is a demonstrative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "these" is a ___ adjective.|quantitative|distributive|demonstrative|possessive|2|these is a demonstrative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "those" is a ___ adjective.|quantitative|possessive|demonstrative|distributive|2|those is a demonstrative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "my" is a ___ adjective.|demonstrative|possessive|quantitative|distributive|1|my is a possessive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "his" is a ___ adjective.|quantitative|distributive|possessive|demonstrative|2|his is a possessive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "her" is a ___ adjective.|possessive|quantitative|demonstrative|distributive|0|her is a possessive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "our" is a ___ adjective.|distributive|demonstrative|quantitative|possessive|3|our is a possessive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "their" is a ___ adjective.|demonstrative|distributive|possessive|quantitative|2|their is a possessive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "some" is a ___ adjective.|distributive|quantitative|demonstrative|interrogative|1|some is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "much" is a ___ adjective.|quantitative|distributive|demonstrative|interrogative|0|much is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "many" is a ___ adjective.|distributive|demonstrative|interrogative|quantitative|3|many is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "few" is a ___ adjective.|quantitative|distributive|interrogative|demonstrative|0|few is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "little" is a ___ adjective.|demonstrative|distributive|quantitative|interrogative|2|little is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "all" is a ___ adjective.|quantitative|demonstrative|distributive|interrogative|0|all is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "which" is a ___ adjective.|quantitative|interrogative|distributive|demonstrative|1|which is a interrogative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "whose" is a ___ adjective.|distributive|interrogative|quantitative|demonstrative|1|whose is a interrogative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "what" is a ___ adjective.|demonstrative|distributive|quantitative|interrogative|3|what is a interrogative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "each" is a ___ adjective.|demonstrative|quantitative|proper|distributive|3|each is a distributive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "every" is a ___ adjective.|distributive|demonstrative|quantitative|proper|0|every is a distributive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "either" is a ___ adjective.|proper|distributive|demonstrative|quantitative|1|either is a distributive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "neither" is a ___ adjective.|distributive|proper|demonstrative|quantitative|0|neither is a distributive adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "Pakistani" is a ___ adjective.|quantitative|distributive|demonstrative|proper|3|Pakistani is a proper adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "English" is a ___ adjective.|distributive|proper|quantitative|demonstrative|1|English is a proper adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "Sindhi" is a ___ adjective.|distributive|demonstrative|proper|quantitative|2|Sindhi is a proper adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "two" is a ___ adjective.|distributive|quantitative|numeral|demonstrative|2|two is a numeral adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "first" is a ___ adjective.|numeral|demonstrative|distributive|quantitative|0|first is a numeral adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "double" is a ___ adjective.|numeral|distributive|quantitative|demonstrative|0|double is a numeral adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "several" is a ___ adjective.|distributive|interrogative|quantitative|demonstrative|2|several is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|The adjective "enough" is a ___ adjective.|interrogative|demonstrative|quantitative|distributive|2|enough is a quantitative adjective.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [1]:|a beautiful car red|a beautiful red car|a car beautiful red|a red beautiful car|1|The correct order is: a beautiful red car.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [2]:|a small round table|a round small table|a small table round|a table small round|0|The correct order is: a small round table.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [3]:|a wooden old chair|a chair old wooden|an old chair wooden|an old wooden chair|3|The correct order is: an old wooden chair.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [4]:|a man tall young|a tall young man|a young tall man|a tall man young|1|The correct order is: a tall young man.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [5]:|a black leather bag|a black bag leather|a bag black leather|a leather black bag|0|The correct order is: a black leather bag.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [6]:|a big house white|a white big house|a house big white|a big white house|3|The correct order is: a big white house.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [7]:|a baby sweet little|a sweet little baby|a sweet baby little|a little sweet baby|1|The correct order is: a sweet little baby.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [8]:|a new shirt blue|a blue new shirt|a new blue shirt|a shirt new blue|2|The correct order is: a new blue shirt.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [9]:|a cup hot of tea|a hot tea cup of|a tea hot cup|a hot cup of tea|3|The correct order is: a hot cup of tea.
+Class 10 English|Parts of Speech|Adjectives|Choose the phrase with the adjectives in the correct order [10]:|a large green field|a field large green|a large field green|a green large field|0|The correct order is: a large green field.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The tall boy runs fast."|runs|boy|The|tall|3|In the sentence, tall is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "She wore a red dress."|red|She|wore|a|0|In the sentence, red is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "It was a cold morning."|cold|a|It|was|0|In the sentence, cold is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "He is an honest man."|is|honest|He|an|1|In the sentence, honest is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The brave soldier fought well."|fought|The|soldier|brave|3|In the sentence, brave is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "We saw a beautiful garden."|saw|beautiful|We|a|1|In the sentence, beautiful is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The old man walks slowly."|walks|The|old|man|2|In the sentence, old is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "This is a difficult question."|difficult|This|is|a|0|In the sentence, difficult is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The little girl cried."|cried|little|The|girl|1|In the sentence, little is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "He bought a new bicycle."|bought|a|new|He|2|In the sentence, new is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The hot tea burnt my tongue."|hot|burnt|tea|The|0|In the sentence, hot is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "She has long hair."|has|hair|She|long|3|In the sentence, long is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The deep river flows fast."|deep|flows|river|The|0|In the sentence, deep is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "It is a sunny day."|It|is|sunny|a|2|In the sentence, sunny is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The poor man asked for help."|poor|The|asked|man|0|In the sentence, poor is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "We had a pleasant journey."|had|a|pleasant|We|2|In the sentence, pleasant is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The strong wind broke the tree."|The|wind|broke|strong|3|In the sentence, strong is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "He is a clever boy."|is|a|clever|He|2|In the sentence, clever is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "The white shirt is clean."|shirt|is|The|white|3|In the sentence, white is the adjective.
+Class 10 English|Parts of Speech|Adjectives|Which word is the adjective in this sentence: "She gave a sweet smile."|a|She|sweet|gave|2|In the sentence, sweet is the adjective.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "quick"?|quick|quicklyly|quickly|quicky|2|The adverb form of quick is quickly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "slow"?|slowly|slowy|slow|slowlyly|0|The adverb form of slow is slowly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "careful"?|careful|carefully|carefullyly|carefuly|1|The adverb form of careful is carefully.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "happy"?|happyy|happy|happyly|happily|3|The adverb form of happy is happily.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "easy"?|easily|easyy|easyly|easy|0|The adverb form of easy is easily.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "heavy"?|heavy|heavily|heavyly|heavyy|1|The adverb form of heavy is heavily.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "brave"?|bravey|brave|bravely|bravelyly|2|The adverb form of brave is bravely.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "quiet"?|quiety|quietly|quietlyly|quiet|1|The adverb form of quiet is quietly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "loud"?|loudly|loud|loudlyly|loudy|0|The adverb form of loud is loudly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "soft"?|softy|soft|softly|softlyly|2|The adverb form of soft is softly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "hard"?|very hard|hard|hardy|hardly|1|The adverb form of hard is hard.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "fast"?|very fast|fasty|fast|fastly|2|The adverb form of fast is fast.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "good"?|well|goodly|good|goody|0|The adverb form of good is well.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "late"?|very late|late|lately|latey|1|The adverb form of late is late.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "early"?|early|earlyly|very early|earlyy|0|The adverb form of early is early.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "beautiful"?|beautifuly|beautiful|beautifully|beautifullyly|2|The adverb form of beautiful is beautifully.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "dangerous"?|dangerous|dangerously|dangerouslyly|dangerousy|1|The adverb form of dangerous is dangerously.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "sudden"?|sudden|suddenly|suddenlyly|suddeny|1|The adverb form of sudden is suddenly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "gradual"?|gradually|graduallyly|gradual|gradualy|0|The adverb form of gradual is gradually.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "polite"?|politelyly|politely|politey|polite|1|The adverb form of polite is politely.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "rude"?|rude|rudely|rudelyly|rudey|1|The adverb form of rude is rudely.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "clear"?|clear|clearly|clearlyly|cleary|1|The adverb form of clear is clearly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "honest"?|honest|honestlyly|honesty|honestly|3|The adverb form of honest is honestly.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "angry"?|angryly|angrily|angryy|angry|1|The adverb form of angry is angrily.
+Class 10 English|Parts of Speech|Adverbs|What is the adverb form of "glad"?|glad|glady|gladlyly|gladly|3|The adverb form of glad is gladly.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She sings sweetly."|adverb of frequency|adverb of manner|adverb of place|adverb of time|1|The adverb sweetly tells how she sings.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He lives here."|adverb of time|adverb of place|adverb of frequency|adverb of manner|1|The adverb here tells where he lives.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "I met him yesterday."|adverb of place|adverb of frequency|adverb of time|adverb of manner|2|The adverb yesterday tells when I met him.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She always comes on time."|adverb of manner|adverb of place|adverb of time|adverb of frequency|3|The adverb always tells how often she comes.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "It is very hot today."|adverb of time|adverb of manner|adverb of place|adverb of degree|3|The adverb very tells how much it is hot.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He walked slowly."|adverb of time|adverb of place|adverb of manner|adverb of frequency|2|The adverb slowly tells how he walked.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "They went outside."|adverb of manner|adverb of time|adverb of frequency|adverb of place|3|The adverb outside tells where they went.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "We shall meet tomorrow."|adverb of time|adverb of frequency|adverb of manner|adverb of place|0|The adverb tomorrow tells when we shall meet.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He never tells a lie."|adverb of time|adverb of manner|adverb of place|adverb of frequency|3|The adverb never tells how often he tells a lie.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She is quite well."|adverb of time|adverb of degree|adverb of place|adverb of manner|1|The adverb quite tells how well she is.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "The baby cried loudly."|adverb of frequency|adverb of place|adverb of time|adverb of manner|3|The adverb loudly tells how the baby cried.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "Come here at once."|adverb of place|adverb of frequency|adverb of time|adverb of manner|0|The adverb here tells where to come.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He arrived early."|adverb of manner|adverb of time|adverb of frequency|adverb of place|1|The adverb early tells when he arrived.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "I seldom go there."|adverb of time|adverb of frequency|adverb of manner|adverb of place|1|The adverb seldom tells how often I go there.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "It is too cold."|adverb of place|adverb of degree|adverb of manner|adverb of time|1|The adverb too tells how cold it is.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She spoke politely."|adverb of frequency|adverb of manner|adverb of time|adverb of place|1|The adverb politely tells how she spoke.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "The bird flew away."|adverb of time|adverb of manner|adverb of place|adverb of frequency|2|The adverb away tells where the bird flew.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "They will come soon."|adverb of frequency|adverb of time|adverb of place|adverb of manner|1|The adverb soon tells when they will come.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He often visits us."|adverb of frequency|adverb of place|adverb of manner|adverb of time|0|The adverb often tells how often he visits us.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She is almost ready."|adverb of manner|adverb of time|adverb of degree|adverb of place|2|The adverb almost tells how ready she is.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "He drove carefully."|adverb of place|adverb of time|adverb of frequency|adverb of manner|3|The adverb carefully tells how he drove.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "Put it there."|adverb of time|adverb of frequency|adverb of place|adverb of manner|2|The adverb there tells where to put it.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "I saw him just now."|adverb of place|adverb of manner|adverb of time|adverb of frequency|2|The adverb now tells when I saw him.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "She rarely eats meat."|adverb of frequency|adverb of manner|adverb of time|adverb of place|0|The adverb rarely tells how often she eats meat.
+Class 10 English|Parts of Speech|Adverbs|What kind of adverb is used in the sentence "The tea is very sweet."|adverb of manner|adverb of time|adverb of place|adverb of degree|3|The adverb very tells how sweet the tea is.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "well".|well|better|weller|best|1|The comparative form of well is better.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "badly".|worst|badly|worse|badlyest|0|The superlative form of badly is worst.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "fast".|fastest|fast|more fast|faster|3|The comparative form of fast is faster.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "hard".|hard|hardest|most hard|harder|1|The superlative form of hard is hardest.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "late".|late|lateer|latest|later|3|The comparative form of late is later.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "early".|early|earlier|earliest|earlyest|2|The superlative form of early is earliest.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "quickly".|quicklyer|quickly|most quickly|more quickly|3|The comparative form of quickly is more quickly.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "slowly".|slowlyest|most slowly|slowly|more slowly|1|The superlative form of slowly is most slowly.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "carefully".|most carefully|carefully|carefullyer|more carefully|3|The comparative form of carefully is more carefully.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "happily".|happily|most happily|happilyest|more happily|1|The superlative form of happily is most happily.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "loudly".|loudlyer|most loudly|loudly|more loudly|3|The comparative form of loudly is more loudly.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "softly".|more softly|most softly|softlyest|softly|1|The superlative form of softly is most softly.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "bravely".|more bravely|bravely|most bravely|bravelyer|0|The comparative form of bravely is more bravely.
+Class 10 English|Parts of Speech|Adverbs|Give the superlative form of the adverb "clearly".|clearly|clearlyest|more clearly|most clearly|3|The superlative form of clearly is most clearly.
+Class 10 English|Parts of Speech|Adverbs|Give the comparative form of the adverb "politely".|most politely|more politely|politelyer|politely|1|The comparative form of politely is more politely.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [1]:|She sings beautiful.|She beautifully sings.|Beautifully she sings always.|She sings beautifully.|3|The correct sentence is: She sings beautifully.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [2]:|Always he comes on time.|He comes always on time.|He comes on time always.|He always comes on time.|3|The correct sentence is: He always comes on time.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [3]:|They went to school yesterday.|They yesterday went to school.|To school yesterday they went.|They went yesterday to school.|0|The correct sentence is: They went to school yesterday.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [4]:|I have just finished my work.|I just have finished my work.|Just I have finished my work.|I have finished just my work.|0|The correct sentence is: I have just finished my work.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [5]:|He fluently English speaks.|He speaks fluent Englishly.|He speaks English fluent.|He speaks English fluently.|3|The correct sentence is: He speaks English fluently.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [6]:|She goes rarely out at night.|Rarely she goes out at night.|She rarely goes out at night.|She goes out rarely at night.|2|The correct sentence is: She rarely goes out at night.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [7]:|We tomorrow shall meet morning.|We shall meet tomorrow morning.|Tomorrow we shall morning meet.|We shall tomorrow meet morning.|1|The correct sentence is: We shall meet tomorrow morning.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [8]:|He very carefully drives.|He drives careful very.|He drives very carefully.|He drives carefully very.|2|The correct sentence is: He drives very carefully.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [9]:|The train arrived late yesterday.|Late the train arrived yesterday.|The train late arrived yesterday.|The train arrived yesterday late.|0|The correct sentence is: The train arrived late yesterday.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [10]:|She worked all day hard.|She worked hard all day.|She hard worked all day.|All day she hard worked.|1|The correct sentence is: She worked hard all day.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [11]:|I read books often in the evening.|I read often books in the evening.|I often read books in the evening.|Often I read books evening in the.|2|The correct sentence is: I often read books in the evening.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [12]:|He came yesterday here.|He yesterday came here.|He came here yesterday.|Yesterday he here came.|2|The correct sentence is: He came here yesterday.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [13]:|They played well in the match.|Well they played in the match.|They played in the match well.|They well played in the match.|0|The correct sentence is: They played well in the match.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [14]:|She is happy very today.|Today she is very happyly.|She very is happy today.|She is very happy today.|3|The correct sentence is: She is very happy today.
+Class 10 English|Parts of Speech|Adverbs|Choose the sentence with the adverb in the correct position [15]:|We go to school daily.|We daily go to school.|Daily we go school to.|We go daily to school.|0|The correct sentence is: We go to school daily.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He runs quickly."|runs|quickly|very|He|1|In the sentence, quickly is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She sings sweetly."|She|very|sweetly|sings|2|In the sentence, sweetly is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "They arrived late."|They|very|late|arrived|2|In the sentence, late is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "I saw him yesterday."|saw|I|him|yesterday|3|In the sentence, yesterday is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She is very kind."|is|very|She|kind|1|In the sentence, very is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He always helps me."|always|helps|He|me|0|In the sentence, always is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "The bird flew away."|flew|bird|The|away|3|In the sentence, away is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "We shall meet soon."|shall|soon|meet|We|1|In the sentence, soon is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He never lies."|very|lies|never|He|2|In the sentence, never is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She spoke softly."|spoke|She|very|softly|3|In the sentence, softly is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "It rained heavily."|heavily|rained|It|very|0|In the sentence, heavily is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He works hard."|hard|very|works|He|0|In the sentence, hard is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She came early."|early|She|very|came|0|In the sentence, early is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "They live here."|They|live|here|very|2|In the sentence, here is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "I seldom smoke."|seldom|I|very|smoke|0|In the sentence, seldom is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He is quite right."|is|He|quite|right|2|In the sentence, quite is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She danced gracefully."|She|very|gracefully|danced|2|In the sentence, gracefully is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "He answered rudely."|rudely|very|He|answered|0|In the sentence, rudely is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "We go there daily."|there|go|daily|We|2|In the sentence, daily is the adverb.
+Class 10 English|Parts of Speech|Adverbs|Which word is the adverb in this sentence: "She is almost ready."|ready|She|is|almost|3|In the sentence, almost is the adverb.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The book is ___ the table."|by|in|at|on|3|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The cat is ___ the box."|at|on|by|in|3|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He came ___ Monday."|at|by|in|on|3|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She was born ___ 2010."|by|on|in|at|2|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "We met ___ 5 o'clock."|by|on|in|at|3|The correct preposition here is at.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The bird is ___ the tree."|by|at|in|on|3|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is fond ___ music."|of|at|in|on|0|The correct preposition here is of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She is good ___ English."|in|by|at|on|2|The correct preposition here is at.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The dog ran ___ the road."|on|in|across|at|2|The correct preposition here is across.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He jumped ___ the river."|on|into|at|in|1|The correct preposition here is into.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The pen is ___ the inkpot."|by|on|at|in|3|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She sat ___ her mother."|on|in|beside|at|2|The correct preposition here is beside.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The train goes ___ Karachi."|to|in|at|on|0|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He came ___ foot."|at|by|in|on|3|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "I am afraid ___ dogs."|at|in|of|on|2|The correct preposition here is of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She is interested ___ painting."|by|on|in|at|2|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He died ___ fever."|of|in|on|at|0|The correct preposition here is of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The book is ___ the table and the chair."|between|in|on|at|0|The correct preposition here is between.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "Distribute the sweets ___ the children."|in|at|among|on|2|The correct preposition here is among.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He went ___ school yesterday."|at|on|in|to|3|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She is married ___ Ali."|to|in|at|on|0|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is known ___ me."|in|to|at|on|1|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The shop is ___ the bank."|near|on|in|at|0|The correct preposition here is near.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He walked ___ the street."|in|at|along|on|2|The correct preposition here is along.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The ball rolled ___ the hill."|in|at|on|down|3|The correct preposition here is down.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She looked ___ the window."|out of|in|on|at|0|The correct preposition here is out of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is sitting ___ the fire."|on|at|in|by|3|The correct preposition here is by.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The cat hid ___ the bed."|under|on|in|at|0|The correct preposition here is under.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He stood ___ the door."|in|on|at|by|2|The correct preposition here is at.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She came ___ bus."|by|at|in|on|0|The correct preposition here is by.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is ___ home now."|by|at|in|on|1|The correct preposition here is at.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The picture hangs ___ the wall."|by|on|at|in|1|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He was born ___ June."|by|on|in|at|2|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "We shall meet ___ Sunday."|by|at|on|in|2|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She arrived ___ time."|on|at|in|by|2|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is taller ___ me."|in|than|on|at|1|The correct preposition here is than.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The river flows ___ the sea."|into|at|in|on|0|The correct preposition here is into.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He fell ___ the well."|on|in|at|into|3|The correct preposition here is into.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She is angry ___ me."|with|at|on|in|0|The correct preposition here is with.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He agreed ___ my proposal."|at|on|to|in|2|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "I agree ___ you."|with|on|at|in|0|The correct preposition here is with.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is blind ___ one eye."|in|by|on|at|0|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She is proud ___ her son."|of|at|in|on|0|The correct preposition here is of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is senior ___ me."|at|to|on|in|1|The correct preposition here is to.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The train is ___ time."|by|on|in|at|1|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He went ___ the room."|at|on|into|in|2|The correct preposition here is into.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "She came ___ the house."|at|in|on|out of|3|The correct preposition here is out of.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The boy climbed ___ the tree."|at|on|in|up|3|The correct preposition here is up.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "He is sitting ___ the chair."|at|in|by|on|3|The correct preposition here is on.
+Class 10 English|Parts of Speech|Prepositions|Fill in the blank with the correct preposition: "The key is ___ the door."|at|on|in|by|2|The correct preposition here is in.
+Class 10 English|Parts of Speech|Prepositions|The preposition "in" is a ___ preposition.|simple|double|compound|phrase|0|in is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "on" is a ___ preposition.|simple|compound|double|phrase|0|on is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "at" is a ___ preposition.|simple|compound|double|phrase|0|at is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "by" is a ___ preposition.|phrase|simple|double|compound|1|by is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "with" is a ___ preposition.|simple|double|phrase|compound|0|with is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "from" is a ___ preposition.|simple|double|phrase|compound|0|from is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "to" is a ___ preposition.|double|phrase|simple|compound|2|to is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "of" is a ___ preposition.|simple|compound|phrase|double|0|of is a simple preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "into" is a ___ preposition.|double|compound|phrase|simple|1|into is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "within" is a ___ preposition.|phrase|double|simple|compound|3|within is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "without" is a ___ preposition.|compound|simple|double|phrase|0|without is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "behind" is a ___ preposition.|compound|phrase|simple|double|0|behind is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "beside" is a ___ preposition.|simple|compound|phrase|double|1|beside is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "between" is a ___ preposition.|simple|phrase|double|compound|3|between is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "among" is a ___ preposition.|phrase|simple|double|compound|3|among is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "upon" is a ___ preposition.|simple|compound|double|phrase|1|upon is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "across" is a ___ preposition.|phrase|compound|simple|double|1|across is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "through" is a ___ preposition.|phrase|simple|compound|double|2|through is a compound preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "in front of" is a ___ preposition.|double|compound|simple|phrase|3|in front of is a phrase preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "in spite of" is a ___ preposition.|double|simple|phrase|compound|2|in spite of is a phrase preposition.
+Class 10 English|Parts of Speech|Prepositions|The preposition "because of" is a ___ preposition.|compound|simple|phrase|double|2|because of is a phrase preposition.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He is fond of music, the object of the preposition is:|music|is|He|fond|0|The object of the preposition is music.
+Class 10 English|Parts of Speech|Prepositions|In the sentence She sat beside her mother, the object of the preposition is:|She|her mother|beside|sat|1|The object of the preposition is her mother.
+Class 10 English|Parts of Speech|Prepositions|In the sentence The book is on the table, the object of the preposition is:|on|book|is|the table|3|The object of the preposition is the table.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He went to Karachi, the object of the preposition is:|He|Karachi|went|to|1|The object of the preposition is Karachi.
+Class 10 English|Parts of Speech|Prepositions|In the sentence She is good at English, the object of the preposition is:|She|English|at|good|1|The object of the preposition is English.
+Class 10 English|Parts of Speech|Prepositions|In the sentence The cat is under the bed, the object of the preposition is:|cat|the bed|under|is|1|The object of the preposition is the bed.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He came by bus, the object of the preposition is:|bus|came|by|He|0|The object of the preposition is bus.
+Class 10 English|Parts of Speech|Prepositions|In the sentence She looked out of the window, the object of the preposition is:|out|the window|looked|She|1|The object of the preposition is the window.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He stood at the door, the object of the preposition is:|He|at|stood|the door|3|The object of the preposition is the door.
+Class 10 English|Parts of Speech|Prepositions|In the sentence They walked along the street, the object of the preposition is:|the street|walked|along|They|0|The object of the preposition is the street.
+Class 10 English|Parts of Speech|Prepositions|In the sentence She is afraid of dogs, the object of the preposition is:|afraid|She|of|dogs|3|The object of the preposition is dogs.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He jumped into the river, the object of the preposition is:|He|into|jumped|the river|3|The object of the preposition is the river.
+Class 10 English|Parts of Speech|Prepositions|In the sentence The bird is on the tree, the object of the preposition is:|is|bird|on|the tree|3|The object of the preposition is the tree.
+Class 10 English|Parts of Speech|Prepositions|In the sentence He is interested in painting, the object of the preposition is:|interested|He|painting|in|2|The object of the preposition is painting.
+Class 10 English|Parts of Speech|Prepositions|In the sentence She sat between Ali and Ahmed, the object of the preposition is:|She|Ali and Ahmed|sat|between|1|The object of the preposition is Ali and Ahmed.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P1]:|He is afraid of dogs.|He is afraid by dogs.|He is afraid from dogs.|He is afraid with dogs.|0|The correct sentence is: He is afraid of dogs.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P2]:|She is good on English.|She is good in English.|She is good of English.|She is good at English.|3|The correct sentence is: She is good at English.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P3]:|He is fond with music.|He is fond in music.|He is fond of music.|He is fond on music.|2|The correct sentence is: He is fond of music.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P4]:|I am interested at painting.|I am interested in painting.|I am interested of painting.|I am interested on painting.|1|The correct sentence is: I am interested in painting.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P5]:|He died with fever.|He died by fever.|He died of fever.|He died from fever.|2|The correct sentence is: He died of fever.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P6]:|She is married with Ali.|She is married from Ali.|She is married by Ali.|She is married to Ali.|3|The correct sentence is: She is married to Ali.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P7]:|He is senior by me.|He is senior to me.|He is senior than me.|He is senior from me.|1|The correct sentence is: He is senior to me.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P8]:|He agreed at my proposal.|He agreed with my proposal.|He agreed to my proposal.|He agreed on my proposal.|2|The correct sentence is: He agreed to my proposal.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P9]:|I agree to you.|I agree on you.|I agree at you.|I agree with you.|3|The correct sentence is: I agree with you.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P10]:|She is proud with her son.|She is proud on her son.|She is proud of her son.|She is proud in her son.|2|The correct sentence is: She is proud of her son.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P11]:|He is blind in one eye.|He is blind with one eye.|He is blind by one eye.|He is blind of one eye.|0|The correct sentence is: He is blind in one eye.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P12]:|The train is at time.|The train is on time.|The train is in time.|The train is by time.|1|The correct sentence is: The train is on time.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P13]:|He went to school.|He went in school.|He went at school.|He went on school.|0|The correct sentence is: He went to school.
+Class 10 English|Parts of Speech|Prepositions|Choose the correct sentence [P14]:|She came in bus.|She came by bus.|She came with bus.|She came on bus.|1|The correct sentence is: She came by bus.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is poor, ___ he is honest."|but|or|so|and|0|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "Work hard, ___ you will fail."|or|and|so|but|0|The correct conjunction here is or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He came ___ sat down."|and|but|so|or|0|The correct conjunction here is and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "It is raining, ___ take an umbrella."|so|or|and|but|0|The correct conjunction here is so.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He did not come, ___ did he write."|or|and|but|nor|3|The correct conjunction here is nor.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I waited, ___ he did not come."|or|but|and|yet|3|The correct conjunction here is yet.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ill, ___ he came to school."|so|but|or|and|1|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "Tell the truth, ___ you will be punished."|so|but|or|and|2|The correct conjunction here is or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "She is tall ___ beautiful."|but|and|so|or|1|The correct conjunction here is and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He ran fast, ___ he missed the train."|or|but|so|and|1|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "Do it ___ die."|but|so|or|and|2|The correct conjunction here is or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is rich, ___ he is unhappy."|so|and|but|or|2|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "Wait ___ I come back."|but|and|or|till|3|The correct conjunction here is till.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He failed ___ he did not work hard."|but|or|and|because|3|The correct conjunction here is because.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you work hard, you will pass."|and|If|or|but|1|The correct conjunction here is If.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I shall go ___ it rains."|but|and|or|if|3|The correct conjunction here is if.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He came ___ I was sleeping."|and|or|but|when|3|The correct conjunction here is when.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ I was reading, he came in."|While|or|and|but|0|The correct conjunction here is While.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He has been ill ___ Monday."|since|but|or|and|0|The correct conjunction here is since.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "You cannot pass ___ you work hard."|but|unless|or|and|1|The correct conjunction here is unless.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He went home ___ he was tired."|but|as|and|or|1|The correct conjunction here is as.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "Wait here ___ I return."|and|until|or|but|1|The correct conjunction here is until.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He came ___ I had left."|after|or|but|and|0|The correct conjunction here is after.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I met him ___ he was going to school."|but|and|or|when|3|The correct conjunction here is when.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ it was raining, we went out."|Though|and|but|or|0|The correct conjunction here is Though.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is taller ___ his brother."|but|and|or|than|3|The correct conjunction here is than.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you are ready, we shall go."|When|and|but|or|0|The correct conjunction here is When.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I shall stay ___ you come."|but|till|and|or|1|The correct conjunction here is till.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He works hard ___ he may pass."|and|so that|but|or|1|The correct conjunction here is so that.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he tried hard, he failed."|or|and|but|Though|3|The correct conjunction here is Though.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He asked ___ I was going."|but|where|and|or|1|The correct conjunction here is where.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I do not know ___ he will come."|but|or|and|whether|3|The correct conjunction here is whether.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ tall ___ his father."|as, as|but|and|or|0|The correct conjunction here is as, as.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ Ali ___ Ahmed will come."|or|and|Either, or|but|2|The correct conjunction here is Either, or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ Ali ___ Ahmed has come."|and|but|Neither, nor|or|2|The correct conjunction here is Neither, nor.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ Ali ___ Ahmed are my friends."|and|but|Both, and|or|2|The correct conjunction here is Both, and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ a thief ___ a liar."|or|not only, but also|but|and|1|The correct conjunction here is not only, but also.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you ___ I can do it."|but|and|or|Either, or|3|The correct conjunction here is Either, or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ rich ___ happy."|and|or|neither, nor|but|2|The correct conjunction here is neither, nor.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he ___ his brother passed."|or|and|but|Both, and|3|The correct conjunction here is Both, and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "She is ___ beautiful ___ intelligent."|not only, but also|and|or|but|0|The correct conjunction here is not only, but also.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ it rains ___ it shines, we shall go."|and|but|Whether, or|or|2|The correct conjunction here is Whether, or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ wise ___ brave."|but|and|both, and|or|2|The correct conjunction here is both, and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you work hard, ___ you will fail."|and|Unless, or|or|but|1|The correct conjunction here is Unless, or.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ a singer ___ a dancer."|but|and|or|both, and|3|The correct conjunction here is both, and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he is old, ___ he is active."|and|but|Though, yet|or|2|The correct conjunction here is Though, yet.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "Ali and Ahmed are friends."|Ali|Ahmed|and|are|2|In the sentence, and is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "He is poor but honest."|is|but|poor|He|1|In the sentence, but is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "Work hard or fail."|hard|fail|Work|or|3|In the sentence, or is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "It rained so we stayed home."|we|It|so|rained|2|In the sentence, so is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "He did not come nor did he write."|did|not|He|nor|3|In the sentence, nor is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "I waited yet he did not come."|waited|I|yet|he|2|In the sentence, yet is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "He failed because he was lazy."|He|failed|because|he|2|In the sentence, because is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "Although he is poor, he is honest."|Although|poor|is|he|0|In the sentence, Although is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "If you work hard, you will pass."|If|hard|work|you|0|In the sentence, If is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "When he came, I was sleeping."|came|he|When|I|2|In the sentence, When is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "Wait till I return."|till|Wait|return|I|0|In the sentence, till is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "You cannot pass unless you work."|pass|unless|cannot|You|1|In the sentence, unless is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "He went home as he was tired."|home|went|as|He|2|In the sentence, as is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "I shall stay until you come."|I|shall|until|stay|2|In the sentence, until is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Which word is the conjunction in this sentence: "He is as tall as his father."|tall|He|as|is|2|In the sentence, as is the conjunction.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He is poor. He is honest."|He is poor but honest.|He is poor and honest.|He is poor so honest.|He is poor or honest.|0|The joined sentence is: He is poor but honest.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "Work hard. You will pass."|Work hard but you will pass.|Work hard so you will pass.|Work hard and you will pass.|Work hard or you will pass.|2|The joined sentence is: Work hard and you will pass.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He ran fast. He missed the train."|He ran fast and missed the train.|He ran fast so missed the train.|He ran fast or missed the train.|He ran fast but missed the train.|3|The joined sentence is: He ran fast but missed the train.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "It is raining. Take an umbrella."|It is raining so take an umbrella.|It is raining and take an umbrella.|It is raining but take an umbrella.|It is raining or take an umbrella.|0|The joined sentence is: It is raining so take an umbrella.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He is ill. He came to school."|He is ill so came to school.|He is ill or came to school.|He is ill but came to school.|He is ill and came to school.|2|The joined sentence is: He is ill but came to school.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "Tell the truth. You will be punished."|Tell the truth or you will be punished.|Tell the truth so you will be punished.|Tell the truth and you will be punished.|Tell the truth but you will be punished.|0|The joined sentence is: Tell the truth or you will be punished.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "She is tall. She is beautiful."|She is tall and beautiful.|She is tall or beautiful.|She is tall but beautiful.|She is tall so beautiful.|0|The joined sentence is: She is tall and beautiful.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He did not come. He did not write."|He not only came but also wrote.|He neither came nor wrote.|He both came and wrote.|He either came or wrote.|1|The joined sentence is: He neither came nor wrote.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "Ali will come. Ahmed will come."|Not only Ali but also Ahmed will come.|Both Ali and Ahmed will come.|Neither Ali nor Ahmed will come.|Either Ali or Ahmed will come.|3|The joined sentence is: Either Ali or Ahmed will come.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He is a thief. He is a liar."|He is neither a thief nor a liar.|He is not only a thief but also a liar.|He is both a thief and a liar.|He is either a thief or a liar.|1|The joined sentence is: He is not only a thief but also a liar.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He is rich. He is unhappy."|He is rich so unhappy.|He is rich and unhappy.|He is rich but unhappy.|He is rich or unhappy.|2|The joined sentence is: He is rich but unhappy.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "Wait. I come back."|Wait but I come back.|Wait and I come back.|Wait or I come back.|Wait till I come back.|3|The joined sentence is: Wait till I come back.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He failed. He did not work hard."|He failed because he did not work hard.|He failed if he did not work hard.|He failed when he did not work hard.|He failed although he did not work hard.|0|The joined sentence is: He failed because he did not work hard.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "You work hard. You will pass."|If you work hard, you will pass.|When you work hard, you will pass.|Because you work hard, you will pass.|Although you work hard, you will pass.|0|The joined sentence is: If you work hard, you will pass.
+Class 10 English|Parts of Speech|Conjunctions|Join these sentences with a suitable conjunction: "He is rich. He is humble."|If he is rich, he is humble.|Although he is rich, he is humble.|When he is rich, he is humble.|Because he is rich, he is humble.|1|The joined sentence is: Although he is rich, he is humble.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Hurrah!" express?|joy|praise|sorrow|surprise|0|Hurrah! expresses joy.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Alas!" express?|sorrow|joy|praise|surprise|0|Alas! expresses sorrow.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Oh!" express?|praise|surprise|joy|pain|1|Oh! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Ah!" express?|surprise|praise|pain|joy|2|Ah! expresses pain.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Ouch!" express?|praise|joy|pain|surprise|2|Ouch! expresses pain.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Wow!" express?|wonder|surprise|joy|praise|0|Wow! expresses wonder.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Bravo!" express?|joy|silence|praise|surprise|2|Bravo! expresses praise.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Hush!" express?|surprise|praise|joy|silence|3|Hush! expresses silence.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Hello!" express?|surprise|praise|joy|greeting|3|Hello! expresses greeting.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Fie!" express?|praise|joy|shame|surprise|2|Fie! expresses shame.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "What!" express?|joy|praise|pain|surprise|3|What! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Well!" express?|pain|joy|surprise|praise|2|Well! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Ha!" express?|laughter|surprise|praise|joy|0|Ha! expresses laughter.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Phew!" express?|joy|relief|surprise|praise|1|Phew! expresses relief.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Oops!" express?|surprise|praise|mistake|joy|2|Oops! expresses mistake.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Hurray!" express?|sorrow|surprise|joy|praise|2|Hurray! expresses joy.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Shh!" express?|surprise|joy|praise|silence|3|Shh! expresses silence.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Ugh!" express?|joy|disgust|surprise|praise|1|Ugh! expresses disgust.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Yuck!" express?|disgust|surprise|praise|joy|0|Yuck! expresses disgust.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Hooray!" express?|joy|praise|surprise|sorrow|0|Hooray! expresses joy.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Aha!" express?|joy|praise|surprise|understanding|3|Aha! expresses understanding.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Eek!" express?|surprise|joy|praise|fear|3|Eek! expresses fear.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Boo!" express?|surprise|joy|dislike|praise|2|Boo! expresses dislike.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Yay!" express?|sorrow|surprise|joy|praise|2|Yay! expresses joy.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Good heavens!" express?|praise|surprise|joy|pain|1|Good heavens! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses joy? (Example: "We have won the match.")|Ah!|Oh!|Alas!|Hurrah!|3|Hurrah! expresses joy.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses sorrow? (Example: "He is dead.")|Oh!|Hurrah!|Ah!|Alas!|3|Alas! expresses sorrow.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses surprise? (Example: "What a beautiful flower!")|Hurrah!|Alas!|Ah!|Oh!|3|Oh! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses pain? (Example: "I am hurt.")|Oh!|Ah!|Alas!|Hurrah!|1|Ah! expresses pain.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses pain? (Example: "That hurts!")|Ouch!|Oh!|Hurrah!|Alas!|0|Ouch! expresses pain.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses wonder? (Example: "What a lovely house!")|Alas!|Oh!|Wow!|Hurrah!|2|Wow! expresses wonder.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses praise? (Example: "Well done!")|Hurrah!|Alas!|Bravo!|Oh!|2|Bravo! expresses praise.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses silence? (Example: "Be quiet!")|Hurrah!|Alas!|Hush!|Oh!|2|Hush! expresses silence.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses greeting? (Example: "How are you?")|Hurrah!|Alas!|Hello!|Oh!|2|Hello! expresses greeting.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses shame? (Example: "Shame on you!")|Oh!|Alas!|Fie!|Hurrah!|2|Fie! expresses shame.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses surprise? (Example: "You are here!")|Hurrah!|What!|Alas!|Oh!|1|What! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses surprise? (Example: "You have come!")|Hurrah!|Alas!|Well!|Oh!|2|Well! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses laughter? (Example: "That is funny!")|Alas!|Oh!|Ha!|Hurrah!|2|Ha! expresses laughter.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses relief? (Example: "The danger is over.")|Alas!|Phew!|Oh!|Hurrah!|1|Phew! expresses relief.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses mistake? (Example: "I dropped the cup.")|Alas!|Hurrah!|Oops!|Oh!|2|Oops! expresses mistake.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses joy? (Example: "We won!")|Hurrah!|Hurray!|Oh!|Alas!|1|Hurray! expresses joy.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses silence? (Example: "The baby is sleeping.")|Shh!|Alas!|Hurrah!|Oh!|0|Shh! expresses silence.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses disgust? (Example: "What a smell!")|Alas!|Hurrah!|Oh!|Ugh!|3|Ugh! expresses disgust.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses disgust? (Example: "This food is bad!")|Oh!|Hurrah!|Alas!|Yuck!|3|Yuck! expresses disgust.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses joy? (Example: "Our team won!")|Oh!|Hooray!|Hurrah!|Alas!|1|Hooray! expresses joy.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses understanding? (Example: "Now I understand!")|Oh!|Aha!|Alas!|Hurrah!|1|Aha! expresses understanding.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses fear? (Example: "A mouse!")|Eek!|Hurrah!|Alas!|Oh!|0|Eek! expresses fear.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses dislike? (Example: "That was bad!")|Boo!|Hurrah!|Oh!|Alas!|0|Boo! expresses dislike.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses joy? (Example: "We did it!")|Alas!|Yay!|Oh!|Hurrah!|1|Yay! expresses joy.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses surprise? (Example: "What happened?")|Good heavens!|Alas!|Hurrah!|Oh!|0|Good heavens! expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! We have won the match."|Hurrah!|Alas!|Ah!|Oh!|0|Hurrah! suits the sentence: Hurrah! We have won the match.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! He is dead."|Ah!|Alas!|Hurrah!|Oh!|1|Alas! suits the sentence: Alas! He is dead.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! What a beautiful flower!"|Alas!|Ah!|Hurrah!|Oh!|3|Oh! suits the sentence: Oh! What a beautiful flower!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! I am hurt."|Ah!|Oh!|Alas!|Hurrah!|0|Ah! suits the sentence: Ah! I am hurt.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! That hurts!"|Oh!|Ouch!|Hurrah!|Alas!|1|Ouch! suits the sentence: Ouch! That hurts!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! What a lovely house!"|Oh!|Hurrah!|Alas!|Wow!|3|Wow! suits the sentence: Wow! What a lovely house!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! Well done!"|Oh!|Alas!|Hurrah!|Bravo!|3|Bravo! suits the sentence: Bravo! Well done!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! Be quiet!"|Alas!|Hurrah!|Hush!|Oh!|2|Hush! suits the sentence: Hush! Be quiet!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! How are you?"|Oh!|Alas!|Hurrah!|Hello!|3|Hello! suits the sentence: Hello! How are you?
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! Shame on you!"|Alas!|Hurrah!|Oh!|Fie!|3|Fie! suits the sentence: Fie! Shame on you!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! You are here!"|What!|Alas!|Oh!|Hurrah!|0|What! suits the sentence: What! You are here!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! You have come!"|Hurrah!|Oh!|Well!|Alas!|2|Well! suits the sentence: Well! You have come!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! That is funny!"|Oh!|Hurrah!|Ha!|Alas!|2|Ha! suits the sentence: Ha! That is funny!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! The danger is over."|Oh!|Hurrah!|Alas!|Phew!|3|Phew! suits the sentence: Phew! The danger is over.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! I dropped the cup."|Hurrah!|Alas!|Oh!|Oops!|3|Oops! suits the sentence: Oops! I dropped the cup.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! We won!"|Hurray!|Hurrah!|Oh!|Alas!|0|Hurray! suits the sentence: Hurray! We won!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! The baby is sleeping."|Shh!|Hurrah!|Alas!|Oh!|0|Shh! suits the sentence: Shh! The baby is sleeping.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! What a smell!"|Alas!|Hurrah!|Ugh!|Oh!|2|Ugh! suits the sentence: Ugh! What a smell!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! This food is bad!"|Alas!|Hurrah!|Oh!|Yuck!|3|Yuck! suits the sentence: Yuck! This food is bad!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! Our team won!"|Hooray!|Alas!|Oh!|Hurrah!|0|Hooray! suits the sentence: Hooray! Our team won!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! Now I understand!"|Alas!|Oh!|Hurrah!|Aha!|3|Aha! suits the sentence: Aha! Now I understand!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! A mouse!"|Eek!|Alas!|Oh!|Hurrah!|0|Eek! suits the sentence: Eek! A mouse!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! That was bad!"|Alas!|Oh!|Hurrah!|Boo!|3|Boo! suits the sentence: Boo! That was bad!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! We did it!"|Hurrah!|Yay!|Alas!|Oh!|1|Yay! suits the sentence: Yay! We did it!
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! What happened?"|Alas!|Good heavens!|Oh!|Hurrah!|1|Good heavens! suits the sentence: Good heavens! What happened?
+Class 10 English|Parts of Speech|Interjections|In the sentence "Hurrah! We have won the match.", the interjection is:|won|Hurrah!|have|We|1|In the sentence, Hurrah! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Alas! He is dead.", the interjection is:|Alas!|is|He|dead.|0|In the sentence, Alas! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Oh! What a beautiful flower!", the interjection is:|What|a|beautiful|Oh!|3|In the sentence, Oh! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Ah! I am hurt.", the interjection is:|I|Ah!|am|hurt.|1|In the sentence, Ah! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Wow! What a lovely house!", the interjection is:|Wow!|a|What|lovely|0|In the sentence, Wow! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Hello! How are you?", the interjection is:|you?|are|How|Hello!|3|In the sentence, Hello! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Fie! Shame on you!", the interjection is:|on|Shame|you|Fie!|3|In the sentence, Fie! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "What! You are here!", the interjection is:|You|here|are|What!|3|In the sentence, What! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Well! You have come!", the interjection is:|have|Well!|You|come|1|In the sentence, Well! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Ha! That is funny!", the interjection is:|is|funny|Ha!|That|2|In the sentence, Ha! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Phew! The danger is over.", the interjection is:|The|Phew!|is|danger|1|In the sentence, Phew! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Oops! I dropped the cup.", the interjection is:|dropped|I|the|Oops!|3|In the sentence, Oops! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Shh! The baby is sleeping.", the interjection is:|baby|Shh!|The|is|1|In the sentence, Shh! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Ugh! What a smell!", the interjection is:|a|Ugh!|What|smell|1|In the sentence, Ugh! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Yuck! This food is bad!", the interjection is:|Yuck!|food|This|is|0|In the sentence, Yuck! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Hooray! Our team won!", the interjection is:|Hooray!|Our|team|won|0|In the sentence, Hooray! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Aha! Now I understand!", the interjection is:|Now|understand|I|Aha!|3|In the sentence, Aha! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Boo! That was bad!", the interjection is:|That|bad|Boo!|was|2|In the sentence, Boo! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Yay! We did it!", the interjection is:|it|We|Yay!|did|2|In the sentence, Yay! is the interjection.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Good heavens! What happened?", the interjection is:|Good heavens!|Good|heavens|What|0|In the sentence, Good heavens! is the interjection.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ honest man."|an|a|the|no article|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She bought ___ umbrella."|a|an|no article|the|1|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ European."|a|an|the|no article|0|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ university student."|no article|an|a|the|2|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She saw ___ owl in the tree."|an|no article|the|a|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He ate ___ apple."|an|a|no article|the|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "It is ___ useful book."|the|no article|an|a|3|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ heir to the throne."|no article|an|a|the|1|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She is ___ honour to her family."|the|an|no article|a|1|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He stayed in ___ hotel."|a|the|no article|an|0|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She works in ___ hospital."|the|a|an|no article|1|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He broke ___ egg."|no article|the|an|a|2|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She has ___ eye problem."|a|an|no article|the|1|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He hurt ___ arm."|no article|a|the|an|3|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "I saw ___ ant on the wall."|an|no article|the|a|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ one-eyed man."|no article|a|an|the|1|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She gave me ___ orange."|an|the|a|no article|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ elephant trainer."|a|the|no article|an|3|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She bought ___ inkpot."|the|no article|an|a|2|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He joined ___ unit of the army."|an|the|no article|a|3|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "It is ___ honour to meet you."|an|the|no article|a|0|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ honest boy."|no article|a|an|the|2|The correct article here is an.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She is ___ girl of ten."|an|no article|a|the|2|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He has ___ dog."|an|no article|a|the|2|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She has ___ cat."|a|an|no article|the|0|The correct article here is a.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ sun rises in the east."|No article|The|A|An|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ moon shines at night."|No article|The|A|An|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ earth moves round the sun."|No article|A|The|An|2|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Ganges is a holy river."|A|The|No article|An|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Nile is a long river."|A|An|The|No article|2|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Himalayas are in the north."|A|No article|An|The|3|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Quran is a holy book."|No article|The|A|An|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Prime Minister visited Lahore."|An|The|A|No article|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ best student in the class."|the|An|A|No article|0|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She won ___ first prize."|A|the|No article|An|1|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "This is ___ same book I lost."|the|A|No article|An|0|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ only child of his parents."|No article|An|the|A|2|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ United States is a big country."|An|No article|A|The|3|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Netherlands is in Europe."|A|No article|An|The|3|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Pacific Ocean is very deep."|The|An|No article|A|0|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Red Sea is between Africa and Asia."|A|No article|The|An|2|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Sahara is a desert."|A|An|No article|The|3|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ North Pole is very cold."|A|The|An|No article|1|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He reads ___ morning newspaper."|An|No article|A|the|3|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She listens to ___ radio."|No article|A|An|the|3|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ sky is blue."|A|An|The|No article|2|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ Punjab is a province."|An|A|The|No article|2|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "He is ___ tallest boy in the class."|An|No article|the|A|2|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "She is ___ most intelligent girl."|A|No article|An|the|3|The correct article here is the.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct article: "___ winter is a cold season."|The|An|No article|A|0|The correct article here is The.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ honesty is the best policy."|The|A|No article|An|2|No article is used here: honesty is the best policy.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "He plays ___ cricket."|The|No article|An|A|1|No article is used here: He plays cricket.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ water is necessary for life."|An|A|No article|The|2|No article is used here: water is necessary for life.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "She speaks ___ English well."|A|The|No article|An|2|No article is used here: She speaks English well.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ gold is a precious metal."|The|An|No article|A|2|No article is used here: gold is a precious metal.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "He went to ___ school."|The|An|A|No article|3|No article is used here: He went to school.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "They play ___ hockey."|An|The|A|No article|3|No article is used here: They play hockey.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ man is mortal."|The|An|No article|A|2|No article is used here: man is mortal.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "She likes ___ music."|An|The|A|No article|3|No article is used here: She likes music.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "He eats ___ bread daily."|An|No article|The|A|1|No article is used here: He eats bread daily.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ health is wealth."|No article|An|A|The|0|No article is used here: health is wealth.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "They went to ___ bed early."|No article|An|The|A|0|No article is used here: They went to bed early.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "He is at ___ home."|An|A|The|No article|3|No article is used here: He is at home.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "She goes to ___ church on Sunday."|The|A|An|No article|3|No article is used here: She goes to church on Sunday.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank: "___ love is blind."|No article|A|The|An|0|No article is used here: love is blind.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "I have ___ money."|any|some|many|few|1|The correct determiner here is some.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "Do you have ___ money?"|some|many|any|few|2|The correct determiner here is any.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "He has ___ friends."|little|a little|many|much|2|The correct determiner here is many.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "There is ___ water in the jug."|many|little|few|a few|1|The correct determiner here is little.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "There are ___ books on the table."|a little|much|a few|little|2|The correct determiner here is a few.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ student must come on time."|Every|Each|Some|All|0|The correct determiner here is Every.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of the two boys is my friend."|All|Every|Some|Each|3|The correct determiner here is Each.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ boys are present today."|Every|Some|All|Each|2|The correct determiner here is All.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "This is ___ book."|me|my|mine|I|1|The correct determiner here is my.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "That is ___ house."|them|they|theirs|their|3|The correct determiner here is their.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "I have ___ time to do it."|many|several|few|enough|3|The correct determiner here is enough.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ people came to the fair."|Much|Little|Several|A little|2|The correct determiner here is Several.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "He has ___ knowledge of English."|few|little|many|a few|1|The correct determiner here is little.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of them came."|None|No|Some|Any|0|The correct determiner here is None.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "He has ___ friends in Lahore."|little|a little|much|a few|3|The correct determiner here is a few.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "Give me ___ water, please."|few|a little|many|a few|1|The correct determiner here is a little.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of the apples is rotten."|Any|Ones|One|Some|2|The correct determiner here is One.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ day he comes late."|Each|Every|Some|All|1|The correct determiner here is Every.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "There is ___ milk in the jug."|any|many|some|few|2|The correct determiner here is some.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "I do not have ___ pen."|many|some|any|few|2|The correct determiner here is any.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of you can do it."|Both|All|Neither|Either|3|The correct determiner here is Either.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of them is absent."|All|Both|Neither|Either|2|The correct determiner here is Neither.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ boys are playing."|Neither|Both|Each|Either|1|The correct determiner here is Both.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "He gave me ___ books."|little|some|any|much|1|The correct determiner here is some.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ man must die."|All|Some|Every|Each|2|The correct determiner here is Every.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of the two is correct?"|What|Whom|Whose|Which|3|The correct determiner here is Which.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "I have ___ friends."|a little|few|much|little|1|The correct determiner here is few.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "She has ___ patience."|much|few|many|a few|0|The correct determiner here is much.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of the students passed."|Little|Few|Much|Most|3|The correct determiner here is Most.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "There are ___ apples in the basket."|little|much|a little|many|3|The correct determiner here is many.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ child was given a prize."|All|Every|Some|Each|3|The correct determiner here is Each.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "He has ___ money to buy a car."|many|several|enough|few|2|The correct determiner here is enough.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of the cake is left."|Some|Any|Few|Many|0|The correct determiner here is Some.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ of us will go."|Ones|Any|One|Some|2|The correct determiner here is One.
+Class 10 English|Parts of Speech|Articles and Determiners|Fill in the blank with the correct determiner: "___ people were killed."|A little|Little|Many|Much|2|The correct determiner here is Many.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Ali plays cricket."|interrogative sentence|declarative sentence|exclamatory sentence|imperative sentence|1|Ali plays cricket. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Where do you live?"|imperative sentence|interrogative sentence|exclamatory sentence|declarative sentence|1|Where do you live? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Open the door."|imperative sentence|exclamatory sentence|declarative sentence|interrogative sentence|0|Open the door. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "What a beautiful flower!"|exclamatory sentence|declarative sentence|imperative sentence|interrogative sentence|0|What a beautiful flower! is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "She is reading a book."|interrogative sentence|imperative sentence|declarative sentence|exclamatory sentence|2|She is reading a book. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Did you see him?"|imperative sentence|interrogative sentence|exclamatory sentence|declarative sentence|1|Did you see him? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Please help me."|imperative sentence|declarative sentence|interrogative sentence|exclamatory sentence|0|Please help me. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "How cold it is!"|interrogative sentence|imperative sentence|declarative sentence|exclamatory sentence|3|How cold it is! is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "The sun rises in the east."|imperative sentence|interrogative sentence|exclamatory sentence|declarative sentence|3|The sun rises in the east. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Who is there?"|exclamatory sentence|imperative sentence|interrogative sentence|declarative sentence|2|Who is there? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Shut the window."|imperative sentence|interrogative sentence|exclamatory sentence|declarative sentence|0|Shut the window. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "What a lovely day!"|interrogative sentence|imperative sentence|declarative sentence|exclamatory sentence|3|What a lovely day! is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "He works hard."|imperative sentence|declarative sentence|exclamatory sentence|interrogative sentence|1|He works hard. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Are you well?"|imperative sentence|interrogative sentence|exclamatory sentence|declarative sentence|1|Are you well? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Sit down, please."|imperative sentence|exclamatory sentence|declarative sentence|interrogative sentence|0|Sit down, please. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Alas! He is dead."|exclamatory sentence|interrogative sentence|declarative sentence|imperative sentence|0|Alas! He is dead. is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Birds fly in the sky."|imperative sentence|declarative sentence|exclamatory sentence|interrogative sentence|1|Birds fly in the sky. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "When will you come?"|interrogative sentence|imperative sentence|declarative sentence|exclamatory sentence|0|When will you come? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Do not make a noise."|imperative sentence|exclamatory sentence|declarative sentence|interrogative sentence|0|Do not make a noise. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Hurrah! We have won."|imperative sentence|exclamatory sentence|interrogative sentence|declarative sentence|1|Hurrah! We have won. is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "She sings sweetly."|declarative sentence|interrogative sentence|imperative sentence|exclamatory sentence|0|She sings sweetly. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Whom did you meet?"|interrogative sentence|exclamatory sentence|imperative sentence|declarative sentence|0|Whom did you meet? is a interrogative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "Bring me a glass of water."|imperative sentence|exclamatory sentence|interrogative sentence|declarative sentence|0|Bring me a glass of water. is a imperative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "What a clever boy he is!"|exclamatory sentence|imperative sentence|interrogative sentence|declarative sentence|0|What a clever boy he is! is a exclamatory sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|What kind of sentence is this: "They went to Lahore."|interrogative sentence|declarative sentence|exclamatory sentence|imperative sentence|1|They went to Lahore. is a declarative sentence.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "In the morning, we go to school."|word|sentence|clause|phrase|3|In the morning is a phrase; it has no subject and verb.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "He is a man of honour."|word|sentence|clause|phrase|3|Of honour is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The boy in the corner is my friend."|word|clause|sentence|phrase|3|In the corner is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "I know that he is honest."|clause|sentence|phrase|word|0|That he is honest is a clause; it has a subject and a verb.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "She came when I called her."|phrase|sentence|clause|word|2|When I called her is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The book on the table is mine."|phrase|word|clause|sentence|0|On the table is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "He ran because he was late."|phrase|word|sentence|clause|3|Because he was late is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "To err is human."|word|sentence|clause|phrase|3|To err is a phrase (infinitive phrase).
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The man who came here is my uncle."|sentence|phrase|word|clause|3|Who came here is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "In spite of his poverty, he is happy."|sentence|clause|word|phrase|3|In spite of his poverty is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "She sings while she works."|sentence|word|phrase|clause|3|While she works is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The house with a red roof is ours."|word|sentence|clause|phrase|3|With a red roof is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "I shall go if you come."|sentence|phrase|word|clause|3|If you come is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "After the rain, the sky cleared."|sentence|clause|phrase|word|2|After the rain is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "He is the boy whom I met yesterday."|clause|phrase|word|sentence|0|Whom I met yesterday is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "Before sunrise, we left home."|word|phrase|sentence|clause|1|Before sunrise is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The dog that barks seldom bites."|sentence|clause|phrase|word|1|That barks is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "On the way, we met an old man."|phrase|word|sentence|clause|0|On the way is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "She asked me why I was late."|phrase|word|clause|sentence|2|Why I was late is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "Under the tree, the boys sat."|sentence|phrase|clause|word|1|Under the tree is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "I know where he lives."|sentence|phrase|word|clause|3|Where he lives is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "With great courage, he fought."|phrase|clause|sentence|word|0|With great courage is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "He came after I had left."|phrase|word|sentence|clause|3|After I had left is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "At noon, the sun is hot."|word|sentence|clause|phrase|3|At noon is a phrase.
+Class 10 English|Parts of Speech|Sentences and Phrases|Is the underlined part a phrase or a clause: "The pen which I lost was new."|clause|sentence|phrase|word|0|Which I lost is a clause.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "Ali plays cricket."|Ali|the object|the verb|plays cricket|0|In the sentence, Ali is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The sun rises in the east."|the object|The sun|the verb|rises in the east|1|In the sentence, The sun is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "Birds fly in the sky."|Birds|the verb|fly in the sky|the object|0|In the sentence, Birds is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "She sings sweetly."|the object|sings sweetly|the verb|She|3|In the sentence, She is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The brave soldier fought well."|The brave soldier|fought well|the verb|the object|0|In the sentence, The brave soldier is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "My mother cooks food."|My mother|the verb|the object|cooks food|0|In the sentence, My mother is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The little girl cried."|cried|the verb|the object|The little girl|3|In the sentence, The little girl is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "He bought a new bicycle."|bought a new bicycle|the verb|He|the object|2|In the sentence, He is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The old man walks slowly."|walks slowly|the object|the verb|The old man|3|In the sentence, The old man is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "We went to Lahore."|We|the verb|went to Lahore|the object|0|In the sentence, We is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The tall boy runs fast."|runs fast|The tall boy|the object|the verb|1|In the sentence, The tall boy is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "Children play in the park."|the object|play in the park|the verb|Children|3|In the sentence, Children is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The teacher praised the boy."|the object|the verb|praised the boy|The teacher|3|In the sentence, The teacher is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "It is raining."|the verb|is raining|the object|It|3|In the sentence, It is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The river flows fast."|the object|The river|flows fast|the verb|1|In the sentence, The river is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "She wrote a letter."|the object|wrote a letter|She|the verb|2|In the sentence, She is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The dog barked loudly."|The dog|the object|the verb|barked loudly|0|In the sentence, The dog is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "They built a house."|built a house|the verb|the object|They|3|In the sentence, They is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The moon shines at night."|the verb|the object|shines at night|The moon|3|In the sentence, The moon is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "He reads books daily."|the object|reads books daily|He|the verb|2|In the sentence, He is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The cat sat on the mat."|The cat|the verb|the object|sat on the mat|0|In the sentence, The cat is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "My father works in a bank."|the verb|works in a bank|My father|the object|2|In the sentence, My father is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The train arrived late."|the object|the verb|arrived late|The train|3|In the sentence, The train is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "She is reading a book."|the verb|is reading a book|She|the object|2|In the sentence, She is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|What is the subject in this sentence: "The flowers smell sweet."|the verb|The flowers|the object|smell sweet|1|In the sentence, The flowers is the subject.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "The honest boy was praised.", the word "honest" is a:|preposition|adverb|noun|adjective|3|In the sentence, honest is a adjective.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "She runs quickly.", the word "quickly" is a:|adverb|noun|adjective|preposition|0|In the sentence, quickly is a adverb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Ali is a good student.", the word "Ali" is a:|noun|verb|preposition|adjective|0|In the sentence, Ali is a noun.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "He gave me a pen.", the word "me" is a:|noun|preposition|adjective|pronoun|3|In the sentence, me is a pronoun.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "They play in the park.", the word "in" is a:|conjunction|adjective|preposition|noun|2|In the sentence, in is a preposition.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "He is poor but honest.", the word "but" is a:|adjective|preposition|conjunction|noun|2|In the sentence, but is a conjunction.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Alas! He is dead.", the word "Alas" is a:|preposition|interjection|noun|adjective|1|In the sentence, Alas is a interjection.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "She is reading a book.", the word "reading" is a:|adjective|preposition|noun|verb|3|In the sentence, reading is a verb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "The sun is hot.", the word "The" is a:|adjective|noun|article|preposition|2|In the sentence, The is a article.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "He has many books.", the word "many" is a:|adverb|adjective|preposition|noun|1|In the sentence, many is a adjective.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "She sings sweetly.", the word "sweetly" is a:|adjective|noun|preposition|adverb|3|In the sentence, sweetly is a adverb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "The cat is under the table.", the word "under" is a:|preposition|noun|adjective|conjunction|0|In the sentence, under is a preposition.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Work hard or fail.", the word "or" is a:|conjunction|adjective|preposition|noun|0|In the sentence, or is a conjunction.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Hurrah! We won.", the word "Hurrah" is a:|adjective|interjection|preposition|noun|1|In the sentence, Hurrah is a interjection.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "This is my book.", the word "my" is a:|noun|adverb|adjective|preposition|2|In the sentence, my is a adjective.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "He himself did it.", the word "himself" is a:|preposition|adjective|pronoun|noun|2|In the sentence, himself is a pronoun.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "The brave soldier fought.", the word "brave" is a:|adverb|adjective|noun|preposition|1|In the sentence, brave is a adjective.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Birds fly swiftly.", the word "swiftly" is a:|adjective|noun|adverb|preposition|2|In the sentence, swiftly is a adverb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "I saw him yesterday.", the word "yesterday" is a:|noun|adverb|adjective|preposition|1|In the sentence, yesterday is a adverb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "She is an honest girl.", the word "an" is a:|adjective|preposition|article|noun|2|In the sentence, an is a article.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "They went to Lahore.", the word "to" is a:|noun|preposition|conjunction|adjective|1|In the sentence, to is a preposition.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "He and I are friends.", the word "and" is a:|preposition|conjunction|noun|adjective|1|In the sentence, and is a conjunction.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "Oh! What a sight!", the word "Oh" is a:|interjection|preposition|adjective|noun|0|In the sentence, Oh is a interjection.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "The dog barked loudly.", the word "loudly" is a:|adjective|noun|adverb|preposition|2|In the sentence, loudly is a adverb.
+Class 10 English|Parts of Speech|Sentences and Phrases|In the sentence "She wrote a letter.", the word "wrote" is a:|adjective|noun|preposition|verb|3|In the sentence, wrote is a verb.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "The weather was cold, ___ we went out."|but|or|and|so|0|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is young, ___ he is wise."|but|yet|or|and|1|The correct conjunction here is yet.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ it rains, we shall stay at home."|If|or|and|but|0|The correct conjunction here is If.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He asked me ___ I lived."|and|where|but|or|1|The correct conjunction here is where.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "She will come ___ she is free."|and|or|but|when|3|The correct conjunction here is when.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I shall wait ___ you come."|but|till|and|or|1|The correct conjunction here is till.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is ___ honest ___ brave."|and|or|both, and|but|2|The correct conjunction here is both, and.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he comes, I shall go."|but|or|When|and|2|The correct conjunction here is When.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He did not come ___ he was ill."|and|but|because|or|2|The correct conjunction here is because.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he was ill, he came to school."|and|or|but|Although|3|The correct conjunction here is Although.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is not a teacher, ___ a student."|so|or|and|but|3|The correct conjunction here is but.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "She is ___ beautiful ___ kind."|or|and|but|not only, but also|3|The correct conjunction here is not only, but also.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you say so, I believe it."|Since|or|but|and|0|The correct conjunction here is Since.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He will stay ___ his father comes."|or|until|but|and|1|The correct conjunction here is until.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I met him ___ I was a child."|or|when|but|and|1|The correct conjunction here is when.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "We shall return ___ the sun sets."|before|and|but|or|0|The correct conjunction here is before.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He left ___ I arrived."|before|but|and|or|0|The correct conjunction here is before.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "She cried ___ she was happy."|and|or|but|because|3|The correct conjunction here is because.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ you help me, I shall be glad."|If|or|but|and|0|The correct conjunction here is If.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He is so weak ___ he cannot walk."|that|or|and|but|0|The correct conjunction here is that.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "It is so cold ___ we cannot go out."|or|and|that|but|2|The correct conjunction here is that.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "He works ___ he may earn money."|so that|but|or|and|0|The correct conjunction here is so that.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "___ he is old, he works hard."|and|Though|or|but|1|The correct conjunction here is Though.
+Class 10 English|Parts of Speech|Conjunctions|Fill in the blank with the correct conjunction: "I shall do it ___ you like it or not."|or|but|and|whether|3|The correct conjunction here is whether.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "Oh dear!" express?|joy|praise|surprise|sorrow|3|"Oh dear!" expresses sorrow.
+Class 10 English|Parts of Speech|Interjections|Which interjection expresses surprise? (Example: "Good gracious!")|Good gracious!|Hush!|Alas!|Hurrah!|0|"Good gracious!" expresses surprise.
+Class 10 English|Parts of Speech|Interjections|Complete the sentence with a suitable interjection: "___! I have lost my purse."|Bravo!|Wow!|Hurrah!|Oh dear!|3|"Oh dear!" suits the sentence about losing a purse.
+Class 10 English|Parts of Speech|Interjections|In the sentence "Dear me! What a mess.", the interjection is:|What|mess|a|Dear me!|3|In the sentence, "Dear me!" is the interjection.
+Class 10 English|Parts of Speech|Interjections|What does the interjection "My word!" express?|joy|silence|surprise|sorrow|2|"My word!" expresses surprise.
