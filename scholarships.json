@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -343,7 +343,7 @@
    ],
    "who": "Non-Turkish citizens including Pakistanis meeting the level criteria",
    "coverage": "Full — tuition, stipend, accommodation, airfare, health insurance and 1-year Turkish course",
-   "deadline": "10 January - 20 February 2027 (expected — har saal yahi schedule hota hai)",
+   "deadline": "10 January - 20 February 2027 (official calendar — har saal yahi schedule hota hai)",
    "deadlineDate": "2027-02-20",
    "status": "Opening soon",
    "url": "https://www.turkiyeburslari.gov.tr/calendar",
@@ -1286,6 +1286,52 @@
    "status": "Open now",
    "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
    "added": "2026-12-04"
+  },
+  {
+   "name": "Virtual University Need-Based Scholarship — AJ&K Students (Fall 2026)",
+   "scope": "Pakistan",
+   "country": "Azad Jammu & Kashmir (study at Virtual University)",
+   "levels": [
+    "Bachelor",
+    "Master"
+   ],
+   "who": "Virtual University ke AJ&K domicile students — Fall 2026 semester, financial hardship (Student Scholarship Regulations 2015 ke mutabiq); LMS se apply karein",
+   "coverage": "Need-based financial support (amount notice mein nahi batayi gayi)",
+   "deadline": "9 December 2026",
+   "deadlineDate": "2026-12-09",
+   "status": "Open now",
+   "url": "https://vu.edu.pk/NewsDetails?type=&NewsId=9591",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "KDDP Scholarship 2026-27 — Kohat Division (4th Batch)",
+   "scope": "Pakistan",
+   "country": "Kohat Division (Karak, Hangu, Kohat, Lakki Marwat), Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Karak, Hangu, Kohat ya Lakki Marwat domicile, first-year students approved institutions mein — MBBS, BS Nursing, BE ya BS AI/Data Sciences/Robotics; IHSAH/BISP poverty score 0–45; koi aur scholarship nahi le rahe hon",
+   "coverage": "Full — tamam taleemi kharchay + monthly stipend (72 scholarships: Karak 23, Hangu 20, Kohat 20, Lakki Marwat 9)",
+   "deadline": "Har university ki apni last date hoti hai — tentative 10 December 2026 (apni university se confirm karein)",
+   "deadlineDate": null,
+   "status": "Open now",
+   "url": "https://hed.gkp.pk/content/kpdp-scholarships",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "PAK-EEF Arts & Culture Scholarship 2026-27",
+   "scope": "Pakistan",
+   "country": "All Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Participating institutions (PIFD Lahore, NTU waghera) ke 1st semester students — Arts & Culture disciplines; hard copy form + online application (apply.peef.pk) dono zaroori",
+   "coverage": "PAK-EEF scholarship — financial assistance (amount notice mein nahi batayi gayi)",
+   "deadline": "16 December 2026 (PIFD — har institute ki apni last date ho sakti hai)",
+   "deadlineDate": "2026-12-16",
+   "status": "Open now",
+   "url": "https://apply.peef.pk/",
+   "added": "2026-12-06"
   }
  ]
 }
