@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -768,9 +768,9 @@
    ],
    "who": "University of Sindh ke deserving students — Bachelor batches 2024, 2025, 2026; Law & Pharmacy 2023–2026; Master 2026 (Zakat Istehqaq Certificate zaroori)",
    "coverage": "Zakat & Ushr Department, Government of Sindh se financial assistance (amount notice mein nahi batayi gayi)",
-   "deadline": "6 December 2026",
+   "deadline": "6 December 2026 (band ho chuki hai)",
    "deadlineDate": "2026-12-06",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://news.usindh.edu.pk/Web/news_detail?id=2272",
    "added": "2026-11-22"
   },
@@ -1332,6 +1332,38 @@
    "status": "Open now",
    "url": "https://apply.peef.pk/",
    "added": "2026-12-06"
+  },
+  {
+   "name": "PAK-EEF 100% Scholarship — Salim Habib University (Spring 2027)",
+   "scope": "Pakistan",
+   "country": "Karachi, Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "Pakistani nationals (CNIC/B-Form zaroori) — HSC mein kam az kam 45% marks (kisi bhi discipline se), fresh first-year admission BS AI Digital Arts & Creative Design ya BS TV & Film Production mein; financial need zaroori, koi aur scholarship nahi le rahe hon",
+   "coverage": "100% scholarship (PAK-EEF, Ministry of Federal Education) — poori degree ke liye, har semester mein 60% marks / 2.5 SGPA aur 75% attendance barqarar rakhni hogi",
+   "deadline": "15 December 2026 batayi ja rahi hai (news reports) — SHU ki official page par date nahi di gayi, university se confirm karein",
+   "deadlineDate": null,
+   "status": "Open now",
+   "url": "https://shu.edu.pk/admission/pak-eef-scholarship/",
+   "added": "2026-12-07"
+  },
+  {
+   "name": "Bahria University Board Topper & Merit Scholarships (Spring 2027)",
+   "scope": "Pakistan",
+   "country": "Islamabad / Lahore, Pakistan",
+   "levels": [
+    "Bachelor",
+    "Master",
+    "PhD"
+   ],
+   "who": "Spring 2027 admission lene wale students — har BISE ke top 3 toppers ko 100% first-semester fee waiver; admission-list toppers aur A-Level high performers ko merit scholarships; enrolled students ko batch topper par Rs 25,000–50,000/semester",
+   "coverage": "Board toppers: 100% first-semester fee waiver; batch toppers: Rs 50,000 (1st), Rs 30,000 (2nd), Rs 25,000 (3rd) per semester (Undergraduate); PhD fellowship: Rs 100,000/month stipend + 100% tuition waiver (3 saal)",
+   "deadline": "Spring 2027 admission ki last date 17 December 2026 hai — Board Topper / Merit scholarship admission merit par automatic milti hai, alag form nahi",
+   "deadlineDate": "2026-12-17",
+   "status": "Open now",
+   "url": "https://www.bahria.edu.pk/admissions",
+   "added": "2026-12-07"
   }
  ]
 }
