@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1364,6 +1364,51 @@
    "status": "Open now",
    "url": "https://www.bahria.edu.pk/admissions",
    "added": "2026-12-07"
+  },
+  {
+   "name": "KTH Scholarship 2027 (Sweden)",
+   "scope": "International",
+   "country": "Sweden",
+   "levels": [
+    "Master"
+   ],
+   "who": "Fee-paying international students (Pakistanis bhi) — KTH ke Master programme mein first priority par apply karein aur application fee pay karein; academic excellence aur sustainable development mein contribution par selection",
+   "coverage": "Full tuition fee — 1 ya 2 saal ke Master programme ke liye (living costs shamil nahi)",
+   "deadline": "15 January 2027 (scholarship application; documents 1 February 2027 tak; result 1 April 2027)",
+   "deadlineDate": "2027-01-15",
+   "status": "Open now",
+   "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "Erasmus Mundus EDISS — Master in Data-Intensive Intelligent Software Systems (Europe)",
+   "scope": "International",
+   "country": "Europe (Finland, Sweden, Spain, Italy)",
+   "levels": [
+    "Master"
+   ],
+   "who": "Bachelor degree holders (min 180 ECTS) in computer science, software engineering ya related field — duniya bhar se, Pakistanis bhi; IELTS 6.5 ya TOEFL zaroori",
+   "coverage": "Full — €9,000/year participation fee + €1,400/month living allowance, kul €51,600 (2 saal); health insurance bhi",
+   "deadline": "12 January 2027 (3:00 PM Helsinki time — ~6:00 PM PKT; Round 1 — sirf is round mein scholarship milti hai)",
+   "deadlineDate": "2027-01-12",
+   "status": "Open now",
+   "url": "https://www.master-ediss.eu/admission/",
+   "added": "2026-12-08"
+  },
+  {
+   "name": "PEEF Need-Based Scholarship — COMSATS Lahore (Fall 2026)",
+   "scope": "Pakistan",
+   "country": "Punjab (COMSATS Lahore), Pakistan",
+   "levels": [
+    "Bachelor"
+   ],
+   "who": "COMSATS Lahore ke Fall 2026 intake ke 1st-semester BS students — Intermediate 2026 annual exam mein 60%+ (no repeat/improvement), Punjab domicile, family income poverty threshold se kam",
+   "coverage": "PEEF need-based financial support (amount notice mein nahi batayi gayi)",
+   "deadline": "31 December 2026 (pehle Google Form soft entry, phir hard form SFAO mein jama karein)",
+   "deadlineDate": "2026-12-31",
+   "status": "Open now",
+   "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
+   "added": "2026-12-08"
   }
  ]
 }
