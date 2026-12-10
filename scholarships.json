@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "scholarships": [
   {
    "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1297,9 +1297,9 @@
    ],
    "who": "Virtual University ke AJ&K domicile students — Fall 2026 semester, financial hardship (Student Scholarship Regulations 2015 ke mutabiq); LMS se apply karein",
    "coverage": "Need-based financial support (amount notice mein nahi batayi gayi)",
-   "deadline": "9 December 2026",
+   "deadline": "9 December 2026 (band ho chuki hai — Fall 2026 AJ&K students ke liye thi)",
    "deadlineDate": "2026-12-09",
-   "status": "Open now",
+   "status": "Closed",
    "url": "https://vu.edu.pk/NewsDetails?type=&NewsId=9591",
    "added": "2026-12-06"
   },
@@ -1312,7 +1312,7 @@
    ],
    "who": "Karak, Hangu, Kohat ya Lakki Marwat domicile, first-year students approved institutions mein — MBBS, BS Nursing, BE ya BS AI/Data Sciences/Robotics; IHSAH/BISP poverty score 0–45; koi aur scholarship nahi le rahe hon",
    "coverage": "Full — tamam taleemi kharchay + monthly stipend (72 scholarships: Karak 23, Hangu 20, Kohat 20, Lakki Marwat 9)",
-   "deadline": "Har university ki apni last date hoti hai — tentative 10 December 2026 (apni university se confirm karein)",
+   "deadline": "Har university ki apni last date hoti hai — apni university se confirm karein (official HED page par koi single closing date nahi di gayi)",
    "deadlineDate": null,
    "status": "Open now",
    "url": "https://hed.gkp.pk/content/kpdp-scholarships",
@@ -1409,6 +1409,37 @@
    "status": "Open now",
    "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
    "added": "2026-12-08"
+  },
+  {
+   "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027-28 — Cycle 1",
+   "scope": "International",
+   "country": "Several Commonwealth countries (Eswatini, Jamaica, Kenya, Lesotho, Uganda, etc.)",
+   "levels": [
+    "Master"
+   ],
+   "who": "Commonwealth countries ke citizens (Pakistanis bhi) — kam az kam 2:1 undergraduate degree; apne mulk ke ilawa kisi aur Commonwealth country mein listed 2-year Master course mein parhna hoga; university admission ke liye alag se bhi apply karna zaroori hai",
+   "coverage": "Full — 2 saal ki tuition fees + living allowance (stipend) + return economy flights + arrival allowance (research support grant bhi request par)",
+   "deadline": "13 January 2027 (3:00 PM UTC — 8:00 PM PKT)",
+   "deadlineDate": "2027-01-13",
+   "status": "Open now",
+   "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+   "added": "2026-12-10"
+  },
+  {
+   "name": "HEC Need-Based Scholarship 2026-27 — UAJK Muzaffarabad",
+   "scope": "Pakistan",
+   "country": "Muzaffarabad, Azad Jammu & Kashmir, Pakistan",
+   "levels": [
+    "Bachelor",
+    "Master"
+   ],
+   "who": "UAJK ke deserving students — undergraduate aur graduate programmes; family income limit Rs 45,000/month; apne department ke through apply karein",
+   "coverage": "Need-based financial support (HEC NBS programme — tuition fee + Rs 6,000 per month stipend, max 10 months/year; lodging/transport/books bhi)",
+   "deadline": "2026-27 applications open hain — last date apni department / Directorate of Students Financial Assistance se confirm karein",
+   "deadlineDate": null,
+   "status": "Open now",
+   "url": "https://uajk.edu.pk/directorate-students-financial-assistance/",
+   "added": "2026-12-10"
   }
  ]
 }
