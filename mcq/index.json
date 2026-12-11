@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-04",
+ "generated": "2026-12-11",
  "packs": [
   {
    "name": "bio10_extra.txt",
@@ -197,6 +197,83 @@
    "sha256": "e8ac81bdf85529e62cab9efaccc8eb78bf334ce398d5180b4d4a7bbc957717e4",
    "url": "phy9_extra.txt",
    "count": 800
+  },
+  {
+   "name": "chem12_pdf_ch01.txt",
+   "version": 1,
+   "sha256": "f2493c9a1f3052b2b67551f56d2e27988bd2a548f59c147e7550349a1cec32f0",
+   "url": "chem12_pdf_ch01.txt",
+   "count": 24
+  },
+  {
+   "name": "chem12_pdf_ch02.txt",
+   "version": 1,
+   "sha256": "408306d0f6b19b297a442ae55e8184bfb9091e2fb793cf9f67a1228f90f19170",
+   "url": "chem12_pdf_ch02.txt",
+   "count": 25
+  },
+  {
+   "name": "chem12_pdf_ch03.txt",
+   "version": 1,
+   "sha256": "ef7c785a749e529112487afdb076c29a98c8230d494a7930bb5513865e68c5e1",
+   "url": "chem12_pdf_ch03.txt",
+   "count": 40
+  },
+  {
+   "name": "chem12_pdf_ch04.txt",
+   "version": 1,
+   "sha256": "def20dae7b89c69f05841f6aa5c9af154e72fd0319fe9e421403598809caa2bb",
+   "url": "chem12_pdf_ch04.txt",
+   "count": 17
+  },
+  {
+   "name": "chem12_pdf_ch05.txt",
+   "version": 1,
+   "sha256": "5f7ef00e14cbf145f506e6fe175926ba6449314805a1b751eb00ec03413d2b4e",
+   "url": "chem12_pdf_ch05.txt",
+   "count": 86
+  },
+  {
+   "name": "chem12_pdf_ch06.txt",
+   "version": 1,
+   "sha256": "e403f67d9af377a6952230525da988de303ac562e2a898c343df4f1d612fa2f7",
+   "url": "chem12_pdf_ch06.txt",
+   "count": 31
+  },
+  {
+   "name": "chem12_pdf_ch07.txt",
+   "version": 1,
+   "sha256": "2dc6c05ffb733ee5c7e87b4d286a202c2aebec6306a395bb6d64d5fd3c763409",
+   "url": "chem12_pdf_ch07.txt",
+   "count": 17
+  },
+  {
+   "name": "chem12_pdf_ch08.txt",
+   "version": 1,
+   "sha256": "2598edbfcbe8f3007ad2aea5e9b574a3808a70b85e32624312d35587740a6e51",
+   "url": "chem12_pdf_ch08.txt",
+   "count": 31
+  },
+  {
+   "name": "chem12_pdf_ch09.txt",
+   "version": 1,
+   "sha256": "f9d103bdf9bfea3b8a420298537296bdba7d452ed4ef8e0a6169bd7907260db3",
+   "url": "chem12_pdf_ch09.txt",
+   "count": 29
+  },
+  {
+   "name": "chem12_pdf_ch10.txt",
+   "version": 1,
+   "sha256": "44ee1703b1b16f2b97b13293f8d2fc4f11e114b5922db8e01dd9256ef4970cf2",
+   "url": "chem12_pdf_ch10.txt",
+   "count": 8
+  },
+  {
+   "name": "chem12_pdf_ch11.txt",
+   "version": 1,
+   "sha256": "5f73f69e207092266333e7fcb7ef0962e3830968253aafab14f5a899fe2020c3",
+   "url": "chem12_pdf_ch11.txt",
+   "count": 7
   }
  ]
 }
