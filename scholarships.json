@@ -1,1445 +1,1475 @@
 {
- "updated": "2026-12-11",
- "scholarships": [
-  {
-   "name": "CM Punjab Honhaar Undergraduate Scholarship",
-   "scope": "Pakistan",
-   "country": "Punjab, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Punjab domicile students who started a selected degree in 2026 at a listed institute",
-   "coverage": "Full tuition fees (50,000 new awards in this phase)",
-   "deadline": "19 November 2026 (band ho chuki hai — agli phase ka elaan nahi hua)",
-   "deadlineDate": "2026-11-19",
-   "status": "Closed",
-   "url": "https://honhaarscholarship.punjabhec.gov.pk/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "HEC Need-Based Scholarships",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Pakistani students in financial need studying 4-5 year undergraduate programmes at HEC-selected public universities",
-   "coverage": "University fee + Rs 6,000 per month for the complete programme",
-   "deadline": "Har university ki apni last date hoti hai — apni university ke Financial Aid Office se check karein",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/NBS/Pages/Eligibility-Criteria.aspx",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "BEEF Out of Province Scholarships (Balochistan)",
-   "scope": "Pakistan",
-   "country": "Balochistan (study in other provinces)",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Balochistan domicile students with 60% marks / 3.00 GPA studying at public institutions outside Balochistan",
-   "coverage": "Annual stipend (partial support)",
-   "deadline": "Applications open hain — closing date abhi publish nahi hui",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://beef.org.pk/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "KPEF Merit-cum-Inaffordability Scholarship 2026-27",
-   "scope": "Pakistan",
-   "country": "Khyber Pakhtunkhwa, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "KP domicile, first-year BS/MS students at KPEF-approved institutions, 70% marks ya 3.00 CGPA, family income Rs 160,000/month ya kam, koi aur scholarship nahi le rahe hon",
-   "coverage": "80% tak tuition fees (foundation ki policy aur funds par munhasir); renewal ke liye 3.00 CGPA zaroori",
-   "deadline": "31 December 2026",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://ef.kp.gov.pk/scholarship/merit_cum_inaffordability",
-   "added": "2026-11-14"
-  },
-  {
-   "name": "Dalda Foundation Scholarship 2026-27",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor"
-   ],
-   "who": "First-year Intermediate students (Matric 80% science / 70% other streams) aur vocational trainees; family income Rs 70,000/month ya kam",
-   "coverage": "Need-based financial support + mentoring (amount official notice mein nahi bataya gaya)",
-   "deadline": "13 November 2026 (band ho chuki hai — agli cycle October 2027 mein expected)",
-   "deadlineDate": "2026-11-13",
-   "status": "Closed",
-   "url": "https://www.daldafoundation.pk/",
-   "added": "2026-11-15"
-  },
-  {
-   "name": "KP Education Employees Foundation (EEF) Merit Scholarship 2026-27",
-   "scope": "Pakistan",
-   "country": "Khyber Pakhtunkhwa, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor"
-   ],
-   "who": "KP Education Department ke employees (active/retired, 10+ saal service, valid EEF registration) ke bachay — SSC, HSSC ya Bachelor mein parh rahe hon",
-   "coverage": "Rs 8,000 per month stipend (1,000 scholarships)",
-   "deadline": "15 January 2027",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://www.kpeefhed.gkp.pk",
-   "added": "2026-11-15"
-  },
-  {
-   "name": "KP Workers Welfare Fund Scholarship 2026-27",
-   "scope": "Pakistan",
-   "country": "Khyber Pakhtunkhwa, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "KP Workers Welfare Board ke under registered industrial/mine workers (EOBI/ESSI, 3+ saal service) ke bachay — Intermediate se postgraduate tak",
-   "coverage": "Rs 3,500–5,500 per month stipend (category ke mutabiq)",
-   "deadline": "Category I: 31 January 2027; Category II & III: 30 April 2027 (Fall 2026 admission reference: 30 November 2026)",
-   "deadlineDate": "2027-01-31",
-   "status": "Open now",
-   "url": "https://labourhrmis.kp.gov.pk/scholarship",
-   "added": "2026-11-15"
-  },
-  {
-   "name": "HEC BISP Undergraduate Scholarships (formerly Ehsaas)",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Newly admitted needy students at public-sector universities (merit + financial need)",
-   "coverage": "Tuition fee + Rs 40,000 per year",
-   "deadline": "Abhi band hai — naya schedule announce nahi hua",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/Ehsaas/Pages/Scholarship-Award-Process.aspx",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "PEEF Scholarships (Punjab Educational Endowment Fund)",
-   "scope": "Pakistan",
-   "country": "Punjab, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Punjab domicile, at least 60% marks, family income Rs 60,000/month or less, full-time at a partner institution",
-   "coverage": "Stipend paid twice a year till degree completion (partial)",
-   "deadline": "2026-27 ka schedule abhi announce nahi hua",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://peef.org.pk/masterlevel-scholarships",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "SEEF Scholarships (Sindh Educational Endowment Fund)",
-   "scope": "Pakistan",
-   "country": "Sindh, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Sindh domicile needy and meritorious students at SEEF-approved institutions",
-   "coverage": "Full tuition fee for one academic year (renewable)",
-   "deadline": "August 2027 mein nayi applications expected hain",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://seef.sindh.gov.pk",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Commonwealth Shared Scholarships (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master"
-   ],
-   "who": "Pakistani students resident in Pakistan who cannot afford UK study; first degree at least 2:1; apply via a participating UK university",
-   "coverage": "Full — tuition, airfare and monthly stipend (£1,712/month, £2,000 in London)",
-   "deadline": "10 December 2026 (4:00 PM GMT — band ho chuki hai, agli cycle 2027 mein expected)",
-   "deadlineDate": "2026-12-10",
-   "status": "Closed",
-   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Gates Cambridge Scholarship (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Students from outside the UK (including Pakistan) applying for a full-time postgraduate course at Cambridge",
-   "coverage": "Full cost — tuition, maintenance, airfare and visa/health charges",
-   "deadline": "8 December 2026 wali courses band ho chuki hain — baqi courses ki deadline 6 January 2027",
-   "deadlineDate": "2027-01-06",
-   "status": "Open now",
-   "url": "https://www.gatescambridge.org/apply/timeline/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "France Excellence Eiffel Scholarship",
-   "scope": "International",
-   "country": "France",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-French students including Pakistanis — a French university applies on your behalf (students cannot apply directly)",
-   "coverage": "Monthly allowance + travel, insurance and housing support (tuition NOT covered)",
-   "deadline": "6 January 2027 (universities ke through)",
-   "deadlineDate": "2027-01-06",
-   "status": "Open now",
-   "url": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "France Excellence Pakistan – Climate Change Scholarship",
-   "scope": "International",
-   "country": "France",
-   "levels": [
-    "Master"
-   ],
-   "who": "Pakistani nationals, age 28 or under, 4-year Bachelor with CGPA 3.0/4.0 — sirf 5 listed Master programmes (IMT Atlantique, Grenoble INP Pagora, Avignon, ONIRIS, Lille)",
-   "coverage": "Full — tuition, monthly living allowance, return airfare, health cover (Études en France fee PKR 30,000)",
-   "deadline": "15 December 2026 (Etudes en France file submit karein; PKR 30,000 fee 20 December 2026 tak)",
-   "deadlineDate": "2026-12-15",
-   "status": "Open now",
-   "url": "https://www.pakistan.campusfrance.org/2027-call-france-excellence-pakistan-climate-change",
-   "added": "2026-11-14"
-  },
-  {
-   "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
-   "scope": "International",
-   "country": "Switzerland",
-   "levels": [
-    "Master"
-   ],
-   "who": "Top 10% of Bachelor cohort, starting an ETH Master in Autumn 2027; current ETH Master students aur Master degree holders eligible nahi",
-   "coverage": "CHF 13,500 per semester + full tuition waiver (3-4 semesters), mentorship",
-   "deadline": "30 November 2026 (11:59 PM CET — 3:59 AM PKT 1 December) — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-11-30",
-   "status": "Closed",
-   "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
-   "added": "2026-11-14"
-  },
-  {
-   "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
-   "scope": "International",
-   "country": "Hong Kong",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Outstanding students from any country (including Pakistan) starting a full-time PhD at one of Hong Kong's 8 universities; pehle RGC ko initial application, phir university ko full application",
-   "coverage": "HK$344,400 per year stipend + HK$14,400 travel allowance, up to 3 years (400 fellowships)",
-   "deadline": "1 December 2026 (RGC initial application 12:00 noon HKT; university application same day 11:59 PM HKT) — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-12-01",
-   "status": "Closed",
-   "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme",
-   "added": "2026-11-14"
-  },
-  {
-   "name": "HEC US-Pakistan Knowledge Corridor PhD Scholarship",
-   "scope": "International",
-   "country": "United States",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Pakistani/AJK citizens with confirmed admission at a Top-100 QS US university; GRE 300+ or HAT 60%+",
-   "coverage": "Full (Top-50 universities) / partial (51-100) — tuition, stipend, insurance, airfare",
-   "deadline": "30 March 2027 (Fall 2027 round — Spring/Summer 2027 round band ho chuka hai); GRE Training (Talent Farming) ki registration 13 December 2026 tak open hai — HEC portal par apply karein",
-   "deadlineDate": "2027-03-30",
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/US-Pakcorridor/Pages/default.aspx",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Chinese Government Scholarship (CSC) via HEC",
-   "scope": "International",
-   "country": "China",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani/AJK citizens; apply on BOTH HEC and CSC portals (Type A, Agency No. 5861); entry test score 50+ required",
-   "coverage": "Full — tuition, dormitory, monthly stipend and medical insurance (airfare not included); 61 seats (25 Bachelor, 21 Master, 15 PhD)",
-   "deadline": "5 January 2027 (4:00 PM PKT) — ETC test registration 24 November 2026 ko band ho gayi (extended thi); HAT/USAT test 13 December 2026 ko hoga; jin ke paas valid HAT/USAT score hai woh apply kar sakte hain",
-   "deadlineDate": "2027-01-05",
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/How-to-Apply.aspx",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Erasmus Mundus Joint Masters (Europe)",
-   "scope": "International",
-   "country": "Europe (many countries)",
-   "levels": [
-    "Master"
-   ],
-   "who": "Students worldwide including Pakistan with a Bachelor degree (or in final year); apply directly to the programme",
-   "coverage": "Full for scholarship holders — fees, travel, visa and €1,400/month living allowance",
-   "deadline": "Har programme ki apni date — zyada tar December 2026 / January 2027 tak band hoti hain",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "DAAD EPOS Scholarship (Germany)",
-   "scope": "International",
-   "country": "Germany",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Graduates from developing countries including Pakistan with at least 2 years professional experience; EPOS-listed courses only",
-   "coverage": "€992/month (Master) or €1,400/month (PhD) + insurance and travel allowance",
-   "deadline": "Har course ki apni date — zyada tar October-December 2026",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://www.daad.de/deutschland/stipendium/datenbank/en/21148-stipendiendatenbank/?detail=50076777",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Global Korea Scholarship (GKS)",
-   "scope": "International",
-   "country": "South Korea",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-Korean students including Pakistanis (Embassy and University tracks)",
-   "coverage": "Full — tuition, airfare, 1-year Korean language training and monthly allowance",
-   "deadline": "University Track ki dates har university ki alag hain; Graduate (GKS-G) February 2027 mein expected",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://www.studyinkorea.go.kr",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Turkiye Burslari Scholarship",
-   "scope": "International",
-   "country": "Turkey",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-Turkish citizens including Pakistanis meeting the level criteria",
-   "coverage": "Full — tuition, stipend, accommodation, airfare, health insurance and 1-year Turkish course",
-   "deadline": "10 January - 20 February 2027 (official calendar — har saal yahi schedule hota hai)",
-   "deadlineDate": "2027-02-20",
-   "status": "Opening soon",
-   "url": "https://www.turkiyeburslari.gov.tr/calendar",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Stipendium Hungaricum Scholarship (Hungary) via HEC",
-   "scope": "International",
-   "country": "Hungary",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani citizens nominated by HEC; apply on BOTH the Hungarian and HEC portals",
-   "coverage": "Full — tuition, housing contribution, stipend, health insurance and travel contribution",
-   "deadline": "15 January 2027 (2:00 PM CET — Hungarian portal; HEC portal par bhi apply zaroori hai)",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://apply.stipendiumhungaricum.hu/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Fulbright Scholarship Pakistan (USA)",
-   "scope": "International",
-   "country": "United States",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani citizens resident in Pakistan; 16 years education for Master, 18 years for PhD; GRE required",
-   "coverage": "Full — tuition, books, airfare, living stipend, health insurance and visa",
-   "deadline": "February 2027 mein dobara khulengi (2027 wali applications band ho chuki hain)",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://usefp.org/scholarships/fulbright-degree-FAQ.cfm",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Chevening Scholarship (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master"
-   ],
-   "who": "Pakistani citizens with a completed degree and at least 2,800 hours of work experience",
-   "coverage": "Full — tuition, monthly stipend, airfare and arrival allowances",
-   "deadline": "August 2027 mein dobara khulengi — Chevening-ABL partnership se har saal 2 Pakistani scholars ko bhi fund kiya jayega (existing Chevening pool se)",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.chevening.org/scholarship/pakistan/",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Australia Awards Scholarships",
-   "scope": "International",
-   "country": "Australia",
-   "levels": [
-    "Master"
-   ],
-   "who": "Pakistani citizens resident in Pakistan with 16 years education and at least 5 years work experience (Master only for Pakistan)",
-   "coverage": "Full — tuition, airfare, establishment allowance, living costs and health cover",
-   "deadline": "February 2027 mein dobara khulengi",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships-opening-and-closing-dates",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "MEXT Scholarship (Japan)",
-   "scope": "International",
-   "country": "Japan",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani nationals applying through the Embassy of Japan in Pakistan",
-   "coverage": "Full — tuition, monthly stipend and return airfare",
-   "deadline": "April 2027 mein dobara khulengi",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.pk.emb-japan.go.jp/itpr_en/MEXT_Research_Scholarship.html",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Saudi Government Scholarships (Study in Saudi)",
-   "scope": "International",
-   "country": "Saudi Arabia",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-Saudi students including Pakistanis; age 17-25 for Bachelor, up to 30 Master, up to 35 PhD",
-   "coverage": "Full offers include tuition, stipend, housing, insurance and annual flight (some seats are partial/paid)",
-   "deadline": "April 2027 mein nayi applications expected hain (har university ki date alag ho sakti hai)",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://studyinsaudi.sa/en",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "HEC Overseas Scholarship for MS/MPhil leading to PhD (Phase-III)",
-   "scope": "International",
-   "country": "Several countries",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani/AJK nationals for MS/MPhil leading to PhD in selected fields at Top-200 QS/THE universities; HAT required",
-   "coverage": "Full — tuition, stipend, airfare, health insurance",
-   "deadline": "Batch IV band ho chuka hai (28 August 2026) — agli batch ka elaan nahi hua",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://scholarship.hec.gov.pk/",
-   "added": "2026-11-14"
-  },
-  {
-   "name": "HEC Undergraduate Scholarships — Balochistan & Erstwhile FATA (Phase-III, Batch-V)",
-   "scope": "Pakistan",
-   "country": "Balochistan & erstwhile FATA, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Balochistan ya erstwhile FATA domicile, age 22 saal ya kam, FA/FSc/ICS/ICOM/DAE mein 60%+ marks; jo pehle se koi scholarship le rahe hon woh eligible nahi",
-   "coverage": "HEC funding — tuition fee + stipend aur books allowance (admission khud secure karna hota hai)",
-   "deadline": "14 December 2026",
-   "deadlineDate": "2026-12-14",
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/BF-III/Pages/default.aspx",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "Commonwealth Scholarship Programme (Master's & PhD) 2027-28 via HEC",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani/AJK nationals; HEC aur CSC dono portals par apply zaroori; HAT mein 60/100; Master ke liye 26 aur PhD ke liye 30 HEC nominations",
-   "coverage": "Full — tuition, airfare aur monthly stipend",
-   "deadline": "20 October 2026 (band ho chuki hai — agli cycle September 2027 mein expected)",
-   "deadlineDate": "2026-10-20",
-   "status": "Closed",
-   "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/CW-Scholarship.aspx",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "Russian Government Scholarship (Education in Russia Quota) 2027-28",
-   "scope": "International",
-   "country": "Russia",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani citizens (non-CIS); official portal par aik application, 6 universities tak choose kar sakte hain; documents ka Russian translation aur notarization zaroori",
-   "coverage": "Full tuition (state quota) + monthly stipend aur dormitory (university par munhasir); airfare, visa aur khana shamil nahi",
-   "deadline": "15 January 2027 (non-CIS countries)",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://education-in-russia.com",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "HEC IRSIP Batch 60 (Research Fellowship Abroad)",
-   "scope": "International",
-   "country": "Several countries",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Pakistan mein full-time PhD mein enrolled scholars (Spring 2023 – Spring 2025 enrolment); 6 mahine ki research kisi foreign university mein",
-   "coverage": "6 mahine ki research fellowship abroad (stipend + travel support — HEC portal par detail dekhein)",
-   "deadline": "30 October 2026 (band ho chuki hai — agli batch ka elaan nahi hua)",
-   "deadlineDate": "2026-10-30",
-   "status": "Closed",
-   "url": "https://scholarship.hec.gov.pk/",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "Alfalah Scholarship Scheme 2026-27",
-   "scope": "Pakistan",
-   "country": "District Gujrat, Punjab, Pakistan",
-   "levels": [
-    "Intermediate"
-   ],
-   "who": "District Gujrat ke mustahiq students — Intermediate mein parh rahe hon, Matric mein 70%+ (minority 60%+); koi aur scholarship nahi le rahe hon",
-   "coverage": "Monthly financial assistance (need-based)",
-   "deadline": "31 October 2026 (band ho chuki hai — agli window August 2027 mein expected)",
-   "deadlineDate": "2026-10-31",
-   "status": "Closed",
-   "url": "https://alfalahss.org",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "Alkhidmat Academic Scholarship 2026",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor"
-   ],
-   "who": "Mustahiq students — Matric mein 70%+ (minority 65%+), Intermediate mein 75%+; sirf public-sector institutions ke students",
-   "coverage": "Rs 9,000 per month (Rs 108,000 per year)",
-   "deadline": "31 October 2026 (band ho chuki hai — agli window August 2027 mein expected)",
-   "deadlineDate": "2026-10-31",
-   "status": "Closed",
-   "url": "https://scholarships.alkhidmat.org",
-   "added": "2026-11-16"
-  },
-  {
-   "name": "JDS Scholarship for Pakistan (Japan)",
-   "scope": "International",
-   "country": "Japan",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani civil servants / government officers (BPS-17 ya upar) — Master ke liye age 25-40, PhD ke liye 25-45 (1 April 2027 tak); sirf sarkari officers, aam students ke liye nahi",
-   "coverage": "Full — tuition, airfare, visa, monthly stipend aur Japan mein rehne ka kharcha (16 Master + 1 PhD seats)",
-   "deadline": "27 November 2026 (5:00 PM PKT) — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-11-27",
-   "status": "Closed",
-   "url": "https://jds-scholarship.org/country/pakistan/index.html",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "Sabancı University Graduate Scholarships (Turkey)",
-   "scope": "International",
-   "country": "Turkey",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "International students (including Pakistanis) jo Sabancı ke academic graduate programme (thesis Master ya PhD) mein admission lein; scholarship admission ke saath merit par decide hoti hai",
-   "coverage": "Full — 100% tuition waiver (USD 24,500), Master stipend TL 43,500/month, PhD TL 67,500/month, free dormitory, health insurance aur laptop",
-   "deadline": "Engineering & Natural Sciences ki deadline 27 November 2026 guzar gayi — Management PhD: 11 December 2026",
-   "deadlineDate": "2026-12-11",
-   "status": "Open now",
-   "url": "https://www.sabanciuniv.edu/en/application-dates-graduate-programs",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "Yenching Academy Scholarship (Peking University, China)",
-   "scope": "International",
-   "country": "China",
-   "levels": [
-    "Master"
-   ],
-   "who": "International graduates (including Pakistanis) — Bachelor degree ya final year mein hon; English proficiency (IELTS 7.0 / TOEFL iBT 100 ya equivalent); sirf Master in China Studies programme",
-   "coverage": "Full (pehle saal ki fellowship) — tuition, accommodation, monthly stipend, medical insurance, aik round-trip airfare aur research costs (2 saal ka programme)",
-   "deadline": "30 November 2026 (9:00 AM Beijing time — 6:00 AM PKT) — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-11-30",
-   "status": "Closed",
-   "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "Berea College Scholarship (USA)",
-   "scope": "International",
-   "country": "United States",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "International students (including Pakistanis) — Fall 2027 entry, sirf undergraduate; English test zaroori (IELTS 6.0 / TOEFL iBT 68 / Duolingo 95); koi application fee nahi",
-   "coverage": "Full — Financial Freedom Pledge: tuition, housing, food, fees aur supplies, bina loan ke (4 saal, $285,000+ value); $2,200 enrollment deposit",
-   "deadline": "30 November 2026 (international applicants — koi extension nahi milti) — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-11-30",
-   "status": "Closed",
-   "url": "https://www.berea.edu",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
-   "scope": "International",
-   "country": "Several countries",
-   "levels": [
-    "Master"
-   ],
-   "who": "Developing country nationals (including Pakistanis) with professional experience — pehle 44 participating Master programmes mein se kisi aik mein unconditional admission zaroori hai",
-   "coverage": "Full — tuition, monthly living stipend, round-trip airfare, health insurance aur travel allowance (2 saal tak)",
-   "deadline": "Window 1: 18 January – 26 February 2027; Window 2: 29 March – 21 May 2027",
-   "deadlineDate": "2027-02-26",
-   "status": "Opening soon",
-   "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "LUMS National Outreach Programme (NOP)",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "First-year Intermediate / A-Level students — Matric mein 80%+ marks aur genuine financial need; NOP Summer Coaching Session se selection hoti hai",
-   "coverage": "Full — admission, tuition, registration, lab charges, accommodation, meals aur stipend (LUMS undergraduate programme ke liye)",
-   "deadline": "23 February 2027 (Summer Coaching Session application; documents 25 February 2027 tak)",
-   "deadlineDate": "2027-02-23",
-   "status": "Open now",
-   "url": "https://nop.lums.edu.pk/",
-   "added": "2026-11-17"
-  },
-  {
-   "name": "Shenzhen University PhD Scholarship (Liyuan International Scholarship)",
-   "scope": "International",
-   "country": "China",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Non-Chinese citizens with a Master's degree — PhD admission March 2027 intake; supervisor ki recommendation letter zaroori hai",
-   "coverage": "Liyuan International Scholarship: full tuition waiver + CNY 4,000–6,000/month living allowance; supervisor se kam az kam CNY 12,000/year research allowance",
-   "deadline": "30 November 2026 — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-11-30",
-   "status": "Closed",
-   "url": "https://lxs.szu.edu.cn/en/info/1112/3623.htm",
-   "added": "2026-11-18"
-  },
-  {
-   "name": "Leiden University Excellence Scholarship (LExS)",
-   "scope": "International",
-   "country": "Netherlands",
-   "levels": [
-    "Master"
-   ],
-   "who": "Non-EEA/non-EFTA passport holders (including Pakistanis) — previous programme ke top 10% mein, eligible full-time Leiden Master (September 2027 start) mein admission; Advanced LLM aur MSc International Relations & Diplomacy ke liye sab nationalities eligible",
-   "coverage": "€10,000–€19,000 tuition fee reduction (partial — living costs aur visa funds khud arrange karne hote hain); sirf ~25 awards",
-   "deadline": "1 December 2026 — band ho chuki hai, agli cycle 2027 mein expected",
-   "deadlineDate": "2026-12-01",
-   "status": "Closed",
-   "url": "https://www.staff.universiteitleiden.nl/scholarships/sea/leiden-university-excellence-scholarship-lexs?cf=governance-and-global-affairs",
-   "added": "2026-11-19"
-  },
-  {
-   "name": "Punjab Workers Welfare Fund (PWWF) COMSATS Free Education — Spring 2027",
-   "scope": "Pakistan",
-   "country": "Punjab, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Punjab ke registered industrial/mine workers aur un ke bachay — COMSATS ke 7 campuses (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal, Vehari) mein Spring 2027 admission; worker ka CNIC, employment verification aur establishment registration certificate zaroori",
-   "coverage": "Full — tuition fees, hostel aur transport (degree ki normal duration tak); Rs 100 E-Stamp affidavit bhi dena hota hai",
-   "deadline": "Campus-wise: Islamabad 18 December 2026; Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
-   "deadlineDate": "2026-12-18",
-   "status": "Open now",
-   "url": "https://admissions.comsats.edu.pk/",
-   "added": "2026-11-26"
-  },
-  {
-   "name": "WAMY Scholarships for IIUI Students (Spring 2027)",
-   "scope": "Pakistan",
-   "country": "Islamabad, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "IIUI mein enrolled talented aur deserving students — BS, MS aur PhD, sirf listed disciplines (Computer Science, Software Engineering, IT, Data Science, AI, Electrical/Mechanical/Civil Engineering, Law, Economics, Management Sciences, Project Management, Computational Mathematics)",
-   "coverage": "Tuition fees (Spring 2027 semester se; 100 nayi scholarships — WAMY ke total 111 awards)",
-   "deadline": "25 November 2026 (band ho chuki hai — application window 18–25 November 2026 thi)",
-   "deadlineDate": "2026-11-25",
-   "status": "Closed",
-   "url": "https://www.iiu.edu.pk/wamy-approves-100-more-scholarships-for-iiui-students/",
-   "added": "2026-11-21"
-  },
-  {
-   "name": "SAARC Scholarship at Bangladesh University of Professionals (BUP)",
-   "scope": "International",
-   "country": "Bangladesh",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "SAARC countries ke students (Pakistan ke liye 4 seats) — BUP ke undergraduate/Master programmes mein admission; apply seedha BUP ko karna hai, HEC sirf advertise kar raha hai (nominating agency nahi)",
-   "coverage": "80% tuition fee waiver — fees sirf ~US$180 per semester (max 2 students per SAARC country ko yeh special waiver); rehne/khane ka kharcha khud uthana hoga",
-   "deadline": "31 December 2026 (classes 31 January 2027 se)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/SAARC-Scholarship.aspx",
-   "added": "2026-11-21"
-  },
-  {
-   "name": "Ramzan Talent Scholarship 2026",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Pakistan mein diploma (DAE samet), Bachelor ya Master programme mein admission hasil karne wale mustahiq students — koi minimum percentage nahi, koi aur scholarship nahi le rahe hon",
-   "coverage": "Tuition fees ki madad — selection board har student ke liye 25% se 100% tak tuition decide karta hai (need + merit based)",
-   "deadline": "18 December 2026",
-   "deadlineDate": "2026-12-18",
-   "status": "Open now",
-   "url": "https://www.ramzan.org.pk/",
-   "added": "2026-11-22"
-  },
-  {
-   "name": "IBA OGDCL Talent Hunt Scholarship 2026",
-   "scope": "Pakistan",
-   "country": "All Pakistan (selected districts)",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "HSSC-I 2026 mein 80%+ marks wale financially deserving students — Punjab, Sindh, KP aur Balochistan ke selected districts ke domicile",
-   "coverage": "IBA Karachi mein undergraduate admission ki tayyari — 3 haftay ki muft orientation/training + admission par 100% tak tuition scholarship",
-   "deadline": "15 December 2026 (Stage 1 pre-application)",
-   "deadlineDate": "2026-12-15",
-   "status": "Open now",
-   "url": "https://nthp.iba.edu.pk/",
-   "added": "2026-11-22"
-  },
-  {
-   "name": "University of Sindh Need-Cum-Merit Scholarship 2026",
-   "scope": "Pakistan",
-   "country": "Sindh, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "University of Sindh ke deserving students — Bachelor batches 2024, 2025, 2026; Law & Pharmacy 2023–2026; Master 2026 (Zakat Istehqaq Certificate zaroori)",
-   "coverage": "Zakat & Ushr Department, Government of Sindh se financial assistance (amount notice mein nahi batayi gayi)",
-   "deadline": "6 December 2026 (band ho chuki hai)",
-   "deadlineDate": "2026-12-06",
-   "status": "Closed",
-   "url": "https://news.usindh.edu.pk/Web/news_detail?id=2272",
-   "added": "2026-11-22"
-  },
-  {
-   "name": "University of Trento M3 Postgraduate Grant (Italy)",
-   "scope": "International",
-   "country": "Italy",
-   "levels": [
-    "Master"
-   ],
-   "who": "4-year Bachelor's degree holders from abroad (including Pakistanis) — M3 Postgraduate Programme in Multifunctional Metamaterials and Metastructures, Jan–Dec 2027",
-   "coverage": "20 grants — full €3,000 tuition fee (living aur travel khud uthana hoga)",
-   "deadline": "27 November 2026 (12:00 noon CET) — band ho chuki hai, agli cycle expected 2027",
-   "deadlineDate": "2026-11-27",
-   "status": "Closed",
-   "url": "https://master-m3.unitn.it/2027-grants/",
-   "added": "2026-11-23"
-  },
-  {
-   "name": "Punjab Minority Scholarships 2026-27 (HRMA)",
-   "scope": "Pakistan",
-   "country": "Punjab, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Punjab domicile ghair-Muslim (minority) students — Matric se PhD tak, sarkari taleemi idaron mein regular students; aakhri exam mein 40%+ marks; family income Rs 62,400/month ya kam",
-   "coverage": "Rs 30,000 (Matric) se Rs 100,000 (professional degrees — MBBS, Engineering, PhD) tak; Intermediate Rs 40,000, Bachelor Rs 60,000, Postgraduate Rs 70,000",
-   "deadline": "31 December 2026 (raat 12 baje tak — sirf online)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://scholarships-hrma.punjab.gov.pk",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "UBC PhD Programmes — Minimum Funding CAD 40,000/year (Canada)",
-   "scope": "International",
-   "country": "Canada",
-   "levels": [
-    "PhD"
-   ],
-   "who": "International students (including Pakistanis) jo UBC Vancouver ke kisi PhD programme mein admission lein — full-time PhD, September 2027 intake",
-   "coverage": "Kam az kam CAD 40,000/year funding pehle 4 saal tak (tuition alag se — international tuition ~CAD 10,082/year; International Tuition Award CAD 3,200 tak)",
-   "deadline": "Har programme ki apni date — zyada tar December 2026 mein (Counselling Psychology 1 Dec, Anthropology 15 Dec, Economics 21 Dec, Business Accounting 31 Dec)",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://www.grad.ubc.ca/awards/minimum-funding-policy-phd-students",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "King's Business School Doctoral Studentships (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Full-time PhD applicants (Home, EU aur International — Pakistanis bhi) — Economics Research ya Management Research, October 2027 entry; pehle supervisor se rabta zaroori",
-   "coverage": "Full — 3 saal ki tuition fees + £23,805/year tax-free stipend 4 saal tak, training aur conference grant bhi",
-   "deadline": "Round 1 band ho chuki hai (1 December 2026) — Round 2 deadline 1 June 2027",
-   "deadlineDate": "2027-06-01",
-   "status": "Open now",
-   "url": "https://www.kcl.ac.uk/business/research/phd-pages/phd-admission-guide",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "Erasmus Mundus MAPP — Master in Public Policy (Europe)",
-   "scope": "International",
-   "country": "Europe (Austria, Netherlands, Spain, UK)",
-   "levels": [
-    "Master"
-   ],
-   "who": "Bachelor degree holders (GPA 3.17/4.0 ya equivalent) — duniya bhar se, Pakistanis bhi; 2 saal ka joint Master (CEU Vienna, ISS Rotterdam, IBEI Barcelona, York)",
-   "coverage": "Full — tuition waiver + €1,400/month (max €33,600, 24 mahine) + health insurance; alag scholarship application nahi — admission form mein indicate karein",
-   "deadline": "Scholarship (financial aid) deadline 1 December 2026 guzar gayi — self-funded applications 14 April 2027 (early) / 30 June 2027 (non-EU/EEA) tak open hain",
-   "deadlineDate": "2026-12-01",
-   "status": "Closed",
-   "url": "https://www.mundusmapp.org/how-to-apply/",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "Barry University Stamps Scholars Program (USA)",
-   "scope": "International",
-   "country": "United States",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "First-year undergraduate students (international bhi) — Fall 2027 intake; high school GPA 3.5+ aur active leadership; pehle Barry mein admission lena zaroori hai",
-   "coverage": "Full — 4 saal ki tuition, room & board, books aur transportation + $6,000 enrichment award (study abroad/research)",
-   "deadline": "15 December 2026 (11:59 PM EST)",
-   "deadlineDate": "2026-12-15",
-   "status": "Open now",
-   "url": "https://www.barry.edu/en/stamps-scholars-program",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "PEEF Master Scholarship 2026-27 for KP Merged Districts",
-   "scope": "Pakistan",
-   "country": "Khyber Pakhtunkhwa (merged districts), Pakistan",
-   "levels": [
-    "Master"
-   ],
-   "who": "KP merged districts (ex-FATA) domicile graduates — graduation 2024, 2025 ya 2026 mein 60%+ marks ya 2.5 CGPA, Master programme mein regular admission 2026-27; family income Rs 100,000/month ya kam (kuch categories exempt)",
-   "coverage": "PEEF Master-level scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain (orphans, BPS 1-4 employees ke bachay, minorities, disabled, martyrs ke bachay, divorced women ke bachay)",
-   "deadline": "30 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
-   "deadlineDate": "2026-12-30",
-   "status": "Open now",
-   "url": "https://www.peef.org.pk/",
-   "added": "2026-11-25"
-  },
-  {
-   "name": "PEEF Scholarships 2026-27 for Gilgit-Baltistan Students",
-   "scope": "Pakistan",
-   "country": "Gilgit-Baltistan, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor"
-   ],
-   "who": "Gilgit-Baltistan domicile students — Matric ya Intermediate annual 2026 mein 60%+ marks (sarkari school/college se), Intermediate Part-I ya BS/ADP Part-I mein full-time regular admission 2026-27; family income Rs 100,000/month ya kam",
-   "coverage": "50 scholarships — 30 Intermediate aur 20 BS/ADP; stipend PEEF rates ke mutabiq (amount ad mein nahi batayi gayi)",
-   "deadline": "15 March 2027 (form Directorate of Higher Education Colleges GB, Sakwar, Gilgit tak pahunchni chahiye)",
-   "deadlineDate": "2027-03-15",
-   "status": "Open now",
-   "url": "https://www.peef.org.pk/other-provinces",
-   "added": "2026-11-25"
-  },
-  {
-   "name": "CAS-ANSO Scholarship 2027 (China)",
-   "scope": "International",
-   "country": "China",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Duniya bhar ke graduates (Pakistanis bhi) — USTC ya UCAS mein full-time Master/PhD; sirf aik university ko apply karein (dono ko apply karne par disqualify)",
-   "coverage": "Full — tuition, health insurance, aik return airfare aur monthly stipend (PhD CNY 7,000/month tak)",
-   "deadline": "28 February 2027 (Beijing time — applicants aur referees dono ke liye)",
-   "deadlineDate": "2027-02-28",
-   "status": "Open now",
-   "url": "https://ic.ustc.edu.cn/?news=6323",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Hamad Bin Khalifa University (HBKU) Graduate Scholarship 2027 (Qatar)",
-   "scope": "International",
-   "country": "Qatar",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Tamam nationalities (Pakistanis bhi) — HBKU ke graduate programmes mein admission; alag scholarship form nahi, admission ke saath hi consider hote hain; GPA 3.0/4.0 minimum",
-   "coverage": "Tuition waiver (PhD 100%) + monthly stipend — international PhD QAR 9,000/month, Master QAR 7,000/month; aik return airfare bhi",
-   "deadline": "1 February 2027 (international graduate applicants)",
-   "deadlineDate": "2027-02-01",
-   "status": "Open now",
-   "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tab=important_dates",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "MBZUAI Scholarship 2027 (UAE)",
-   "scope": "International",
-   "country": "United Arab Emirates",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "STEM degree holders (CGPA 3.0–3.5/4.0) — AI research MSc/PhD (Machine Learning, Computer Vision, NLP, Robotics waghera); screening test + AED 200 fee",
-   "coverage": "Funded students: full tuition + stipend AED 15,500/month (MSc) / AED 17,500/month (PhD), annual flight, health insurance aur visa; MSc funding merit/assistantship par munhasir hai (2027 se automatic nahi)",
-   "deadline": "15 December 2026 (5:00 PM GST — 6:00 PM PKT); Computational Biology: 22 January 2027",
-   "deadlineDate": "2026-12-15",
-   "status": "Open now",
-   "url": "https://mbzuai.ac.ae/admissions/graduate-phd-admissions",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "KAUST Fellowship 2027 (Saudi Arabia)",
-   "scope": "International",
-   "country": "Saudi Arabia",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Tamam nationalities (Pakistanis bhi) — science, engineering, computing ya maths graduates; GPA 3.0/4.0 minimum, IELTS 7.0 ya equivalent; alag scholarship form nahi — admission milne par fellowship automatic",
-   "coverage": "Full — tuition + bench fees, stipend US$20,000/year (MS) / US$25,000–30,000/year (PhD), free housing, health insurance aur relocation support",
-   "deadline": "3 January 2027 (Fall 2027, Round 2 — dates tentative hain, jaldi apply karein)",
-   "deadlineDate": "2027-01-03",
-   "status": "Open now",
-   "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "BEEF CM Merit Foreign PhD Scholarship 2027 (Balochistan)",
-   "scope": "Pakistan",
-   "country": "Balochistan, Pakistan",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Balochistan domicile, age 40 ya kam, MS/MPhil mein 60%+ — QS Top-100 university se Fall 2027 PhD ki unconditional offer zaroori; 70% STEM, 30% social sciences/humanities",
-   "coverage": "Full — tuition, living allowance, health insurance, airfare aur visa fees (BEEF ki limits ke mutabiq); har saal 10 scholars",
-   "deadline": "30 April 2027 (form submission 1 February 2027 se)",
-   "deadlineDate": "2027-04-30",
-   "status": "Opening soon",
-   "url": "https://beef.org.pk/cmspp",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "PWWF Talent Scholarship 2026-27 (Punjab)",
-   "scope": "Pakistan",
-   "country": "Punjab, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Punjab ke registered factory/mine workers (PESSI/EOBI) ke bachay — Intermediate se higher education tak; deceased/disabled workers ke bachay bhi eligible",
-   "coverage": "Full fees (tuition, admission, exam, registration, library, lab) + monthly stipend Rs 3,500 (Intermediate) / Rs 5,000 (us ke baad)",
-   "deadline": "Koi fixed last date nahi — admission/registration ke 1 saal ke andar apply karein (online portal par)",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://mis.pwwf.punjab.gov.pk",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Swiss Government Excellence Scholarships 2027-28",
-   "scope": "International",
-   "country": "Switzerland",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Master's degree holders (early-career researchers) — Switzerland ki university mein research; Swiss supervisor ki support zaroori; age 35 tak",
-   "coverage": "Research scholarship — CHF 2,450/month + tuition; art scholarships sirf limited countries ke liye hain",
-   "deadline": "2027-28 round band ho chuka hai — agli call August 2027 mein advertise hogi (official SBF page)",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Rhodes Scholarship (Pakistan)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Pakistani citizens — Oxford mein postgraduate study; har saal sirf 2 scholarships Pakistan ke liye; academic excellence + leadership + character",
-   "coverage": "Full — Oxford tuition, college fees, living stipend aur airfare",
-   "deadline": "2027 entry band ho chuki hai (5 August 2026) — agli cycle June 2027 mein expected (har saal June mein khulti hai)",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/pakistan/",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Romania Government Scholarship 2027-28",
-   "scope": "International",
-   "country": "Romania",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-EU citizens (Pakistanis bhi) — Romania ki public universities mein Bachelor/Master/PhD; sirf official online portal se apply hota hai",
-   "coverage": "Full — tuition, free accommodation, monthly stipend aur 1 saal ka free Romanian language course",
-   "deadline": "February–March 2027 mein expected — official call abhi announce nahi hua",
-   "deadlineDate": null,
-   "status": "Opening soon",
-   "url": "https://scholarships.studyinromania.gov.ro",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Zhejiang University Graduate Scholarships 2027 (China)",
-   "scope": "International",
-   "country": "China",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "Non-Chinese citizens (Pakistanis bhi) — Zhejiang University mein full-time Master/PhD; CSC Type B ke liye agency number 10335",
-   "coverage": "CSC Type B: full — tuition, accommodation, monthly stipend aur medical insurance; Zhejiang Government Scholarship CNY 30,000 (1 saal) aur university scholarships bhi available hain",
-   "deadline": "31 December 2026 (CSC Type B); 28 February 2027 (general applications aur Zhejiang Government Scholarship)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://iczu.zju.edu.cn/admissionsen/95499/list.htm",
-   "added": "2026-11-28"
-  },
-  {
-   "name": "HEC Need-Based Scholarship 2026-27 — IST Islamabad",
-   "scope": "Pakistan",
-   "country": "Islamabad, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "IST Islamabad ke students — primarily freshmen BS students; senior students bhi special circumstances (guardian ki death, job loss waghera) mein consider ho sakte hain",
-   "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount IST notice mein nahi bataya gaya)",
-   "deadline": "2 December 2026 (band ho chuki hai — agli cycle ka elaan nahi hua)",
-   "deadlineDate": "2026-12-02",
-   "status": "Closed",
-   "url": "https://www.ist.edu.pk/research",
-   "added": "2026-11-28"
-  },
-  {
-   "name": "PEEF Scholarships 2026-27 for KP Students (Intermediate & Graduation)",
-   "scope": "Pakistan",
-   "country": "Khyber Pakhtunkhwa, Pakistan",
-   "levels": [
-    "Intermediate",
-    "Bachelor"
-   ],
-   "who": "KP domicile (merged districts samet) — Matric ya Intermediate annual 2026 mein 60%+ marks, government institution se regular student, 2026-27 mein government institution mein enrolled; family income Rs 100,000/month ya kam",
-   "coverage": "PEEF scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain",
-   "deadline": "15 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
-   "deadlineDate": "2026-12-15",
-   "status": "Open now",
-   "url": "https://www.peef.org.pk/",
-   "added": "2026-11-29"
-  },
-  {
-   "name": "University of Glasgow GREAT Scholarships 2027 (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Master"
-   ],
-   "who": "Pakistani passport holders — Glasgow mein 1-year postgraduate course (MBA aur MSc Research courses ke ilawa) mein admission; offer milna zaroori hai",
-   "coverage": "£10,000 tuition fee discount (4 scholarships — Pakistan, Bangladesh aur Vietnam ke liye)",
-   "deadline": "30 April 2027 (11:45 AM UK time)",
-   "deadlineDate": "2027-04-30",
-   "status": "Open now",
-   "url": "https://www.gla.ac.uk/scholarships/greatscholarships2027/",
-   "added": "2026-11-29"
-  },
-  {
-   "name": "Scotland Pakistan Scholarship for Young Women and Girls",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Pakistani young women and girls — HEC-recognised university mein Bachelor ya Master (sirf 6 subject areas); Pakistan mein parhai ke liye, bahar jaane ke liye nahi",
-   "coverage": "Tuition, hostel aur travel costs (Scottish Government / British Council)",
-   "deadline": "2026 round band ho chuka hai (31 August 2026) — 2027 round summer 2027 mein expected, abhi announce nahi hua",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.britishcouncil.pk/scotland-pakistan-scholarships-young-women-and-girls",
-   "added": "2026-11-29"
-  },
-  {
-   "name": "OGDC National Talent Hunt Program 2027 (Sukkur IBA University)",
-   "scope": "Pakistan",
-   "country": "All Pakistan (OGDC-listed districts)",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Intermediate 2024, 2025 ya 2026 mein pass (ya 2026 mein appear ho kar result ka intezar kar rahe hon) — OGDC ke listed districts ka domicile; merit-cum-need",
-   "coverage": "Fully funded — 6 mahine ka foundation semester (English, Maths, ICT), phir top 200 ko Sukkur IBA mein Bachelor degree; 340 seats (kam az kam 40% khawateen)",
-   "deadline": "20 December 2026 (official website — newspaper ad mein 22 December likha hai, jaldi apply karein; test 3 January 2027)",
-   "deadlineDate": "2026-12-20",
-   "status": "Open now",
-   "url": "https://nthp.iba-suk.edu.pk/",
-   "added": "2026-11-30"
-  },
-  {
-   "name": "HEC Need-Based Scholarship 2026-27 — FJWU Rawalpindi",
-   "scope": "Pakistan",
-   "country": "Rawalpindi, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "FJWU Rawalpindi ki financially deserving students — Bachelor aur M.Phil regular programmes",
-   "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount FJWU notice mein nahi bataya gaya)",
-   "deadline": "22 December 2026 (evaluation sheet email + printed form dono is date tak pahunchnay chahiye)",
-   "deadlineDate": "2026-12-22",
-   "status": "Open now",
-   "url": "https://fjwu.edu.pk/scholarships/",
-   "added": "2026-11-30"
-  },
-  {
-   "name": "HEC Need-Based Scholarship 2026 — MNSUET Multan",
-   "scope": "Pakistan",
-   "country": "Multan, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "MNSUET Multan ke deserving students — HEC prescribed form par apply karein (Financial Aid Office, Room No. 7, Faculty Offices)",
-   "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount notice mein nahi bataya gaya)",
-   "deadline": "4 December 2026 (band ho chuki hai — interviews 10–11 December 2026 honge)",
-   "deadlineDate": "2026-12-04",
-   "status": "Closed",
-   "url": "https://mnsuet.edu.pk/financeial-aid/",
-   "added": "2026-11-30"
-  },
-  {
-   "name": "Sindh CSS Scholarship for Industrial Workers' Children",
-   "scope": "Pakistan",
-   "country": "Sindh, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Sindh ke registered industrial workers ke bachay — Bachelor's degree holders jo CSS exam ki tayyari karna chahte hain; selection IBA Karachi ki screening test se hogi (20 seats)",
-   "coverage": "Rs 800,000 per candidate — CSA Lahore mein 4 mahine ka residential CSS preparatory course (tuition + rehaish)",
-   "deadline": "Application dates abhi announce nahi hue — Workers' Welfare Board Sindh aur IBA Karachi ki screening ka elaan aane wala hai",
-   "deadlineDate": null,
-   "status": "Opening soon",
-   "url": "https://www.wwbs.gos.pk",
-   "added": "2026-11-30"
-  },
-  {
-   "name": "University of Sydney International Stipend Scholarship (USYDIS)",
-   "scope": "International",
-   "country": "Australia",
-   "levels": [
-    "Master",
-    "PhD"
-   ],
-   "who": "International students (including Pakistanis) commencing or enrolled in a higher degree by research at the University of Sydney — pehle supervisor se rabta karein, admission aur scholarship form dono deadline tak submit karein",
-   "coverage": "AUD 44,293 per year stipend (2027 rate) + relocation aur thesis allowance (sirf stipend hai — tuition ke liye alag fee scholarship check karein)",
-   "deadline": "18 December 2026 (Research Period 3 & 4, 2027 intake)",
-   "deadlineDate": "2026-12-18",
-   "status": "Open now",
-   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "NTU Nanyang President's Graduate Scholarship (NPGS) 2027-28",
-   "scope": "International",
-   "country": "Singapore",
-   "levels": [
-    "PhD"
-   ],
-   "who": "Tamam nationalities (Pakistanis bhi) — outstanding graduates ya final-year students, Honours (Highest Distinction) ya equivalent ke saath, NTU mein full-time PhD ke liye; koi bond nahi",
-   "coverage": "Full — annual tuition fee + monthly stipend S$4,300 (international students, Jan 2026 se) + conference allowance S$5,000/year tak, book/IT/thesis allowances; max 4 saal",
-   "deadline": "31 December 2026 (NIE: 30 December; CoHASS: 15 December 2026)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "Canada Graduate Research Scholarship – Doctoral (CGRS-D)",
-   "scope": "International",
-   "country": "Canada",
-   "levels": [
-    "PhD"
-   ],
-   "who": "PhD students (Pakistanis bhi — up to 15% awards international applicants ke liye) jo Canada ki eligible university mein doctoral programme mein enrolled hon; Vanier CGS ki jagah yeh naya programme hai",
-   "coverage": "CAD 40,000 per year, 3 saal tak (tuition alag se — university ki apni fee policy check karein)",
-   "deadline": "2027-28 round band ho chuka hai (agency deadline 17 October 2026; university internal deadlines September 2026) — agli cycle September–October 2027 mein expected",
-   "deadlineDate": null,
-   "status": "Closed",
-   "url": "https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSD-BESCD_eng.asp?wbdisable=false",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "American University Emerging Global Leader Scholarship (USA)",
-   "scope": "International",
-   "country": "United States",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "International secondary-school students (US citizens / permanent residents eligible nahi) — June 2027 tak secondary school se graduate hon; leadership, volunteerism aur community service ka record; English test (TOEFL/IELTS/Duolingo waghera) zaroori; pehle Common Application, phir EGLS application dono 15 January 2027 tak",
-   "coverage": "Full — full tuition + room & board (sirf 2 full awards, 4 saal renewable); is ke ilawa AU EGL Partial Scholarships bhi hain (US $40,000/year tak); health insurance, books aur airfare khud uthane hote hain (taqreeban US $4,000/year)",
-   "deadline": "15 January 2027 (Common Application + EGLS application dono is date tak)",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "Reach Oxford Scholarship (UK)",
-   "scope": "International",
-   "country": "United Kingdom",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "OECD DAC list ke low-income countries ke nationals (Pakistan shamil hai) — sirf woh students jo Oxford se admission offer le chuke hon (UCAS deadline 15 October 2026 guzar gayi, is liye sirf 2027-entry offer-holders apply kar sakte hain); highest academic ability + financial need + social commitment zaroori",
-   "coverage": "Full — course fees + living grant + aik return airfare har saal (3 ya 4 saal, course par munhasir); sirf 2-3 awards har saal",
-   "deadline": "26 January 2027 (12 noon UK time — scholarship form January 2027 mein khulega)",
-   "deadlineDate": "2027-01-26",
-   "status": "Opening soon",
-   "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "NUS Master of Economics Scholarship (Singapore)",
-   "scope": "International",
-   "country": "Singapore",
-   "levels": [
-    "Master"
-   ],
-   "who": "NUS Master of Economics (coursework) programme mein August 2027 intake ke liye admitted students — academic excellence aur leadership potential; alag scholarship form nahi, admission application se hi automatic consideration hoti hai (3 awards non-ASEAN international applicants ke liye reserved hain)",
-   "coverage": "Full tuition fee waiver + SGD 6,000 per semester stipend (2 semesters); kul 9 merit scholarships",
-   "deadline": "15 January 2027 (August 2027 intake — application window 1 July 2026 se 15 January 2027)",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://nusgs.nus.edu.sg/scholarships/memaster-of-economics-scholarship",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "HEC Undergraduate Semester Exchange Programme (USEP) — Allama Muhammad Iqbal Scholarships",
-   "scope": "International",
-   "country": "Several countries (global + Central Asia)",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Pakistani/AJK citizens — full-time undergraduate students, age 19–25, CGPA 2.5+, kam az kam 2 semesters complete; exchange sirf 3rd–6th semester mein ho sakta hai; host university se acceptance letter + apni university se NOC/Bonafide Certificate zaroori",
-   "coverage": "Full — one-time enrollment fee + monthly stipend & living allowance + economy-class return airfare; pehli batch mein 160 scholarships (100 Global + 60 Central Asian countries)",
-   "deadline": "31 December 2026 (HEC advertisement ke mutabiq)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Virtual University Need-Based Scholarship — AJ&K Students (Fall 2026)",
-   "scope": "Pakistan",
-   "country": "Azad Jammu & Kashmir (study at Virtual University)",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "Virtual University ke AJ&K domicile students — Fall 2026 semester, financial hardship (Student Scholarship Regulations 2015 ke mutabiq); LMS se apply karein",
-   "coverage": "Need-based financial support (amount notice mein nahi batayi gayi)",
-   "deadline": "9 December 2026 (band ho chuki hai — Fall 2026 AJ&K students ke liye thi)",
-   "deadlineDate": "2026-12-09",
-   "status": "Closed",
-   "url": "https://vu.edu.pk/NewsDetails?type=&NewsId=9591",
-   "added": "2026-12-06"
-  },
-  {
-   "name": "KDDP Scholarship 2026-27 — Kohat Division (4th Batch)",
-   "scope": "Pakistan",
-   "country": "Kohat Division (Karak, Hangu, Kohat, Lakki Marwat), Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Karak, Hangu, Kohat ya Lakki Marwat domicile, first-year students approved institutions mein — MBBS, BS Nursing, BE ya BS AI/Data Sciences/Robotics; IHSAH/BISP poverty score 0–45; koi aur scholarship nahi le rahe hon",
-   "coverage": "Full — tamam taleemi kharchay + monthly stipend (72 scholarships: Karak 23, Hangu 20, Kohat 20, Lakki Marwat 9)",
-   "deadline": "Har university ki apni last date hoti hai — apni university se confirm karein (official HED page par koi single closing date nahi di gayi)",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://hed.gkp.pk/content/kpdp-scholarships",
-   "added": "2026-12-06"
-  },
-  {
-   "name": "PAK-EEF Arts & Culture Scholarship 2026-27",
-   "scope": "Pakistan",
-   "country": "All Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Participating institutions (PIFD Lahore, NTU waghera) ke 1st semester students — Arts & Culture disciplines; hard copy form + online application (apply.peef.pk) dono zaroori",
-   "coverage": "PAK-EEF scholarship — financial assistance (amount notice mein nahi batayi gayi)",
-   "deadline": "16 December 2026 (PIFD — har institute ki apni last date ho sakti hai)",
-   "deadlineDate": "2026-12-16",
-   "status": "Open now",
-   "url": "https://apply.peef.pk/",
-   "added": "2026-12-06"
-  },
-  {
-   "name": "PAK-EEF 100% Scholarship — Salim Habib University (Spring 2027)",
-   "scope": "Pakistan",
-   "country": "Karachi, Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "Pakistani nationals (CNIC/B-Form zaroori) — HSC mein kam az kam 45% marks (kisi bhi discipline se), fresh first-year admission BS AI Digital Arts & Creative Design ya BS TV & Film Production mein; financial need zaroori, koi aur scholarship nahi le rahe hon",
-   "coverage": "100% scholarship (PAK-EEF, Ministry of Federal Education) — poori degree ke liye, har semester mein 60% marks / 2.5 SGPA aur 75% attendance barqarar rakhni hogi",
-   "deadline": "15 December 2026 batayi ja rahi hai (news reports) — SHU ki official page par date nahi di gayi, university se confirm karein",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://shu.edu.pk/admission/pak-eef-scholarship/",
-   "added": "2026-12-07"
-  },
-  {
-   "name": "Bahria University Board Topper & Merit Scholarships (Spring 2027)",
-   "scope": "Pakistan",
-   "country": "Islamabad / Lahore, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master",
-    "PhD"
-   ],
-   "who": "Spring 2027 admission lene wale students — har BISE ke top 3 toppers ko 100% first-semester fee waiver; admission-list toppers aur A-Level high performers ko merit scholarships; enrolled students ko batch topper par Rs 25,000–50,000/semester",
-   "coverage": "Board toppers: 100% first-semester fee waiver; batch toppers: Rs 50,000 (1st), Rs 30,000 (2nd), Rs 25,000 (3rd) per semester (Undergraduate); PhD fellowship: Rs 100,000/month stipend + 100% tuition waiver (3 saal)",
-   "deadline": "Spring 2027 admission ki last date 17 December 2026 hai — Board Topper / Merit scholarship admission merit par automatic milti hai, alag form nahi",
-   "deadlineDate": "2026-12-17",
-   "status": "Open now",
-   "url": "https://www.bahria.edu.pk/admissions",
-   "added": "2026-12-07"
-  },
-  {
-   "name": "KTH Scholarship 2027 (Sweden)",
-   "scope": "International",
-   "country": "Sweden",
-   "levels": [
-    "Master"
-   ],
-   "who": "Fee-paying international students (Pakistanis bhi) — KTH ke Master programme mein first priority par apply karein aur application fee pay karein; academic excellence aur sustainable development mein contribution par selection",
-   "coverage": "Full tuition fee — 1 ya 2 saal ke Master programme ke liye (living costs shamil nahi)",
-   "deadline": "15 January 2027 (scholarship application; documents 1 February 2027 tak; result 1 April 2027)",
-   "deadlineDate": "2027-01-15",
-   "status": "Open now",
-   "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship",
-   "added": "2026-12-08"
-  },
-  {
-   "name": "Erasmus Mundus EDISS — Master in Data-Intensive Intelligent Software Systems (Europe)",
-   "scope": "International",
-   "country": "Europe (Finland, Sweden, Spain, Italy)",
-   "levels": [
-    "Master"
-   ],
-   "who": "Bachelor degree holders (min 180 ECTS) in computer science, software engineering ya related field — duniya bhar se, Pakistanis bhi; IELTS 6.5 ya TOEFL zaroori",
-   "coverage": "Full — €9,000/year participation fee + €1,400/month living allowance, kul €51,600 (2 saal); health insurance bhi",
-   "deadline": "12 January 2027 (3:00 PM Helsinki time — ~6:00 PM PKT; Round 1 — sirf is round mein scholarship milti hai)",
-   "deadlineDate": "2027-01-12",
-   "status": "Open now",
-   "url": "https://www.master-ediss.eu/admission/",
-   "added": "2026-12-08"
-  },
-  {
-   "name": "PEEF Need-Based Scholarship — COMSATS Lahore (Fall 2026)",
-   "scope": "Pakistan",
-   "country": "Punjab (COMSATS Lahore), Pakistan",
-   "levels": [
-    "Bachelor"
-   ],
-   "who": "COMSATS Lahore ke Fall 2026 intake ke 1st-semester BS students — Intermediate 2026 annual exam mein 60%+ (no repeat/improvement), Punjab domicile, family income poverty threshold se kam",
-   "coverage": "PEEF need-based financial support (amount notice mein nahi batayi gayi)",
-   "deadline": "31 December 2026 (pehle Google Form soft entry, phir hard form SFAO mein jama karein)",
-   "deadlineDate": "2026-12-31",
-   "status": "Open now",
-   "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
-   "added": "2026-12-08"
-  },
-  {
-   "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027-28 — Cycle 1",
-   "scope": "International",
-   "country": "Several Commonwealth countries (Eswatini, Jamaica, Kenya, Lesotho, Uganda, etc.)",
-   "levels": [
-    "Master"
-   ],
-   "who": "Commonwealth countries ke citizens (Pakistanis bhi) — kam az kam 2:1 undergraduate degree; apne mulk ke ilawa kisi aur Commonwealth country mein listed 2-year Master course mein parhna hoga; university admission ke liye alag se bhi apply karna zaroori hai",
-   "coverage": "Full — 2 saal ki tuition fees + living allowance (stipend) + return economy flights + arrival allowance (research support grant bhi request par)",
-   "deadline": "13 January 2027 (3:00 PM UTC — 8:00 PM PKT)",
-   "deadlineDate": "2027-01-13",
-   "status": "Open now",
-   "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
-   "added": "2026-12-10"
-  },
-  {
-   "name": "HEC Need-Based Scholarship 2026-27 — UAJK Muzaffarabad",
-   "scope": "Pakistan",
-   "country": "Muzaffarabad, Azad Jammu & Kashmir, Pakistan",
-   "levels": [
-    "Bachelor",
-    "Master"
-   ],
-   "who": "UAJK ke deserving students — undergraduate aur graduate programmes; family income limit Rs 45,000/month; apne department ke through apply karein",
-   "coverage": "Need-based financial support (HEC NBS programme — tuition fee + Rs 6,000 per month stipend, max 10 months/year; lodging/transport/books bhi)",
-   "deadline": "2026-27 applications open hain — last date apni department / Directorate of Students Financial Assistance se confirm karein",
-   "deadlineDate": null,
-   "status": "Open now",
-   "url": "https://uajk.edu.pk/directorate-students-financial-assistance/",
-   "added": "2026-12-10"
-  }
- ]
+  "updated": "2026-12-12",
+  "scholarships": [
+    {
+      "name": "CM Punjab Honhaar Undergraduate Scholarship",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Punjab domicile students who started a selected degree in 2026 at a listed institute",
+      "coverage": "Full tuition fees (50,000 new awards in this phase)",
+      "deadline": "19 November 2026 (band ho chuki hai — agli phase ka elaan nahi hua)",
+      "deadlineDate": "2026-11-19",
+      "status": "Closed",
+      "url": "https://honhaarscholarship.punjabhec.gov.pk/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "HEC Need-Based Scholarships",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Pakistani students in financial need studying 4-5 year undergraduate programmes at HEC-selected public universities",
+      "coverage": "University fee + Rs 6,000 per month for the complete programme",
+      "deadline": "Har university ki apni last date hoti hai — apni university ke Financial Aid Office se check karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/NBS/Pages/Eligibility-Criteria.aspx",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "BEEF Out of Province Scholarships (Balochistan)",
+      "scope": "Pakistan",
+      "country": "Balochistan (study in other provinces)",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Balochistan domicile students with 60% marks / 3.00 GPA studying at public institutions outside Balochistan",
+      "coverage": "Annual stipend (partial support)",
+      "deadline": "Applications open hain — closing date abhi publish nahi hui",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://beef.org.pk/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "KPEF Merit-cum-Inaffordability Scholarship 2026-27",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "KP domicile, first-year BS/MS students at KPEF-approved institutions, 70% marks ya 3.00 CGPA, family income Rs 160,000/month ya kam, koi aur scholarship nahi le rahe hon",
+      "coverage": "80% tak tuition fees (foundation ki policy aur funds par munhasir); renewal ke liye 3.00 CGPA zaroori",
+      "deadline": "31 December 2026",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://ef.kp.gov.pk/scholarship/merit_cum_inaffordability",
+      "added": "2026-11-14"
+    },
+    {
+      "name": "Dalda Foundation Scholarship 2026-27",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor"
+      ],
+      "who": "First-year Intermediate students (Matric 80% science / 70% other streams) aur vocational trainees; family income Rs 70,000/month ya kam",
+      "coverage": "Need-based financial support + mentoring (amount official notice mein nahi bataya gaya)",
+      "deadline": "13 November 2026 (band ho chuki hai — agli cycle October 2027 mein expected)",
+      "deadlineDate": "2026-11-13",
+      "status": "Closed",
+      "url": "https://www.daldafoundation.pk/",
+      "added": "2026-11-15"
+    },
+    {
+      "name": "KP Education Employees Foundation (EEF) Merit Scholarship 2026-27",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor"
+      ],
+      "who": "KP Education Department ke employees (active/retired, 10+ saal service, valid EEF registration) ke bachay — SSC, HSSC ya Bachelor mein parh rahe hon",
+      "coverage": "Rs 8,000 per month stipend (1,000 scholarships)",
+      "deadline": "15 January 2027",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://www.kpeefhed.gkp.pk",
+      "added": "2026-11-15"
+    },
+    {
+      "name": "KP Workers Welfare Fund Scholarship 2026-27",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "KP Workers Welfare Board ke under registered industrial/mine workers (EOBI/ESSI, 3+ saal service) ke bachay — Intermediate se postgraduate tak",
+      "coverage": "Rs 3,500–5,500 per month stipend (category ke mutabiq)",
+      "deadline": "Category I: 31 January 2027; Category II & III: 30 April 2027 (Fall 2026 admission reference: 30 November 2026)",
+      "deadlineDate": "2027-01-31",
+      "status": "Open now",
+      "url": "https://labourhrmis.kp.gov.pk/scholarship",
+      "added": "2026-11-15"
+    },
+    {
+      "name": "HEC BISP Undergraduate Scholarships (formerly Ehsaas)",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Newly admitted needy students at public-sector universities (merit + financial need)",
+      "coverage": "Tuition fee + Rs 40,000 per year",
+      "deadline": "Abhi band hai — naya schedule announce nahi hua",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/Ehsaas/Pages/Scholarship-Award-Process.aspx",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "PEEF Scholarships (Punjab Educational Endowment Fund)",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Punjab domicile, at least 60% marks, family income Rs 60,000/month or less, full-time at a partner institution",
+      "coverage": "Stipend paid twice a year till degree completion (partial)",
+      "deadline": "2026-27 ka schedule abhi announce nahi hua",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://peef.org.pk/masterlevel-scholarships",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "SEEF Scholarships (Sindh Educational Endowment Fund)",
+      "scope": "Pakistan",
+      "country": "Sindh, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Sindh domicile needy and meritorious students at SEEF-approved institutions",
+      "coverage": "Full tuition fee for one academic year (renewable)",
+      "deadline": "August 2027 mein nayi applications expected hain",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://seef.sindh.gov.pk",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Commonwealth Shared Scholarships (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master"
+      ],
+      "who": "Pakistani students resident in Pakistan who cannot afford UK study; first degree at least 2:1; apply via a participating UK university",
+      "coverage": "Full — tuition, airfare and monthly stipend (£1,712/month, £2,000 in London)",
+      "deadline": "10 December 2026 (4:00 PM GMT — band ho chuki hai, agli cycle 2027 mein expected)",
+      "deadlineDate": "2026-12-10",
+      "status": "Closed",
+      "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Gates Cambridge Scholarship (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Students from outside the UK (including Pakistan) applying for a full-time postgraduate course at Cambridge",
+      "coverage": "Full cost — tuition, maintenance, airfare and visa/health charges",
+      "deadline": "8 December 2026 wali courses band ho chuki hain — baqi courses ki deadline 6 January 2027",
+      "deadlineDate": "2027-01-06",
+      "status": "Open now",
+      "url": "https://www.gatescambridge.org/apply/timeline/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "France Excellence Eiffel Scholarship",
+      "scope": "International",
+      "country": "France",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-French students including Pakistanis — a French university applies on your behalf (students cannot apply directly)",
+      "coverage": "Monthly allowance + travel, insurance and housing support (tuition NOT covered)",
+      "deadline": "6 January 2027 (universities ke through)",
+      "deadlineDate": "2027-01-06",
+      "status": "Open now",
+      "url": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "France Excellence Pakistan – Climate Change Scholarship",
+      "scope": "International",
+      "country": "France",
+      "levels": [
+        "Master"
+      ],
+      "who": "Pakistani nationals, age 28 or under, 4-year Bachelor with CGPA 3.0/4.0 — sirf 5 listed Master programmes (IMT Atlantique, Grenoble INP Pagora, Avignon, ONIRIS, Lille)",
+      "coverage": "Full — tuition, monthly living allowance, return airfare, health cover (Études en France fee PKR 30,000)",
+      "deadline": "15 December 2026 (Etudes en France file submit karein; PKR 30,000 fee 20 December 2026 tak)",
+      "deadlineDate": "2026-12-15",
+      "status": "Open now",
+      "url": "https://www.pakistan.campusfrance.org/2027-call-france-excellence-pakistan-climate-change",
+      "added": "2026-11-14"
+    },
+    {
+      "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
+      "scope": "International",
+      "country": "Switzerland",
+      "levels": [
+        "Master"
+      ],
+      "who": "Top 10% of Bachelor cohort, starting an ETH Master in Autumn 2027; current ETH Master students aur Master degree holders eligible nahi",
+      "coverage": "CHF 13,500 per semester + full tuition waiver (3-4 semesters), mentorship",
+      "deadline": "30 November 2026 (11:59 PM CET — 3:59 AM PKT 1 December) — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-11-30",
+      "status": "Closed",
+      "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+      "added": "2026-11-14"
+    },
+    {
+      "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+      "scope": "International",
+      "country": "Hong Kong",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Outstanding students from any country (including Pakistan) starting a full-time PhD at one of Hong Kong's 8 universities; pehle RGC ko initial application, phir university ko full application",
+      "coverage": "HK$344,400 per year stipend + HK$14,400 travel allowance, up to 3 years (400 fellowships)",
+      "deadline": "1 December 2026 (RGC initial application 12:00 noon HKT; university application same day 11:59 PM HKT) — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-12-01",
+      "status": "Closed",
+      "url": "https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme",
+      "added": "2026-11-14"
+    },
+    {
+      "name": "HEC US-Pakistan Knowledge Corridor PhD Scholarship",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Pakistani/AJK citizens with confirmed admission at a Top-100 QS US university; GRE 300+ or HAT 60%+",
+      "coverage": "Full (Top-50 universities) / partial (51-100) — tuition, stipend, insurance, airfare",
+      "deadline": "30 March 2027 (Fall 2027 round — Spring/Summer 2027 round band ho chuka hai); GRE Training (Talent Farming) ki registration 13 December 2026 tak open hai — HEC portal par apply karein",
+      "deadlineDate": "2027-03-30",
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/US-Pakcorridor/Pages/default.aspx",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Chinese Government Scholarship (CSC) via HEC",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani/AJK citizens; apply on BOTH HEC and CSC portals (Type A, Agency No. 5861); entry test score 50+ required",
+      "coverage": "Full — tuition, dormitory, monthly stipend and medical insurance (airfare not included); 61 seats (25 Bachelor, 21 Master, 15 PhD)",
+      "deadline": "5 January 2027 (4:00 PM PKT) — ETC test registration 24 November 2026 ko band ho gayi (extended thi); HAT/USAT test 13 December 2026 ko hoga; jin ke paas valid HAT/USAT score hai woh apply kar sakte hain",
+      "deadlineDate": "2027-01-05",
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/How-to-Apply.aspx",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Erasmus Mundus Joint Masters (Europe)",
+      "scope": "International",
+      "country": "Europe (many countries)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Students worldwide including Pakistan with a Bachelor degree (or in final year); apply directly to the programme",
+      "coverage": "Full for scholarship holders — fees, travel, visa and €1,400/month living allowance",
+      "deadline": "Har programme ki apni date — zyada tar December 2026 / January 2027 tak band hoti hain",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "DAAD EPOS Scholarship (Germany)",
+      "scope": "International",
+      "country": "Germany",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Graduates from developing countries including Pakistan with at least 2 years professional experience; EPOS-listed courses only",
+      "coverage": "€992/month (Master) or €1,400/month (PhD) + insurance and travel allowance",
+      "deadline": "Har course ki apni date — zyada tar October-December 2026",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.daad.de/deutschland/stipendium/datenbank/en/21148-stipendiendatenbank/?detail=50076777",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Global Korea Scholarship (GKS)",
+      "scope": "International",
+      "country": "South Korea",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Korean students including Pakistanis (Embassy and University tracks)",
+      "coverage": "Full — tuition, airfare, 1-year Korean language training and monthly allowance",
+      "deadline": "University Track ki dates har university ki alag hain; Graduate (GKS-G) February 2027 mein expected",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.studyinkorea.go.kr",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Turkiye Burslari Scholarship",
+      "scope": "International",
+      "country": "Turkey",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Turkish citizens including Pakistanis meeting the level criteria",
+      "coverage": "Full — tuition, stipend, accommodation, airfare, health insurance and 1-year Turkish course",
+      "deadline": "10 January - 20 February 2027 (official calendar — har saal yahi schedule hota hai)",
+      "deadlineDate": "2027-02-20",
+      "status": "Opening soon",
+      "url": "https://www.turkiyeburslari.gov.tr/calendar",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Stipendium Hungaricum Scholarship (Hungary) via HEC",
+      "scope": "International",
+      "country": "Hungary",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani citizens nominated by HEC; apply on BOTH the Hungarian and HEC portals",
+      "coverage": "Full — tuition, housing contribution, stipend, health insurance and travel contribution",
+      "deadline": "15 January 2027 (2:00 PM CET — Hungarian portal; HEC portal par bhi apply zaroori hai)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://apply.stipendiumhungaricum.hu/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Fulbright Scholarship Pakistan (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani citizens resident in Pakistan; 16 years education for Master, 18 years for PhD; GRE required",
+      "coverage": "Full — tuition, books, airfare, living stipend, health insurance and visa",
+      "deadline": "February 2027 mein dobara khulengi (2027 wali applications band ho chuki hain)",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://usefp.org/scholarships/fulbright-degree-FAQ.cfm",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Chevening Scholarship (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master"
+      ],
+      "who": "Pakistani citizens with a completed degree and at least 2,800 hours of work experience",
+      "coverage": "Full — tuition, monthly stipend, airfare and arrival allowances",
+      "deadline": "August 2027 mein dobara khulengi — Chevening-ABL partnership se har saal 2 Pakistani scholars ko bhi fund kiya jayega (existing Chevening pool se)",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.chevening.org/scholarship/pakistan/",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Australia Awards Scholarships",
+      "scope": "International",
+      "country": "Australia",
+      "levels": [
+        "Master"
+      ],
+      "who": "Pakistani citizens resident in Pakistan with 16 years education and at least 5 years work experience (Master only for Pakistan)",
+      "coverage": "Full — tuition, airfare, establishment allowance, living costs and health cover",
+      "deadline": "February 2027 mein dobara khulengi",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships-opening-and-closing-dates",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "MEXT Scholarship (Japan)",
+      "scope": "International",
+      "country": "Japan",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani nationals applying through the Embassy of Japan in Pakistan",
+      "coverage": "Full — tuition, monthly stipend and return airfare",
+      "deadline": "April 2027 mein dobara khulengi",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.pk.emb-japan.go.jp/itpr_en/MEXT_Research_Scholarship.html",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "Saudi Government Scholarships (Study in Saudi)",
+      "scope": "International",
+      "country": "Saudi Arabia",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Saudi students including Pakistanis; age 17-25 for Bachelor, up to 30 Master, up to 35 PhD",
+      "coverage": "Full offers include tuition, stipend, housing, insurance and annual flight (some seats are partial/paid)",
+      "deadline": "April 2027 mein nayi applications expected hain (har university ki date alag ho sakti hai)",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://studyinsaudi.sa/en",
+      "added": "2026-11-13"
+    },
+    {
+      "name": "HEC Overseas Scholarship for MS/MPhil leading to PhD (Phase-III)",
+      "scope": "International",
+      "country": "Several countries",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani/AJK nationals for MS/MPhil leading to PhD in selected fields at Top-200 QS/THE universities; HAT required",
+      "coverage": "Full — tuition, stipend, airfare, health insurance",
+      "deadline": "Batch IV band ho chuka hai (28 August 2026) — agli batch ka elaan nahi hua",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://scholarship.hec.gov.pk/",
+      "added": "2026-11-14"
+    },
+    {
+      "name": "HEC Undergraduate Scholarships — Balochistan & Erstwhile FATA (Phase-III, Batch-V)",
+      "scope": "Pakistan",
+      "country": "Balochistan & erstwhile FATA, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Balochistan ya erstwhile FATA domicile, age 22 saal ya kam, FA/FSc/ICS/ICOM/DAE mein 60%+ marks; jo pehle se koi scholarship le rahe hon woh eligible nahi",
+      "coverage": "HEC funding — tuition fee + stipend aur books allowance (admission khud secure karna hota hai)",
+      "deadline": "14 December 2026",
+      "deadlineDate": "2026-12-14",
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/BF-III/Pages/default.aspx",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "Commonwealth Scholarship Programme (Master's & PhD) 2027-28 via HEC",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani/AJK nationals; HEC aur CSC dono portals par apply zaroori; HAT mein 60/100; Master ke liye 26 aur PhD ke liye 30 HEC nominations",
+      "coverage": "Full — tuition, airfare aur monthly stipend",
+      "deadline": "20 October 2026 (band ho chuki hai — agli cycle September 2027 mein expected)",
+      "deadlineDate": "2026-10-20",
+      "status": "Closed",
+      "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/CW-Scholarship.aspx",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "Russian Government Scholarship (Education in Russia Quota) 2027-28",
+      "scope": "International",
+      "country": "Russia",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani citizens (non-CIS); official portal par aik application, 6 universities tak choose kar sakte hain; documents ka Russian translation aur notarization zaroori",
+      "coverage": "Full tuition (state quota) + monthly stipend aur dormitory (university par munhasir); airfare, visa aur khana shamil nahi",
+      "deadline": "15 January 2027 (non-CIS countries)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://education-in-russia.com",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "HEC IRSIP Batch 60 (Research Fellowship Abroad)",
+      "scope": "International",
+      "country": "Several countries",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Pakistan mein full-time PhD mein enrolled scholars (Spring 2023 – Spring 2025 enrolment); 6 mahine ki research kisi foreign university mein",
+      "coverage": "6 mahine ki research fellowship abroad (stipend + travel support — HEC portal par detail dekhein)",
+      "deadline": "30 October 2026 (band ho chuki hai — agli batch ka elaan nahi hua)",
+      "deadlineDate": "2026-10-30",
+      "status": "Closed",
+      "url": "https://scholarship.hec.gov.pk/",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "Alfalah Scholarship Scheme 2026-27",
+      "scope": "Pakistan",
+      "country": "District Gujrat, Punjab, Pakistan",
+      "levels": [
+        "Intermediate"
+      ],
+      "who": "District Gujrat ke mustahiq students — Intermediate mein parh rahe hon, Matric mein 70%+ (minority 60%+); koi aur scholarship nahi le rahe hon",
+      "coverage": "Monthly financial assistance (need-based)",
+      "deadline": "31 October 2026 (band ho chuki hai — agli window August 2027 mein expected)",
+      "deadlineDate": "2026-10-31",
+      "status": "Closed",
+      "url": "https://alfalahss.org",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "Alkhidmat Academic Scholarship 2026",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor"
+      ],
+      "who": "Mustahiq students — Matric mein 70%+ (minority 65%+), Intermediate mein 75%+; sirf public-sector institutions ke students",
+      "coverage": "Rs 9,000 per month (Rs 108,000 per year)",
+      "deadline": "31 October 2026 (band ho chuki hai — agli window August 2027 mein expected)",
+      "deadlineDate": "2026-10-31",
+      "status": "Closed",
+      "url": "https://scholarships.alkhidmat.org",
+      "added": "2026-11-16"
+    },
+    {
+      "name": "JDS Scholarship for Pakistan (Japan)",
+      "scope": "International",
+      "country": "Japan",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani civil servants / government officers (BPS-17 ya upar) — Master ke liye age 25-40, PhD ke liye 25-45 (1 April 2027 tak); sirf sarkari officers, aam students ke liye nahi",
+      "coverage": "Full — tuition, airfare, visa, monthly stipend aur Japan mein rehne ka kharcha (16 Master + 1 PhD seats)",
+      "deadline": "27 November 2026 (5:00 PM PKT) — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-11-27",
+      "status": "Closed",
+      "url": "https://jds-scholarship.org/country/pakistan/index.html",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Sabancı University Graduate Scholarships (Turkey)",
+      "scope": "International",
+      "country": "Turkey",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "International students (including Pakistanis) jo Sabancı ke academic graduate programme (thesis Master ya PhD) mein admission lein; scholarship admission ke saath merit par decide hoti hai",
+      "coverage": "Full — 100% tuition waiver (USD 24,500), Master stipend TL 43,500/month, PhD TL 67,500/month, free dormitory, health insurance aur laptop",
+      "deadline": "11 December 2026 (Management PhD — band ho chuki hai; Engineering & Natural Sciences 27 November 2026 ko band hui thi)",
+      "deadlineDate": "2026-12-11",
+      "status": "Closed",
+      "url": "https://www.sabanciuniv.edu/en/application-dates-graduate-programs",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Yenching Academy Scholarship (Peking University, China)",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Master"
+      ],
+      "who": "International graduates (including Pakistanis) — Bachelor degree ya final year mein hon; English proficiency (IELTS 7.0 / TOEFL iBT 100 ya equivalent); sirf Master in China Studies programme",
+      "coverage": "Full (pehle saal ki fellowship) — tuition, accommodation, monthly stipend, medical insurance, aik round-trip airfare aur research costs (2 saal ka programme)",
+      "deadline": "30 November 2026 (9:00 AM Beijing time — 6:00 AM PKT) — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-11-30",
+      "status": "Closed",
+      "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Berea College Scholarship (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "International students (including Pakistanis) — Fall 2027 entry, sirf undergraduate; English test zaroori (IELTS 6.0 / TOEFL iBT 68 / Duolingo 95); koi application fee nahi",
+      "coverage": "Full — Financial Freedom Pledge: tuition, housing, food, fees aur supplies, bina loan ke (4 saal, $285,000+ value); $2,200 enrollment deposit",
+      "deadline": "30 November 2026 (international applicants — koi extension nahi milti) — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-11-30",
+      "status": "Closed",
+      "url": "https://www.berea.edu",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
+      "scope": "International",
+      "country": "Several countries",
+      "levels": [
+        "Master"
+      ],
+      "who": "Developing country nationals (including Pakistanis) with professional experience — pehle 44 participating Master programmes mein se kisi aik mein unconditional admission zaroori hai",
+      "coverage": "Full — tuition, monthly living stipend, round-trip airfare, health insurance aur travel allowance (2 saal tak)",
+      "deadline": "Window 1: 18 January – 26 February 2027; Window 2: 29 March – 21 May 2027",
+      "deadlineDate": "2027-02-26",
+      "status": "Opening soon",
+      "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "LUMS National Outreach Programme (NOP)",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "First-year Intermediate / A-Level students — Matric mein 80%+ marks aur genuine financial need; NOP Summer Coaching Session se selection hoti hai",
+      "coverage": "Full — admission, tuition, registration, lab charges, accommodation, meals aur stipend (LUMS undergraduate programme ke liye)",
+      "deadline": "23 February 2027 (Summer Coaching Session application; documents 25 February 2027 tak)",
+      "deadlineDate": "2027-02-23",
+      "status": "Open now",
+      "url": "https://nop.lums.edu.pk/",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Shenzhen University PhD Scholarship (Liyuan International Scholarship)",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Non-Chinese citizens with a Master's degree — PhD admission March 2027 intake; supervisor ki recommendation letter zaroori hai",
+      "coverage": "Liyuan International Scholarship: full tuition waiver + CNY 4,000–6,000/month living allowance; supervisor se kam az kam CNY 12,000/year research allowance",
+      "deadline": "30 November 2026 — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-11-30",
+      "status": "Closed",
+      "url": "https://lxs.szu.edu.cn/en/info/1112/3623.htm",
+      "added": "2026-11-18"
+    },
+    {
+      "name": "Leiden University Excellence Scholarship (LExS)",
+      "scope": "International",
+      "country": "Netherlands",
+      "levels": [
+        "Master"
+      ],
+      "who": "Non-EEA/non-EFTA passport holders (including Pakistanis) — previous programme ke top 10% mein, eligible full-time Leiden Master (September 2027 start) mein admission; Advanced LLM aur MSc International Relations & Diplomacy ke liye sab nationalities eligible",
+      "coverage": "€10,000–€19,000 tuition fee reduction (partial — living costs aur visa funds khud arrange karne hote hain); sirf ~25 awards",
+      "deadline": "1 December 2026 — band ho chuki hai, agli cycle 2027 mein expected",
+      "deadlineDate": "2026-12-01",
+      "status": "Closed",
+      "url": "https://www.staff.universiteitleiden.nl/scholarships/sea/leiden-university-excellence-scholarship-lexs?cf=governance-and-global-affairs",
+      "added": "2026-11-19"
+    },
+    {
+      "name": "Punjab Workers Welfare Fund (PWWF) COMSATS Free Education — Spring 2027",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Punjab ke registered industrial/mine workers aur un ke bachay — COMSATS ke 7 campuses (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal, Vehari) mein Spring 2027 admission; worker ka CNIC, employment verification aur establishment registration certificate zaroori",
+      "coverage": "Full — tuition fees, hostel aur transport (degree ki normal duration tak); Rs 100 E-Stamp affidavit bhi dena hota hai",
+      "deadline": "Campus-wise: Islamabad 18 December 2026; Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
+      "deadlineDate": "2026-12-18",
+      "status": "Open now",
+      "url": "https://admissions.comsats.edu.pk/",
+      "added": "2026-11-26"
+    },
+    {
+      "name": "WAMY Scholarships for IIUI Students (Spring 2027)",
+      "scope": "Pakistan",
+      "country": "Islamabad, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "IIUI mein enrolled talented aur deserving students — BS, MS aur PhD, sirf listed disciplines (Computer Science, Software Engineering, IT, Data Science, AI, Electrical/Mechanical/Civil Engineering, Law, Economics, Management Sciences, Project Management, Computational Mathematics)",
+      "coverage": "Tuition fees (Spring 2027 semester se; 100 nayi scholarships — WAMY ke total 111 awards)",
+      "deadline": "25 November 2026 (band ho chuki hai — application window 18–25 November 2026 thi)",
+      "deadlineDate": "2026-11-25",
+      "status": "Closed",
+      "url": "https://www.iiu.edu.pk/wamy-approves-100-more-scholarships-for-iiui-students/",
+      "added": "2026-11-21"
+    },
+    {
+      "name": "SAARC Scholarship at Bangladesh University of Professionals (BUP)",
+      "scope": "International",
+      "country": "Bangladesh",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "SAARC countries ke students (Pakistan ke liye 4 seats) — BUP ke undergraduate/Master programmes mein admission; apply seedha BUP ko karna hai, HEC sirf advertise kar raha hai (nominating agency nahi)",
+      "coverage": "80% tuition fee waiver — fees sirf ~US$180 per semester (max 2 students per SAARC country ko yeh special waiver); rehne/khane ka kharcha khud uthana hoga",
+      "deadline": "31 December 2026 (classes 31 January 2027 se)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/SAARC-Scholarship.aspx",
+      "added": "2026-11-21"
+    },
+    {
+      "name": "Ramzan Talent Scholarship 2026",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Pakistan mein diploma (DAE samet), Bachelor ya Master programme mein admission hasil karne wale mustahiq students — koi minimum percentage nahi, koi aur scholarship nahi le rahe hon",
+      "coverage": "Tuition fees ki madad — selection board har student ke liye 25% se 100% tak tuition decide karta hai (need + merit based)",
+      "deadline": "18 December 2026",
+      "deadlineDate": "2026-12-18",
+      "status": "Open now",
+      "url": "https://www.ramzan.org.pk/",
+      "added": "2026-11-22"
+    },
+    {
+      "name": "IBA OGDCL Talent Hunt Scholarship 2026",
+      "scope": "Pakistan",
+      "country": "All Pakistan (selected districts)",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "HSSC-I 2026 mein 80%+ marks wale financially deserving students — Punjab, Sindh, KP aur Balochistan ke selected districts ke domicile",
+      "coverage": "IBA Karachi mein undergraduate admission ki tayyari — 3 haftay ki muft orientation/training + admission par 100% tak tuition scholarship",
+      "deadline": "15 December 2026 (Stage 1 pre-application)",
+      "deadlineDate": "2026-12-15",
+      "status": "Open now",
+      "url": "https://nthp.iba.edu.pk/",
+      "added": "2026-11-22"
+    },
+    {
+      "name": "University of Sindh Need-Cum-Merit Scholarship 2026",
+      "scope": "Pakistan",
+      "country": "Sindh, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "University of Sindh ke deserving students — Bachelor batches 2024, 2025, 2026; Law & Pharmacy 2023–2026; Master 2026 (Zakat Istehqaq Certificate zaroori)",
+      "coverage": "Zakat & Ushr Department, Government of Sindh se financial assistance (amount notice mein nahi batayi gayi)",
+      "deadline": "6 December 2026 (band ho chuki hai)",
+      "deadlineDate": "2026-12-06",
+      "status": "Closed",
+      "url": "https://news.usindh.edu.pk/Web/news_detail?id=2272",
+      "added": "2026-11-22"
+    },
+    {
+      "name": "University of Trento M3 Postgraduate Grant (Italy)",
+      "scope": "International",
+      "country": "Italy",
+      "levels": [
+        "Master"
+      ],
+      "who": "4-year Bachelor's degree holders from abroad (including Pakistanis) — M3 Postgraduate Programme in Multifunctional Metamaterials and Metastructures, Jan–Dec 2027",
+      "coverage": "20 grants — full €3,000 tuition fee (living aur travel khud uthana hoga)",
+      "deadline": "27 November 2026 (12:00 noon CET) — band ho chuki hai, agli cycle expected 2027",
+      "deadlineDate": "2026-11-27",
+      "status": "Closed",
+      "url": "https://master-m3.unitn.it/2027-grants/",
+      "added": "2026-11-23"
+    },
+    {
+      "name": "Punjab Minority Scholarships 2026-27 (HRMA)",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Punjab domicile ghair-Muslim (minority) students — Matric se PhD tak, sarkari taleemi idaron mein regular students; aakhri exam mein 40%+ marks; family income Rs 62,400/month ya kam",
+      "coverage": "Rs 30,000 (Matric) se Rs 100,000 (professional degrees — MBBS, Engineering, PhD) tak; Intermediate Rs 40,000, Bachelor Rs 60,000, Postgraduate Rs 70,000",
+      "deadline": "31 December 2026 (raat 12 baje tak — sirf online)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://scholarships-hrma.punjab.gov.pk",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "UBC PhD Programmes — Minimum Funding CAD 40,000/year (Canada)",
+      "scope": "International",
+      "country": "Canada",
+      "levels": [
+        "PhD"
+      ],
+      "who": "International students (including Pakistanis) jo UBC Vancouver ke kisi PhD programme mein admission lein — full-time PhD, September 2027 intake",
+      "coverage": "Kam az kam CAD 40,000/year funding pehle 4 saal tak (tuition alag se — international tuition ~CAD 10,082/year; International Tuition Award CAD 3,200 tak)",
+      "deadline": "Har programme ki apni date — zyada tar December 2026 mein (Counselling Psychology 1 Dec, Anthropology 15 Dec, Economics 21 Dec, Business Accounting 31 Dec)",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.grad.ubc.ca/awards/minimum-funding-policy-phd-students",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "King's Business School Doctoral Studentships (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Full-time PhD applicants (Home, EU aur International — Pakistanis bhi) — Economics Research ya Management Research, October 2027 entry; pehle supervisor se rabta zaroori",
+      "coverage": "Full — 3 saal ki tuition fees + £23,805/year tax-free stipend 4 saal tak, training aur conference grant bhi",
+      "deadline": "Round 1 band ho chuki hai (1 December 2026) — Round 2 deadline 1 June 2027",
+      "deadlineDate": "2027-06-01",
+      "status": "Open now",
+      "url": "https://www.kcl.ac.uk/business/research/phd-pages/phd-admission-guide",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "Erasmus Mundus MAPP — Master in Public Policy (Europe)",
+      "scope": "International",
+      "country": "Europe (Austria, Netherlands, Spain, UK)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Bachelor degree holders (GPA 3.17/4.0 ya equivalent) — duniya bhar se, Pakistanis bhi; 2 saal ka joint Master (CEU Vienna, ISS Rotterdam, IBEI Barcelona, York)",
+      "coverage": "Full — tuition waiver + €1,400/month (max €33,600, 24 mahine) + health insurance; alag scholarship application nahi — admission form mein indicate karein",
+      "deadline": "Scholarship (financial aid) deadline 1 December 2026 guzar gayi — self-funded applications 14 April 2027 (early) / 30 June 2027 (non-EU/EEA) tak open hain",
+      "deadlineDate": "2026-12-01",
+      "status": "Closed",
+      "url": "https://www.mundusmapp.org/how-to-apply/",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "Barry University Stamps Scholars Program (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "First-year undergraduate students (international bhi) — Fall 2027 intake; high school GPA 3.5+ aur active leadership; pehle Barry mein admission lena zaroori hai",
+      "coverage": "Full — 4 saal ki tuition, room & board, books aur transportation + $6,000 enrichment award (study abroad/research)",
+      "deadline": "15 December 2026 (11:59 PM EST)",
+      "deadlineDate": "2026-12-15",
+      "status": "Open now",
+      "url": "https://www.barry.edu/en/stamps-scholars-program",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "PEEF Master Scholarship 2026-27 for KP Merged Districts",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa (merged districts), Pakistan",
+      "levels": [
+        "Master"
+      ],
+      "who": "KP merged districts (ex-FATA) domicile graduates — graduation 2024, 2025 ya 2026 mein 60%+ marks ya 2.5 CGPA, Master programme mein regular admission 2026-27; family income Rs 100,000/month ya kam (kuch categories exempt)",
+      "coverage": "PEEF Master-level scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain (orphans, BPS 1-4 employees ke bachay, minorities, disabled, martyrs ke bachay, divorced women ke bachay)",
+      "deadline": "30 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
+      "deadlineDate": "2026-12-30",
+      "status": "Open now",
+      "url": "https://www.peef.org.pk/",
+      "added": "2026-11-25"
+    },
+    {
+      "name": "PEEF Scholarships 2026-27 for Gilgit-Baltistan Students",
+      "scope": "Pakistan",
+      "country": "Gilgit-Baltistan, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor"
+      ],
+      "who": "Gilgit-Baltistan domicile students — Matric ya Intermediate annual 2026 mein 60%+ marks (sarkari school/college se), Intermediate Part-I ya BS/ADP Part-I mein full-time regular admission 2026-27; family income Rs 100,000/month ya kam",
+      "coverage": "50 scholarships — 30 Intermediate aur 20 BS/ADP; stipend PEEF rates ke mutabiq (amount ad mein nahi batayi gayi)",
+      "deadline": "15 March 2027 (form Directorate of Higher Education Colleges GB, Sakwar, Gilgit tak pahunchni chahiye)",
+      "deadlineDate": "2027-03-15",
+      "status": "Open now",
+      "url": "https://www.peef.org.pk/other-provinces",
+      "added": "2026-11-25"
+    },
+    {
+      "name": "CAS-ANSO Scholarship 2027 (China)",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Duniya bhar ke graduates (Pakistanis bhi) — USTC ya UCAS mein full-time Master/PhD; sirf aik university ko apply karein (dono ko apply karne par disqualify)",
+      "coverage": "Full — tuition, health insurance, aik return airfare aur monthly stipend (PhD CNY 7,000/month tak)",
+      "deadline": "28 February 2027 (Beijing time — applicants aur referees dono ke liye)",
+      "deadlineDate": "2027-02-28",
+      "status": "Open now",
+      "url": "https://ic.ustc.edu.cn/?news=6323",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "Hamad Bin Khalifa University (HBKU) Graduate Scholarship 2027 (Qatar)",
+      "scope": "International",
+      "country": "Qatar",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Tamam nationalities (Pakistanis bhi) — HBKU ke graduate programmes mein admission; alag scholarship form nahi, admission ke saath hi consider hote hain; GPA 3.0/4.0 minimum",
+      "coverage": "Tuition waiver (PhD 100%) + monthly stipend — international PhD QAR 9,000/month, Master QAR 7,000/month; aik return airfare bhi",
+      "deadline": "1 February 2027 (international graduate applicants)",
+      "deadlineDate": "2027-02-01",
+      "status": "Open now",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tab=important_dates",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "MBZUAI Scholarship 2027 (UAE)",
+      "scope": "International",
+      "country": "United Arab Emirates",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "STEM degree holders (CGPA 3.0–3.5/4.0) — AI research MSc/PhD (Machine Learning, Computer Vision, NLP, Robotics waghera); screening test + AED 200 fee",
+      "coverage": "Funded students: full tuition + stipend AED 15,500/month (MSc) / AED 17,500/month (PhD), annual flight, health insurance aur visa; MSc funding merit/assistantship par munhasir hai (2027 se automatic nahi)",
+      "deadline": "15 December 2026 (5:00 PM GST — 6:00 PM PKT); Computational Biology: 22 January 2027",
+      "deadlineDate": "2026-12-15",
+      "status": "Open now",
+      "url": "https://mbzuai.ac.ae/admissions/graduate-phd-admissions",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "KAUST Fellowship 2027 (Saudi Arabia)",
+      "scope": "International",
+      "country": "Saudi Arabia",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Tamam nationalities (Pakistanis bhi) — science, engineering, computing ya maths graduates; GPA 3.0/4.0 minimum, IELTS 7.0 ya equivalent; alag scholarship form nahi — admission milne par fellowship automatic",
+      "coverage": "Full — tuition + bench fees, stipend US$20,000/year (MS) / US$25,000–30,000/year (PhD), free housing, health insurance aur relocation support",
+      "deadline": "3 January 2027 (Fall 2027, Round 2 — dates tentative hain, jaldi apply karein)",
+      "deadlineDate": "2027-01-03",
+      "status": "Open now",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "BEEF CM Merit Foreign PhD Scholarship 2027 (Balochistan)",
+      "scope": "Pakistan",
+      "country": "Balochistan, Pakistan",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Balochistan domicile, age 40 ya kam, MS/MPhil mein 60%+ — QS Top-100 university se Fall 2027 PhD ki unconditional offer zaroori; 70% STEM, 30% social sciences/humanities",
+      "coverage": "Full — tuition, living allowance, health insurance, airfare aur visa fees (BEEF ki limits ke mutabiq); har saal 10 scholars",
+      "deadline": "30 April 2027 (form submission 1 February 2027 se)",
+      "deadlineDate": "2027-04-30",
+      "status": "Opening soon",
+      "url": "https://beef.org.pk/cmspp",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "PWWF Talent Scholarship 2026-27 (Punjab)",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Punjab ke registered factory/mine workers (PESSI/EOBI) ke bachay — Intermediate se higher education tak; deceased/disabled workers ke bachay bhi eligible",
+      "coverage": "Full fees (tuition, admission, exam, registration, library, lab) + monthly stipend Rs 3,500 (Intermediate) / Rs 5,000 (us ke baad)",
+      "deadline": "Koi fixed last date nahi — admission/registration ke 1 saal ke andar apply karein (online portal par)",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://mis.pwwf.punjab.gov.pk",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "Swiss Government Excellence Scholarships 2027-28",
+      "scope": "International",
+      "country": "Switzerland",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Master's degree holders (early-career researchers) — Switzerland ki university mein research; Swiss supervisor ki support zaroori; age 35 tak",
+      "coverage": "Research scholarship — CHF 2,450/month + tuition; art scholarships sirf limited countries ke liye hain",
+      "deadline": "2027-28 round band ho chuka hai — agli call August 2027 mein advertise hogi (official SBF page)",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "Rhodes Scholarship (Pakistan)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani citizens — Oxford mein postgraduate study; har saal sirf 2 scholarships Pakistan ke liye; academic excellence + leadership + character",
+      "coverage": "Full — Oxford tuition, college fees, living stipend aur airfare",
+      "deadline": "2027 entry band ho chuki hai (5 August 2026) — agli cycle June 2027 mein expected (har saal June mein khulti hai)",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/apply/pakistan/",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "Romania Government Scholarship 2027-28",
+      "scope": "International",
+      "country": "Romania",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-EU citizens (Pakistanis bhi) — Romania ki public universities mein Bachelor/Master/PhD; sirf official online portal se apply hota hai",
+      "coverage": "Full — tuition, free accommodation, monthly stipend aur 1 saal ka free Romanian language course",
+      "deadline": "February–March 2027 mein expected — official call abhi announce nahi hua",
+      "deadlineDate": null,
+      "status": "Opening soon",
+      "url": "https://scholarships.studyinromania.gov.ro",
+      "added": "2026-11-27"
+    },
+    {
+      "name": "Zhejiang University Graduate Scholarships 2027 (China)",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Chinese citizens (Pakistanis bhi) — Zhejiang University mein full-time Master/PhD; CSC Type B ke liye agency number 10335",
+      "coverage": "CSC Type B: full — tuition, accommodation, monthly stipend aur medical insurance; Zhejiang Government Scholarship CNY 30,000 (1 saal) aur university scholarships bhi available hain",
+      "deadline": "31 December 2026 (CSC Type B); 28 February 2027 (general applications aur Zhejiang Government Scholarship)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://iczu.zju.edu.cn/admissionsen/95499/list.htm",
+      "added": "2026-11-28"
+    },
+    {
+      "name": "HEC Need-Based Scholarship 2026-27 — IST Islamabad",
+      "scope": "Pakistan",
+      "country": "Islamabad, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "IST Islamabad ke students — primarily freshmen BS students; senior students bhi special circumstances (guardian ki death, job loss waghera) mein consider ho sakte hain",
+      "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount IST notice mein nahi bataya gaya)",
+      "deadline": "2 December 2026 (band ho chuki hai — agli cycle ka elaan nahi hua)",
+      "deadlineDate": "2026-12-02",
+      "status": "Closed",
+      "url": "https://www.ist.edu.pk/research",
+      "added": "2026-11-28"
+    },
+    {
+      "name": "PEEF Scholarships 2026-27 for KP Students (Intermediate & Graduation)",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor"
+      ],
+      "who": "KP domicile (merged districts samet) — Matric ya Intermediate annual 2026 mein 60%+ marks, government institution se regular student, 2026-27 mein government institution mein enrolled; family income Rs 100,000/month ya kam",
+      "coverage": "PEEF scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain",
+      "deadline": "15 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
+      "deadlineDate": "2026-12-15",
+      "status": "Open now",
+      "url": "https://www.peef.org.pk/",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "University of Glasgow GREAT Scholarships 2027 (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master"
+      ],
+      "who": "Pakistani passport holders — Glasgow mein 1-year postgraduate course (MBA aur MSc Research courses ke ilawa) mein admission; offer milna zaroori hai",
+      "coverage": "£10,000 tuition fee discount (4 scholarships — Pakistan, Bangladesh aur Vietnam ke liye)",
+      "deadline": "30 April 2027 (11:45 AM UK time)",
+      "deadlineDate": "2027-04-30",
+      "status": "Open now",
+      "url": "https://www.gla.ac.uk/scholarships/greatscholarships2027/",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "Scotland Pakistan Scholarship for Young Women and Girls",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Pakistani young women and girls — HEC-recognised university mein Bachelor ya Master (sirf 6 subject areas); Pakistan mein parhai ke liye, bahar jaane ke liye nahi",
+      "coverage": "Tuition, hostel aur travel costs (Scottish Government / British Council)",
+      "deadline": "2026 round band ho chuka hai (31 August 2026) — 2027 round summer 2027 mein expected, abhi announce nahi hua",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.britishcouncil.pk/scotland-pakistan-scholarships-young-women-and-girls",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "OGDC National Talent Hunt Program 2027 (Sukkur IBA University)",
+      "scope": "Pakistan",
+      "country": "All Pakistan (OGDC-listed districts)",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Intermediate 2024, 2025 ya 2026 mein pass (ya 2026 mein appear ho kar result ka intezar kar rahe hon) — OGDC ke listed districts ka domicile; merit-cum-need",
+      "coverage": "Fully funded — 6 mahine ka foundation semester (English, Maths, ICT), phir top 200 ko Sukkur IBA mein Bachelor degree; 340 seats (kam az kam 40% khawateen)",
+      "deadline": "20 December 2026 (official website — newspaper ad mein 22 December likha hai, jaldi apply karein; test 3 January 2027)",
+      "deadlineDate": "2026-12-20",
+      "status": "Open now",
+      "url": "https://nthp.iba-suk.edu.pk/",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "HEC Need-Based Scholarship 2026-27 — FJWU Rawalpindi",
+      "scope": "Pakistan",
+      "country": "Rawalpindi, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "FJWU Rawalpindi ki financially deserving students — Bachelor aur M.Phil regular programmes",
+      "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount FJWU notice mein nahi bataya gaya)",
+      "deadline": "22 December 2026 (evaluation sheet email + printed form dono is date tak pahunchnay chahiye)",
+      "deadlineDate": "2026-12-22",
+      "status": "Open now",
+      "url": "https://fjwu.edu.pk/scholarships/",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "HEC Need-Based Scholarship 2026 — MNSUET Multan",
+      "scope": "Pakistan",
+      "country": "Multan, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "MNSUET Multan ke deserving students — HEC prescribed form par apply karein (Financial Aid Office, Room No. 7, Faculty Offices)",
+      "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount notice mein nahi bataya gaya)",
+      "deadline": "4 December 2026 (band ho chuki hai — interviews 10–11 December 2026 honge)",
+      "deadlineDate": "2026-12-04",
+      "status": "Closed",
+      "url": "https://mnsuet.edu.pk/financeial-aid/",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Sindh CSS Scholarship for Industrial Workers' Children",
+      "scope": "Pakistan",
+      "country": "Sindh, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Sindh ke registered industrial workers ke bachay — Bachelor's degree holders jo CSS exam ki tayyari karna chahte hain; selection IBA Karachi ki screening test se hogi (20 seats)",
+      "coverage": "Rs 800,000 per candidate — CSA Lahore mein 4 mahine ka residential CSS preparatory course (tuition + rehaish)",
+      "deadline": "Application dates abhi announce nahi hue — Workers' Welfare Board Sindh aur IBA Karachi ki screening ka elaan aane wala hai",
+      "deadlineDate": null,
+      "status": "Opening soon",
+      "url": "https://www.wwbs.gos.pk",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "University of Sydney International Stipend Scholarship (USYDIS)",
+      "scope": "International",
+      "country": "Australia",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "International students (including Pakistanis) commencing or enrolled in a higher degree by research at the University of Sydney — pehle supervisor se rabta karein, admission aur scholarship form dono deadline tak submit karein",
+      "coverage": "AUD 44,293 per year stipend (2027 rate) + relocation aur thesis allowance (sirf stipend hai — tuition ke liye alag fee scholarship check karein)",
+      "deadline": "18 December 2026 (Research Period 3 & 4, 2027 intake)",
+      "deadlineDate": "2026-12-18",
+      "status": "Open now",
+      "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "NTU Nanyang President's Graduate Scholarship (NPGS) 2027-28",
+      "scope": "International",
+      "country": "Singapore",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Tamam nationalities (Pakistanis bhi) — outstanding graduates ya final-year students, Honours (Highest Distinction) ya equivalent ke saath, NTU mein full-time PhD ke liye; koi bond nahi",
+      "coverage": "Full — annual tuition fee + monthly stipend S$4,300 (international students, Jan 2026 se) + conference allowance S$5,000/year tak, book/IT/thesis allowances; max 4 saal",
+      "deadline": "31 December 2026 (NIE: 30 December; CoHASS: 15 December 2026)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Canada Graduate Research Scholarship – Doctoral (CGRS-D)",
+      "scope": "International",
+      "country": "Canada",
+      "levels": [
+        "PhD"
+      ],
+      "who": "PhD students (Pakistanis bhi — up to 15% awards international applicants ke liye) jo Canada ki eligible university mein doctoral programme mein enrolled hon; Vanier CGS ki jagah yeh naya programme hai",
+      "coverage": "CAD 40,000 per year, 3 saal tak (tuition alag se — university ki apni fee policy check karein)",
+      "deadline": "2027-28 round band ho chuka hai (agency deadline 17 October 2026; university internal deadlines September 2026) — agli cycle September–October 2027 mein expected",
+      "deadlineDate": null,
+      "status": "Closed",
+      "url": "https://www.nserc-crsng.gc.ca/Students-Etudiants/PG-CS/CGSD-BESCD_eng.asp?wbdisable=false",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "American University Emerging Global Leader Scholarship (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "International secondary-school students (US citizens / permanent residents eligible nahi) — June 2027 tak secondary school se graduate hon; leadership, volunteerism aur community service ka record; English test (TOEFL/IELTS/Duolingo waghera) zaroori; pehle Common Application, phir EGLS application dono 15 January 2027 tak",
+      "coverage": "Full — full tuition + room & board (sirf 2 full awards, 4 saal renewable); is ke ilawa AU EGL Partial Scholarships bhi hain (US $40,000/year tak); health insurance, books aur airfare khud uthane hote hain (taqreeban US $4,000/year)",
+      "deadline": "15 January 2027 (Common Application + EGLS application dono is date tak)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://www.american.edu/admissions/international/au-egls-apply.cfm",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "Reach Oxford Scholarship (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "OECD DAC list ke low-income countries ke nationals (Pakistan shamil hai) — sirf woh students jo Oxford se admission offer le chuke hon (UCAS deadline 15 October 2026 guzar gayi, is liye sirf 2027-entry offer-holders apply kar sakte hain); highest academic ability + financial need + social commitment zaroori",
+      "coverage": "Full — course fees + living grant + aik return airfare har saal (3 ya 4 saal, course par munhasir); sirf 2-3 awards har saal",
+      "deadline": "26 January 2027 (12 noon UK time — scholarship form January 2027 mein khulega)",
+      "deadlineDate": "2027-01-26",
+      "status": "Opening soon",
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "NUS Master of Economics Scholarship (Singapore)",
+      "scope": "International",
+      "country": "Singapore",
+      "levels": [
+        "Master"
+      ],
+      "who": "NUS Master of Economics (coursework) programme mein August 2027 intake ke liye admitted students — academic excellence aur leadership potential; alag scholarship form nahi, admission application se hi automatic consideration hoti hai (3 awards non-ASEAN international applicants ke liye reserved hain)",
+      "coverage": "Full tuition fee waiver + SGD 6,000 per semester stipend (2 semesters); kul 9 merit scholarships",
+      "deadline": "15 January 2027 (August 2027 intake — application window 1 July 2026 se 15 January 2027)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://nusgs.nus.edu.sg/scholarships/memaster-of-economics-scholarship",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "HEC Undergraduate Semester Exchange Programme (USEP) — Allama Muhammad Iqbal Scholarships",
+      "scope": "International",
+      "country": "Several countries (global + Central Asia)",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Pakistani/AJK citizens — full-time undergraduate students, age 19–25, CGPA 2.5+, kam az kam 2 semesters complete; exchange sirf 3rd–6th semester mein ho sakta hai; host university se acceptance letter + apni university se NOC/Bonafide Certificate zaroori",
+      "coverage": "Full — one-time enrollment fee + monthly stipend & living allowance + economy-class return airfare; pehli batch mein 160 scholarships (100 Global + 60 Central Asian countries)",
+      "deadline": "31 December 2026 (HEC advertisement ke mutabiq)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "Virtual University Need-Based Scholarship — AJ&K Students (Fall 2026)",
+      "scope": "Pakistan",
+      "country": "Azad Jammu & Kashmir (study at Virtual University)",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Virtual University ke AJ&K domicile students — Fall 2026 semester, financial hardship (Student Scholarship Regulations 2015 ke mutabiq); LMS se apply karein",
+      "coverage": "Need-based financial support (amount notice mein nahi batayi gayi)",
+      "deadline": "9 December 2026 (band ho chuki hai — Fall 2026 AJ&K students ke liye thi)",
+      "deadlineDate": "2026-12-09",
+      "status": "Closed",
+      "url": "https://vu.edu.pk/NewsDetails?type=&NewsId=9591",
+      "added": "2026-12-06"
+    },
+    {
+      "name": "KDDP Scholarship 2026-27 — Kohat Division (4th Batch)",
+      "scope": "Pakistan",
+      "country": "Kohat Division (Karak, Hangu, Kohat, Lakki Marwat), Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Karak, Hangu, Kohat ya Lakki Marwat domicile, first-year students approved institutions mein — MBBS, BS Nursing, BE ya BS AI/Data Sciences/Robotics; IHSAH/BISP poverty score 0–45; koi aur scholarship nahi le rahe hon",
+      "coverage": "Full — tamam taleemi kharchay + monthly stipend (72 scholarships: Karak 23, Hangu 20, Kohat 20, Lakki Marwat 9)",
+      "deadline": "Har university ki apni last date hoti hai — apni university se confirm karein (official HED page par koi single closing date nahi di gayi)",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://hed.gkp.pk/content/kpdp-scholarships",
+      "added": "2026-12-06"
+    },
+    {
+      "name": "PAK-EEF Arts & Culture Scholarship 2026-27",
+      "scope": "Pakistan",
+      "country": "All Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Participating institutions (PIFD Lahore, NTU waghera) ke 1st semester students — Arts & Culture disciplines; hard copy form + online application (apply.peef.pk) dono zaroori",
+      "coverage": "PAK-EEF scholarship — financial assistance (amount notice mein nahi batayi gayi)",
+      "deadline": "16 December 2026 (PIFD — har institute ki apni last date ho sakti hai)",
+      "deadlineDate": "2026-12-16",
+      "status": "Open now",
+      "url": "https://apply.peef.pk/",
+      "added": "2026-12-06"
+    },
+    {
+      "name": "PAK-EEF 100% Scholarship — Salim Habib University (Spring 2027)",
+      "scope": "Pakistan",
+      "country": "Karachi, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Pakistani nationals (CNIC/B-Form zaroori) — HSC mein kam az kam 45% marks (kisi bhi discipline se), fresh first-year admission BS AI Digital Arts & Creative Design ya BS TV & Film Production mein; financial need zaroori, koi aur scholarship nahi le rahe hon",
+      "coverage": "100% scholarship (PAK-EEF, Ministry of Federal Education) — poori degree ke liye, har semester mein 60% marks / 2.5 SGPA aur 75% attendance barqarar rakhni hogi",
+      "deadline": "15 December 2026 batayi ja rahi hai (news reports) — SHU ki official page par date nahi di gayi, university se confirm karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://shu.edu.pk/admission/pak-eef-scholarship/",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "Bahria University Board Topper & Merit Scholarships (Spring 2027)",
+      "scope": "Pakistan",
+      "country": "Islamabad / Lahore, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Spring 2027 admission lene wale students — har BISE ke top 3 toppers ko 100% first-semester fee waiver; admission-list toppers aur A-Level high performers ko merit scholarships; enrolled students ko batch topper par Rs 25,000–50,000/semester",
+      "coverage": "Board toppers: 100% first-semester fee waiver; batch toppers: Rs 50,000 (1st), Rs 30,000 (2nd), Rs 25,000 (3rd) per semester (Undergraduate); PhD fellowship: Rs 100,000/month stipend + 100% tuition waiver (3 saal)",
+      "deadline": "Spring 2027 admission ki last date 17 December 2026 hai — Board Topper / Merit scholarship admission merit par automatic milti hai, alag form nahi",
+      "deadlineDate": "2026-12-17",
+      "status": "Open now",
+      "url": "https://www.bahria.edu.pk/admissions",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "KTH Scholarship 2027 (Sweden)",
+      "scope": "International",
+      "country": "Sweden",
+      "levels": [
+        "Master"
+      ],
+      "who": "Fee-paying international students (Pakistanis bhi) — KTH ke Master programme mein first priority par apply karein aur application fee pay karein; academic excellence aur sustainable development mein contribution par selection",
+      "coverage": "Full tuition fee — 1 ya 2 saal ke Master programme ke liye (living costs shamil nahi)",
+      "deadline": "15 January 2027 (scholarship application; documents 1 February 2027 tak; result 1 April 2027)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Erasmus Mundus EDISS — Master in Data-Intensive Intelligent Software Systems (Europe)",
+      "scope": "International",
+      "country": "Europe (Finland, Sweden, Spain, Italy)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Bachelor degree holders (min 180 ECTS) in computer science, software engineering ya related field — duniya bhar se, Pakistanis bhi; IELTS 6.5 ya TOEFL zaroori",
+      "coverage": "Full — €9,000/year participation fee + €1,400/month living allowance, kul €51,600 (2 saal); health insurance bhi",
+      "deadline": "12 January 2027 (3:00 PM Helsinki time — ~6:00 PM PKT; Round 1 — sirf is round mein scholarship milti hai)",
+      "deadlineDate": "2027-01-12",
+      "status": "Open now",
+      "url": "https://www.master-ediss.eu/admission/",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "PEEF Need-Based Scholarship — COMSATS Lahore (Fall 2026)",
+      "scope": "Pakistan",
+      "country": "Punjab (COMSATS Lahore), Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "COMSATS Lahore ke Fall 2026 intake ke 1st-semester BS students — Intermediate 2026 annual exam mein 60%+ (no repeat/improvement), Punjab domicile, family income poverty threshold se kam",
+      "coverage": "PEEF need-based financial support (amount notice mein nahi batayi gayi)",
+      "deadline": "31 December 2026 (pehle Google Form soft entry, phir hard form SFAO mein jama karein)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027-28 — Cycle 1",
+      "scope": "International",
+      "country": "Several Commonwealth countries (Eswatini, Jamaica, Kenya, Lesotho, Uganda, etc.)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Commonwealth countries ke citizens (Pakistanis bhi) — kam az kam 2:1 undergraduate degree; apne mulk ke ilawa kisi aur Commonwealth country mein listed 2-year Master course mein parhna hoga; university admission ke liye alag se bhi apply karna zaroori hai",
+      "coverage": "Full — 2 saal ki tuition fees + living allowance (stipend) + return economy flights + arrival allowance (research support grant bhi request par)",
+      "deadline": "13 January 2027 (3:00 PM UTC — 8:00 PM PKT)",
+      "deadlineDate": "2027-01-13",
+      "status": "Open now",
+      "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "HEC Need-Based Scholarship 2026-27 — UAJK Muzaffarabad",
+      "scope": "Pakistan",
+      "country": "Muzaffarabad, Azad Jammu & Kashmir, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "UAJK ke deserving students — undergraduate aur graduate programmes; family income limit Rs 45,000/month; apne department ke through apply karein",
+      "coverage": "Need-based financial support (HEC NBS programme — tuition fee + Rs 6,000 per month stipend, max 10 months/year; lodging/transport/books bhi)",
+      "deadline": "2026-27 applications open hain — last date apni department / Directorate of Students Financial Assistance se confirm karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://uajk.edu.pk/directorate-students-financial-assistance/",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "IsDB Merit Scholarship Program for High Technology (MSP) 2027-28",
+      "scope": "International",
+      "country": "IsDB Member Countries",
+      "levels": [
+        "PhD"
+      ],
+      "who": "IsDB member countries (Pakistan bhi) ke candidates — PhD studies aur post-doctoral research applied sciences / high technology mein; official booklet mein eligibility check karein",
+      "coverage": "PhD / post-doctoral research funding — exact coverage official IsDB booklet mein di gayi hai",
+      "deadline": "2027-28 applications open hain — official IsDB page par closing date confirm karein (date official page par wazeh publish nahi mili)",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.isdb.org/scholarships",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "KFUEIT MORA Scholarship General 2026-27",
+      "scope": "Pakistan",
+      "country": "Rahim Yar Khan, Punjab, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "KFUEIT Rahim Yar Khan ke deserving aur needy undergraduate students",
+      "coverage": "Ministry of Religious Affairs (MORA) Scholarship (General) — District Zakat Office RYK ke saath, MORA policy/rates ke mutabiq",
+      "deadline": "16 December 2026",
+      "deadlineDate": "2026-12-16",
+      "status": "Open now",
+      "url": "https://kfueit.edu.pk/blog/ministry-of-religious-affairs-mora-scholarship-general-for-the-year-2026-27",
+      "added": "2026-12-12"
+    }
+  ]
 }
