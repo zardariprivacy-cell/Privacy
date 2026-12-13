@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1129,8 +1129,8 @@
       ],
       "who": "Intermediate 2024, 2025 ya 2026 mein pass (ya 2026 mein appear ho kar result ka intezar kar rahe hon) — OGDC ke listed districts ka domicile; merit-cum-need",
       "coverage": "Fully funded — 6 mahine ka foundation semester (English, Maths, ICT), phir top 200 ko Sukkur IBA mein Bachelor degree; 340 seats (kam az kam 40% khawateen)",
-      "deadline": "20 December 2026 (official website — newspaper ad mein 22 December likha hai, jaldi apply karein; test 3 January 2027)",
-      "deadlineDate": "2026-12-20",
+      "deadline": "22 December 2026 (Sukkur IBA ki official announcements page par last date 22-12-2026 di gayi hai; test 3 January 2027)",
+      "deadlineDate": "2026-12-22",
       "status": "Open now",
       "url": "https://nthp.iba-suk.edu.pk/",
       "added": "2026-11-30"
@@ -1470,6 +1470,21 @@
       "status": "Open now",
       "url": "https://kfueit.edu.pk/blog/ministry-of-religious-affairs-mora-scholarship-general-for-the-year-2026-27",
       "added": "2026-12-12"
+    },
+    {
+      "name": "PHSA Need-Based Scholarship for BS Nursing Students (KP)",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "PHSA network ke 8 Government Nursing Colleges (Peshawar, Abbottabad, Swat, Mardan, Kohat) mein BS Nursing (Generic) ke enrolled students — tamam semesters (1st-8th), genuine financial need zaroori",
+      "coverage": "100 need-based scholarships — admission/college fee, PN&MC registration aur university affiliation/registration/exam fees mein concession (stipend, hostel, mess, books, transport shamil nahi)",
+      "deadline": "21 December 2026 (form apne Nursing College ke Principal ko jama karein)",
+      "deadlineDate": "2026-12-21",
+      "status": "Open now",
+      "url": "https://phsa.edu.pk/admin/uploads/notices/notice_ae9b5e077c7567af.pdf",
+      "added": "2026-12-13"
     }
   ]
 }
