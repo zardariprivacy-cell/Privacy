@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -471,9 +471,9 @@
       ],
       "who": "Balochistan ya erstwhile FATA domicile, age 22 saal ya kam, FA/FSc/ICS/ICOM/DAE mein 60%+ marks; jo pehle se koi scholarship le rahe hon woh eligible nahi",
       "coverage": "HEC funding — tuition fee + stipend aur books allowance (admission khud secure karna hota hai)",
-      "deadline": "14 December 2026",
+      "deadline": "14 December 2026 (band ho chuki hai — agli batch ka elaan nahi hua)",
       "deadlineDate": "2026-12-14",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.hec.gov.pk/english/scholarshipsgrants/BF-III/Pages/default.aspx",
       "added": "2026-11-16"
     },
@@ -1501,6 +1501,51 @@
       "status": "Open now",
       "url": "https://cgis.kfupm.edu.sa/apply",
       "added": "2026-12-14"
+    },
+    {
+      "name": "KU Leuven Inspiring the Outstanding Scholarship 2027-28 (Belgium)",
+      "scope": "International",
+      "country": "Belgium",
+      "levels": [
+        "Master"
+      ],
+      "who": "Tamam nationalities (Pakistanis bhi) — KU Leuven ke eligible Master programme mein admission, previous degree Flanders se bahar, high GPA; sirf 1 scholarship hai, bohat competitive hai",
+      "coverage": "Full tuition fee waiver (sirf ~€140/year admin fee) + €13,200 per academic year, max 2 saal; aik hi application se Master Mind Scholarship ke liye bhi consider hote hain",
+      "deadline": "15 January 2027 (11:59 PM CET — Master application + candidacy form aur online registration dono is date tak; language test bhi is date se pehle dena hai)",
+      "deadlineDate": "2027-01-15",
+      "status": "Open now",
+      "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Khalifa University PhD Scholarships — Fall 2027 (UAE)",
+      "scope": "International",
+      "country": "United Arab Emirates",
+      "levels": [
+        "PhD"
+      ],
+      "who": "International students (Pakistanis bhi) — Fall 2027 PhD admission; Master ke saath CGPA 3.25/4.0 ya direct PhD ke liye Bachelor CGPA 3.5 + GRE; IELTS 6.5; application fee AED 200; Master applications abhi nahi khuli",
+      "coverage": "Merit-based — full ya partial tuition, monthly stipend, textbooks, accommodation, medical insurance aur visa/travel support (award par munhasir); admission application mein scholarship interest indicate karein, alag form nahi",
+      "deadline": "1 February 2027 (Fall 2027 PhD applications)",
+      "deadlineDate": "2027-02-01",
+      "status": "Open now",
+      "url": "https://www.ku.ac.ae/postgraduate-admissions",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Danish Government Scholarships (Denmark)",
+      "scope": "International",
+      "country": "Denmark",
+      "levels": [
+        "Master"
+      ],
+      "who": "EU/EEA/Switzerland se bahar ke citizens (Pakistanis bhi) — Denmark ki university mein full-degree programme mein enrolled hon aur study residence permit ho; har university khud select karti hai",
+      "coverage": "Full ya partial tuition fee waiver aur/ya living costs grant (university par munhasir — limited number har saal)",
+      "deadline": "Har university ki apni admission deadline hoti hai — apni university ki official page se check karein, alag central application nahi hai",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://studyindenmark.dk/study-options/scholarships",
+      "added": "2026-12-15"
     }
   ]
 }
