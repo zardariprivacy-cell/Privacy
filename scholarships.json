@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -687,8 +687,8 @@
       ],
       "who": "Punjab ke registered industrial/mine workers aur un ke bachay — COMSATS ke 7 campuses (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal, Vehari) mein Spring 2027 admission; worker ka CNIC, employment verification aur establishment registration certificate zaroori",
       "coverage": "Full — tuition fees, hostel aur transport (degree ki normal duration tak); Rs 100 E-Stamp affidavit bhi dena hota hai",
-      "deadline": "Campus-wise: Islamabad 18 December 2026; Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
-      "deadlineDate": "2026-12-18",
+      "deadline": "Campus-wise: Islamabad 18 December 2026 (aaj aakhri din); Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
+      "deadlineDate": "2027-01-04",
       "status": "Open now",
       "url": "https://admissions.comsats.edu.pk/",
       "added": "2026-11-26"
@@ -1359,9 +1359,9 @@
       ],
       "who": "Spring 2027 admission lene wale students — har BISE ke top 3 toppers ko 100% first-semester fee waiver; admission-list toppers aur A-Level high performers ko merit scholarships; enrolled students ko batch topper par Rs 25,000–50,000/semester",
       "coverage": "Board toppers: 100% first-semester fee waiver; batch toppers: Rs 50,000 (1st), Rs 30,000 (2nd), Rs 25,000 (3rd) per semester (Undergraduate); PhD fellowship: Rs 100,000/month stipend + 100% tuition waiver (3 saal)",
-      "deadline": "Spring 2027 admission ki last date 17 December 2026 hai — Board Topper / Merit scholarship admission merit par automatic milti hai, alag form nahi",
+      "deadline": "17 December 2026 (band ho chuki hai — Spring 2027 admission ki last date guzar gayi)",
       "deadlineDate": "2026-12-17",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.bahria.edu.pk/admissions",
       "added": "2026-12-07"
     },
@@ -1577,6 +1577,37 @@
       "status": "Open now",
       "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/weidenfeld-hoffmann-scholarships-and-leadership-programme",
       "added": "2026-12-17"
+    },
+    {
+      "name": "Vienna BioCenter Summer School 2027 (Austria)",
+      "scope": "International",
+      "country": "Austria",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Life sciences ya related field ke undergraduate (year 3-4) / early Master students — duniya bhar se, Pakistanis bhi (Open Program; kam az kam 2 saal university study mukammal aur 3 mahine lab/research experience zaroori; Talents for Future track Pakistan ke liye nahi hai)",
+      "coverage": "Full — 9 haftay ki research (1 July–31 August 2027), ~€820/month stipend, muft accommodation, Vienna transport card, travel aur visa costs covered, koi application fee nahi",
+      "deadline": "11 January 2027 (11:00 PM CET — 12 January 3:00 AM PKT; dono parts submit karna zaroori hain)",
+      "deadlineDate": "2027-01-11",
+      "status": "Open now",
+      "url": "https://training.vbc.ac.at/how-to-apply/",
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Erasmus Mundus FloodRISK — Master in Flood Risk Management (Europe)",
+      "scope": "International",
+      "country": "Europe (Netherlands, Germany, Spain, Slovenia)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Bachelor degree holders — Pakistan partner country hai, is liye Pakistani applicants ke liye pehli wali deadline lagti hai; alag scholarship form nahi, admission application mein funding source 'Erasmus Mundus scholarship' select karein",
+      "coverage": "Full — participation costs (tuition, library/lab, insurance) + €1,400/month living allowance (max 24 mahine)",
+      "deadline": "3 January 2027 (11:59 PM CET — partner countries, Pakistan samet; English test result 1 February 2027 tak upload ho sakta hai)",
+      "deadlineDate": "2027-01-03",
+      "status": "Open now",
+      "url": "https://www.floodriskmaster.org/scholarships",
+      "added": "2026-12-18"
     }
   ]
 }
