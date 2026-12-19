@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -687,7 +687,7 @@
       ],
       "who": "Punjab ke registered industrial/mine workers aur un ke bachay — COMSATS ke 7 campuses (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal, Vehari) mein Spring 2027 admission; worker ka CNIC, employment verification aur establishment registration certificate zaroori",
       "coverage": "Full — tuition fees, hostel aur transport (degree ki normal duration tak); Rs 100 E-Stamp affidavit bhi dena hota hai",
-      "deadline": "Campus-wise: Islamabad 18 December 2026 (aaj aakhri din); Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
+      "deadline": "Campus-wise: Islamabad 18 December 2026 (band ho chuki hai); Lahore 4 January 2027; Wah & Abbottabad 11 January 2027; Attock 15 January 2027; Sahiwal & Vehari 22 January 2027",
       "deadlineDate": "2027-01-04",
       "status": "Open now",
       "url": "https://admissions.comsats.edu.pk/",
@@ -737,9 +737,9 @@
       ],
       "who": "Pakistan mein diploma (DAE samet), Bachelor ya Master programme mein admission hasil karne wale mustahiq students — koi minimum percentage nahi, koi aur scholarship nahi le rahe hon",
       "coverage": "Tuition fees ki madad — selection board har student ke liye 25% se 100% tak tuition decide karta hai (need + merit based)",
-      "deadline": "18 December 2026",
+      "deadline": "18 December 2026 (band ho chuki hai)",
       "deadlineDate": "2026-12-18",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.ramzan.org.pk/",
       "added": "2026-11-22"
     },
@@ -1191,9 +1191,9 @@
       ],
       "who": "International students (including Pakistanis) commencing or enrolled in a higher degree by research at the University of Sydney — pehle supervisor se rabta karein, admission aur scholarship form dono deadline tak submit karein",
       "coverage": "AUD 44,293 per year stipend (2027 rate) + relocation aur thesis allowance (sirf stipend hai — tuition ke liye alag fee scholarship check karein)",
-      "deadline": "18 December 2026 (Research Period 3 & 4, 2027 intake)",
+      "deadline": "18 December 2026 (Research Period 3 & 4, 2027 intake — band ho chuki hai)",
       "deadlineDate": "2026-12-18",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
       "added": "2026-12-01"
     },
@@ -1608,6 +1608,39 @@
       "status": "Open now",
       "url": "https://www.floodriskmaster.org/scholarships",
       "added": "2026-12-18"
+    },
+    {
+      "name": "UWA Global Excellence Scholarship (Australia)",
+      "scope": "International",
+      "country": "Australia",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "International students (Pakistan samet) jin ko UWA ke eligible undergraduate/postgraduate course ka offer mila ho; undergraduate ATAR equivalent 85+, postgraduate WAM 65+",
+      "coverage": "Tuition fee discount har saal: 10% (ATAR 85–89.95 / WAM 65–74.99) ya 20% (ATAR 90+ / WAM 75+) — poori normal course duration ke liye",
+      "deadline": "22 December 2026 (official UWA listing ke mutabiq applications close)",
+      "deadlineDate": "2026-12-22",
+      "status": "Open now",
+      "url": "https://www.uwa.edu.au/study/scholarship-listing/uwa-global-excellence-scholarship-f1917561",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Xiamen University New International Students Scholarships 2027 (China)",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Chinese students (Pakistan samet) jo Xiamen University mein admitted hon; Bachelor age 25 se kam, Master 40 se kam, PhD 45 se kam (1 September 2027 tak)",
+      "coverage": "First-class: full tuition + RMB 2,500/month (Bachelor) / 3,000 (Master) / 3,500 (PhD); second-class: full tuition; third-class: 50% tuition — annual review par renewal",
+      "deadline": "30 April 2027 (application period 1 December 2026 se shuru)",
+      "deadlineDate": "2027-04-30",
+      "status": "Open now",
+      "url": "https://admissions.xmu.edu.cn/info/1061/3880.htm",
+      "added": "2026-12-19"
     }
   ]
 }
