@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1641,6 +1641,53 @@
       "status": "Open now",
       "url": "https://admissions.xmu.edu.cn/info/1061/3880.htm",
       "added": "2026-12-19"
+    },
+    {
+      "name": "SFU International Undergraduate Scholars Entrance Scholarship (Canada)",
+      "scope": "International",
+      "country": "Canada",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "International high school students (Pakistan samet) — Fall 2027 mein Simon Fraser University admission, kam az kam 90% average (ya 31 IB points), academic + extracurricular excellence; pehle SFU apply kar ke student number lena zaroori hai",
+      "coverage": "CAD 140,000 (8 x CAD 17,500); kuch cases mein CAD 8,000/term living allowance bhi mil sakta hai (financial need par)",
+      "deadline": "20 December 2026, 11:59 PM Pacific Time (Pakistan mein 21 December dopahar) — supporting documents/references 31 January 2027 tak",
+      "deadlineDate": "2026-12-20",
+      "status": "Open now",
+      "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "Erasmus Mundus EMMIR Scholarship — Migration & Intercultural Relations (Europe)",
+      "scope": "International",
+      "country": "Europe (Germany se shuru, Africa/Asia mobility bhi)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Duniya bhar ke graduates (Pakistanis bhi) — first degree 20 December 2026 tak completed aur documented hona lazmi hai, koi exception nahi; Edition 14 September 2027 se shuru",
+      "coverage": "Full Erasmus Mundus scholarship — participation costs covered + monthly living allowance, travel aur installation support (places bohat limited)",
+      "deadline": "20 December 2026, 11:59 PM CET (Pakistan mein 21 December subah 3:59 AM) — scholarship/non-fee-paying places ke liye",
+      "deadlineDate": "2026-12-20",
+      "status": "Open now",
+      "url": "https://www.emmir.org/application-procedures",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "KP Chief Minister's Education Endowment Fund (CMEEF) Scholarship",
+      "scope": "Pakistan",
+      "country": "Khyber Pakhtunkhwa, Pakistan",
+      "levels": [
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "KP domicile students — approved institution/discipline mein admission, koi aur scholarship nahi le rahe hon, father/guardian income Rs 100,000/month ya kam; MS/MPhil ke liye GRE/GAT 50%+, PhD ke liye 60%+",
+      "coverage": "Need-cum-merit scholarship (Higher Education Department KP) — amount official portal par publish nahi hua",
+      "deadline": "Student last date official portal par nahi di gayi — online apply + printed form apni institution mein jama karein; institutions undergraduate recommendations 15 March 2027 aur graduate 15 April 2027 tak forward karengi, apni institution ki date confirm karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://pmu.hed.gkp.pk/",
+      "added": "2026-12-20"
     }
   ]
 }
