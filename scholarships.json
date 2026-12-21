@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1651,7 +1651,7 @@
       ],
       "who": "International high school students (Pakistan samet) — Fall 2027 mein Simon Fraser University admission, kam az kam 90% average (ya 31 IB points), academic + extracurricular excellence; pehle SFU apply kar ke student number lena zaroori hai",
       "coverage": "CAD 140,000 (8 x CAD 17,500); kuch cases mein CAD 8,000/term living allowance bhi mil sakta hai (financial need par)",
-      "deadline": "20 December 2026, 11:59 PM Pacific Time (Pakistan mein 21 December dopahar) — supporting documents/references 31 January 2027 tak",
+      "deadline": "20 December 2026, 11:59 PM Pacific Time (Pakistan mein 21 December dopahar 12:59 PM — aaj band ho rahi hai) — supporting documents/references 31 January 2027 tak",
       "deadlineDate": "2026-12-20",
       "status": "Open now",
       "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
@@ -1666,9 +1666,9 @@
       ],
       "who": "Duniya bhar ke graduates (Pakistanis bhi) — first degree 20 December 2026 tak completed aur documented hona lazmi hai, koi exception nahi; Edition 14 September 2027 se shuru",
       "coverage": "Full Erasmus Mundus scholarship — participation costs covered + monthly living allowance, travel aur installation support (places bohat limited)",
-      "deadline": "20 December 2026, 11:59 PM CET (Pakistan mein 21 December subah 3:59 AM) — scholarship/non-fee-paying places ke liye",
+      "deadline": "20 December 2026, 11:59 PM CET (Pakistan mein 21 December subah 3:59 AM) — band ho chuki hai, agli cycle 2027 mein expected",
       "deadlineDate": "2026-12-20",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.emmir.org/application-procedures",
       "added": "2026-12-20"
     },
@@ -1688,6 +1688,21 @@
       "status": "Open now",
       "url": "https://pmu.hed.gkp.pk/",
       "added": "2026-12-20"
+    },
+    {
+      "name": "Uppsala University Global Scholarship 2027 (Sweden)",
+      "scope": "International",
+      "country": "Sweden",
+      "levels": [
+        "Master"
+      ],
+      "who": "EU/EEA aur Switzerland se bahar ke citizens (Pakistanis bhi) — Uppsala University ke international Master programme (Autumn 2027 start) ke liye; Uppsala programme University Admissions mein first priority rank karna zaroori hai, programme application pehle submit karein",
+      "coverage": "Full tuition fee (living expenses shamil nahi) — bohat competitive, sirf ~2% applicants ko milti hai",
+      "deadline": "Scholarship application 16 January – 1 February 2027; Master programme application University Admissions par 15 January 2027 tak (official dates)",
+      "deadlineDate": "2027-02-01",
+      "status": "Opening soon",
+      "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships.html",
+      "added": "2026-12-21"
     }
   ]
 }
