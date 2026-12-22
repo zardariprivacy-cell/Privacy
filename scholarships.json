@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1480,9 +1480,9 @@
       ],
       "who": "PHSA network ke 8 Government Nursing Colleges (Peshawar, Abbottabad, Swat, Mardan, Kohat) mein BS Nursing (Generic) ke enrolled students — tamam semesters (1st-8th), genuine financial need zaroori",
       "coverage": "100 need-based scholarships — admission/college fee, PN&MC registration aur university affiliation/registration/exam fees mein concession (stipend, hostel, mess, books, transport shamil nahi)",
-      "deadline": "21 December 2026 (form apne Nursing College ke Principal ko jama karein)",
+      "deadline": "21 December 2026 (band ho chuki hai — form apne Nursing College ke Principal ko jama karna tha)",
       "deadlineDate": "2026-12-21",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://phsa.edu.pk/admin/uploads/notices/notice_ae9b5e077c7567af.pdf",
       "added": "2026-12-13"
     },
@@ -1651,9 +1651,9 @@
       ],
       "who": "International high school students (Pakistan samet) — Fall 2027 mein Simon Fraser University admission, kam az kam 90% average (ya 31 IB points), academic + extracurricular excellence; pehle SFU apply kar ke student number lena zaroori hai",
       "coverage": "CAD 140,000 (8 x CAD 17,500); kuch cases mein CAD 8,000/term living allowance bhi mil sakta hai (financial need par)",
-      "deadline": "20 December 2026, 11:59 PM Pacific Time (Pakistan mein 21 December dopahar 12:59 PM — aaj band ho rahi hai) — supporting documents/references 31 January 2027 tak",
+      "deadline": "20 December 2026, 11:59 PM Pacific Time (band ho chuki hai) — jin ne apply kar diya, supporting documents/references 31 January 2027 tak",
       "deadlineDate": "2026-12-20",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
       "added": "2026-12-20"
     },
@@ -1703,6 +1703,36 @@
       "status": "Opening soon",
       "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships.html",
       "added": "2026-12-21"
+    },
+    {
+      "name": "Kyoto University Amgen Scholars Program 2027 (Japan)",
+      "scope": "International",
+      "country": "Japan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Asia (Pakistan samet) ki university mein parhne wale undergraduate science/biotech students — pehla saal program shuru honay tak complete, program ke baad kam az kam 1 semester baqi; Master/PhD students eligible nahi; ~10 seats",
+      "coverage": "9-week summer research (4 June – 5 August 2027) — economy air ticket Osaka tak, Kyoto mein accommodation, ¥180,000 scholarship; health insurance khud arrange karna hai",
+      "deadline": "1 February 2027, 3:00 PM Japan time (Pakistan mein 11:00 AM) — application aur dono recommendation letters isi date tak",
+      "deadlineDate": "2027-02-01",
+      "status": "Open now",
+      "url": "https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Maastricht University NL-High Potential Scholarship 2027-28 (Netherlands)",
+      "scope": "International",
+      "country": "Netherlands",
+      "levels": [
+        "Master"
+      ],
+      "who": "EU/EEA se bahar ke citizens (Pakistanis bhi), age 35 ya kam (1 September 2027 tak), GPA 7.5/10 ya zyada — participating full-time Master programme ke liye; 18 full scholarships",
+      "coverage": "Full tuition + living expenses (€20,150 one-year / €38,750 two-year Master), insurance, visa costs; air ticket shamil nahi",
+      "deadline": "Scholarship form 1 February 2027, 23:59 CET tak — LEKIN Master admission file ki last date 10 December 2026 guzar chuki hai, is liye sirf wohi apply kar sakte hain jinhon ne waqt par admission apply kiya tha; naye applicants ke liye agli cycle 1 October 2027 se",
+      "deadlineDate": "2027-02-01",
+      "status": "Open now",
+      "url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university#eligible",
+      "added": "2026-12-22"
     }
   ]
 }
