@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -360,7 +360,7 @@
       ],
       "who": "Pakistani citizens nominated by HEC; apply on BOTH the Hungarian and HEC portals",
       "coverage": "Full — tuition, housing contribution, stipend, health insurance and travel contribution",
-      "deadline": "15 January 2027 (2:00 PM CET — Hungarian portal; HEC portal par bhi apply zaroori hai)",
+      "deadline": "Pakistan/HEC ke liye 15 January 2027 tak apply karein (dono portals) — Hungarian portal ki general deadline 1 February 2027 tak extend ho gayi hai, lekin HEC nomination ke liye 15 January wali date hi safe hai",
       "deadlineDate": "2027-01-15",
       "status": "Open now",
       "url": "https://apply.stipendiumhungaricum.hu/",
@@ -1129,9 +1129,9 @@
       ],
       "who": "Intermediate 2024, 2025 ya 2026 mein pass (ya 2026 mein appear ho kar result ka intezar kar rahe hon) — OGDC ke listed districts ka domicile; merit-cum-need",
       "coverage": "Fully funded — 6 mahine ka foundation semester (English, Maths, ICT), phir top 200 ko Sukkur IBA mein Bachelor degree; 340 seats (kam az kam 40% khawateen)",
-      "deadline": "22 December 2026 (Sukkur IBA ki official announcements page par last date 22-12-2026 di gayi hai; test 3 January 2027)",
+      "deadline": "22 December 2026 (Sukkur IBA ki official announcements page par last date 22-12-2026 di gayi hai; test 3 January 2027) (band ho chuki hai)",
       "deadlineDate": "2026-12-22",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://nthp.iba-suk.edu.pk/",
       "added": "2026-11-30"
     },
@@ -1145,9 +1145,9 @@
       ],
       "who": "FJWU Rawalpindi ki financially deserving students — Bachelor aur M.Phil regular programmes",
       "coverage": "Need-based financial support (HEC NBS programme — university fee + monthly stipend; exact amount FJWU notice mein nahi bataya gaya)",
-      "deadline": "22 December 2026 (evaluation sheet email + printed form dono is date tak pahunchnay chahiye)",
+      "deadline": "22 December 2026 (evaluation sheet email + printed form dono is date tak pahunchnay chahiye) (band ho chuki hai)",
       "deadlineDate": "2026-12-22",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://fjwu.edu.pk/scholarships/",
       "added": "2026-11-30"
     },
@@ -1619,9 +1619,9 @@
       ],
       "who": "International students (Pakistan samet) jin ko UWA ke eligible undergraduate/postgraduate course ka offer mila ho; undergraduate ATAR equivalent 85+, postgraduate WAM 65+",
       "coverage": "Tuition fee discount har saal: 10% (ATAR 85–89.95 / WAM 65–74.99) ya 20% (ATAR 90+ / WAM 75+) — poori normal course duration ke liye",
-      "deadline": "22 December 2026 (official UWA listing ke mutabiq applications close)",
+      "deadline": "22 December 2026 (official UWA listing ke mutabiq applications close) (band ho chuki hai)",
       "deadlineDate": "2026-12-22",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.uwa.edu.au/study/scholarship-listing/uwa-global-excellence-scholarship-f1917561",
       "added": "2026-12-19"
     },
@@ -1733,6 +1733,52 @@
       "status": "Open now",
       "url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university#eligible",
       "added": "2026-12-22"
+    },
+    {
+      "name": "Habib University HU TOPS Scholarship 2027 (Karachi)",
+      "scope": "Pakistan",
+      "country": "Karachi, Pakistan",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Pakistan ke national boards (BISE, Federal Board, AKU-EB) ke deserving students — Fall 2027 undergraduate admission; scholarship form admission application ke saath hi submit hota hai",
+      "coverage": "100% financial support 4 saal — tuition, laboratory aur semester registration fees (HU EOP mein up to 80% bhi hai)",
+      "deadline": "Karachi December round aaj 23 December 2026; Islamabad round 4 January 2027; aglay Karachi rounds 21 January aur 16 February 2027",
+      "deadlineDate": "2027-02-16",
+      "status": "Open now",
+      "url": "https://habib.edu.pk/admissions/national-examination-boards/hutops/",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "NYU Abu Dhabi Need-Based Financial Aid 2027 (UAE)",
+      "scope": "International",
+      "country": "United Arab Emirates",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Har nationality ke students (Pakistanis bhi) — Fall 2027 undergraduate admission; non-Emirati students ke liye tamam aid need-based hai, CSS Profile zaroori hai",
+      "coverage": "Need-based grants — amount family ki financial need par munhasir hai (full guarantee nahi)",
+      "deadline": "Regular Decision admission 5 January 2027 (11:59 PM EST — 6 January subah PKT); CSS Profile 1 February 2027 tak",
+      "deadlineDate": "2027-01-05",
+      "status": "Open now",
+      "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "KAIST International Graduate Scholarship — Fall 2027 (South Korea)",
+      "scope": "International",
+      "country": "South Korea",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Non-Korean citizens (Pakistanis bhi) — KAIST Master, integrated Master-PhD ya PhD (GDI-GTIP track ke ilawa); application mein KAIST Scholarship select karein, alag form nahi",
+      "coverage": "Full tuition + national health insurance + monthly stipend (research involvement par munhasir); KGPS Master KRW 1,000,000/month, KPS PhD KRW 300,000/month; application fee USD 80",
+      "deadline": "Applications 7 January – 5 February 2027 (Fall 2027 entry)",
+      "deadlineDate": "2027-02-05",
+      "status": "Opening soon",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+      "added": "2026-12-23"
     }
   ]
 }
