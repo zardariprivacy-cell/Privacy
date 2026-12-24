@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -139,7 +139,7 @@
       ],
       "who": "Punjab domicile, at least 60% marks, family income Rs 60,000/month or less, full-time at a partner institution",
       "coverage": "Stipend paid twice a year till degree completion (partial)",
-      "deadline": "2026-27 ka schedule abhi announce nahi hua",
+      "deadline": "Intermediate 2026-27 shortlisted students ke liye open hai (alag entry dekhein) — baqi rounds ka 2026-27 schedule abhi announce nahi hua",
       "deadlineDate": null,
       "status": "Closed",
       "url": "https://peef.org.pk/masterlevel-scholarships",
@@ -1779,6 +1779,51 @@
       "status": "Opening soon",
       "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
       "added": "2026-12-23"
+    },
+    {
+      "name": "Duke University Karsh International Scholars Program (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "International first-year students (Pakistanis bhi — current cohort mein Pakistan shamil hai) jin ki financial need documented ho; alag scholarship form nahi — Duke admission ke saath financial aid request karein",
+      "coverage": "Full — tuition, room and board, mandatory fees, us se zyada demonstrated need, aur 3 summers ki research/internship funding",
+      "deadline": "4 January 2027 (Regular Decision admission; financial aid forms 1 February 2027 tak)",
+      "deadlineDate": "2027-01-04",
+      "status": "Open now",
+      "url": "https://ousf.duke.edu/merit-scholarships/karsh-international-scholars-program/",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "KAIST International Undergraduate Scholarship — Fall 2027 (South Korea)",
+      "scope": "International",
+      "country": "South Korea",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Non-Korean citizens (Pakistanis bhi) jo KAIST international undergraduate admission lein; alag scholarship form nahi — application mein 'KAIST scholarship' tick karein, admission milne par scholarship automatic hai",
+      "coverage": "Full tuition exemption 8 semesters + KRW 350,000/month living expenses + medical health insurance (freshman year ke baad GPA 2.7/4.3 se upar rakhna zaroori)",
+      "deadline": "14 January 2027, 6:00 PM KST (2:00 PM PKT — Regular track; recommendation letters 21 January 2027 tak)",
+      "deadlineDate": "2027-01-14",
+      "status": "Open now",
+      "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "PEEF Intermediate Scholarships 2026-27 (Punjab)",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Intermediate"
+      ],
+      "who": "Sirf woh students jin ka naam PEEF ki initially shortlisted list mein hai (Matric Annual 2026 mein prominent position) — pehle official website par shortlist mein apna naam check karein; session 2026-27 mein government ya registered private institution ke full-time regular student hon",
+      "coverage": "PEEF Intermediate scholarship — stipend ki amount official page par wazeh publish nahi mili, official portal par confirm karein",
+      "deadline": "Shortlisted students ke liye online applications open hain — last date official PEEF page par wazeh publish nahi mili, apply karne se pehle official portal par confirm karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.peef.org.pk/",
+      "added": "2026-12-24"
     }
   ]
 }
