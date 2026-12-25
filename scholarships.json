@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1824,6 +1824,36 @@
       "status": "Open now",
       "url": "https://www.peef.org.pk/",
       "added": "2026-12-24"
+    },
+    {
+      "name": "Danforth Scholars Program — Washington University in St. Louis (USA)",
+      "scope": "International",
+      "country": "United States",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "First-year undergraduate applicants (Fall 2027 entry) — international students bhi welcome hain, Pakistanis apply kar sakte hain; service leadership aur community commitment; alag scholarship essay zaroori hai, automatic consideration nahi hoti",
+      "coverage": "Full tuition + stipend ya half tuition (tuition-based award housing cover nahi karta)",
+      "deadline": "4 January 2027 (scholarship application ki received-by date; priority consideration ke liye admission application 16 December 2026 thi — woh guzar chuki hai, lekin scholarship deadline abhi baqi hai)",
+      "deadlineDate": "2027-01-04",
+      "status": "Open now",
+      "url": "https://scholars.washu.edu/about/scholar-program-faq/",
+      "added": "2026-12-25"
+    },
+    {
+      "name": "HEC Postdoctoral Fellowship Programme (Phase-III) Batch-VI",
+      "scope": "International",
+      "country": "Several countries (Top-200 QS universities abroad)",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Pakistani/AJK PhD holders jo HEC-recognized university/DAI ya public-sector R&D organization ke regular employee hon — aam students ke liye nahi, faculty/researchers ke liye hai; age 45 saal tak; Top-200 QS university ke supervisor ka placement/acceptance letter zaroori; pehle koi postdoc avail na ki ho",
+      "coverage": "Living allowance US$1,600/month, health insurance US$2,000 (once), research/lab cost US$6,000 (once), return air ticket PKR 250,000 tak (official HEC financial support page ke mutabiq)",
+      "deadline": "Batch-VI ki applications open batayi ja rahi hain — official HEC page/portal par closing date wazeh publish nahi mili, apply karne se pehle official HEC guidelines aur portal (pdfp.hec.gov.pk) par date confirm karein",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://www.hec.gov.pk/english/scholarshipsgrants/postdoc/Pages/default.aspx",
+      "added": "2026-12-25"
     }
   ]
 }
