@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1819,10 +1819,10 @@
       ],
       "who": "Sirf woh students jin ka naam PEEF ki initially shortlisted list mein hai (Matric Annual 2026 mein prominent position) — pehle official website par shortlist mein apna naam check karein; session 2026-27 mein government ya registered private institution ke full-time regular student hon",
       "coverage": "PEEF Intermediate scholarship — stipend ki amount official page par wazeh publish nahi mili, official portal par confirm karein",
-      "deadline": "Shortlisted students ke liye online applications open hain — last date official PEEF page par wazeh publish nahi mili, apply karne se pehle official portal par confirm karein",
-      "deadlineDate": null,
+      "deadline": "29 January 2027 (PEEF advertisement SPL-1209, 13 December 2026 — shortlisted students online apply karein, form institution se verify karwa kar upload karna hai)",
+      "deadlineDate": "2027-01-29",
       "status": "Open now",
-      "url": "https://www.peef.org.pk/",
+      "url": "https://peef.org.pk/peef-outreach-scholarship-intermediate-2026",
       "added": "2026-12-24"
     },
     {
@@ -1854,6 +1854,52 @@
       "status": "Open now",
       "url": "https://www.hec.gov.pk/english/scholarshipsgrants/postdoc/Pages/default.aspx",
       "added": "2026-12-25"
+    },
+    {
+      "name": "Erasmus Mundus PlantHealth Scholarship 2027-29 (Europe)",
+      "scope": "International",
+      "country": "Spain, Italy, Germany & France (Europe)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Agriculture / plant science graduates (180 ECTS degree with plant health background) — Pakistan se apply kar sakte hain; English B2 zaroori (Duolingo/TOEIC qabool nahi)",
+      "coverage": "Full — participation costs 100% + health insurance + €1,400/month stipend (max 24 months)",
+      "deadline": "31 December 2026 (first call — sirf isi call mein scholarship milti hai; second call May-June 2027 sirf self-funded ke liye hai)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://www.upv.es/estudios/master/muemplanthealth/en/admission/",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "Erasmus Mundus GroundwatCH Scholarship 2027-29 (Europe)",
+      "scope": "International",
+      "country": "Portugal, Netherlands & Germany (Europe)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Groundwater / water science graduates — Pakistan Partner Country hai, is liye Pakistan wali date 3 January hai (7 February wali Europe ke liye hai)",
+      "coverage": "Full — participation costs (tuition, library/lab, insurance) + €1,400/month (2 saal); taqreeban 15 scholarships",
+      "deadline": "3 January 2027, 11:59 PM CET (Pakistan mein 4 January subah 3:59 AM) — partner countries ke liye",
+      "deadlineDate": "2027-01-03",
+      "status": "Open now",
+      "url": "https://www.groundwatermaster.eu/scholarships",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "UNESCO / China Great Wall Co-Sponsored Fellowships 2027-28",
+      "scope": "International",
+      "country": "China",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "Pakistani graduates — apply sirf Pakistan National Commission for UNESCO ke through hota hai (direct UNESCO ko nahi); Chinese university ka pre-admission letter lazmi hai",
+      "coverage": "Full — tuition waiver, accommodation/subsidy, medical insurance, monthly stipend (Master CNY 3,000 / PhD CNY 3,500) + UNESCO travel",
+      "deadline": "28 January 2027 (application Pakistan National Commission for UNESCO ko jama karani hai; Commission UNESCO ko 15 February 2027 tak nominate karegi)",
+      "deadlineDate": "2027-01-28",
+      "status": "Open now",
+      "url": "https://www.unesco.org/en/fellowships/greatwall",
+      "added": "2026-12-26"
     }
   ]
 }
