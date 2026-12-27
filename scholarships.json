@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1900,6 +1900,36 @@
       "status": "Open now",
       "url": "https://www.unesco.org/en/fellowships/greatwall",
       "added": "2026-12-26"
+    },
+    {
+      "name": "Vilnius University Tuition Fee Waiver for Full-Time Master's Studies (Lithuania)",
+      "scope": "International",
+      "country": "Lithuania",
+      "levels": [
+        "Master"
+      ],
+      "who": "Non-EU/EEA students (Pakistanis bhi) — Vilnius University ke English/Russian-taught full-time Master's programme ke liye apply karein; sirf 5 sab se motivated/competent students ko milegi",
+      "coverage": "Full tuition fee waiver (living costs shamil nahi) — pehle saal ki tuition applicant ko pay karni hoti hai, application fee EUR 100 hai",
+      "deadline": "1 April 2027 (apply.vu.lt par admission documents ke sath tuition waiver wala field tick karein; interviews 3-14 May 2027, final list 15 May 2027 tak)",
+      "deadlineDate": "2027-04-01",
+      "status": "Open now",
+      "url": "https://www.vu.lt/en/students/scholarships-and-funding/tuition-fee-waiver-for-full-time-master-degree-studies",
+      "added": "2026-12-27"
+    },
+    {
+      "name": "University of Twente Scholarship (UTS) 2027-28 (Netherlands)",
+      "scope": "International",
+      "country": "Netherlands",
+      "levels": [
+        "Master"
+      ],
+      "who": "Excellent non-EU/EEA students (Pakistanis bhi) — University of Twente ke qualifying MSc programme (September 2027 start) mein admission zaroori hai; ITC aur pre-Master programmes eligible nahi",
+      "coverage": "Partial — study costs ke liye contribution hai, full scholarship nahi; baqi tuition/living costs khud pay karne honge (2-year programme mein doosre saal bhi mil sakti hai agar requirements poori hon)",
+      "deadline": "1 April 2027 (official UT scholarship finder ke mutabiq; results May 2027 ke pehle haftay mein)",
+      "deadlineDate": "2027-04-01",
+      "status": "Open now",
+      "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/university-of-twente-scholarship/",
+      "added": "2026-12-27"
     }
   ]
 }
