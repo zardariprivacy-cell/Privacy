@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1930,6 +1930,22 @@
       "status": "Open now",
       "url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/university-of-twente-scholarship/",
       "added": "2026-12-27"
+    },
+    {
+      "name": "Government of Brunei Darussalam Scholarship 2027/2028",
+      "scope": "International",
+      "country": "Brunei Darussalam",
+      "levels": [
+        "Bachelor",
+        "Master"
+      ],
+      "who": "Foreign students (Pakistanis bhi) jo pehli dafa Brunei mein parhne ja rahe hon — Bachelor/Diploma ke liye age 25 ya kam, Master ke liye 35 ya kam (1 July 2027 tak); IELTS 6.0 ya equivalent English proficiency zaroori",
+      "coverage": "Full — tuition fees exemption, monthly personal + meals allowance, annual book allowance, accommodation aur economy return airfare (official MFA terms ke mutabiq)",
+      "deadline": "15 February 2027 (official MFA page: open until 15 February 2027; institution ko alag se bhi apply karna hota hai)",
+      "deadlineDate": "2027-02-15",
+      "status": "Open now",
+      "url": "https://www.mfa.gov.bn/scholarships/government",
+      "added": "2026-12-28"
     }
   ]
 }
