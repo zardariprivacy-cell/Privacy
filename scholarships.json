@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -360,8 +360,8 @@
       ],
       "who": "Pakistani citizens nominated by HEC; apply on BOTH the Hungarian and HEC portals",
       "coverage": "Full — tuition, housing contribution, stipend, health insurance and travel contribution",
-      "deadline": "Pakistan/HEC ke liye 15 January 2027 tak apply karein (dono portals) — Hungarian portal ki general deadline 1 February 2027 tak extend ho gayi hai, lekin HEC nomination ke liye 15 January wali date hi safe hai",
-      "deadlineDate": "2027-01-15",
+      "deadline": "1 February 2027 tak extend ho gayi hai — HEC portal 4:00 PM PKT aur Hungarian portal 2:00 PM CET (6:00 PM PKT); dono portals par apply zaroori hai. Kuch HEC pages par abhi purani 15 January wali date hai, is liye jaldi apply karein",
+      "deadlineDate": "2027-02-01",
       "status": "Open now",
       "url": "https://apply.stipendiumhungaricum.hu/",
       "added": "2026-11-13"
@@ -1449,9 +1449,9 @@
         "PhD"
       ],
       "who": "IsDB member countries (Pakistan bhi) ke candidates — PhD studies aur post-doctoral research applied sciences / high technology mein; official booklet mein eligibility check karein",
-      "coverage": "PhD / post-doctoral research funding — exact coverage official IsDB booklet mein di gayi hai",
-      "deadline": "2027-28 applications open hain — official IsDB page par closing date confirm karein (date official page par wazeh publish nahi mili)",
-      "deadlineDate": null,
+      "coverage": "Tuition fees, monthly living allowance, medical expenses aur round-trip economy airfare (PhD / post-doctoral research)",
+      "deadline": "8 January 2027",
+      "deadlineDate": "2027-01-08",
       "status": "Open now",
       "url": "https://www.isdb.org/scholarships",
       "added": "2026-12-12"
@@ -1946,6 +1946,21 @@
       "status": "Open now",
       "url": "https://www.mfa.gov.bn/scholarships/government",
       "added": "2026-12-28"
+    },
+    {
+      "name": "Oxford-Pershing Square Graduate Scholarships (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "Master"
+      ],
+      "who": "Oxford 1+1 MBA ke naye applicants (Pakistanis bhi) — partner Master programme aur MBA dono mein admission zaroori hai, waiting list wale eligible nahi; 500-word scholarship essay 1+1 MBA application ke Funding section mein upload karein",
+      "coverage": "Full — Master aur MBA dono ki course fees + kam az kam £21,805 per year living grant (up to 5 awards)",
+      "deadline": "6 January 2027 (1+1 MBA application; partner Master ki apni December/January deadline bhi check karein)",
+      "deadlineDate": "2027-01-06",
+      "status": "Open now",
+      "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/oxford-pershing-square-graduate-scholarships",
+      "added": "2026-12-29"
     }
   ]
 }
