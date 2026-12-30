@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -1961,6 +1961,36 @@
       "status": "Open now",
       "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/oxford-pershing-square-graduate-scholarships",
       "added": "2026-12-29"
+    },
+    {
+      "name": "UNIST International Undergraduate Scholarship — Fall 2027 (South Korea)",
+      "scope": "International",
+      "country": "South Korea",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "Foreign citizens (Pakistanis bhi) — Fall 2027 semester shuru hone se pehle high school ya equivalent complete ho; Engineering ya Business field choose karna hai; English test report zaroori (TOEFL/IELTS/TEPS/TOEIC); takreeban 50 seats; application fee KRW 50,000 (non-refundable)",
+      "coverage": "Scholarship track par tuition waiver + monthly living scholarship (type aur conditions official admissions page par check karein); quota se zyada kuch offers non-scholarship track par bhi ho sakti hain — offer letter zaroor parhein",
+      "deadline": "22 January 2027, 4:00 PM KST (12:00 noon PKT) — online application + documents Study in Korea portal par, UNIST select karke",
+      "deadlineDate": "2027-01-22",
+      "status": "Open now",
+      "url": "https://admu-intl.unist.ac.kr/",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "Erasmus Mundus EACH — Excellence in Analytical Chemistry 2027 (Europe)",
+      "scope": "International",
+      "country": "Europe (Estonia, Sweden, France, Finland)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Bachelor degree holders (Pakistanis bhi) — 2 saal ka joint Master in Analytical Chemistry (University of Tartu, Uppsala University, Claude Bernard Lyon 1, Åbo Akademi); Erasmus Mundus scholarship ke liye sirf admission period 1 mein apply karne wale consider honge",
+      "coverage": "Full — participation costs €18,000 per programme (full insurance samet) + €1,400/month allowance (24 mahine tak, installation/subsistence/travel/visa samet)",
+      "deadline": "5 January 2027 (admission period 1 — scholarship sirf isi round mein milti hai)",
+      "deadlineDate": "2027-01-05",
+      "status": "Open now",
+      "url": "https://each.ut.ee/EACH/apply-for-the-each-programme-intake-2027/",
+      "added": "2026-12-30"
     }
   ]
 }
