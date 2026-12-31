@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -876,9 +876,9 @@
       ],
       "who": "KP merged districts (ex-FATA) domicile graduates — graduation 2024, 2025 ya 2026 mein 60%+ marks ya 2.5 CGPA, Master programme mein regular admission 2026-27; family income Rs 100,000/month ya kam (kuch categories exempt)",
       "coverage": "PEEF Master-level scholarship — financial assistance (amount ad mein nahi batayi gayi); special quota categories bhi hain (orphans, BPS 1-4 employees ke bachay, minorities, disabled, martyrs ke bachay, divorced women ke bachay)",
-      "deadline": "30 December 2026 (form Higher Education Department KP, Civil Secretariat Peshawar tak pahunchni chahiye)",
+      "deadline": "30 December 2026 — band ho chuki hai (form Civil Secretariat Peshawar tak pahunchni thi)",
       "deadlineDate": "2026-12-30",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.peef.org.pk/",
       "added": "2026-11-25"
     },
@@ -1991,6 +1991,51 @@
       "status": "Open now",
       "url": "https://each.ut.ee/EACH/apply-for-the-each-programme-intake-2027/",
       "added": "2026-12-30"
+    },
+    {
+      "name": "HEC Need-Based Scholarship (Phase VIII) — NUMS Islamabad",
+      "scope": "Pakistan",
+      "country": "Pakistan (NUMS, Islamabad)",
+      "levels": [
+        "Bachelor"
+      ],
+      "who": "NUMS mein regular merit par admitted undergraduate (4-5 saal degree) students — merit + financial need; self-finance students eligible nahi; naye aur pehle se parh rahe dono apply kar sakte hain",
+      "coverage": "Full tuition fee poori degree ke liye + Rs 6,000/month stipend",
+      "deadline": "31 December 2026 — aaj aakhri din hai (form NUMS Financial Aid Office mein jama karein; HEC seedha applications nahi leta)",
+      "deadlineDate": "2026-12-31",
+      "status": "Open now",
+      "url": "https://numspak.edu.pk/student_affairs",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Erasmus Mundus IMSISS Scholarship 2027-29 — Security, Intelligence & Strategic Studies (Europe)",
+      "scope": "International",
+      "country": "UK, Ireland, Czechia & Italy (Europe)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Humanities/social sciences background ke graduates (UK 2:1 ya equivalent) — Politics, International Relations, Law, Sociology waghera; Pakistan se apply kar sakte hain; University of Glasgow ke through apply karna hai, tamam documents scholarship deadline tak upload hon",
+      "coverage": "Erasmus Mundus scholarship — participation (tuition) costs, insurance aur monthly subsistence allowance (tafseel official IMSISS site par)",
+      "deadline": "7 January 2027, 1:00 PM UK time (6:00 PM PKT) — scholarship form aur tamam documents isi waqt tak",
+      "deadlineDate": "2027-01-07",
+      "status": "Open now",
+      "url": "https://www.securityintelligence-erasmusmundus.eu/apply/",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Erasmus Mundus Europubhealth+ Scholarship 2027-29 — Public Health (Europe)",
+      "scope": "International",
+      "country": "Europe (8 partner universities)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Public health / health-related background ke graduates — Pakistan se apply kar sakte hain; dono saal alag mulkon mein parhna hoga, apne residence wale mulk mein nahi; language proficiency proof lazmi hai",
+      "coverage": "Erasmus Mundus scholarship — participation costs, insurance aur monthly living allowance (tafseel official funding page par)",
+      "deadline": "8 January 2027, 1:00 PM CET (5:00 PM PKT) — scholarship sirf isi January round mein milti hai; 24 March 2027 wala round sirf self-funded ke liye hai",
+      "deadlineDate": "2027-01-08",
+      "status": "Open now",
+      "url": "https://www.europubhealth.org/application-procedure/",
+      "added": "2026-12-31"
     }
   ]
 }
