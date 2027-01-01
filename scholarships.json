@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -57,9 +57,9 @@
       ],
       "who": "KP domicile, first-year BS/MS students at KPEF-approved institutions, 70% marks ya 3.00 CGPA, family income Rs 160,000/month ya kam, koi aur scholarship nahi le rahe hon",
       "coverage": "80% tak tuition fees (foundation ki policy aur funds par munhasir); renewal ke liye 3.00 CGPA zaroori",
-      "deadline": "31 December 2026",
+      "deadline": "31 December 2026 (band ho chuki hai)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://ef.kp.gov.pk/scholarship/merit_cum_inaffordability",
       "added": "2026-11-14"
     },
@@ -720,9 +720,9 @@
       ],
       "who": "SAARC countries ke students (Pakistan ke liye 4 seats) — BUP ke undergraduate/Master programmes mein admission; apply seedha BUP ko karna hai, HEC sirf advertise kar raha hai (nominating agency nahi)",
       "coverage": "80% tuition fee waiver — fees sirf ~US$180 per semester (max 2 students per SAARC country ko yeh special waiver); rehne/khane ka kharcha khud uthana hoga",
-      "deadline": "31 December 2026 (classes 31 January 2027 se)",
+      "deadline": "31 December 2026 (band ho chuki hai — classes 31 January 2027 se)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/SAARC-Scholarship.aspx",
       "added": "2026-11-21"
     },
@@ -801,9 +801,9 @@
       ],
       "who": "Punjab domicile ghair-Muslim (minority) students — Matric se PhD tak, sarkari taleemi idaron mein regular students; aakhri exam mein 40%+ marks; family income Rs 62,400/month ya kam",
       "coverage": "Rs 30,000 (Matric) se Rs 100,000 (professional degrees — MBBS, Engineering, PhD) tak; Intermediate Rs 40,000, Bachelor Rs 60,000, Postgraduate Rs 70,000",
-      "deadline": "31 December 2026 (raat 12 baje tak — sirf online)",
+      "deadline": "31 December 2026 (band ho chuki hai — sirf online thi)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://scholarships-hrma.punjab.gov.pk",
       "added": "2026-11-24"
     },
@@ -1052,8 +1052,8 @@
       ],
       "who": "Non-Chinese citizens (Pakistanis bhi) — Zhejiang University mein full-time Master/PhD; CSC Type B ke liye agency number 10335",
       "coverage": "CSC Type B: full — tuition, accommodation, monthly stipend aur medical insurance; Zhejiang Government Scholarship CNY 30,000 (1 saal) aur university scholarships bhi available hain",
-      "deadline": "31 December 2026 (CSC Type B); 28 February 2027 (general applications aur Zhejiang Government Scholarship)",
-      "deadlineDate": "2026-12-31",
+      "deadline": "CSC Type B 31 December 2026 ko band ho gayi — general applications aur Zhejiang Government Scholarship 28 February 2027 tak open hain",
+      "deadlineDate": "2027-02-28",
       "status": "Open now",
       "url": "https://iczu.zju.edu.cn/admissionsen/95499/list.htm",
       "added": "2026-11-28"
@@ -1206,9 +1206,9 @@
       ],
       "who": "Tamam nationalities (Pakistanis bhi) — outstanding graduates ya final-year students, Honours (Highest Distinction) ya equivalent ke saath, NTU mein full-time PhD ke liye; koi bond nahi",
       "coverage": "Full — annual tuition fee + monthly stipend S$4,300 (international students, Jan 2026 se) + conference allowance S$5,000/year tak, book/IT/thesis allowances; max 4 saal",
-      "deadline": "31 December 2026 (NIE: 30 December; CoHASS: 15 December 2026)",
+      "deadline": "31 December 2026 (band ho chuki hai — NIE: 30 December; CoHASS: 15 December 2026 thi)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships/npgs",
       "added": "2026-12-01"
     },
@@ -1281,9 +1281,9 @@
       ],
       "who": "Pakistani/AJK citizens — full-time undergraduate students, age 19–25, CGPA 2.5+, kam az kam 2 semesters complete; exchange sirf 3rd–6th semester mein ho sakta hai; host university se acceptance letter + apni university se NOC/Bonafide Certificate zaroori",
       "coverage": "Full — one-time enrollment fee + monthly stipend & living allowance + economy-class return airfare; pehli batch mein 160 scholarships (100 Global + 60 Central Asian countries)",
-      "deadline": "31 December 2026 (HEC advertisement ke mutabiq)",
+      "deadline": "31 December 2026 (band ho chuki hai — HEC advertisement ke mutabiq)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
       "added": "2026-12-04"
     },
@@ -1404,9 +1404,9 @@
       ],
       "who": "COMSATS Lahore ke Fall 2026 intake ke 1st-semester BS students — Intermediate 2026 annual exam mein 60%+ (no repeat/improvement), Punjab domicile, family income poverty threshold se kam",
       "coverage": "PEEF need-based financial support (amount notice mein nahi batayi gayi)",
-      "deadline": "31 December 2026 (pehle Google Form soft entry, phir hard form SFAO mein jama karein)",
+      "deadline": "31 December 2026 (band ho chuki hai)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
       "added": "2026-12-08"
     },
@@ -1864,9 +1864,9 @@
       ],
       "who": "Agriculture / plant science graduates (180 ECTS degree with plant health background) — Pakistan se apply kar sakte hain; English B2 zaroori (Duolingo/TOEIC qabool nahi)",
       "coverage": "Full — participation costs 100% + health insurance + €1,400/month stipend (max 24 months)",
-      "deadline": "31 December 2026 (first call — sirf isi call mein scholarship milti hai; second call May-June 2027 sirf self-funded ke liye hai)",
+      "deadline": "31 December 2026 (first call band ho chuki hai — sirf isi call mein scholarship milti thi; second call May-June 2027 sirf self-funded ke liye hai)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://www.upv.es/estudios/master/muemplanthealth/en/admission/",
       "added": "2026-12-26"
     },
@@ -2001,9 +2001,9 @@
       ],
       "who": "NUMS mein regular merit par admitted undergraduate (4-5 saal degree) students — merit + financial need; self-finance students eligible nahi; naye aur pehle se parh rahe dono apply kar sakte hain",
       "coverage": "Full tuition fee poori degree ke liye + Rs 6,000/month stipend",
-      "deadline": "31 December 2026 — aaj aakhri din hai (form NUMS Financial Aid Office mein jama karein; HEC seedha applications nahi leta)",
+      "deadline": "31 December 2026 (band ho chuki hai — form NUMS Financial Aid Office mein jama karna tha)",
       "deadlineDate": "2026-12-31",
-      "status": "Open now",
+      "status": "Closed",
       "url": "https://numspak.edu.pk/student_affairs",
       "added": "2026-12-31"
     },
@@ -2036,6 +2036,52 @@
       "status": "Open now",
       "url": "https://www.europubhealth.org/application-procedure/",
       "added": "2026-12-31"
+    },
+    {
+      "name": "Imperial College London President's PhD Scholarships 2027-28 (UK)",
+      "scope": "International",
+      "country": "United Kingdom",
+      "levels": [
+        "PhD"
+      ],
+      "who": "Duniya bhar ke outstanding students (Pakistanis bhi, koi nationality restriction nahi) — first-class Bachelor/integrated Master ya standalone Master mein distinction; pehle Imperial supervisor ki support zaroori hai, alag scholarship form nahi hai",
+      "coverage": "Full — 3.5 saal ki tuition fees + £27,036/year stipend (2027-28 rate) + pehle 3 saal £2,000/year research consumables (50 scholarships)",
+      "deadline": "Round 2: 11 January 2027 (11:59 PM UK time — 12 January 4:59 AM PKT); final Round 3: 1 March 2027",
+      "deadlineDate": "2027-01-11",
+      "status": "Open now",
+      "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "Qatar University Graduate Full Scholarship Package — Fall 2027 (Qatar)",
+      "scope": "International",
+      "country": "Qatar",
+      "levels": [
+        "Master",
+        "PhD"
+      ],
+      "who": "International students (Pakistanis bhi) — sirf listed programmes: Master mein Public Health, Nutrition, Biomedical Sciences, Pharmacy, Computing, Materials Science & Technology; PhD mein Health Sciences, Biological & Environmental Sciences, Computer Science/Engineering, Electrical/Civil Engineering. Final unconditional admission + interview zaroori",
+      "coverage": "Full — tuition waiver + monthly stipend (Master QAR 6,000/month, PhD QAR 10,000/month international students ke liye) + QAR 4,000/month housing allowance, airfare aur healthcare",
+      "deadline": "28 February 2027 (Fall 2027 online admission portal)",
+      "deadlineDate": "2027-02-28",
+      "status": "Open now",
+      "url": "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "Erasmus Mundus ILSPSD Scholarship 2027-29 — International Law, Security, Peace & Sustainable Development (Europe)",
+      "scope": "International",
+      "country": "Europe (Germany, Spain, UK, Belgium, Portugal, Estonia)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Bachelor complete kar chuke graduates (Pakistanis bhi) — law, international relations, politics aur related fields; scholarship applicants ki undergraduate degree application ke waqt complete honi chahiye, English proficiency proof zaroori",
+      "coverage": "EMJM scholarship — tuition exemption + monthly living allowance (24 mahine ka joint Master, 3 ya zyada countries mein study)",
+      "deadline": "4 January 2027 (11:59 PM CET — 5 January 3:59 AM PKT; scholarship applications ke liye; self-funded 31 March 2027 tak)",
+      "deadlineDate": "2027-01-04",
+      "status": "Open now",
+      "url": "https://master-international-law-erasmusmundus.eu/step-by-step-application-guide/",
+      "added": "2027-01-01"
     }
   ]
 }
