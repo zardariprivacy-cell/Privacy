@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "scholarships": [
     {
       "name": "CM Punjab Honhaar Undergraduate Scholarship",
@@ -2082,6 +2082,54 @@
       "status": "Open now",
       "url": "https://master-international-law-erasmusmundus.eu/step-by-step-application-guide/",
       "added": "2027-01-01"
+    },
+    {
+      "name": "Punjab Benevolent Fund Educational Scholarship Grant 2026-27",
+      "scope": "Pakistan",
+      "country": "Punjab, Pakistan",
+      "levels": [
+        "Intermediate",
+        "Bachelor",
+        "Master",
+        "PhD"
+      ],
+      "who": "Punjab government employees (serving, retired ya deceased) ke bachay — Matric ya us se oopar tamam subjects pass, kam az kam 60% marks, aur next class mein admission; aam tor par zyada se zyada 2 bachay (kuch categories mein 3). BS-16+ gazetted aur Secretariat offices ke BS-1 to BS-15 online, baqi BS-1 to BS-15 Deputy Commissioner / District Benevolent Fund Board se apply karte hain",
+      "coverage": "Educational financial assistance (amount official advertisement mein specify nahi ki gayi — portal/office se confirm karein)",
+      "deadline": "Applications 1 January 2027 se open batayi ja rahi hain — official portal pgsbf.gop.pk 2 January 2027 ko down tha, is liye last date portal ya apne District Benevolent Fund Board se confirm karein (news reports mein 30 June 2027 batayi gayi hai, official portal se confirm nahi hui)",
+      "deadlineDate": null,
+      "status": "Open now",
+      "url": "https://pgsbf.gop.pk",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Erasmus Mundus GLOBE Scholarship 2027-29 — Global Change Ecology & Biodiversity (Europe)",
+      "scope": "International",
+      "country": "Europe (Spain, UK, Portugal, Mexico)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Duniya bhar ke graduates (Pakistanis bhi) — biology, agriculture/environmental sciences, forestry, geography, natural resources ya equivalent Bachelor (kam az kam 180 ECTS); English B2 (IELTS 5.5 / TOEFL iBT 72 / Cambridge 160) 4 January tak; MOI certificate qabool nahi",
+      "coverage": "Full — participation fees + €1,400/month stipend 24 mahine tak (competitive, sirf kuch admitted students ko; up to 25 students)",
+      "deadline": "4 January 2027 (Stage 1 online form — koi closing time official page par nahi diya gaya; shortlisted students Stage 2 documents January–February 2027 mein dein ge)",
+      "deadlineDate": "2027-01-04",
+      "status": "Open now",
+      "url": "https://globe-master.eu/apply",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Erasmus Mundus CYBERSURE Scholarship 2027-29 — Cybersecurity & Assurance (Europe)",
+      "scope": "International",
+      "country": "Europe (Norway, Finland, Sweden, Denmark, Estonia, France, Austria)",
+      "levels": [
+        "Master"
+      ],
+      "who": "Duniya bhar ke graduates (Pakistanis bhi) — 2 saal ka joint Master in Cybersecurity & Assurance, pehla saal NTNU Norway; EU/EEA se bahar ke applicants ko final degree certificate aur transcript deadline tak upload karna hai; koi application fee nahi",
+      "coverage": "Full scholarships: tuition + travel + insurance + monthly living allowance; partial (sirf tuition) scholarships bhi hain — tamam applicants automatically consider hote hain",
+      "deadline": "4 January 2027, 11:59 PM GMT+1 (Pakistan mein 5 January subah 3:59 AM)",
+      "deadlineDate": "2027-01-04",
+      "status": "Open now",
+      "url": "https://www.cybersure-master.eu/faq",
+      "added": "2027-01-02"
     }
   ]
 }
